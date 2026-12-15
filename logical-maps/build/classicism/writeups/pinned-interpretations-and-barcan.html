@@ -326,14 +326,109 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Interpretation arrows and the scope of Barcan</h1></header><p>The Barcan Formula can hold at every type at an object where only some types satisfy it necessarily. The examples use two different components under the same construction of Cian Dorr.</p>
-<p>Take one old action model. Extend the given signature to <span class="math inline">\Sigma^+</span> with infinitely many names of every type. The new root <span class="math inline">r</span> has its identity and, for every old object <span class="math inline">V</span> and every interpretation <span class="math inline">I</span> of the expanded names there, an arrow <span class="math inline">h_{V,I}:r\to V</span>. An old arrow <span class="math inline">k:V\to V&#39;</span> satisfies <span class="math inline">kh_{V,I}=h_{V&#39;,kI}</span>. Only the identity enters <span class="math inline">r</span>. Its individuals are the individual names and <span class="math inline">h_{V,I}(c)=I(c)</span>. A root relation has an arbitrary actual extension. At each fixed old object its extension depends only on the interpretation of finitely many names, with one pin for the whole relation. Its transport at each entrance must be an entity of the old object. A relational name <span class="math inline">c</span> denotes <span class="math inline">\hat c</span>, with empty actual extension and extension at the entrance the actual extension of <span class="math inline">I(c)</span>. Then <span class="math inline">h_{V,I}\hat c=I(c)</span> as a whole entity, by the composition rule, and <span class="math inline">\{c\}</span> pins it.</p>
-<p>The rule for an abstract at <span class="math inline">r</span> takes its actual extension from evaluation on the root tuples. Its extension at an entrance comes from evaluation in the old model on transported parameters. The union of the parameter pins controls those transports, and old term closure gives the landing condition. This is the original interpretation-root construction for one component. All domains and outgoing arrows at the old objects are those of the component. <a href="coalesced-pinned-interpretations-root.html">Dorr’s construction and its term verification</a></p>
-<p>At the new root use the dual Barcan Formula <span class="math inline">\Diamond\exists x^\sigma\,Fx\to\exists x^\sigma\,\Diamond Fx</span>. A witness at the identity is already a current witness. Otherwise let <span class="math inline">y</span> witness the antecedent at <span class="math inline">h_{V,I}</span> and let <span class="math inline">S</span> pin <span class="math inline">F</span>. Choose a fresh auxiliary name <span class="math inline">c</span> of type <span class="math inline">\sigma</span> outside <span class="math inline">S</span>. Change its interpretation to <span class="math inline">y</span>, giving <span class="math inline">I&#39;</span>. The extension of <span class="math inline">F</span> at <span class="math inline">h_{V,I&#39;}</span> still contains <span class="math inline">y</span>. The root entity <span class="math inline">\hat c</span> (or the individual <span class="math inline">c</span> itself) is sent to <span class="math inline">y</span> there. This gives the required current possible witness at every type, including individual type. Each old object is reachable from <span class="math inline">r</span>, so the necessary instances depend also on the old objects.</p>
-<h2 id="a-chain-with-a-new-individual">A chain with a new individual</h2>
-<p>The old component has a single nonidentity arrow <span class="math inline">f:u\to v</span>. The individual sets are <span class="math inline">\{a\}</span> and <span class="math inline">\{b,c\}</span> with <span class="math inline">fa=b</span>, and all relation profiles are admitted. At every relational type any entity at <span class="math inline">v</span> lifts along <span class="math inline">f</span> by prescribing its extension there and taking any actual extension at <span class="math inline">u</span>. Thus all relational Barcan instances hold at both old points. At <span class="math inline">u</span>, the individual property <span class="math inline">H_a</span> necessarily covers its only current individual. Its extension at <span class="math inline">f</span> omits <span class="math inline">c</span>, so the type-<span class="math inline">e</span> instance of Barcan fails there. The interpretation root satisfies all of Barcan locally and necessarily satisfies Barcan at all relational types, while all-type Barcan fails to hold necessarily. <a href="full-two-object-chain-new-individual.html">Dorr’s growing individual chain</a></p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Interpretation arrows and the scope of Barcan</h1></header><p>The Barcan Formula can hold at every type at an object where only
+some types satisfy it necessarily. The examples use two different
+components under the same construction of Cian Dorr.</p>
+<p>Take one old action model. Extend the given signature to <span
+class="math inline">\Sigma^+</span> with infinitely many names of every
+type. The new root <span class="math inline">r</span> has its identity
+and, for every old object <span class="math inline">V</span> and every
+interpretation <span class="math inline">I</span> of the expanded names
+there, an arrow <span class="math inline">h_{V,I}:r\to V</span>. An old
+arrow <span class="math inline">k:V\to V&#39;</span> satisfies <span
+class="math inline">kh_{V,I}=h_{V&#39;,kI}</span>. Only the identity
+enters <span class="math inline">r</span>. Its individuals are the
+individual names and <span class="math inline">h_{V,I}(c)=I(c)</span>. A
+root relation has an arbitrary actual extension. At each fixed old
+object its extension depends only on the interpretation of finitely many
+names, with one pin for the whole relation. Its transport at each
+entrance must be an entity of the old object. A relational name <span
+class="math inline">c</span> denotes <span class="math inline">\hat
+c</span>, with empty actual extension and extension at the entrance the
+actual extension of <span class="math inline">I(c)</span>. Then <span
+class="math inline">h_{V,I}\hat c=I(c)</span> as a whole entity, by the
+composition rule, and <span class="math inline">\{c\}</span> pins
+it.</p>
+<p>The rule for an abstract at <span class="math inline">r</span> takes
+its actual extension from evaluation on the root tuples. Its extension
+at an entrance comes from evaluation in the old model on transported
+parameters. The union of the parameter pins controls those transports,
+and old term closure gives the landing condition. This is the original
+interpretation-root construction for one component. All domains and
+outgoing arrows at the old objects are those of the component. <a
+href="coalesced-pinned-interpretations-root.html">Dorr’s construction
+and its term verification</a></p>
+<p>At the new root use the dual Barcan Formula <span
+class="math inline">\Diamond\exists x^\sigma\,Fx\to\exists
+x^\sigma\,\Diamond Fx</span>. A witness at the identity is already a
+current witness. Otherwise let <span class="math inline">y</span>
+witness the antecedent at <span class="math inline">h_{V,I}</span> and
+let <span class="math inline">S</span> pin <span
+class="math inline">F</span>. Choose a fresh auxiliary name <span
+class="math inline">c</span> of type <span
+class="math inline">\sigma</span> outside <span
+class="math inline">S</span>. Change its interpretation to <span
+class="math inline">y</span>, giving <span
+class="math inline">I&#39;</span>. The extension of <span
+class="math inline">F</span> at <span
+class="math inline">h_{V,I&#39;}</span> still contains <span
+class="math inline">y</span>. The root entity <span
+class="math inline">\hat c</span> (or the individual <span
+class="math inline">c</span> itself) is sent to <span
+class="math inline">y</span> there. This gives the required current
+possible witness at every type, including individual type. Each old
+object is reachable from <span class="math inline">r</span>, so the
+necessary instances depend also on the old objects.</p>
+<h2 id="a-chain-with-a-new-individual">A chain with a new
+individual</h2>
+<p>The old component has a single nonidentity arrow <span
+class="math inline">f:u\to v</span>. The individual sets are <span
+class="math inline">\{a\}</span> and <span
+class="math inline">\{b,c\}</span> with <span
+class="math inline">fa=b</span>, and all relation profiles are admitted.
+At every relational type any entity at <span
+class="math inline">v</span> lifts along <span
+class="math inline">f</span> by prescribing its extension there and
+taking any actual extension at <span class="math inline">u</span>. Thus
+all relational Barcan instances hold at both old points. At <span
+class="math inline">u</span>, the individual property <span
+class="math inline">H_a</span> necessarily covers its only current
+individual. Its extension at <span class="math inline">f</span> omits
+<span class="math inline">c</span>, so the type-<span
+class="math inline">e</span> instance of Barcan fails there. The
+interpretation root satisfies all of Barcan locally and necessarily
+satisfies Barcan at all relational types, while all-type Barcan fails to
+hold necessarily. <a
+href="full-two-object-chain-new-individual.html">Dorr’s growing
+individual chain</a></p>
 <h2 id="periodic-integer-profiles">Periodic integer profiles</h2>
-<p>The other component has a singleton individual at <span class="math inline">u</span> and the functionally full type hierarchy on <span class="math inline">\mathbb Z\sqcup\{*\}</span> at <span class="math inline">v</span>. There are integer translations and an entrance projecting the sink coordinate of every old source relation. Both extensions of a source relation are periodic under translation. A source proposition is a pair of bits, and every sink proposition is the image of such a pair. Translations preserve the scalar sort bijectively. Propositional Barcan holds at both old objects.</p>
-<p>For failure at type <span class="math inline">et</span>, use the old source tester whose actual extension contains every individual property and whose extension at the sink contains precisely the individual properties with finite translation orbit. The latter extension is invariant under every translation, so the tester is admitted. All current properties project to periodic subsets at <span class="math inline">v</span>, hence pass the tester necessarily. The sink subset <span class="math inline">\{0\}</span> has infinite translation orbit and fails the tester at the entrance. The new root therefore satisfies all-type Barcan locally and propositional Barcan necessarily, while Barcan at all relational types fails to hold necessarily. <a href="periodic-integer-entrance.html">The periodic component</a></p>
-<p>Both examples have a true strong atom at every point. In either new root the scalar supported only at its identity has this property, becoming bottom at every old entrance. At the initial point of the chain take the analogous identity-only scalar, and at the initial point of the periodic model take the pair with true current bit and false sink bit. All its loops fix this pair, and the entrance sends it to bottom. In each sink scalar algebra top is an atom.</p>
+<p>The other component has a singleton individual at <span
+class="math inline">u</span> and the functionally full type hierarchy on
+<span class="math inline">\mathbb Z\sqcup\{*\}</span> at <span
+class="math inline">v</span>. There are integer translations and an
+entrance projecting the sink coordinate of every old source relation.
+Both extensions of a source relation are periodic under translation. A
+source proposition is a pair of bits, and every sink proposition is the
+image of such a pair. Translations preserve the scalar sort bijectively.
+Propositional Barcan holds at both old objects.</p>
+<p>For failure at type <span class="math inline">et</span>, use the old
+source tester whose actual extension contains every individual property
+and whose extension at the sink contains precisely the individual
+properties with finite translation orbit. The latter extension is
+invariant under every translation, so the tester is admitted. All
+current properties project to periodic subsets at <span
+class="math inline">v</span>, hence pass the tester necessarily. The
+sink subset <span class="math inline">\{0\}</span> has infinite
+translation orbit and fails the tester at the entrance. The new root
+therefore satisfies all-type Barcan locally and propositional Barcan
+necessarily, while Barcan at all relational types fails to hold
+necessarily. <a href="periodic-integer-entrance.html">The periodic
+component</a></p>
+<p>Both examples have a true strong atom at every point. In either new
+root the scalar supported only at its identity has this property,
+becoming bottom at every old entrance. At the initial point of the chain
+take the analogous identity-only scalar, and at the initial point of the
+periodic model take the pair with true current bit and false sink bit.
+All its loops fix this pair, and the entrance sends it to bottom. In
+each sink scalar algebra top is an atom.</p>
 </body></html>

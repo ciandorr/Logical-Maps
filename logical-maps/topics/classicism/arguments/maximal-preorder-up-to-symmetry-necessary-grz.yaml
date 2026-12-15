@@ -1,0 +1,13 @@
+id: maximal-preorder-up-to-symmetry-necessary-grz
+requires: [maximal-preorder-up-to-symmetry-everywhere]
+choice: free
+holds: [necessary-grz]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  The argument maximal-preorder-up-to-symmetry-grz at the identity of every reachable object gives Grz
+  there, so Grz is necessary.
+# Proved in Lean (Classicism/MapFrameArguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: necessary-grz
+  ref: Classicism.Map.Arguments.maximal_preorder_up_to_symmetry_necessary_grz.necessary_grz

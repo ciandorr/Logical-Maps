@@ -6,9 +6,13 @@
 
 - **□Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
 - **Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
+- **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **¬ Truths are two-hat necessary.** Every truth is two-hat necessary.
 - **¬ Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **¬ 5-necessities are two-hat necessary.** Whatever is 5-necessary is two-hat necessary.
+- **¬ .3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
@@ -17,6 +21,7 @@
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 
 ## Definition
 
@@ -44,6 +49,30 @@ For each true guard on a saturated pin N, the true endomorphism test of injectiv
 
 *Write-up: [symmetric-paired-sites-and-truth-necessity](symmetric-paired-sites-and-truth-necessity.html). Address: `symmetric-paired-sites-at-w-individuals-singleton#equality-at-w`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.*
 
+### Fails .3.
+
+Let $h\in p\setminus q$ and $h^{\prime}\in q\setminus p$. Since $p$ is persistent, every world after $h$ is in $p$, so $\Box p\land\neg q$ holds at $h$; symmetrically $\Box q\land\neg p$ holds at $h^{\prime}$. So $\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p)$ holds at the evaluation point, against .3. This is incomparable-dot-three without fullness: in a full model the sets of worlds after two incomparable arrows are such propositions, and in a restricted model it is enough that some persistent propositions cross, such as the sets of arrows identifying two given points.
+
+*General argument `arguments/crossing-persistent-dot-three`. It requires that Two propositions $p,q$ at the evaluation object are persistent, $h\in p$ implying $m\circ h\in p$ for every arrow $m$ out of the target of $h$ (and likewise for $q$), and neither includes the other. Here: $p=\{k:k(0)=k(2)\}$ and $q=\{k:k(2)=k(4)\}$, points of $W$ in different blocks, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; an arrow mapping the blocks of $0$ and $2$ identically onto one block and the other blocks onto distinct blocks is in $p\setminus q$, one doing so for the blocks of $2$ and $4$ in $q\setminus p$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Fails □.3.
+
+The argument crossing-persistent-dot-three at the identity of that object refutes .3 there; an arrow into it is a world at which .3 fails.
+
+*General argument `arguments/crossing-persistent-necessary-dot-three`. It requires that At some object reachable from the evaluation point, two persistent propositions neither of which includes the other, as in crossing-persistent-propositions. Here: At $W$, as in crossing-persistent-propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds .2.
+
+Suppose $\Box p$ holds at an arrow $h$, so $p$ holds at every $m\circ h$. Every arrow $h^{\prime}$ has a later world $m^{\prime}\circ h^{\prime}=m\circ h$ in common with $h$, at which $p$ holds; so $\Box\Diamond p$ holds at the evaluation point. This is .2, and no fullness is needed.
+
+*General argument `arguments/directed-dot-two`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object have a common later world: $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Constant maps are block-respecting, and a constant map into $W$ comes after every arrow. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □.2.
+
+The argument directed-dot-two at the identity of every reachable object gives .2 there, so .2 is necessary.
+
+*General argument `arguments/directed-necessary-dot-two`. It requires that At every object reachable from the evaluation point, any two arrows $h,h^{\prime}$ out of it have a common later world, $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: At both objects every arrow leads to the same constant map into $W$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 
 No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}_e$ holds of the universal property at type $e$ at every world.
@@ -65,6 +94,12 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 *General argument `arguments/sigma-top`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic; it uses nothing about the model.
+
+### Fails McKinsey.
+
+Every world sees a $p$-world and a $\neg p$-world, so $\Box\Diamond p\land\Box\Diamond\neg p$, against McKinsey.
+
+*General argument `arguments/split-by-a-point-mckinsey`. It requires that For some point $a$ and set $E$ of points, the set $p$ of arrows $h$ out of the evaluation object with $h(a)\in E$ is in the domain, and after every arrow there are a later arrow in $p$ and a later arrow outside it. Here: $a$ a point, $E=\{\star\}$, fixed by every block permutation: every world sees a constant map at $\star$ and one into $W$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 
 ## Sources

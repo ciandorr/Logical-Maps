@@ -327,112 +327,579 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Coalesced sum: free root over the all-maps model and countable full S5</h1></header><p class="cert">
-Model — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 23 October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026.
+Model — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by
+Daniel Kodsi, 23 October 2026; recorded by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 28 October 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>□Atomicity.</strong> Necessarily, every non-bottom entity of each relational type has an atom below it.</li>
-<li><strong>□Rigid Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with a rigid one.</li>
-<li><strong>□5-necessities are ND-necessary.</strong> Necessarily, whatever is 5-necessary is ND-necessary. In C this is the identity <span class="math inline">\Box_5=\Box_{\ne}</span>.</li>
-<li><strong>□Well-Ordering.</strong> Necessarily, every type, including e, is well-ordered by some relation.</li>
-<li><strong>Relational Choice.</strong> Every serial binary relation has a functional subrelation.</li>
-<li><strong>Actuality.</strong> There is a true proposition that entails every true proposition.</li>
-<li><strong>Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>¬ Intensional Choice.</strong> If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.</li>
-<li><strong>¬ □Truths are 5-necessary.</strong> Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity <span class="math inline">\Box_5=\lambda p\, .\,p</span>.</li>
-<li><strong>¬ Self-Atomicity (type t).</strong> Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.</li>
-<li><strong>¬ B for pure sentences.</strong> The B instance for every closed sentence in the pure language.</li>
-<li><strong>¬ Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is an atom.</li>
-<li><strong>¬ Self-atoms are strong atoms (type t).</strong> Every self-atom is a strong atom.</li>
-<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for every natural number there could be at least that many individuals.</li>
-<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for every natural number there could be at least that many propositions.</li>
-<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
+<li><strong>Axiom of Infinity (type e).</strong> There are not finitely
+many individuals. No finite cardinality holds of the universal property,
+so the domain of the type cannot be exhausted by finitely many steps
+from the empty property.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>□Atomicity.</strong> Necessarily, every non-bottom entity of
+each relational type has an atom below it.</li>
+<li><strong>□Rigid Comprehension.</strong> Necessarily, every relation,
+including a proposition, is coextensive with a rigid one.</li>
+<li><strong>□5-necessities are ND-necessary.</strong> Necessarily,
+whatever is 5-necessary is ND-necessary. In C this is the identity <span
+class="math inline">\Box_5=\Box_{\ne}</span>.</li>
+<li><strong>□Well-Ordering.</strong> Necessarily, every type, including
+e, is well-ordered by some relation.</li>
+<li><strong>Relational Choice.</strong> Every serial binary relation has
+a functional subrelation.</li>
+<li><strong>Actuality.</strong> There is a true proposition that entails
+every true proposition.</li>
+<li><strong>Truths are ND-necessary.</strong> Every truth is
+ND-necessary, that is, necessary under the distinctness-preserving
+modality.</li>
+<li><strong>¬ □McKinsey.</strong> Necessarily, whatever is necessarily
+possible is possibly necessary.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>¬ Intensional Choice.</strong> If a property is necessarily
+instantiated, then some property entailing it is necessarily uniquely
+instantiated.</li>
+<li><strong>¬ □Truths are 5-necessary.</strong> Necessarily, every truth
+is 5-necessary: necessary under every S5 operator. In C this is the
+identity <span class="math inline">\Box_5=\lambda p\, .\,p</span>.</li>
+<li><strong>¬ Self-Atomicity (type t).</strong> Every possible
+proposition is entailed by a self-atom: a possible proposition that
+necessarily, if true, is an atom, that is, one that entails that it is
+the actual world.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Grz.</strong> The Grzegorczyk axiom: every truth could be
+true and necessarily impossible if false.</li>
+<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
+<li><strong>¬ Self-atoms are strong atoms (type t).</strong> Every
+self-atom is a strong atom.</li>
+<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for
+every natural number there could be at least that many individuals.</li>
+<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
+every natural number there could be at least that many
+propositions.</li>
+<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there
+are not finitely many individuals.</li>
+<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there
+are not finitely many propositions.</li>
+<li><strong>¬ .2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>The components are <span class="math inline">A</span>, the model of <a class="xref" data-xref="symmetry-constrained-full-all-maps" data-default="1" href="symmetry-constrained-full-all-maps.html">Symmetry-constrained full model: all maps on three individuals</a> (three individuals, all <span class="math inline">27</span> maps as arrows), and <span class="math inline">B</span>, the model of <a class="xref" data-xref="full-infinite-s5" data-default="1" href="full-infinite-s5.html">Full action model: infinite S5</a> with <span class="math inline">W=\mathbb N</span> and a single individual, each evaluated at its root. Coalesce them at a new root as in Definition E.2. The root’s individuals are the natural numbers, sent by the distinguished arrows into <span class="math inline">A</span> and <span class="math inline">B</span> by arbitrary fixed maps. Evaluation point: the root.</p>
+<p>The components are <span class="math inline">A</span>, the model of
+<a class="xref" data-xref="symmetry-constrained-full-all-maps" data-default="1" href="symmetry-constrained-full-all-maps.html">Symmetry-constrained
+full model: all maps on three individuals</a> (three individuals, all
+<span class="math inline">27</span> maps as arrows), and <span
+class="math inline">B</span>, the model of
+<a class="xref" data-xref="full-infinite-s5" data-default="1" href="full-infinite-s5.html">Full
+action model: infinite S5</a> with <span class="math inline">W=\mathbb
+N</span> and a single individual, each evaluated at its root. Coalesce
+them at a new root as in Definition E.2. The root’s individuals are the
+natural numbers, sent by the distinguished arrows into <span
+class="math inline">A</span> and <span class="math inline">B</span> by
+arbitrary fixed maps. Evaluation point: the root.</p>
 <p>The components are those of the construction above.</p>
-<p>The root has one distinguished arrow to the root of each component, and every arrow from the root into a component factors through it.</p>
-<p>Root domains are as full as compatibility allows: a root proposition is a choice, for each component, of a proposition of that component’s root domain, together with a truth value at the root’s identity arrow, and a root entity of a relational type is likewise a family of component entities with a root component that is an arbitrary function of the root arguments.</p>
-<p>Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type. Where the construction above interprets Σ otherwise, this replaces that interpretation on the model’s pure reduct, with the same category, arrow action, domains and evaluation point; a pure formula denotes what it did, by induction on terms.</p>
-<p><em>A member of the group Coalesced sums, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>The root has one distinguished arrow to the root of each component,
+and every arrow from the root into a component factors through it.</p>
+<p>Root domains are as full as compatibility allows: a root proposition
+is a choice, for each component, of a proposition of that component’s
+root domain, together with a truth value at the root’s identity arrow,
+and a root entity of a relational type is likewise a family of component
+entities with a root component that is an arbitrary function of the root
+arguments.</p>
+<p>Interpretation of Σ, fixed for this record: every constant of Σ is
+relational, and each denotes the top element of its type. Where the
+construction above interprets Σ otherwise, this replaces that
+interpretation on the model’s pure reduct, with the same category, arrow
+action, domains and evaluation point; a pure formula denotes what it
+did, by induction on terms.</p>
+<p><em>A member of the group Coalesced sums, which supplies this
+definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="fails-mathematical-possibilism.">Fails Mathematical Possibilism.</h3>
-<p>The root has infinitely many individuals. Its proposition algebra is the product of a two-element algebra, the finite proposition algebra of the all-maps component and the powerset of the countable S5 worlds. All three factors are atomic, as is every nontrivial principal interval. Actual extensions at the root are full, so countably many of the thresholds inject into H. Code the atomless Cantor regular-open algebra at a higher type by subsets of these thresholds. Its carrier is small by the countable-subset power argument in the revised full-action verdict. It cannot be an entailment interval.</p>
-<p><em>Address: <code>coalesced-all-maps-and-countable-s5-root#mathematical-possibilism</code>. By OpenAI Codex (GPT-6), prompted by Andrew Bacon, 2026-11-16.</em></p>
+<h3 id="holds-mckinsey.-fails-mckinsey.">Holds McKinsey. Fails
+□McKinsey.</h3>
+<p>A root proposition transports along the entrance into <span
+class="math inline">A</span> to a proposition of <span
+class="math inline">A</span>, and McKinsey holds at the root of <span
+class="math inline">A</span>
+(<a class="xref" data-xref="symmetry-constrained-full-all-maps" data-default="1" href="symmetry-constrained-full-all-maps.html">Symmetry-constrained
+full model: all maps on three individuals</a>: the collapses form a dead
+end up to symmetry). So for each <span class="math inline">p</span> some
+world of <span class="math inline">A</span> has <span
+class="math inline">\Box p</span> or <span class="math inline">\Box\neg
+p</span>, and McKinsey holds at the root. McKinsey fails at the root of
+<span class="math inline">B</span>
+(<a class="xref" data-xref="full-infinite-s5" data-default="1" href="full-infinite-s5.html">Full
+action model: infinite S5</a>), a world the root sees, so it is not
+necessary.</p>
+<p><em>Address:
+<code>coalesced-all-maps-and-countable-s5-root#mckinsey-through-a-component</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-09.</em></p>
+<h3 id="fails-mathematical-possibilism.">Fails Mathematical
+Possibilism.</h3>
+<p>The root has infinitely many individuals. Its proposition algebra is
+the product of a two-element algebra, the finite proposition algebra of
+the all-maps component and the powerset of the countable S5 worlds. All
+three factors are atomic, as is every nontrivial principal interval.
+Actual extensions at the root are full, so countably many of the
+thresholds inject into H. Code the atomless Cantor regular-open algebra
+at a higher type by subsets of these thresholds. Its carrier is small by
+the countable-subset power argument in the revised full-action verdict.
+It cannot be an entailment interval.</p>
+<p><em>Address:
+<code>coalesced-all-maps-and-countable-s5-root#mathematical-possibilism</code>.
+By OpenAI Codex (GPT-6), prompted by Andrew Bacon, 2026-11-16.</em></p>
 <h3 id="fails-intensional-choice.">Fails Intensional Choice.</h3>
-<p>Intensional Choice fails at the root of <span class="math inline">A</span> (symmetry-constrained-full-all-maps, at type <span class="math inline">t</span>, and also at type <span class="math inline">e</span> by intensional-choice-collapse), for a necessarily instantiated <span class="math inline">F_A</span>. Let <span class="math inline">F</span> be the root property with universal root component, <span class="math inline">F_A</span> as its component in <span class="math inline">A</span> and the universal property as its component in <span class="math inline">B</span>: it is necessarily instantiated. A property entailing <span class="math inline">F</span> and necessarily uniquely instantiated would have as its component in <span class="math inline">A</span> a property entailing <span class="math inline">F_A</span> and necessarily uniquely instantiated there.</p>
-<p><em>Address: <code>coalesced-all-maps-and-countable-s5-root#intensional-choice</code>. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 23 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t.">Holds Axiom of Infinity (type e), Axiom of Infinity (type t).</h3>
-<p>There are infinitely many individuals at the root, and identity there is literal. Every set of root entities is the root component of a root property, so the finite cardinalities at the root are the standard ones, and none of them holds of the universal property of individuals. Likewise at type <span class="math inline">t</span>: a root proposition is a truth value with a proposition of <span class="math inline">A</span> and a set of worlds of <span class="math inline">B</span>, so there are continuum many, and none of the standard finite cardinalities holds of the universal property of propositions.</p>
-<p><em>Address: <code>coalesced-all-maps-and-countable-s5-root#infinity</code>. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 23 October 2026; checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.</em></p>
-<p><em>Revised 2026-12-03 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:</em> The Axiom of Infinity (type t) restored, lost on 16 November 2026 when its route through Mathematical Possibilism went, which left a garbled sentence here.</p>
-<h3 id="holds-atomicity-rigid-comprehension-5-necessities-are-nd-necessary.-fails-truths-are-5-necessary.">Holds □Atomicity, □Rigid Comprehension, □5-necessities are ND-necessary. Fails □Truths are 5-necessary.</h3>
-<p>The worlds of the root are its identity and the worlds of <span class="math inline">A</span> and <span class="math inline">B</span>, and a closed sentence holds at a component world iff it holds there in the component; so a boxed principle holds at the root iff the principle holds at the root and the boxed one in <span class="math inline">A</span> and <span class="math inline">B</span>. Atomicity: the singletons of root tuples, with zero components, are admitted, and a nonzero component lies above an atom of <span class="math inline">A</span> or of <span class="math inline">B</span>, both of which satisfy □Atomicity. Rigid Comprehension: give a root entity’s root extension <span class="math inline">S</span> the transports into <span class="math inline">A</span> and <span class="math inline">B</span> of the haecceity disjunction of <span class="math inline">S</span>, rigid there (<span class="math inline">A</span>’s domains contain the finite disjunctions of haecceities, <span class="math inline">B</span> is full); the result is rigid and coextensive with it, and <span class="math inline">A</span> and <span class="math inline">B</span> satisfy □Rigid Comprehension. 5-necessities are ND-necessary: at the root the proposition true at the root alone is in the domain and seen from no component world, so every truth is ND-necessary there; <span class="math inline">A</span> and <span class="math inline">B</span> satisfy the boxed principle. In <span class="math inline">B</span>, an S5 model with more than one world, <span class="math inline">\Box_5</span> is <span class="math inline">\Box</span>, so not every truth is 5-necessary.</p>
-<p><em>Address: <code>coalesced-all-maps-and-countable-s5-root#component-transfer</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.</em></p>
+<p>Intensional Choice fails at the root of <span
+class="math inline">A</span> (symmetry-constrained-full-all-maps, at
+type <span class="math inline">t</span>, and also at type <span
+class="math inline">e</span> by intensional-choice-collapse), for a
+necessarily instantiated <span class="math inline">F_A</span>. Let <span
+class="math inline">F</span> be the root property with universal root
+component, <span class="math inline">F_A</span> as its component in
+<span class="math inline">A</span> and the universal property as its
+component in <span class="math inline">B</span>: it is necessarily
+instantiated. A property entailing <span class="math inline">F</span>
+and necessarily uniquely instantiated would have as its component in
+<span class="math inline">A</span> a property entailing <span
+class="math inline">F_A</span> and necessarily uniquely instantiated
+there.</p>
+<p><em>Address:
+<code>coalesced-all-maps-and-countable-s5-root#intensional-choice</code>.
+By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 23 October 2026;
+checked and recorded by Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 2026-10-28.</em></p>
+<h3 id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t.">Holds
+Axiom of Infinity (type e), Axiom of Infinity (type t).</h3>
+<p>There are infinitely many individuals at the root, and identity there
+is literal. Every set of root entities is the root component of a root
+property, so the finite cardinalities at the root are the standard ones,
+and none of them holds of the universal property of individuals.
+Likewise at type <span class="math inline">t</span>: a root proposition
+is a truth value with a proposition of <span
+class="math inline">A</span> and a set of worlds of <span
+class="math inline">B</span>, so there are continuum many, and none of
+the standard finite cardinalities holds of the universal property of
+propositions.</p>
+<p><em>Address:
+<code>coalesced-all-maps-and-countable-s5-root#infinity</code>. By GPT-6
+Astra (OpenAI), prompted by Daniel Kodsi, 23 October 2026; checked and
+recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-28.</em></p>
+<p><em>Revised 2026-12-03 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> The Axiom of Infinity (type t) restored, lost on 16
+November 2026 when its route through Mathematical Possibilism went,
+which left a garbled sentence here.</p>
+<h3
+id="holds-atomicity-rigid-comprehension-5-necessities-are-nd-necessary.-fails-truths-are-5-necessary.">Holds
+□Atomicity, □Rigid Comprehension, □5-necessities are ND-necessary. Fails
+□Truths are 5-necessary.</h3>
+<p>The worlds of the root are its identity and the worlds of <span
+class="math inline">A</span> and <span class="math inline">B</span>, and
+a closed sentence holds at a component world iff it holds there in the
+component; so a boxed principle holds at the root iff the principle
+holds at the root and the boxed one in <span
+class="math inline">A</span> and <span class="math inline">B</span>.
+Atomicity: the singletons of root tuples, with zero components, are
+admitted, and a nonzero component lies above an atom of <span
+class="math inline">A</span> or of <span class="math inline">B</span>,
+both of which satisfy □Atomicity. Rigid Comprehension: give a root
+entity’s root extension <span class="math inline">S</span> the
+transports into <span class="math inline">A</span> and <span
+class="math inline">B</span> of the haecceity disjunction of <span
+class="math inline">S</span>, rigid there (<span
+class="math inline">A</span>’s domains contain the finite disjunctions
+of haecceities, <span class="math inline">B</span> is full); the result
+is rigid and coextensive with it, and <span class="math inline">A</span>
+and <span class="math inline">B</span> satisfy □Rigid Comprehension.
+5-necessities are ND-necessary: at the root the proposition true at the
+root alone is in the domain and seen from no component world, so every
+truth is ND-necessary there; <span class="math inline">A</span> and
+<span class="math inline">B</span> satisfy the boxed principle. In <span
+class="math inline">B</span>, an S5 model with more than one world,
+<span class="math inline">\Box_5</span> is <span
+class="math inline">\Box</span>, so not every truth is 5-necessary.</p>
+<p><em>Address:
+<code>coalesced-all-maps-and-countable-s5-root#component-transfer</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-28.</em></p>
 <h3 id="holds-well-ordering.">Holds □Well-Ordering.</h3>
-<p>At the root every set of tuples is a root extension, so a well-order of the root domain chosen in the metatheory is the root extension of a relation, which well-orders the type there; <span class="math inline">A</span> and <span class="math inline">B</span> satisfy □Well-Ordering.</p>
-<p><em>Address: <code>coalesced-all-maps-and-countable-s5-root#well-ordering</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.</em></p>
-<h3 id="fails-self-atomicity-type-t.">Fails Self-Atomicity (type t).</h3>
-<p>Self-Atomicity at <span class="math inline">t</span> fails at the root of <span class="math inline">A</span>, for a possible <span class="math inline">p_A</span>. The root proposition false at the root, equal to <span class="math inline">p_A</span> in <span class="math inline">A</span> and <span class="math inline">\bot</span> in <span class="math inline">B</span>, is possible, and the propositions below it are of the same form, with self-atomhood that of their <span class="math inline">A</span>-component in <span class="math inline">A</span>.</p>
-<p><em>Address: <code>coalesced-all-maps-and-countable-s5-root#self-atomicity-t</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.</em></p>
+<p>At the root every set of tuples is a root extension, so a well-order
+of the root domain chosen in the metatheory is the root extension of a
+relation, which well-orders the type there; <span
+class="math inline">A</span> and <span class="math inline">B</span>
+satisfy □Well-Ordering.</p>
+<p><em>Address:
+<code>coalesced-all-maps-and-countable-s5-root#well-ordering</code>. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-28.</em></p>
+<h3 id="fails-self-atomicity-type-t.">Fails Self-Atomicity (type
+t).</h3>
+<p>Self-Atomicity at <span class="math inline">t</span> fails at the
+root of <span class="math inline">A</span>, for a possible <span
+class="math inline">p_A</span>. The root proposition false at the root,
+equal to <span class="math inline">p_A</span> in <span
+class="math inline">A</span> and <span class="math inline">\bot</span>
+in <span class="math inline">B</span>, is possible, and the propositions
+below it are of the same form, with self-atomhood that of their <span
+class="math inline">A</span>-component in <span
+class="math inline">A</span>.</p>
+<p><em>Address:
+<code>coalesced-all-maps-and-countable-s5-root#self-atomicity-t</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-28.</em></p>
 <h3 id="fails-b-for-pure-sentences.">Fails B for pure sentences.</h3>
-<p>Distinctness-Necessity at <span class="math inline">t</span> fails at the root and holds at every world of <span class="math inline">B</span>, an S5 model with invertible arrows; so its negation is true at the root and not possible at <span class="math inline">B</span>’s root.</p>
-<p><em>Address: <code>coalesced-all-maps-and-countable-s5-root#pure-b</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.</em></p>
+<p>Distinctness-Necessity at <span class="math inline">t</span> fails at
+the root and holds at every world of <span class="math inline">B</span>,
+an S5 model with invertible arrows; so its negation is true at the root
+and not possible at <span class="math inline">B</span>’s root.</p>
+<p><em>Address:
+<code>coalesced-all-maps-and-countable-s5-root#pure-b</code>. By Claude
+Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply
+settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr, 2026-10-28.</em></p>
 <h3 id="fails-analytic-necessitism.">Fails Analytic Necessitism.</h3>
-<p>At type <span class="math inline">t</span>. There are continuum many root propositions and every set of root tuples is a root extension, so there is a real number structure at the root. A rigid one necessarily a real number structure would carry one in <span class="math inline">A</span>, whose domains are finite.</p>
-<p><em>Address: <code>coalesced-all-maps-and-countable-s5-root#analytic-necessitism</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.</em></p>
+<p>At type <span class="math inline">t</span>. There are continuum many
+root propositions and every set of root tuples is a root extension, so
+there is a real number structure at the root. A rigid one necessarily a
+real number structure would carry one in <span
+class="math inline">A</span>, whose domains are finite.</p>
+<p><em>Address:
+<code>coalesced-all-maps-and-countable-s5-root#analytic-necessitism</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-28.</em></p>
+<h3 id="fails-grz.">Fails Grz.</h3>
+<p>Let Grz fail at the point of <span class="math inline">C</span> for
+<span class="math inline">q</span>: <span class="math inline">q</span>
+holds there, and after every <span class="math inline">q</span>-world of
+<span class="math inline">C</span> some <span class="math inline">\neg
+q</span>-world is followed by a <span
+class="math inline">q</span>-world. Let <span
+class="math inline">p</span> be true at the root, <span
+class="math inline">q</span> in <span class="math inline">C</span> and
+false elsewhere. The <span class="math inline">p</span>-worlds after the
+root are the root and the <span class="math inline">q</span>-worlds of
+<span class="math inline">C</span>; neither witnesses Grz, since the
+root sees the point of <span class="math inline">C</span> and so the
+pattern that follows it. So Grz fails at the root.</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#component-fails-grz-root</code>. It requires that
+The root’s only arrow to itself is its identity; every other arrow out
+of it is an entrance into a component followed by an arrow of that
+component; no arrow returns to the root. A root proposition holds at
+such an arrow just when its transport along the entrance, a proposition
+of the component, holds at the component arrow. Here: Definition E.2:
+the root has only its identity loop, every other arrow out of it is a
+distinguished arrow followed by a component arrow, and the components
+have no arrows back; a root entity is its actual extension with its
+transports. It requires that For each component <span
+class="math inline">C</span> and proposition <span
+class="math inline">q</span> of <span class="math inline">C</span> at
+the point its entrance reaches, some root proposition is true at the
+root, has transport <span class="math inline">q</span> into <span
+class="math inline">C</span>, and is false throughout every other
+component. Here: Choose <span class="math inline">q</span> for <span
+class="math inline">C</span>, the false proposition for every other
+component, and truth at the root. It requires that Grz fails at the
+point of some component that its entrance reaches. Here: Grz fails in
+<a class="xref" data-xref="full-infinite-s5" data-default="1" href="full-infinite-s5.html">Full
+action model: infinite S5</a>, the component <span
+class="math inline">B</span>. By Claude Opus 5.5 (Anthropic), prompted
+by Cian Dorr, 2026-12-09.</em></p>
 <h3 id="holds-relational-choice.">Holds Relational Choice.</h3>
-<p>The functionality of a subrelation is evaluated at the root’s identity arrow only, while the subrelation condition is boxed; so for a serial root relation take the subrelation whose root component is a functional choice from the root component, by choice in the metatheory, and whose component parts are empty. Where some component refutes Relational Choice at its root, as when the components are complete for C, its necessitation fails.</p>
-<p><em>From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#relational-choice-free-root</code>. It requires that A root entity of a relational type has a root component that is an arbitrary function of the root arguments. Here: The root domains are as full as compatibility allows. By Cian Dorr, recorded by Claude Fable 5.1 (Anthropic), 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The three complete members’ copies stated once; “Its necessitation fails, since some component refutes Relational Choice at its root” became conditional on that, since in the all-finite-domains member every component satisfies Relational Choice.</p>
+<p>The functionality of a subrelation is evaluated at the root’s
+identity arrow only, while the subrelation condition is boxed; so for a
+serial root relation take the subrelation whose root component is a
+functional choice from the root component, by choice in the metatheory,
+and whose component parts are empty. Where some component refutes
+Relational Choice at its root, as when the components are complete for
+C, its necessitation fails.</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#relational-choice-free-root</code>. It requires
+that A root entity of a relational type has a root component that is an
+arbitrary function of the root arguments. Here: The root domains are as
+full as compatibility allows. By Cian Dorr, recorded by Claude Fable 5.1
+(Anthropic), 2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The three complete members’ copies stated once; “Its
+necessitation fails, since some component refutes Relational Choice at
+its root” became conditional on that, since in the all-finite-domains
+member every component satisfies Relational Choice.</p>
 <h3 id="holds-actuality.">Holds Actuality.</h3>
 <p>The singleton root proposition witnesses Actuality.</p>
-<p><em>Source: Classicism, Appendix E, p. 83. From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#actuality-singleton-root</code>. It requires that The actual-world proposition <span class="math inline">a</span> is in the domain and entails every truth, and no world outside <span class="math inline">a</span> sees a world in <span class="math inline">a</span>. Here: The singleton root proposition, true at the root’s identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Andrew Bacon and Cian Dorr, 2026-09-17.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The three members’ versions stated once.</p>
-<h3 id="fails-self-atoms-are-atoms-type-t-self-atoms-are-strong-atoms-type-t.">Fails Self-atoms are atoms (type t), Self-atoms are strong atoms (type t).</h3>
-<p>Let <span class="math inline">N</span> and <span class="math inline">M</span> be two components whose roots satisfy Actuality, with true atoms <span class="math inline">a_N</span> and <span class="math inline">a_M</span>, and let <span class="math inline">P</span> be the root proposition false at the root, with component <span class="math inline">a_N</span> at <span class="math inline">N</span>, <span class="math inline">a_M</span> at <span class="math inline">M</span> and bottom elsewhere. <span class="math inline">P</span> is possible, and it is a self-atom: under the distinguished arrow into <span class="math inline">N</span> it becomes <span class="math inline">a_N</span>, and a true atom is a self-atom, as it entails every truth, including the truth that it entails every truth; likewise at <span class="math inline">M</span>; and at the root it is false. It is not an atom, since the root proposition with component <span class="math inline">a_N</span> alone lies strictly below it. So Self-atoms are atoms (type t) fails at the root, and with it Self-atoms are strong atoms (type t).</p>
-<p><em>From the group </em>Coalesced sums<em>, shared argument <code>coalesced-sums#self-atom-of-two-actual-components</code>. It requires that At least two components are action models whose roots satisfy Actuality, and the root domain contains every family of component propositions with a truth value at the root (the fullest root domains). Here: <span class="math inline">A</span> and <span class="math inline">B</span> are action models whose roots satisfy Actuality, and the root domains are the fullest. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.</em></p>
-<h3 id="fails-potential-infinity-type-e.">Fails □Potential Infinity (type e).</h3>
-<p>Let <span class="math inline">v</span> and <span class="math inline">n</span> be as the condition says. By the argument boundedly-many-individuals, with <span class="math inline">v</span> in place of the evaluation object, Potential Infinity (type <span class="math inline">e</span>) fails at the identity arrow of <span class="math inline">v</span>: the numeral <span class="math inline">\operatorname{Suc}^{n+1}_e\mathbf 0_e</span> is a finite cardinality there and holds of no property at the identity arrow of any object reachable from <span class="math inline">v</span>. A closed sentence holds at an arrow out of the evaluation object exactly when it holds at the identity arrow of the arrow’s target (at the world seen, in a Kripke-style model), so the arrow into <span class="math inline">v</span> is a world at which Potential Infinity fails, and its necessitation fails at the evaluation point. No choice is used.</p>
-<p><em>General argument <code>arguments/boundedly-many-individuals-somewhere</code>. It requires that There are an object <span class="math inline">v</span> reachable from the evaluation point and a natural number <span class="math inline">n</span> such that every object reachable from <span class="math inline">v</span> has at most <span class="math inline">n</span> individuals. Here: The root of <span class="math inline">A</span>, reached by the distinguished arrow, has three individuals, and <span class="math inline">A</span> has no other object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
-<h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity (type t).</h3>
-<p>As for individuals (the argument boundedly-many-individuals-somewhere), at type <span class="math inline">t</span>. With <span class="math inline">v</span> and <span class="math inline">n</span> as the condition says, the numeral <span class="math inline">\operatorname{Suc}^{n+1}_t\mathbf 0_t</span> is a finite cardinality at <span class="math inline">v</span> and holds of no property of propositions at the identity arrow of any object reachable from <span class="math inline">v</span>, so Potential Infinity (type <span class="math inline">t</span>) fails at the identity arrow of <span class="math inline">v</span>, and at the arrow into <span class="math inline">v</span>; its necessitation fails at the evaluation point. No choice is used.</p>
-<p><em>General argument <code>arguments/boundedly-many-propositions-somewhere</code>. It requires that There are an object <span class="math inline">v</span> reachable from the evaluation point and a natural number <span class="math inline">n</span> such that every object reachable from <span class="math inline">v</span> has at most <span class="math inline">n</span> propositions. Here: The root of <span class="math inline">A</span>, reached by the distinguished arrow, has <span class="math inline">32</span> propositions, and <span class="math inline">A</span> has no other object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
-<h3 id="fails-axiom-of-infinity-type-e.">Fails □Axiom of Infinity (type e).</h3>
-<p>At the identity arrow of a reachable object <span class="math inline">v</span> with <span class="math inline">n</span> individuals there are not <span class="math inline">n+1</span> individuals any two of which are distinct, distinctness implying literal distinctness, identity being reflexive. So the Infinity schema at type <span class="math inline">e</span> fails there, and with it the Axiom of Infinity at type <span class="math inline">e</span>, which implies it in C (axiom-of-infinity-e-implies-infinity-e). A closed sentence holds at an arrow out of the evaluation object exactly when it holds at the identity arrow of the arrow’s target (at the world seen, in a Kripke-style model), so the arrow into <span class="math inline">v</span> is a world at which the Axiom fails, and its necessitation fails at the evaluation point.</p>
-<p><em>General argument <code>arguments/finitely-many-individuals-somewhere</code>. It requires that Some object reachable from the evaluation point has finitely many individuals. Here: The root of <span class="math inline">A</span>, reached by the distinguished arrow, has three individuals. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
-<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type t).</h3>
-<p>As for individuals (finitely-many-individuals-somewhere), at type <span class="math inline">t</span>: at the identity arrow of a reachable object with <span class="math inline">n</span> propositions the Infinity schema at type <span class="math inline">t</span> fails, and so does the Axiom of Infinity at type <span class="math inline">t</span>, which implies it in C (axiom-of-infinity-t-implies-infinity-t); so its necessitation fails at the evaluation point.</p>
-<p><em>General argument <code>arguments/finitely-many-propositions-somewhere</code>. It requires that Some object reachable from the evaluation point has finitely many propositions. Here: The root of <span class="math inline">A</span>, reached by the distinguished arrow, has <span class="math inline">32</span> propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
-<h3 id="holds-truths-are-nd-necessary.">Holds Truths are ND-necessary.</h3>
-<p>For a true <span class="math inline">p</span>, <span class="math inline">a\le p</span>, since <span class="math inline">a</span> entails every truth. Take <span class="math inline">q:=a</span> in the definition of <span class="math inline">\Box_{\ne}p</span>: at a world in <span class="math inline">a</span>, <span class="math inline">p</span> holds; at a world outside <span class="math inline">a</span>, <span class="math inline">\Diamond a</span> fails. So every truth is <span class="math inline">\Box_{\ne}</span>-necessary.</p>
-<p><em>General argument <code>arguments/nd-necessity-isolated-actual-world</code>. It requires that The actual-world proposition <span class="math inline">a</span> is in the domain and entails every truth, and no world outside <span class="math inline">a</span> sees a world in <span class="math inline">a</span>. Here: The singleton root proposition, true at the root’s identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 2026-09-23.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The finite-support, symmetric and full action models’ copies (eight records) stated once for the topic; what varied, why no world outside the actual world sees back into it, is each record’s reason for meeting actual-world-isolated.</p>
-<h3 id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>Let <span class="math inline">c\in\Sigma</span> have relational type <span class="math inline">\tau</span>, so <span class="math inline">c=\top_\tau</span> necessarily. Witnessed Possibility fails for the pure formula <span class="math inline">x\ne\top_\tau</span>, witnessed by <span class="math inline">\bot_\tau</span> but impossible of <span class="math inline">c</span>; Separated Structure fails since <span class="math inline">\lambda x\, .\,x</span> and <span class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span class="math inline">c</span> and differ; Independence (signature Σ) fails since <span class="math inline">c</span> denotes what the closed pure term <span class="math inline">\top_\tau</span> denotes; Distinctness Maximalism (signature Σ) fails since <span class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does not prove.</p>
-<p><em>General argument <code>arguments/sigma-top</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation the construction fixes. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic; it uses nothing about the model.</p>
+<p><em>Source: Classicism, Appendix E, p. 83. From the group
+</em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#actuality-singleton-root</code>. It requires that
+The actual-world proposition <span class="math inline">a</span> is in
+the domain and entails every truth, and no world outside <span
+class="math inline">a</span> sees a world in <span
+class="math inline">a</span>. Here: The singleton root proposition, true
+at the root’s identity arrow and nowhere in a component, is in the
+domain and entails every truth; the components have no arrows back to
+the root (Classicism, Appendix E, p. 83, on the distinctness-preserving
+collapse). By Andrew Bacon and Cian Dorr, 2026-09-17.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The three members’ versions stated once.</p>
+<h3
+id="fails-self-atoms-are-atoms-type-t-self-atoms-are-strong-atoms-type-t.">Fails
+Self-atoms are atoms (type t), Self-atoms are strong atoms (type
+t).</h3>
+<p>Let <span class="math inline">N</span> and <span
+class="math inline">M</span> be two components whose roots satisfy
+Actuality, with true atoms <span class="math inline">a_N</span> and
+<span class="math inline">a_M</span>, and let <span
+class="math inline">P</span> be the root proposition false at the root,
+with component <span class="math inline">a_N</span> at <span
+class="math inline">N</span>, <span class="math inline">a_M</span> at
+<span class="math inline">M</span> and bottom elsewhere. <span
+class="math inline">P</span> is possible, and it is a self-atom: under
+the distinguished arrow into <span class="math inline">N</span> it
+becomes <span class="math inline">a_N</span>, and a true atom is a
+self-atom, as it entails every truth, including the truth that it
+entails every truth; likewise at <span class="math inline">M</span>; and
+at the root it is false. It is not an atom, since the root proposition
+with component <span class="math inline">a_N</span> alone lies strictly
+below it. So Self-atoms are atoms (type t) fails at the root, and with
+it Self-atoms are strong atoms (type t).</p>
+<p><em>From the group </em>Coalesced sums<em>, shared argument
+<code>coalesced-sums#self-atom-of-two-actual-components</code>. It
+requires that At least two components are action models whose roots
+satisfy Actuality, and the root domain contains every family of
+component propositions with a truth value at the root (the fullest root
+domains). Here: <span class="math inline">A</span> and <span
+class="math inline">B</span> are action models whose roots satisfy
+Actuality, and the root domains are the fullest. By Claude Fable 5.1
+(Anthropic), prompted by Cian Dorr, 25 October 2026.</em></p>
+<h3 id="fails-potential-infinity-type-e.">Fails □Potential Infinity
+(type e).</h3>
+<p>Let <span class="math inline">v</span> and <span
+class="math inline">n</span> be as the condition says. By the argument
+boundedly-many-individuals, with <span class="math inline">v</span> in
+place of the evaluation object, Potential Infinity (type <span
+class="math inline">e</span>) fails at the identity arrow of <span
+class="math inline">v</span>: the numeral <span
+class="math inline">\operatorname{Suc}^{n+1}_e\mathbf 0_e</span> is a
+finite cardinality there and holds of no property at the identity arrow
+of any object reachable from <span class="math inline">v</span>. A
+closed sentence holds at an arrow out of the evaluation object exactly
+when it holds at the identity arrow of the arrow’s target (at the world
+seen, in a Kripke-style model), so the arrow into <span
+class="math inline">v</span> is a world at which Potential Infinity
+fails, and its necessitation fails at the evaluation point. No choice is
+used.</p>
+<p><em>General argument
+<code>arguments/boundedly-many-individuals-somewhere</code>. It requires
+that There are an object <span class="math inline">v</span> reachable
+from the evaluation point and a natural number <span
+class="math inline">n</span> such that every object reachable from <span
+class="math inline">v</span> has at most <span
+class="math inline">n</span> individuals. Here: The root of <span
+class="math inline">A</span>, reached by the distinguished arrow, has
+three individuals, and <span class="math inline">A</span> has no other
+object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell,
+2026-11-24.</em></p>
+<h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity
+(type t).</h3>
+<p>As for individuals (the argument
+boundedly-many-individuals-somewhere), at type <span
+class="math inline">t</span>. With <span class="math inline">v</span>
+and <span class="math inline">n</span> as the condition says, the
+numeral <span class="math inline">\operatorname{Suc}^{n+1}_t\mathbf
+0_t</span> is a finite cardinality at <span class="math inline">v</span>
+and holds of no property of propositions at the identity arrow of any
+object reachable from <span class="math inline">v</span>, so Potential
+Infinity (type <span class="math inline">t</span>) fails at the identity
+arrow of <span class="math inline">v</span>, and at the arrow into <span
+class="math inline">v</span>; its necessitation fails at the evaluation
+point. No choice is used.</p>
+<p><em>General argument
+<code>arguments/boundedly-many-propositions-somewhere</code>. It
+requires that There are an object <span class="math inline">v</span>
+reachable from the evaluation point and a natural number <span
+class="math inline">n</span> such that every object reachable from <span
+class="math inline">v</span> has at most <span
+class="math inline">n</span> propositions. Here: The root of <span
+class="math inline">A</span>, reached by the distinguished arrow, has
+<span class="math inline">32</span> propositions, and <span
+class="math inline">A</span> has no other object. By Claude Fable 5.2
+(Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="fails-axiom-of-infinity-type-e.">Fails □Axiom of Infinity (type
+e).</h3>
+<p>At the identity arrow of a reachable object <span
+class="math inline">v</span> with <span class="math inline">n</span>
+individuals there are not <span class="math inline">n+1</span>
+individuals any two of which are distinct, distinctness implying literal
+distinctness, identity being reflexive. So the Infinity schema at type
+<span class="math inline">e</span> fails there, and with it the Axiom of
+Infinity at type <span class="math inline">e</span>, which implies it in
+C (axiom-of-infinity-e-implies-infinity-e). A closed sentence holds at
+an arrow out of the evaluation object exactly when it holds at the
+identity arrow of the arrow’s target (at the world seen, in a
+Kripke-style model), so the arrow into <span
+class="math inline">v</span> is a world at which the Axiom fails, and
+its necessitation fails at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/finitely-many-individuals-somewhere</code>. It requires
+that Some object reachable from the evaluation point has finitely many
+individuals. Here: The root of <span class="math inline">A</span>,
+reached by the distinguished arrow, has three individuals. By Claude
+Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
+<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type
+t).</h3>
+<p>As for individuals (finitely-many-individuals-somewhere), at type
+<span class="math inline">t</span>: at the identity arrow of a reachable
+object with <span class="math inline">n</span> propositions the Infinity
+schema at type <span class="math inline">t</span> fails, and so does the
+Axiom of Infinity at type <span class="math inline">t</span>, which
+implies it in C (axiom-of-infinity-t-implies-infinity-t); so its
+necessitation fails at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/finitely-many-propositions-somewhere</code>. It requires
+that Some object reachable from the evaluation point has finitely many
+propositions. Here: The root of <span class="math inline">A</span>,
+reached by the distinguished arrow, has <span
+class="math inline">32</span> propositions. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
+<h3 id="holds-truths-are-nd-necessary.">Holds Truths are
+ND-necessary.</h3>
+<p>For a true <span class="math inline">p</span>, <span
+class="math inline">a\le p</span>, since <span
+class="math inline">a</span> entails every truth. Take <span
+class="math inline">q:=a</span> in the definition of <span
+class="math inline">\Box_{\ne}p</span>: at a world in <span
+class="math inline">a</span>, <span class="math inline">p</span> holds;
+at a world outside <span class="math inline">a</span>, <span
+class="math inline">\Diamond a</span> fails. So every truth is <span
+class="math inline">\Box_{\ne}</span>-necessary.</p>
+<p><em>General argument
+<code>arguments/nd-necessity-isolated-actual-world</code>. It requires
+that The actual-world proposition <span class="math inline">a</span> is
+in the domain and entails every truth, and no world outside <span
+class="math inline">a</span> sees a world in <span
+class="math inline">a</span>. Here: The singleton root proposition, true
+at the root’s identity arrow and nowhere in a component, is in the
+domain and entails every truth; the components have no arrows back to
+the root (Classicism, Appendix E, p. 83, on the distinctness-preserving
+collapse). By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr,
+2026-09-23.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The finite-support, symmetric and full action models’
+copies (eight records) stated once for the topic; what varied, why no
+world outside the actual world sees back into it, is each record’s
+reason for meeting actual-world-isolated.</p>
+<h3 id="fails-.2.">Fails .2.</h3>
+<p>Take two of the components, <span class="math inline">A</span> and
+<span class="math inline">B</span>, and let <span
+class="math inline">p</span> be the root proposition true throughout
+<span class="math inline">A</span> and false throughout the other
+components, with either value at the root; the root domain contains it.
+A world inside <span class="math inline">A</span> sees only worlds of
+<span class="math inline">A</span>, so <span class="math inline">\Box
+p</span> holds there, and <span class="math inline">\Box\neg p</span>
+holds inside <span class="math inline">B</span>: <span
+class="math inline">\Diamond\Box p\land\Diamond\Box\neg p</span> at the
+root, against .2.</p>
+<p><em>General argument
+<code>arguments/separate-components-dot-two</code>. It requires that At
+least two components are action models whose roots satisfy Actuality,
+and the root domain contains every family of component propositions with
+a truth value at the root (the fullest root domains). Here: <span
+class="math inline">A</span> and <span class="math inline">B</span> are
+action models whose roots satisfy Actuality, and the root domains are
+the fullest. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-09.</em></p>
+<h3
+id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+Witnessed Possibility, Separated Structure, Independence (signature Σ),
+Maximalism (signature Σ).</h3>
+<p>Let <span class="math inline">c\in\Sigma</span> have relational type
+<span class="math inline">\tau</span>, so <span
+class="math inline">c=\top_\tau</span> necessarily. Witnessed
+Possibility fails for the pure formula <span
+class="math inline">x\ne\top_\tau</span>, witnessed by <span
+class="math inline">\bot_\tau</span> but impossible of <span
+class="math inline">c</span>; Separated Structure fails since <span
+class="math inline">\lambda x\, .\,x</span> and <span
+class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span
+class="math inline">c</span> and differ; Independence (signature Σ)
+fails since <span class="math inline">c</span> denotes what the closed
+pure term <span class="math inline">\top_\tau</span> denotes;
+Distinctness Maximalism (signature Σ) fails since <span
+class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does
+not prove.</p>
+<p><em>General argument <code>arguments/sigma-top</code>. It requires
+that Every constant of Σ is relational, and each denotes the top element
+of its type. Here: This is the interpretation the construction fixes. By
+Claude Fable 5.1 (Anthropic), at Cian Dorr’s request,
+2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic; it uses nothing about the model.</p>
 <h2 id="notes">Notes</h2>
-<p>The original separation used strict propositional smallness. The revised smallness condition admits the Cantor regular-open algebra in this model.</p>
+<p>The original separation used strict propositional smallness. The
+revised smallness condition admits the Cantor regular-open algebra in
+this model.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Astra via Kodsi 23 Oct</strong> — GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Forcing Possibilism, Choice and Infinity, research note of 23 October 2026, §§1 and 4 (unpaginated), in Daniel Kodsi’s submission of 24 October 2026 (branch classicism-results-2026-10-24 of github.com/dkodsi/Logical-Maps), listed in his pull request #18 of 26 October 2026.</li>
-<li><strong>Classicism</strong> — Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix E, Definition E.2, pp. 80–83.</li>
+<li><strong>Astra via Kodsi 23 Oct</strong> — GPT-6 Astra (OpenAI),
+prompted by Daniel Kodsi, Forcing Possibilism, Choice and Infinity,
+research note of 23 October 2026, §§1 and 4 (unpaginated), in Daniel
+Kodsi’s submission of 24 October 2026 (branch
+classicism-results-2026-10-24 of github.com/dkodsi/Logical-Maps), listed
+in his pull request #18 of 26 October 2026.</li>
+<li><strong>Classicism</strong> — Andrew Bacon and Cian Dorr,
+Classicism, draft of 16 May 2023, Appendix E, Definition E.2,
+pp. 80–83.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/coalesced-all-maps-and-countable-s5-root.yaml</code>
+Record:
+<code>topics/classicism/models/coalesced-all-maps-and-countable-s5-root.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix E, Definition E.2, pp. 80–83. The coalesced sum, here of two components.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix E, Definition E.2, pp. 80–83. The coalesced sum, here of two
+components.</li>
 </ul>
 </body></html>

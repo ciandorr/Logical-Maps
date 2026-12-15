@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 20 September 2026
   checked_by: []
   date: '2026-09-20'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, §3.2, Definition 3.6 and Proposition 3.7,
   pp. 47–48.
@@ -40,6 +40,8 @@ lean:
   meets:
     infinitely-many-individuals: Classicism.Meta.Intensional.Henkin.infinitelyManyIndividuals ℕ
     several-individuals: Classicism.Meta.Intensional.Henkin.nat_several
+    # cloud/l6-topic-arguments (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.Henkin.nat_infinitelyManyIndividualsEverywhere
 
 # 29 October 2026: the definition, the Σ interpretation and the two arguments (the Axiom of Infinity at
 # type e; the Fregean Axiom and Functional Choice) are now the henkin group's and the topic's

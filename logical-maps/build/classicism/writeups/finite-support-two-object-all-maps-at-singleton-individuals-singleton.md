@@ -4,10 +4,15 @@
 
 ## Package
 
+- **Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
+- **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
+- **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
 - **Transversal Choice.** Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
+- **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Possible Infinity (type e).** Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.
@@ -16,6 +21,7 @@
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
 - **¬ Maximalism (signature Σ).** The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 
 ## Definition
 
@@ -29,11 +35,35 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 
 ## Arguments
 
+### Holds Analytic Necessitism, Second-Order Analytic Necessitism.
+
+Every instance, type by type (write-up, §§1–3). Call a family $(d_A)_{A\subseteq\mathbb N}$ of entities of one type at the evaluation object a carried separated continuum when every arrow $h$ out of the evaluation object sends its members to pairwise distinct entities and the domain holds the relations $\hat T$ with extension $\{(h\cdot d_{A_1},\dots,h\cdot d_{A_k}):\bar A\in T\}$ at $h$ and the properties $\mathcal P_k$ with extension $\{h\cdot\hat T\}$ at $h$. Given one, take the $d_{\{n\}}$ for numbers and all the $d_A$ for reals, with zero, successor and membership carried over from the numbers and the sets of numbers. At every arrow the structure is an isomorphic copy of the numbers and their sets, so it is a real number structure there: leastness holds by induction in the metatheory and fullness because every set of its numbers is the set of members of one of its reals. Each carried relation has, at $i\circ h$, exactly the transports along $i$ of its instances at $h$, which is persistence and inextensibility; the family is separated, so numbers and reals are necessarily distinct; and $\mathcal P_k$ is a represented power, since at every arrow a $k$-ary relation agrees on the numbers and reals with the transport of some $\hat T$. So the consequents of the instances at that type hold. Type $t$: the propositions $d_A:=\{k:c(k)\in A\}$ of the colouring are separated, since for $A\ne B$ and $n$ in just one of them an arrow $i\circ h$ of colour $n$ puts $i$ in just one of $h\cdot d_A$, $h\cdot d_B$; they are carried by the condition. Relational types $\bar\rho t$: the entities $\lambda\bar x\,.\,d_A$ are separated, the domains being nonempty, and their carried relations and powers are definable from those at $t$, so in the domain. Type $e$: under (a) of the condition the antecedent of the instance is false; under (b) the individuals $a_A$ are a carried separated continuum. So Analytic Necessitism and its second-order form hold. No choice is used.
+
+*Write-up: [analytic-necessitism-instance-by-instance](analytic-necessitism-instance-by-instance.html). General argument `arguments/analytic-necessitism-recurrent-colouring`. It requires that There is a function $c$ from the arrows out of the evaluation object to the natural numbers such that every arrow is followed by arrows of every colour: for every arrow $h$ out of the evaluation object and every $n$, some arrow $i$ out of the target of $h$ has $c(i\circ h)=n$. And the domains at the evaluation object hold the entities carried by $c$: writing $d_A$ for the set of arrows with colour in $A$, the propositions $d_A$ for $A\subseteq\mathbb N$; for each $k$ and each set $T$ of $k$-tuples of sets of natural numbers, the relation whose extension at an arrow $h$ is the set of tuples $(h\cdot d_{A_1},\dots,h\cdot d_{A_k})$ with $(A_1,\dots,A_k)\in T$; and for each $k$ the property whose extension at $h$ is the set of transports along $h$ of those relations. (In a full model they are in the domain; in an ideally full model with finite pins they are when $c(k)$ depends only on the values of $k$ on a fixed finite set of points.) Here: Colour the arrow $c_n$ by $n$ and the identity by $0$. After $c_m$ comes $k\circ c_m=c_{k(m)}$ for every map $k$ of $\mathbb N$, and after the identity come the $c_n$: arrows of every colour. An arrow out of $W_1$ is determined by its value at the one point $0$, so the entities carried by the colouring are pinned down by $\{0\}$ and are in the ideally full domain. It requires that One of the following holds. (a) No object reachable from the evaluation point has a real number structure at type $e$: as when every reachable object has finitely many individuals, or when the model is extensionally full at every reachable object and at none of them do the sets of natural numbers inject into the individuals (for instance, the individuals are countable). (b) There are individuals $a_A$ at the evaluation object, one for each set $A$ of natural numbers, that every arrow out of the evaluation object sends to pairwise distinct individuals, and the domains at the evaluation object hold the relations carried by them, with extension at an arrow $h$ a set of tuples $(h\cdot a_{A_1},\dots,h\cdot a_{A_k})$, and the properties whose extension at $h$ is the set of transports along $h$ of those relations: as when the individuals are the same set at every reachable object, fixed by every arrow, the sets of natural numbers inject into it, and the domains hold every intension whose value at an arrow depends only on the arrow's codomain. Here: (a): the model is ideally full and holds every intension depending only on the codomain, so it is extensionally full at every object, and the individuals at each object are countable (one, in the variant with one individual). By Claude Fable 5.2 (Anthropic), prompted by Cian Dorr; that type $t$ needs transported propositions in place of fixed ones, and that type $e$ is vacuous without a continuum of individuals, were suggested by Cian Dorr, 2026-12-12.*
+
 ### Holds Arithmetic Necessitism.
 
 The numbers at a type $\sigma$ are the instances of $\mathbb N_\sigma$, the least property containing $\mathbf 0_\sigma$ and closed under $\operatorname{Suc}_\sigma$ (Background); the numerals $\mathbf 0_\sigma$, $\operatorname{Suc}_\sigma\mathbf 0_\sigma,\ldots$ are closed terms, so each denotes at every object, and transport along an arrow carries its denotation at the source to its denotation at the target. At any object $v$ reachable from the evaluation point, extensional fullness gives a property whose extension at $v$ is exactly the numerals there; it contains $\mathbf 0_\sigma$ and is closed under successor, so the numbers at $v$ are exactly the numerals, every numeral being an instance of every inductive property. Persistence of $\mathbb N_\sigma$ and, given $\Box I^*_\sigma$, the necessary distinctness of the numbers are theorems of C (the proof of necessary-rigid-comprehension-implies-arithmetic-necessitism). Inextensibility, $\Box\forall X\,.\,(\forall n\,.\,\mathbb N_\sigma n\to\Box Xn)\to\mathbb N_\sigma\le X$: at a reachable $v$ and for an arrow $j$ from $v$ to $u$, the numbers at $u$ are the numerals there, which are the transports along $j$ of the numbers at $v$, so any $X$ that necessarily holds of the numbers at $v$ holds at $u$ of the numbers there. So $\mathbb N_\sigma$ is rigid, and Arithmetic Necessitism holds at every type. No choice is used.
 
 *General argument `arguments/arithmetic-necessitism-extensionally-full`. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: The model is ideally full, hence extensionally full at every object (Appendix D, the remark after Definition D.3): for any set $R$ of tuples from the domains at an object $V$, the intension that assigns to every arrow out of $V$ into an object $U$ a fixed set $R_U$ of tuples from $U$’s domains, with $R_V=R$, is pinned down by $\emptyset$, so it is the intension of an element of $V^{\bar\sigma\to t}$ with extension $R$ at $1_V$. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.*
+
+### Fails □.3.
+
+The argument crossing-persistent-dot-three at the identity of that object refutes .3 there; an arrow into it is a world at which .3 fails.
+
+*General argument `arguments/crossing-persistent-necessary-dot-three`. It requires that At some object reachable from the evaluation point, two persistent propositions neither of which includes the other, as in crossing-persistent-propositions. Here: At $W_0$, $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, persistent since a later arrow keeps identified points identified; the maps of $\mathbb N$ merging $0,1$ but not $1,2$, and the other way round, separate them. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds .2.
+
+Suppose $\Box p$ holds at an arrow $h$, so $p$ holds at every $m\circ h$. Every arrow $h^{\prime}$ has a later world $m^{\prime}\circ h^{\prime}=m\circ h$ in common with $h$, at which $p$ holds; so $\Box\Diamond p$ holds at the evaluation point. This is .2, and no fullness is needed.
+
+*General argument `arguments/directed-dot-two`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object have a common later world: $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Every world sees the identity of $W_1$: $u\circ c_n=1_{W_1}$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □.2.
+
+The argument directed-dot-two at the identity of every reachable object gives .2 there, so .2 is necessary.
+
+*General argument `arguments/directed-necessary-dot-two`. It requires that At every object reachable from the evaluation point, any two arrows $h,h^{\prime}$ out of it have a common later world, $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Out of $W_1$ every arrow leads back to its identity; out of $W_0$ every arrow leads to $u$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Holds Necessity of Arithmetic.
 
@@ -72,6 +102,12 @@ Let $c\in\Sigma$ have relational type $\tau$, so $c=\top_\tau$ necessarily. Witn
 *General argument `arguments/sigma-top`. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* Moved from the group finite-support-one-object to the topic; it uses nothing about the model.
+
+### Fails McKinsey.
+
+Every world sees a $p$-world and a $\neg p$-world, so $\Box\Diamond p\land\Box\Diamond\neg p$, against McKinsey.
+
+*General argument `arguments/split-by-a-point-mckinsey`. It requires that For some point $a$ and set $E$ of points, the set $p$ of arrows $h$ out of the evaluation object with $h(a)\in E$ is in the domain, and after every arrow there are a later arrow in $p$ and a later arrow outside it. Here: $a=0$, $E=\{0\}\subseteq W_0$: after any arrow come $c_0$ and $c_1$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Holds Countable Boolean Completeness.
 

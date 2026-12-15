@@ -135,6 +135,13 @@ def NecAtomicityT : Prop := □ AtomicityT
 /-- `necessary-boolean-completeness-t`: Boolean Completeness at `t`, boxed. -/
 def NecBooleanCompletenessT : Prop := □ BooleanCompletenessT
 
+/-- `countable-boolean-completeness-t` at `σ`: Countable Boolean Completeness at type `t`,
+every property of propositions countable relative to `σ` has a least upper bound. -/
+def CountableBooleanCompletenessT (σ : Type) [Ty σ] : Prop := CountableBooleanCompleteness σ Prop
+/-- `necessary-countable-boolean-completeness-t` at `σ`: the instance boxed. -/
+def NecCountableBooleanCompletenessT (σ : Type) [Ty σ] : Prop :=
+  □ (CountableBooleanCompletenessT σ)
+
 /-! ## Self-Atomicity and the bridge principles at `t` -/
 
 /-- `self-atomicity-t`. -/

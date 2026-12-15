@@ -8,7 +8,7 @@ certificate:
   - Cian Dorr, informal review, 2026-09-27
   - Christopher Sun, informal review, 2026-09-27
   date: '2026-09-27'
-  lean: none
+  lean: stated
 sources:
 - Original construction and verification by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 27 September 2026; see the write-up.
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix D, Definitions D.1–D.3, pp. 73–74
@@ -40,6 +40,17 @@ purpose: >-
   Found in answer to Cian Dorr's question whether [[actuality]] implies
   [[inextensible-comprehension-r]]: Actuality holds here and Inextensible Comprehension fails.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and the $f_T$, with $f_U=e_U\circ f_T$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ as in comparable-arrows; out of $W_1$ the arrows are $1$, $\pi$ and the $e_T=f_T\circ\pi$, with $\pi=\pi\circ e_T$ and $e_U=e_U\circ e_T$.
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: $\pi\circ f_T=1$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees the identity; out of $W_1$ every arrow leads to $\pi$ ($\pi\circ
+    e_T=\pi$).
+  split-by-a-point: >-
+    $a=0$, $E=\{(0,0)\}$: after any arrow come $f_T$ with $T(0)=0$ and $f_T$ with $T(0)=1$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -105,6 +116,17 @@ meets:
   actual-world-pinned: >-
     The identity is the only arrow from $W_0$ to itself, so its singleton is pinned down by
     $\varnothing$: pinning compares only arrows with the same codomain.
+  countably-many-propositions-everywhere: >-
+    At $W_0$ the arrows are the identity and the sections $f_T$, and at $W_1$ the identity, the $e_T$
+    and $\pi$; in both cases a finite set of points sees only finitely many restrictions of them. A
+    proposition is given by a finite set of points and a set of restrictions of arrows to it, so the
+    propositions at each object are countable, and an enumeration of these finite data gives one of the
+    propositions without repetition. They are infinitely many: the propositions $\{f_T:T(n)=1\}$ at
+    $W_0$ and $\{e_T:T(n)=1\}$ at $W_1$ are pairwise distinct.
+  countably-many-individuals-everywhere:
+    when: {individuals: own}
+    text: >-
+      The individuals are $\mathbb N$ at $W_0$ and $\mathbb N\times\{0,1\}$ at $W_1$.
 arguments:
 - when: {individuals: own}
   holds:
@@ -302,6 +324,16 @@ arguments:
     Both objects are extensionally full with infinitely many individuals and propositions, so at each
     the numbers at every type are the distinct numerals with standard sum and product, and an
     arithmetical sentence holds at every world iff it is true.
+- when: {individuals: own}
+  fails: [countable-boolean-completeness-t]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    The family of the $a_{2m}$ in the argument boolean-completeness-t has no least upper bound, and it
+    is countable relative to $e$: the numerals at $e$ are standard and pairwise distinct, the
+    individuals being infinite, and extensional fullness puts in the domain the relation pairing
+    $a_{2m}$ with the $m$-th numeral. So Countable Boolean Completeness (type t) fails, with
+    countability relative to $e$.
 - when: {individuals: own}
   id: boolean-completeness-t
   fails: [boolean-completeness-t, forcing-possibilism]

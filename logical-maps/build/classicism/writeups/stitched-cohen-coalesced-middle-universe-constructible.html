@@ -327,90 +327,674 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Stitched Cohen model with a coalesced middle world [over L]</h1></header><p class="cert">
-Model — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026; checked by Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, audit of 29 October 2026.
+Model — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by
+Daniel Kodsi, 22 October 2026; integrated by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 28 October 2026; recorded by Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 29 October 2026; checked by Claude
+Fable 5.1 (Anthropic), prompted by Cian Dorr, audit of 29 October 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Rigid Comprehension.</strong> Every relation, including a proposition, is coextensive with a rigid one.</li>
-<li><strong>□Strong Atomicity (type t).</strong> Necessarily, every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.</li>
-<li><strong>□BF (type t).</strong> Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>□Boolean Completeness (type t).</strong> Necessarily, every property of propositions has a greatest lower bound.</li>
-<li><strong>□Relational Choice.</strong> Necessarily, every serial binary relation has a functional subrelation.</li>
-<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth is ND-necessary. In C this is the identity <span class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
-<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>¬ □Weak Rigid Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with a weakly rigid one.</li>
-<li><strong>¬ □Boolean Completeness.</strong> Necessarily, every property of entities of a relational type has a greatest lower bound in that type.</li>
-<li><strong>¬ BF (relational types).</strong> The Barcan Formula at every relational type, that is, at every type other than e.</li>
-<li><strong>¬ Atomicity.</strong> Every non-bottom entity of each relational type has an atom below it.</li>
-<li><strong>¬ ND (type t).</strong> Distinct propositions are necessarily distinct.</li>
-<li><strong>¬ Infinity Schema (type t).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for every natural number there could be at least that many propositions.</li>
-<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>Rigid Comprehension.</strong> Every relation, including a
+proposition, is coextensive with a rigid one.</li>
+<li><strong>□Strong Atomicity (type t).</strong> Necessarily, every
+possible proposition is entailed by a strong atom, one that is possible
+and necessarily entails every proposition or its negation.</li>
+<li><strong>□BF (type t).</strong> Necessarily, if every proposition
+necessarily has a property, then necessarily every proposition has
+it.</li>
+<li><strong>□Boolean Completeness (type t).</strong> Necessarily, every
+property of propositions has a greatest lower bound.</li>
+<li><strong>□Relational Choice.</strong> Necessarily, every serial
+binary relation has a functional subrelation.</li>
+<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth
+is ND-necessary. In C this is the identity <span
+class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
+<li><strong>McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
+<li><strong>□McKinsey.</strong> Necessarily, whatever is necessarily
+possible is possibly necessary.</li>
+<li><strong>Grz.</strong> The Grzegorczyk axiom: every truth could be
+true and necessarily impossible if false.</li>
+<li><strong>□Grz.</strong> Necessarily, every truth could be true and
+necessarily impossible if false.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>¬ □Weak Rigid Comprehension.</strong> Necessarily, every
+relation, including a proposition, is coextensive with a weakly rigid
+one.</li>
+<li><strong>¬ □Boolean Completeness.</strong> Necessarily, every
+property of entities of a relational type has a greatest lower bound in
+that type.</li>
+<li><strong>¬ BF (relational types).</strong> The Barcan Formula at
+every relational type, that is, at every type other than e.</li>
+<li><strong>¬ Atomicity.</strong> Every non-bottom entity of each
+relational type has an atom below it.</li>
+<li><strong>¬ ND (type t).</strong> Distinct propositions are
+necessarily distinct.</li>
+<li><strong>¬ Infinity Schema (type t).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
+every natural number there could be at least that many
+propositions.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ .2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>¬ □.2.</strong> Necessarily, whatever is possibly necessary
+is necessarily possible.</li>
+<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there
+are not finitely many propositions.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>The stitching construction of Barton and Goodsell (Continuum Contingency, §8). Work in a generic extension <span class="math inline">V[G]</span> of a ground model <span class="math inline">V</span> of ZFC by a weakly homogeneous, hence <span class="math inline">V</span>-decisive, forcing <span class="math inline">P</span> (§7.1): a set of ordinals definable in <span class="math inline">V[G]</span> from parameters in <span class="math inline">V</span> lies in <span class="math inline">V</span>.</p>
-<p>Here <span class="math inline">P</span> is Cohen forcing, which adds one real, the Cohen real <span class="math inline">c</span>.</p>
-<p>Ground model, fixed for this record: <span class="math inline">V</span> is Gödel’s constructible universe, so that <span class="math inline">V[G]=L[G]</span>; that is, the construction is carried out over <span class="math inline">L</span>, which ZFC proves to be a model of ZFC + <span class="math inline">V=L</span>, so this adds nothing to what the construction presupposes. In particular <span class="math inline">V\models\mathrm{CH}</span>.</p>
-<p>Four objects: <span class="math inline">A</span>, the full extensional one-world hierarchy over <span class="math inline">\mathbb N</span> built in <span class="math inline">V</span>; <span class="math inline">B</span>, the same built in <span class="math inline">V[G]</span>; <span class="math inline">s</span>, their <a class="xref" data-xref="coalesced-sum" href="../index.html#background/models/coalesced-sum">coalesced sum</a> with the fullest domains, with individuals <span class="math inline">\mathbb N\times\mathbb N</span>, arrows <span class="math inline">a\colon s\to A</span> and <span class="math inline">b\colon s\to B</span> acting as the two projections, and <span class="math inline">D_{s,\bar\sigma t}=\mathcal P^{V[G]}(D_{s,\bar\sigma})\times D_{A,\bar\sigma t}\times D_{B,\bar\sigma t}</span>; and the root <span class="math inline">r</span>, with the individuals of <span class="math inline">s</span> and an arrow <span class="math inline">h\colon r\to s</span> that is the identity on them. The only other arrows are the identities and the composites <span class="math inline">ah</span> and <span class="math inline">bh</span>, and every set of arrows out of an object is a proposition. A root entity of type <span class="math inline">\bar\sigma t</span> is a pair of a set in <span class="math inline">V</span> of root tuples, its extension at <span class="math inline">r</span>, and a <span class="math inline">\mathbb P</span>-name for an element of <span class="math inline">D_{s,\bar\sigma t}</span>, its transport along <span class="math inline">h</span>, that <span class="math inline">1</span> forces to be fixed by every finite bit-flip of the Cohen real, taken up to equality forced by <span class="math inline">1</span>; every such pair is admitted. Evaluation point: <span class="math inline">r</span>.</p>
-<p>Interpretation of Σ, fixed for these records: every constant of Σ is relational, and each denotes the top element of its type.</p>
-<p><em>A member of the group Stitched forcing models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>The stitching construction of Barton and Goodsell (Continuum
+Contingency, §8). Work in a generic extension <span
+class="math inline">V[G]</span> of a ground model <span
+class="math inline">V</span> of ZFC by a weakly homogeneous, hence <span
+class="math inline">V</span>-decisive, forcing <span
+class="math inline">P</span> (§7.1): a set of ordinals definable in
+<span class="math inline">V[G]</span> from parameters in <span
+class="math inline">V</span> lies in <span
+class="math inline">V</span>.</p>
+<p>Here <span class="math inline">P</span> is Cohen forcing, which adds
+one real, the Cohen real <span class="math inline">c</span>.</p>
+<p>Ground model, fixed for this record: <span
+class="math inline">V</span> is Gödel’s constructible universe, so that
+<span class="math inline">V[G]=L[G]</span>; that is, the construction is
+carried out over <span class="math inline">L</span>, which ZFC proves to
+be a model of ZFC + <span class="math inline">V=L</span>, so this adds
+nothing to what the construction presupposes. In particular <span
+class="math inline">V\models\mathrm{CH}</span>.</p>
+<p>Four objects: <span class="math inline">A</span>, the full
+extensional one-world hierarchy over <span class="math inline">\mathbb
+N</span> built in <span class="math inline">V</span>; <span
+class="math inline">B</span>, the same built in <span
+class="math inline">V[G]</span>; <span class="math inline">s</span>,
+their
+<a class="xref" data-xref="coalesced-sum" href="../index.html#background/models/coalesced-sum">coalesced
+sum</a> with the fullest domains, with individuals <span
+class="math inline">\mathbb N\times\mathbb N</span>, arrows <span
+class="math inline">a\colon s\to A</span> and <span
+class="math inline">b\colon s\to B</span> acting as the two projections,
+and <span class="math inline">D_{s,\bar\sigma t}=\mathcal
+P^{V[G]}(D_{s,\bar\sigma})\times D_{A,\bar\sigma t}\times
+D_{B,\bar\sigma t}</span>; and the root <span
+class="math inline">r</span>, with the individuals of <span
+class="math inline">s</span> and an arrow <span
+class="math inline">h\colon r\to s</span> that is the identity on them.
+The only other arrows are the identities and the composites <span
+class="math inline">ah</span> and <span class="math inline">bh</span>,
+and every set of arrows out of an object is a proposition. A root entity
+of type <span class="math inline">\bar\sigma t</span> is a pair of a set
+in <span class="math inline">V</span> of root tuples, its extension at
+<span class="math inline">r</span>, and a <span
+class="math inline">\mathbb P</span>-name for an element of <span
+class="math inline">D_{s,\bar\sigma t}</span>, its transport along <span
+class="math inline">h</span>, that <span class="math inline">1</span>
+forces to be fixed by every finite bit-flip of the Cohen real, taken up
+to equality forced by <span class="math inline">1</span>; every such
+pair is admitted. Evaluation point: <span
+class="math inline">r</span>.</p>
+<p>Interpretation of Σ, fixed for these records: every constant of Σ is
+relational, and each denotes the top element of its type.</p>
+<p><em>A member of the group Stitched forcing models, which supplies
+this definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
 <h3 id="holds-rigid-comprehension.">Holds Rigid Comprehension.</h3>
-<p>At every relational type, with any argument types. A root relation <span class="math inline">(E,[u])</span> is coextensive with <span class="math inline">Y_E:=(E,[R_E])</span>, where <span class="math inline">R_E:=(hE,a(hE),b(hE))</span> consists of the images of the tuples of <span class="math inline">E</span>. <span class="math inline">a(hE)</span> is a ground set, since the <span class="math inline">A</span>-projection of an invariantly named entity is forced into a ground set and so is a value computed in <span class="math inline">V</span>; and <span class="math inline">R_E</span> has an invariant name. <span class="math inline">Y_E</span> is an exact-image relation, persistent and inextensible at <span class="math inline">r</span> and at <span class="math inline">s</span>, since every member of its extensions there and at <span class="math inline">A</span> and <span class="math inline">B</span> is the image of a member of <span class="math inline">E</span>; so it is rigid.</p>
-<p><em>Write-up: <a href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>. Address: <code>stitched-cohen-coalesced-middle-universe-constructible#rigid-comprehension</code>. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October 2026, 2026-10-29.</em></p>
-<h3 id="holds-strong-atomicity-type-t-bf-type-t-boolean-completeness-type-t.">Holds □Strong Atomicity (type t), □BF (type t), □Boolean Completeness (type t).</h3>
-<p>At every object every set of arrows out of it is a proposition, so its propositions form a finite power set. The singletons are possible and decide every proposition, and their transports are singletons or <span class="math inline">\bot</span> (or <span class="math inline">\top</span> at <span class="math inline">A</span> and <span class="math inline">B</span>), so they are strong atoms and every nonzero proposition contains one. Transport of propositions along each arrow is onto, so BF holds at type <span class="math inline">t</span> everywhere; and every family of propositions has a meet.</p>
-<p><em>Write-up: <a href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>. Address: <code>stitched-cohen-coalesced-middle-universe-constructible#finite-propositional-algebras</code>. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October 2026, 2026-10-29.</em></p>
+<p>At every relational type, with any argument types. A root relation
+<span class="math inline">(E,[u])</span> is coextensive with <span
+class="math inline">Y_E:=(E,[R_E])</span>, where <span
+class="math inline">R_E:=(hE,a(hE),b(hE))</span> consists of the images
+of the tuples of <span class="math inline">E</span>. <span
+class="math inline">a(hE)</span> is a ground set, since the <span
+class="math inline">A</span>-projection of an invariantly named entity
+is forced into a ground set and so is a value computed in <span
+class="math inline">V</span>; and <span class="math inline">R_E</span>
+has an invariant name. <span class="math inline">Y_E</span> is an
+exact-image relation, persistent and inextensible at <span
+class="math inline">r</span> and at <span class="math inline">s</span>,
+since every member of its extensions there and at <span
+class="math inline">A</span> and <span class="math inline">B</span> is
+the image of a member of <span class="math inline">E</span>; so it is
+rigid.</p>
+<p><em>Write-up: <a
+href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>.
+Address:
+<code>stitched-cohen-coalesced-middle-universe-constructible#rigid-comprehension</code>.
+By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026;
+integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October
+2026, 2026-10-29.</em></p>
+<h3
+id="holds-strong-atomicity-type-t-bf-type-t-boolean-completeness-type-t.">Holds
+□Strong Atomicity (type t), □BF (type t), □Boolean Completeness (type
+t).</h3>
+<p>At every object every set of arrows out of it is a proposition, so
+its propositions form a finite power set. The singletons are possible
+and decide every proposition, and their transports are singletons or
+<span class="math inline">\bot</span> (or <span
+class="math inline">\top</span> at <span class="math inline">A</span>
+and <span class="math inline">B</span>), so they are strong atoms and
+every nonzero proposition contains one. Transport of propositions along
+each arrow is onto, so BF holds at type <span
+class="math inline">t</span> everywhere; and every family of
+propositions has a meet.</p>
+<p><em>Write-up: <a
+href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>.
+Address:
+<code>stitched-cohen-coalesced-middle-universe-constructible#finite-propositional-algebras</code>.
+By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026;
+integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October
+2026, 2026-10-29.</em></p>
 <h3 id="holds-relational-choice.">Holds □Relational Choice.</h3>
-<p>At <span class="math inline">r</span>, a serial root relation has a serial extension in <span class="math inline">V</span>, and choice in <span class="math inline">V</span> gives a functional subrelation of it, admitted with transport <span class="math inline">\bot</span>. At <span class="math inline">s</span>, choice in <span class="math inline">V[G]</span> on the fullest domains does the same, and <span class="math inline">A</span> and <span class="math inline">B</span> are full in <span class="math inline">V</span> and <span class="math inline">V[G]</span>.</p>
-<p><em>Write-up: <a href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>. Address: <code>stitched-cohen-coalesced-middle-universe-constructible#relational-choice</code>. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October 2026, 2026-10-29.</em></p>
-<h3 id="fails-weak-rigid-comprehension-boolean-completeness.">Fails □Weak Rigid Comprehension, □Boolean Completeness.</h3>
-<p>At <span class="math inline">s</span>, at type <span class="math inline">et</span>. If <span class="math inline">Y=(c\times\{0\},C,C^{\prime})</span> were weakly rigid, weak persistence would give <span class="math inline">c\subseteq C</span>, and for <span class="math inline">n\notin c</span> weak inextensibility applied to <span class="math inline">Z_n:=(\mathbb N\times\mathbb N,\mathbb N\setminus\{n\},\mathbb N)</span>, necessary of every <span class="math inline">(k,0)</span> with <span class="math inline">k\in c</span>, would give <span class="math inline">C\subseteq\mathbb N\setminus\{n\}</span>; so <span class="math inline">C=c</span>, which is not in <span class="math inline">V</span>. Likewise a least upper bound <span class="math inline">J</span> of the haecceities of the <span class="math inline">(k,0)</span>, <span class="math inline">k\in c</span>, would have <span class="math inline">J_A=c</span>. So Weak Rigid Comprehension and Boolean Completeness fail at <span class="math inline">s</span>, which <span class="math inline">r</span> sees.</p>
-<p><em>Write-up: <a href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>. Address: <code>stitched-cohen-coalesced-middle-universe-constructible#new-real-at-middle</code>. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October 2026, 2026-10-29.</em></p>
+<p>At <span class="math inline">r</span>, a serial root relation has a
+serial extension in <span class="math inline">V</span>, and choice in
+<span class="math inline">V</span> gives a functional subrelation of it,
+admitted with transport <span class="math inline">\bot</span>. At <span
+class="math inline">s</span>, choice in <span
+class="math inline">V[G]</span> on the fullest domains does the same,
+and <span class="math inline">A</span> and <span
+class="math inline">B</span> are full in <span
+class="math inline">V</span> and <span
+class="math inline">V[G]</span>.</p>
+<p><em>Write-up: <a
+href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>.
+Address:
+<code>stitched-cohen-coalesced-middle-universe-constructible#relational-choice</code>.
+By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026;
+integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October
+2026, 2026-10-29.</em></p>
+<h3 id="fails-weak-rigid-comprehension-boolean-completeness.">Fails
+□Weak Rigid Comprehension, □Boolean Completeness.</h3>
+<p>At <span class="math inline">s</span>, at type <span
+class="math inline">et</span>. If <span
+class="math inline">Y=(c\times\{0\},C,C^{\prime})</span> were weakly
+rigid, weak persistence would give <span class="math inline">c\subseteq
+C</span>, and for <span class="math inline">n\notin c</span> weak
+inextensibility applied to <span class="math inline">Z_n:=(\mathbb
+N\times\mathbb N,\mathbb N\setminus\{n\},\mathbb N)</span>, necessary of
+every <span class="math inline">(k,0)</span> with <span
+class="math inline">k\in c</span>, would give <span
+class="math inline">C\subseteq\mathbb N\setminus\{n\}</span>; so <span
+class="math inline">C=c</span>, which is not in <span
+class="math inline">V</span>. Likewise a least upper bound <span
+class="math inline">J</span> of the haecceities of the <span
+class="math inline">(k,0)</span>, <span class="math inline">k\in
+c</span>, would have <span class="math inline">J_A=c</span>. So Weak
+Rigid Comprehension and Boolean Completeness fail at <span
+class="math inline">s</span>, which <span class="math inline">r</span>
+sees.</p>
+<p><em>Write-up: <a
+href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>.
+Address:
+<code>stitched-cohen-coalesced-middle-universe-constructible#new-real-at-middle</code>.
+By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026;
+integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October
+2026, 2026-10-29.</em></p>
 <h3 id="fails-bf-relational-types.">Fails BF (relational types).</h3>
-<p>At type <span class="math inline">et</span>. Every root entity of type <span class="math inline">et</span> has, as transport, an invariantly named element of <span class="math inline">D_{s,et}</span>, whose three components are ground sets. So <span class="math inline">Y_{D_{r,et}}</span>, the exact-image relation of all of them, holds necessarily of every root entity of type <span class="math inline">et</span>, but at <span class="math inline">s</span> it does not hold of <span class="math inline">(c\times\{0\},\varnothing,\varnothing)</span>. BF fails at <span class="math inline">et</span>; at type <span class="math inline">e</span> it holds, <span class="math inline">h</span> being the identity on individuals and <span class="math inline">a,b</span> onto.</p>
-<p><em>Write-up: <a href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>. Address: <code>stitched-cohen-coalesced-middle-universe-constructible#barcan-new-entities</code>. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October 2026, 2026-10-29.</em></p>
+<p>At type <span class="math inline">et</span>. Every root entity of
+type <span class="math inline">et</span> has, as transport, an
+invariantly named element of <span class="math inline">D_{s,et}</span>,
+whose three components are ground sets. So <span
+class="math inline">Y_{D_{r,et}}</span>, the exact-image relation of all
+of them, holds necessarily of every root entity of type <span
+class="math inline">et</span>, but at <span class="math inline">s</span>
+it does not hold of <span
+class="math inline">(c\times\{0\},\varnothing,\varnothing)</span>. BF
+fails at <span class="math inline">et</span>; at type <span
+class="math inline">e</span> it holds, <span
+class="math inline">h</span> being the identity on individuals and <span
+class="math inline">a,b</span> onto.</p>
+<p><em>Write-up: <a
+href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>.
+Address:
+<code>stitched-cohen-coalesced-middle-universe-constructible#barcan-new-entities</code>.
+By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026;
+integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October
+2026, 2026-10-29.</em></p>
 <h3 id="fails-atomicity.">Fails Atomicity.</h3>
-<p>At type <span class="math inline">(et)t</span>. The root entity with empty root extension whose transport is the set of <span class="math inline">s</span>-entities of type <span class="math inline">et</span> that are not transports of root entities, with empty terminal components, is nonzero. A nonzero entity below it with a single instance at <span class="math inline">s</span> would have that instance invariantly named, hence a transport of a root entity. So every nonzero entity below it has two instances there, which a ground coordinate test separates.</p>
-<p><em>Write-up: <a href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>. Address: <code>stitched-cohen-coalesced-middle-universe-constructible#atomless-new-entities</code>. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October 2026, 2026-10-29.</em></p>
+<p>At type <span class="math inline">(et)t</span>. The root entity with
+empty root extension whose transport is the set of <span
+class="math inline">s</span>-entities of type <span
+class="math inline">et</span> that are not transports of root entities,
+with empty terminal components, is nonzero. A nonzero entity below it
+with a single instance at <span class="math inline">s</span> would have
+that instance invariantly named, hence a transport of a root entity. So
+every nonzero entity below it has two instances there, which a ground
+coordinate test separates.</p>
+<p><em>Write-up: <a
+href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>.
+Address:
+<code>stitched-cohen-coalesced-middle-universe-constructible#atomless-new-entities</code>.
+By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026;
+integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October
+2026, 2026-10-29.</em></p>
 <h3 id="fails-nd-type-t.">Fails ND (type t).</h3>
-<p><span class="math inline">\{1_r\}</span> and <span class="math inline">\bot</span> are distinct propositions at <span class="math inline">r</span>, and both have transport <span class="math inline">\bot</span> along <span class="math inline">h</span>.</p>
-<p><em>Write-up: <a href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>. Address: <code>stitched-cohen-coalesced-middle-universe-constructible#nd-t-fails</code>. By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October 2026, 2026-10-29.</em></p>
-<h3 id="fails-infinity-schema-type-t.">Fails Infinity Schema (type t).</h3>
-<p>A root proposition is a truth value at <span class="math inline">r</span> with a <span class="math inline">\mathbb P</span>-name for an element of <span class="math inline">D_{s,t}</span>, the eight triples of truth values, that <span class="math inline">1</span> forces to be fixed by every finite bit-flip of the Cohen real. Such a name has a value decided by the trivial condition: the Boolean value of each of the eight alternatives is invariant under the finite bit-flips, which act ergodically on the Cohen algebra, so is <span class="math inline">0</span> or <span class="math inline">1</span>. So there are exactly sixteen propositions at <span class="math inline">r</span>, and seventeen pairwise distinct ones do not exist there.</p>
-<p><em>Address: <code>stitched-cohen-coalesced-middle-universe-constructible#sixteen-root-propositions</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in verdicts the same day, 2026-12-03.</em></p>
-<h3 id="holds-truths-are-nd-necessary.">Holds □Truths are ND-necessary.</h3>
-<p>At <span class="math inline">r</span> take <span class="math inline">q</span> true at <span class="math inline">1_r</span> only (truth value <span class="math inline">1</span> with the name of <span class="math inline">\bot</span>). No arrow returns to <span class="math inline">r</span>, so <span class="math inline">\Diamond q</span> holds at <span class="math inline">1_r</span> and at no other arrow out of <span class="math inline">r</span>; hence <span class="math inline">\Box(\Diamond q\to p)</span> holds at <span class="math inline">r</span> for every truth <span class="math inline">p</span>, which is ND-necessary. At <span class="math inline">s</span> take the proposition true at <span class="math inline">1_s</span> only, likewise; <span class="math inline">A</span> and <span class="math inline">B</span> are one-world, so their truths are necessary.</p>
-<p><em>Address: <code>stitched-cohen-coalesced-middle-universe-constructible#isolated-truths</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in verdicts the same day, 2026-12-03.</em></p>
-<h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity (type t).</h3>
-<p>As for individuals (the argument boundedly-many-individuals-somewhere), at type <span class="math inline">t</span>. With <span class="math inline">v</span> and <span class="math inline">n</span> as the condition says, the numeral <span class="math inline">\operatorname{Suc}^{n+1}_t\mathbf 0_t</span> is a finite cardinality at <span class="math inline">v</span> and holds of no property of propositions at the identity arrow of any object reachable from <span class="math inline">v</span>, so Potential Infinity (type <span class="math inline">t</span>) fails at the identity arrow of <span class="math inline">v</span>, and at the arrow into <span class="math inline">v</span>; its necessitation fails at the evaluation point. No choice is used.</p>
-<p><em>General argument <code>arguments/boundedly-many-propositions-somewhere</code>. It requires that There are an object <span class="math inline">v</span> reachable from the evaluation point and a natural number <span class="math inline">n</span> such that every object reachable from <span class="math inline">v</span> has at most <span class="math inline">n</span> propositions. Here: <span class="math inline">A</span>, reached by <span class="math inline">ah</span>, is a one-world extensional hierarchy, with two propositions, and only its identity leaves it. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
-<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type t).</h3>
-<p>As for individuals (finitely-many-individuals-somewhere), at type <span class="math inline">t</span>: at the identity arrow of a reachable object with <span class="math inline">n</span> propositions the Infinity schema at type <span class="math inline">t</span> fails, and so does the Axiom of Infinity at type <span class="math inline">t</span>, which implies it in C (axiom-of-infinity-t-implies-infinity-t); so its necessitation fails at the evaluation point.</p>
-<p><em>General argument <code>arguments/finitely-many-propositions-somewhere</code>. It requires that Some object reachable from the evaluation point has finitely many propositions. Here: <span class="math inline">A</span>, reached by <span class="math inline">ah</span>, is a one-world extensional hierarchy, with two propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e.">Holds □Axiom of Infinity (type e).</h3>
-<p>In an action model a closed sentence holds at an arrow out of the evaluation object exactly when it holds at the identity arrow of the arrow’s target, closed terms denoting entities that every arrow carries to the corresponding denotations at its target (in a one-world or Kripke-style model, the reachable objects are the worlds the evaluation point sees); so it suffices that the Axiom of Infinity at type <span class="math inline">e</span> holds at the identity arrow of every reachable object <span class="math inline">v</span>. Fix such a <span class="math inline">v</span>, and let <span class="math inline">\Phi</span> be the entity of type <span class="math inline">(et)t</span> in the domain at <span class="math inline">v</span> that holds there of exactly the properties with finite extension. The domain is closed under the operations defined by closed terms, so it contains <span class="math inline">W:=\lambda Y^{(et)t}\, .\,\forall X^{et}\, .\,YX\to\Phi X</span>, which holds at <span class="math inline">1_v</span> of exactly the cardinalities holding there only of properties with finite extension. <span class="math inline">W</span> holds of <span class="math inline">\mathbf 0_e</span>, which holds only of properties with empty extension. It passes from <span class="math inline">Y</span> to <span class="math inline">\operatorname{Suc}_e Y</span>: if <span class="math inline">\operatorname{Suc}_e Y</span> holds of <span class="math inline">X</span>, then <span class="math inline">Xy</span> and <span class="math inline">Y(\lambda u\, .\,Xu\land u\ne y)</span> for some <span class="math inline">y</span>, and since identity at <span class="math inline">e</span> is literal at <span class="math inline">1_v</span> the extension of <span class="math inline">\lambda u\, .\,Xu\land u\ne y</span> is that of <span class="math inline">X</span> less <span class="math inline">y</span>, which is finite as <span class="math inline">W</span> holds of <span class="math inline">Y</span>; so <span class="math inline">X</span> has finite extension. Hence every <span class="math inline">Z</span> that is a finite cardinality at <span class="math inline">1_v</span> falls under <span class="math inline">W</span>, and does not hold of <span class="math inline">\lambda u\, .\,\top</span>, whose extension, all the individuals at <span class="math inline">v</span>, is infinite. The step from the domain’s entity <span class="math inline">\Phi</span> is what rules out a nonstandard finite cardinality: without it the impredicative ancestral ranges only over the domain’s properties of cardinalities, which need not include one that excludes the universal property. No choice is used: “finite” means in bijection with a natural number, and an infinite set need not be Dedekind infinite.</p>
-<p><em>General argument <code>arguments/necessary-axiom-of-infinity-individuals</code>. It requires that At every object <span class="math inline">v</span> reachable from the evaluation point, and for <span class="math inline">\sigma=e</span> and <span class="math inline">\sigma=t</span>: identity at type <span class="math inline">\sigma</span> is literal at the identity arrow of <span class="math inline">v</span>, and some entity of type <span class="math inline">(\sigma t)t</span> in the domain at <span class="math inline">v</span> holds, at the identity arrow of <span class="math inline">v</span>, of exactly those entities of type <span class="math inline">\sigma t</span> in the domain there whose extension at that arrow is finite. Extensional fullness at every object gives this, and so does codomain-intensions, the intension with value <span class="math inline">S_U</span> at every arrow into <span class="math inline">U</span> being in the domain for any sets <span class="math inline">S_U</span>. Here: <span class="math inline">A</span> and <span class="math inline">B</span> are full extensional hierarchies (in <span class="math inline">V</span> and in <span class="math inline">V[G]</span>), so they contain the function true of exactly the entities with finite extension, and the singletons. At <span class="math inline">s</span> an entity of type <span class="math inline">\bar\sigma t</span> has an arbitrary extension in <span class="math inline">V[G]</span> as its first coordinate, with any components in <span class="math inline">A</span> and <span class="math inline">B</span>; at <span class="math inline">r</span> a root entity has an arbitrary set in <span class="math inline">V</span> of root tuples as its extension at <span class="math inline">r</span>, paired with any admissible name, the name of <span class="math inline">\bot</span> for instance. The set of entities of type <span class="math inline">\sigma t</span> with finite extension at the object is in <span class="math inline">V[G]</span>, resp. <span class="math inline">V</span>, and so are the singletons, so identity is literal. It requires that There are infinitely many individuals at every object reachable from the evaluation point. Here: The individuals are <span class="math inline">\mathbb N</span> at <span class="math inline">A</span> and <span class="math inline">B</span> and <span class="math inline">\mathbb N\times\mathbb N</span> at <span class="math inline">s</span> and <span class="math inline">r</span>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
-<h3 id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>Let <span class="math inline">c\in\Sigma</span> have relational type <span class="math inline">\tau</span>, so <span class="math inline">c=\top_\tau</span> necessarily. Witnessed Possibility fails for the pure formula <span class="math inline">x\ne\top_\tau</span>, witnessed by <span class="math inline">\bot_\tau</span> but impossible of <span class="math inline">c</span>; Separated Structure fails since <span class="math inline">\lambda x\, .\,x</span> and <span class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span class="math inline">c</span> and differ; Independence (signature Σ) fails since <span class="math inline">c</span> denotes what the closed pure term <span class="math inline">\top_\tau</span> denotes; Distinctness Maximalism (signature Σ) fails since <span class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does not prove.</p>
-<p><em>General argument <code>arguments/sigma-top</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation the definition fixes. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic; it uses nothing about the model.</p>
+<p><span class="math inline">\{1_r\}</span> and <span
+class="math inline">\bot</span> are distinct propositions at <span
+class="math inline">r</span>, and both have transport <span
+class="math inline">\bot</span> along <span
+class="math inline">h</span>.</p>
+<p><em>Write-up: <a
+href="stitched-cohen-coalesced-middle.html">stitched-cohen-coalesced-middle</a>.
+Address:
+<code>stitched-cohen-coalesced-middle-universe-constructible#nd-t-fails</code>.
+By GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026;
+integrated by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 28 October
+2026, 2026-10-29.</em></p>
+<h3 id="fails-infinity-schema-type-t.">Fails Infinity Schema (type
+t).</h3>
+<p>A root proposition is a truth value at <span
+class="math inline">r</span> with a <span class="math inline">\mathbb
+P</span>-name for an element of <span
+class="math inline">D_{s,t}</span>, the eight triples of truth values,
+that <span class="math inline">1</span> forces to be fixed by every
+finite bit-flip of the Cohen real. Such a name has a value decided by
+the trivial condition: the Boolean value of each of the eight
+alternatives is invariant under the finite bit-flips, which act
+ergodically on the Cohen algebra, so is <span
+class="math inline">0</span> or <span class="math inline">1</span>. So
+there are exactly sixteen propositions at <span
+class="math inline">r</span>, and seventeen pairwise distinct ones do
+not exist there.</p>
+<p><em>Address:
+<code>stitched-cohen-coalesced-middle-universe-constructible#sixteen-root-propositions</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a
+proposal made in a survey of filling-in verdicts the same day,
+2026-12-03.</em></p>
+<h3 id="holds-truths-are-nd-necessary.">Holds □Truths are
+ND-necessary.</h3>
+<p>At <span class="math inline">r</span> take <span
+class="math inline">q</span> true at <span
+class="math inline">1_r</span> only (truth value <span
+class="math inline">1</span> with the name of <span
+class="math inline">\bot</span>). No arrow returns to <span
+class="math inline">r</span>, so <span class="math inline">\Diamond
+q</span> holds at <span class="math inline">1_r</span> and at no other
+arrow out of <span class="math inline">r</span>; hence <span
+class="math inline">\Box(\Diamond q\to p)</span> holds at <span
+class="math inline">r</span> for every truth <span
+class="math inline">p</span>, which is ND-necessary. At <span
+class="math inline">s</span> take the proposition true at <span
+class="math inline">1_s</span> only, likewise; <span
+class="math inline">A</span> and <span class="math inline">B</span> are
+one-world, so their truths are necessary.</p>
+<p><em>Address:
+<code>stitched-cohen-coalesced-middle-universe-constructible#isolated-truths</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a
+proposal made in a survey of filling-in verdicts the same day,
+2026-12-03.</em></p>
+<h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity
+(type t).</h3>
+<p>As for individuals (the argument
+boundedly-many-individuals-somewhere), at type <span
+class="math inline">t</span>. With <span class="math inline">v</span>
+and <span class="math inline">n</span> as the condition says, the
+numeral <span class="math inline">\operatorname{Suc}^{n+1}_t\mathbf
+0_t</span> is a finite cardinality at <span class="math inline">v</span>
+and holds of no property of propositions at the identity arrow of any
+object reachable from <span class="math inline">v</span>, so Potential
+Infinity (type <span class="math inline">t</span>) fails at the identity
+arrow of <span class="math inline">v</span>, and at the arrow into <span
+class="math inline">v</span>; its necessitation fails at the evaluation
+point. No choice is used.</p>
+<p><em>General argument
+<code>arguments/boundedly-many-propositions-somewhere</code>. It
+requires that There are an object <span class="math inline">v</span>
+reachable from the evaluation point and a natural number <span
+class="math inline">n</span> such that every object reachable from <span
+class="math inline">v</span> has at most <span
+class="math inline">n</span> propositions. Here: <span
+class="math inline">A</span>, reached by <span
+class="math inline">ah</span>, is a one-world extensional hierarchy,
+with two propositions, and only its identity leaves it. By Claude Fable
+5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="fails-.3.">Fails .3.</h3>
+<p>Let <span class="math inline">h\in p\setminus q</span> and <span
+class="math inline">h^{\prime}\in q\setminus p</span>. Since <span
+class="math inline">p</span> is persistent, every world after <span
+class="math inline">h</span> is in <span class="math inline">p</span>,
+so <span class="math inline">\Box p\land\neg q</span> holds at <span
+class="math inline">h</span>; symmetrically <span
+class="math inline">\Box q\land\neg p</span> holds at <span
+class="math inline">h^{\prime}</span>. So <span
+class="math inline">\Diamond(\Box p\land\neg q)\land\Diamond(\Box
+q\land\neg p)</span> holds at the evaluation point, against .3. This is
+incomparable-dot-three without fullness: in a full model the sets of
+worlds after two incomparable arrows are such propositions, and in a
+restricted model it is enough that some persistent propositions cross,
+such as the sets of arrows identifying two given points.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-dot-three</code>. It requires that
+Two propositions <span class="math inline">p,q</span> at the evaluation
+object are persistent, <span class="math inline">h\in p</span> implying
+<span class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span> (and likewise for <span
+class="math inline">q</span>), and neither includes the other. Here: The
+two propositions of disjoint-persistent-propositions. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.3.-1">Fails □.3.</h3>
+<p>The argument crossing-persistent-dot-three at the identity of that
+object refutes .3 there; an arrow into it is a world at which .3
+fails.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-necessary-dot-three</code>. It
+requires that At some object reachable from the evaluation point, two
+persistent propositions neither of which includes the other, as in
+crossing-persistent-propositions. Here: At <span
+class="math inline">r</span>, as in crossing-persistent-propositions. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="holds-mckinsey.">Holds McKinsey.</h3>
+<p>At a dead end <span class="math inline">h</span> the only world seen
+is <span class="math inline">h</span> itself, so for every proposition
+<span class="math inline">p</span> at the evaluation object, <span
+class="math inline">\Box p</span> holds at <span
+class="math inline">h</span> if <span class="math inline">p</span> does
+and <span class="math inline">\Box\neg p</span> if not. So <span
+class="math inline">\Diamond(\Box p\lor\Box\neg p)</span> holds at the
+evaluation point for every <span class="math inline">p</span>: the
+settled form of McKinsey. No fullness is needed.</p>
+<p><em>General argument <code>arguments/dead-end-mckinsey</code>. It
+requires that Some arrow <span class="math inline">h</span> out of the
+evaluation object is a dead end, a world that sees only itself: <span
+class="math inline">m\circ h=h</span> for every arrow <span
+class="math inline">m</span> out of its target. Here: <span
+class="math inline">ah</span>, since <span class="math inline">A</span>
+has only its identity. By Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 2026-12-09.</em></p>
+<h3 id="holds-mckinsey.-1">Holds □McKinsey.</h3>
+<p>The argument dead-end-mckinsey at the identity of every reachable
+object gives McKinsey there; a closed sentence holds at an arrow out of
+the evaluation object just when it holds at the identity of the arrow’s
+target, so McKinsey is necessary.</p>
+<p><em>General argument
+<code>arguments/dead-end-necessary-mckinsey</code>. It requires that Out
+of every object reachable from the evaluation point there is a dead-end
+arrow <span class="math inline">h</span>, with <span
+class="math inline">m\circ h=h</span> for every arrow <span
+class="math inline">m</span> out of its target. Here: <span
+class="math inline">ah</span> out of <span class="math inline">r</span>,
+<span class="math inline">a</span> out of <span
+class="math inline">s</span>, and the identities of <span
+class="math inline">A</span> and <span class="math inline">B</span>. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.</em></p>
+<h3 id="fails-.2.">Fails .2.</h3>
+<p>At a world <span class="math inline">h</span> in <span
+class="math inline">p</span> every later world is in <span
+class="math inline">p</span>, so <span class="math inline">\Box p</span>
+holds there; at a world <span class="math inline">h^{\prime}</span> in
+<span class="math inline">q</span> every later world is in <span
+class="math inline">q</span> and so outside <span
+class="math inline">p</span>, so <span class="math inline">\Box\neg
+p</span> holds there. So <span class="math inline">\Diamond\Box
+p\land\Diamond\Box\neg p</span> holds at the evaluation point, against
+.2. This is undirected-dot-two without fullness: in a full model the
+sets of worlds after two arrows with no common later world are such
+propositions.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-dot-two</code>. It requires that Two
+nonempty propositions <span class="math inline">p,q</span> at the
+evaluation object are disjoint and persistent: <span
+class="math inline">h\in p</span> implies <span
+class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span>, and likewise for <span
+class="math inline">q</span>. Here: <span
+class="math inline">\{ah\}</span> and <span
+class="math inline">\{bh\}</span>: every set of arrows is a proposition,
+and both are dead ends. By Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.-1">Fails □.2.</h3>
+<p>The argument disjoint-persistent-dot-two at the identity of that
+object refutes .2 there; an arrow into it is a world at which .2
+fails.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-necessary-dot-two</code>. It
+requires that At some object reachable from the evaluation point, two
+nonempty disjoint persistent propositions, as in
+disjoint-persistent-propositions. Here: At <span
+class="math inline">r</span>, as in disjoint-persistent-propositions. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type
+t).</h3>
+<p>As for individuals (finitely-many-individuals-somewhere), at type
+<span class="math inline">t</span>: at the identity arrow of a reachable
+object with <span class="math inline">n</span> propositions the Infinity
+schema at type <span class="math inline">t</span> fails, and so does the
+Axiom of Infinity at type <span class="math inline">t</span>, which
+implies it in C (axiom-of-infinity-t-implies-infinity-t); so its
+necessitation fails at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/finitely-many-propositions-somewhere</code>. It requires
+that Some object reachable from the evaluation point has finitely many
+propositions. Here: <span class="math inline">A</span>, reached by <span
+class="math inline">ah</span>, is a one-world extensional hierarchy,
+with two propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 2026-10-31.</em></p>
+<h3 id="holds-grz.">Holds Grz.</h3>
+<p>Let <span class="math inline">p</span> be a proposition true at the
+evaluation point, and <span class="math inline">x</span> a maximal
+member of the set of worlds where <span class="math inline">p</span>
+holds. If a world <span class="math inline">y</span> after <span
+class="math inline">x</span> had <span class="math inline">\neg p</span>
+and a world <span class="math inline">z</span> after <span
+class="math inline">y</span> had <span class="math inline">p</span>,
+then <span class="math inline">z</span> would be after <span
+class="math inline">x</span> and in the set, so <span
+class="math inline">z=x</span> by maximality; then <span
+class="math inline">x</span> and <span class="math inline">y</span> are
+each after the other, so <span class="math inline">y=x</span> by
+antisymmetry, against <span class="math inline">\neg p</span> at <span
+class="math inline">y</span>. So <span
+class="math inline">p\land\Box(\neg p\to\Box\neg p)</span> holds at
+<span class="math inline">x</span>, and Grz holds. Grz is valid on such
+a frame, so no fullness is needed: it holds whatever propositions the
+domain contains. Maximal members are taken outright, so no choice is
+used.</p>
+<p><em>General argument
+<code>arguments/maximal-partial-order-grz</code>. It requires that The
+arrows out of the evaluation object, each seeing its later arrows <span
+class="math inline">m\circ h</span>, form a partial order in which every
+nonempty set of arrows has a maximal member: no two distinct arrows are
+each later than the other, and every nonempty set contains an arrow
+after which no other member of the set comes. Here: The worlds are <span
+class="math inline">1</span>, <span class="math inline">h</span>, <span
+class="math inline">ah</span> and <span class="math inline">bh</span>,
+ordered as written with <span class="math inline">ah</span> and <span
+class="math inline">bh</span> both after <span
+class="math inline">h</span>, and no arrow leads back. By Claude Opus
+5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.</em></p>
+<h3 id="holds-grz.-1">Holds □Grz.</h3>
+<p>The argument maximal-partial-order-grz at the identity of every
+reachable object gives Grz there, so Grz is necessary.</p>
+<p><em>General argument
+<code>arguments/maximal-partial-order-necessary-grz</code>. It requires
+that At every object reachable from the evaluation point, the arrows out
+of it form a partial order in which every nonempty set has a maximal
+member, as in maximal-partial-order. Here: Out of <span
+class="math inline">r</span> as in maximal-partial-order; out of <span
+class="math inline">s</span> the worlds are <span
+class="math inline">1</span>, <span class="math inline">a</span> and
+<span class="math inline">b</span>, likewise; <span
+class="math inline">A</span> and <span class="math inline">B</span> have
+one world each. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-09.</em></p>
+<h3 id="holds-axiom-of-infinity-type-e.">Holds □Axiom of Infinity (type
+e).</h3>
+<p>In an action model a closed sentence holds at an arrow out of the
+evaluation object exactly when it holds at the identity arrow of the
+arrow’s target, closed terms denoting entities that every arrow carries
+to the corresponding denotations at its target (in a one-world or
+Kripke-style model, the reachable objects are the worlds the evaluation
+point sees); so it suffices that the Axiom of Infinity at type <span
+class="math inline">e</span> holds at the identity arrow of every
+reachable object <span class="math inline">v</span>. Fix such a <span
+class="math inline">v</span>, and let <span
+class="math inline">\Phi</span> be the entity of type <span
+class="math inline">(et)t</span> in the domain at <span
+class="math inline">v</span> that holds there of exactly the properties
+with finite extension. The domain is closed under the operations defined
+by closed terms, so it contains <span class="math inline">W:=\lambda
+Y^{(et)t}\, .\,\forall X^{et}\, .\,YX\to\Phi X</span>, which holds at
+<span class="math inline">1_v</span> of exactly the cardinalities
+holding there only of properties with finite extension. <span
+class="math inline">W</span> holds of <span class="math inline">\mathbf
+0_e</span>, which holds only of properties with empty extension. It
+passes from <span class="math inline">Y</span> to <span
+class="math inline">\operatorname{Suc}_e Y</span>: if <span
+class="math inline">\operatorname{Suc}_e Y</span> holds of <span
+class="math inline">X</span>, then <span class="math inline">Xy</span>
+and <span class="math inline">Y(\lambda u\, .\,Xu\land u\ne y)</span>
+for some <span class="math inline">y</span>, and since identity at <span
+class="math inline">e</span> is literal at <span
+class="math inline">1_v</span> the extension of <span
+class="math inline">\lambda u\, .\,Xu\land u\ne y</span> is that of
+<span class="math inline">X</span> less <span
+class="math inline">y</span>, which is finite as <span
+class="math inline">W</span> holds of <span
+class="math inline">Y</span>; so <span class="math inline">X</span> has
+finite extension. Hence every <span class="math inline">Z</span> that is
+a finite cardinality at <span class="math inline">1_v</span> falls under
+<span class="math inline">W</span>, and does not hold of <span
+class="math inline">\lambda u\, .\,\top</span>, whose extension, all the
+individuals at <span class="math inline">v</span>, is infinite. The step
+from the domain’s entity <span class="math inline">\Phi</span> is what
+rules out a nonstandard finite cardinality: without it the impredicative
+ancestral ranges only over the domain’s properties of cardinalities,
+which need not include one that excludes the universal property. No
+choice is used: “finite” means in bijection with a natural number, and
+an infinite set need not be Dedekind infinite.</p>
+<p><em>General argument
+<code>arguments/necessary-axiom-of-infinity-individuals</code>. It
+requires that At every object <span class="math inline">v</span>
+reachable from the evaluation point, and for <span
+class="math inline">\sigma=e</span> and <span
+class="math inline">\sigma=t</span>: identity at type <span
+class="math inline">\sigma</span> is literal at the identity arrow of
+<span class="math inline">v</span>, and some entity of type <span
+class="math inline">(\sigma t)t</span> in the domain at <span
+class="math inline">v</span> holds, at the identity arrow of <span
+class="math inline">v</span>, of exactly those entities of type <span
+class="math inline">\sigma t</span> in the domain there whose extension
+at that arrow is finite. Extensional fullness at every object gives
+this, and so does codomain-intensions, the intension with value <span
+class="math inline">S_U</span> at every arrow into <span
+class="math inline">U</span> being in the domain for any sets <span
+class="math inline">S_U</span>. Here: <span class="math inline">A</span>
+and <span class="math inline">B</span> are full extensional hierarchies
+(in <span class="math inline">V</span> and in <span
+class="math inline">V[G]</span>), so they contain the function true of
+exactly the entities with finite extension, and the singletons. At <span
+class="math inline">s</span> an entity of type <span
+class="math inline">\bar\sigma t</span> has an arbitrary extension in
+<span class="math inline">V[G]</span> as its first coordinate, with any
+components in <span class="math inline">A</span> and <span
+class="math inline">B</span>; at <span class="math inline">r</span> a
+root entity has an arbitrary set in <span class="math inline">V</span>
+of root tuples as its extension at <span class="math inline">r</span>,
+paired with any admissible name, the name of <span
+class="math inline">\bot</span> for instance. The set of entities of
+type <span class="math inline">\sigma t</span> with finite extension at
+the object is in <span class="math inline">V[G]</span>, resp. <span
+class="math inline">V</span>, and so are the singletons, so identity is
+literal. It requires that There are infinitely many individuals at every
+object reachable from the evaluation point. Here: The individuals are
+<span class="math inline">\mathbb N</span> at <span
+class="math inline">A</span> and <span class="math inline">B</span> and
+<span class="math inline">\mathbb N\times\mathbb N</span> at <span
+class="math inline">s</span> and <span class="math inline">r</span>. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
+<h3
+id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+Witnessed Possibility, Separated Structure, Independence (signature Σ),
+Maximalism (signature Σ).</h3>
+<p>Let <span class="math inline">c\in\Sigma</span> have relational type
+<span class="math inline">\tau</span>, so <span
+class="math inline">c=\top_\tau</span> necessarily. Witnessed
+Possibility fails for the pure formula <span
+class="math inline">x\ne\top_\tau</span>, witnessed by <span
+class="math inline">\bot_\tau</span> but impossible of <span
+class="math inline">c</span>; Separated Structure fails since <span
+class="math inline">\lambda x\, .\,x</span> and <span
+class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span
+class="math inline">c</span> and differ; Independence (signature Σ)
+fails since <span class="math inline">c</span> denotes what the closed
+pure term <span class="math inline">\top_\tau</span> denotes;
+Distinctness Maximalism (signature Σ) fails since <span
+class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does
+not prove.</p>
+<p><em>General argument <code>arguments/sigma-top</code>. It requires
+that Every constant of Σ is relational, and each denotes the top element
+of its type. Here: This is the interpretation the definition fixes. By
+Claude Fable 5.1 (Anthropic), at Cian Dorr’s request,
+2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic; it uses nothing about the model.</p>
 <h2 id="notes">Notes</h2>
-<p>With strong-atomicity-t-rigid-comprehension-and-barcan-relational-imply-necessary-rigid-comprehension, this shows that BF at relational types cannot be weakened to □BF (type <span class="math inline">t</span>), even with □Strong Atomicity (type <span class="math inline">t</span>), □Relational Choice, □Actuality and BF at type <span class="math inline">e</span>. The invariantly named class of the construction is strictly larger than Barton and Goodsell’s ground-definable one (the set of finite modifications of the Cohen real is invariantly named but not ground-definable); the arguments work for either. Claude Fable 5.1’s audit confirmed every verdict and supplied the absoluteness argument for closure of <span class="math inline">A</span>’s domains in <span class="math inline">V[G]</span>.</p>
+<p>With
+strong-atomicity-t-rigid-comprehension-and-barcan-relational-imply-necessary-rigid-comprehension,
+this shows that BF at relational types cannot be weakened to □BF (type
+<span class="math inline">t</span>), even with □Strong Atomicity (type
+<span class="math inline">t</span>), □Relational Choice, □Actuality and
+BF at type <span class="math inline">e</span>. The invariantly named
+class of the construction is strictly larger than Barton and Goodsell’s
+ground-definable one (the set of finite modifications of the Cohen real
+is invariantly named but not ground-definable); the arguments work for
+either. Claude Fable 5.1’s audit confirmed every verdict and supplied
+the absoluteness argument for closure of <span
+class="math inline">A</span>’s domains in <span
+class="math inline">V[G]</span>.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Astra via Kodsi 22 Oct</strong> — GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Stitched forcing model with a coalesced middle world, research note of 22 October 2026, §§1–7 (unpaginated), in Daniel Kodsi’s submission of 24 October 2026, listed in his pull request #18; OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the record and write-up stitched-cohen-coalesced-middle in his pull request #21 of 28 October 2026.</li>
-<li><strong>Continuum Contingency</strong> — Neil Barton and Zachary Goodsell, Continuum Contingency, draft of 14 October 2026, §7.1 and §8, Definition 1.</li>
+<li><strong>Astra via Kodsi 22 Oct</strong> — GPT-6 Astra (OpenAI),
+prompted by Daniel Kodsi, Stitched forcing model with a coalesced middle
+world, research note of 22 October 2026, §§1–7 (unpaginated), in Daniel
+Kodsi’s submission of 24 October 2026, listed in his pull request #18;
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the record and write-up
+stitched-cohen-coalesced-middle in his pull request #21 of 28 October
+2026.</li>
+<li><strong>Continuum Contingency</strong> — Neil Barton and Zachary
+Goodsell, Continuum Contingency, draft of 14 October 2026, §7.1 and §8,
+Definition 1.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/stitched-cohen-coalesced-middle.yaml</code>
+Record:
+<code>topics/classicism/models/stitched-cohen-coalesced-middle.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §7.1; §8, Definition 1. The stitching construction, here applied over a coalesced sum and with invariantly named rather than ground-definable elements.</li>
+<li><strong>Background: Continuum Contingency.</strong> Barton, Neil,
+and Zachary Goodsell. Continuum Contingency. Draft dated 14 October
+2026, 47 pages. Stitches a ground model of set theory to the canonical
+model of a forcing extension to show that Classicism with □Rigid
+Comprehension, □Relational Choice and an axiom of infinity is consistent
+with first- and second-order continuum contingency, together with
+□Atomicity at type t (Theorem 21) or with Recombination (Theorem 22,
+which refutes Atomicity at type t, Corollary 23); formalizes the
+coin-toss argument (Theorem 9). Read directly on 19 October 2026;
+locators refer to this draft. — §7.1; §8, Definition 1. The stitching
+construction, here applied over a coalesced sum and with invariantly
+named rather than ground-definable elements.</li>
 </ul>
 </body></html>

@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25 October 2026
   checked_by: []
   date: '2026-10-25'
-  lean: none
+  lean: stated
 sources:
 - GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Tame Rigidity and Rigid Power without Weakly Rigid Power,
   research note of 23 October 2026, §§2–9 (unpaginated), in Daniel Kodsi's submission of 24 October 2026
@@ -37,6 +37,13 @@ settings:
     accordingly. Both objects carry the ideal of finite sets. Evaluation point: $1_A$.'
   sigma: top
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6): stated for the
+  # one-individual variant, where the base is not the individuals.
+  infinitely-many-propositions: >-
+    Fix $a\in N$. For $b\in N\setminus\{a\}$ the proposition $e_b:=\{k : k(a)=k(b)\}$, among the arrows out
+    of $A$ (each acting on $N$), is pinned down by $\{a,b\}$ and symmetric, the symmetries at $A$ and at
+    $B$ being injective on $N$; the $e_b$ are pairwise distinct, since a surjection of $N$ that identifies
+    $a$ with $b$ and nothing else is an arrow $A\to A$ in $e_b$ and in no other $e_{b'}$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
   # with it the group derives full-continuum-everywhere, and the general argument
   # second-order-analysis-full-continuum applies.
@@ -205,6 +212,12 @@ lean:
     infinitely-many-individuals: Classicism.Meta.Intensional.FiniteCompression.infinitelyManyIndividuals
     separable-collapses: Classicism.Meta.Intensional.FiniteCompression.separable
     hull-conditions: Classicism.Meta.Intensional.FiniteCompression.hullConditions
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.FiniteCompression.base Classicism.Meta.Intensional.FiniteCompression.A)
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.R5SymMeets.compression_infinitelyManyIndividualsEverywhere
+    finite-pinning: Classicism.Meta.Intensional.R5SymMeets.compression_finitePinning
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5SymMeets.compression_finiteExtensionPropertiesEverywhere
   verdicts:
   - holds: tame-rigidity-r
     ref: Classicism.Map.Models.symmetric_finite_compression_entrance.tame_rigidity_r

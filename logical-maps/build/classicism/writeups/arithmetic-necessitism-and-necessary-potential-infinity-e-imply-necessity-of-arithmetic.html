@@ -326,12 +326,65 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Arithmetic Necessitism with a necessarily Peano counting type</h1></header><p>Assume Arithmetic Necessitism and necessary Potential Infinity at a counting type <span class="math inline">\kappa</span>. Then the Necessity of Arithmetic holds at every counting type. The two map records take <span class="math inline">\kappa=e</span> and <span class="math inline">\kappa=t</span>.</p>
-<p><strong>At <span class="math inline">\kappa</span>.</strong> In C, <span class="math inline">I^*_\kappa</span> is equivalent to Potential Infinity at <span class="math inline">\kappa</span>, so <span class="math inline">\Box I^*_\kappa</span>, and Arithmetic Necessitism makes <span class="math inline">\mathbb N_\kappa</span> rigid. Its weak inextensibility is the conclusion of Goodsell’s Lemma 8 for every property of numbers, and that lemma is the only use of Countable Boolean Completeness in his proof of Theorem 9. His induction therefore gives <span class="math inline">\Box(I_\kappa\to A)\lor\Box(I_\kappa\to\neg A)</span> for every arithmetical sentence <span class="math inline">A</span> at <span class="math inline">\kappa</span>; since <span class="math inline">\Box I_\kappa</span>, either <span class="math inline">\Box A</span> or <span class="math inline">\Box\neg A</span>. <a href="../index.html#background/arithmetic">Frege arithmetic and its guard</a> · <a href="countable-boolean-completeness-implies-necessity-of-arithmetic.html">Goodsell’s Lemma 8 and Theorem 9</a></p>
-<p><strong>At another type <span class="math inline">\sigma</span>.</strong> Let <span class="math inline">A</span> be an arithmetical sentence at <span class="math inline">\sigma</span>, and <span class="math inline">A_\kappa</span> the same sentence at <span class="math inline">\kappa</span>. Suppose <span class="math inline">I_\sigma</span>. Then <span class="math inline">I^*_\sigma</span>, and both number systems are Peano. The least relation containing the two zeros and closed under taking successors on both sides is a bijection between the two kinds of number, by the two induction principles, injectivity of successor, and the fact that zero is not a successor; this is the natural-number part of the map’s isomorphism proof for real number structures. It respects sum and product, whose graphs are fixed by the same recursions, and so it preserves every arithmetical formula: <span class="math inline">A\leftrightarrow A_\kappa</span>. This holds necessarily, so whichever of <span class="math inline">\Box A_\kappa</span> and <span class="math inline">\Box\neg A_\kappa</span> holds gives <span class="math inline">\Box(I_\sigma\to A)</span> or <span class="math inline">\Box(I_\sigma\to\neg A)</span>. <a href="../index.html#background/arithmetic/real-structures-isomorphic">Cross-type isomorphism</a></p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Two further GPT-6 agents independently checked the ordinary proof.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Arithmetic Necessitism with a necessarily Peano counting type</h1></header><p>Assume Arithmetic Necessitism and necessary Potential Infinity at a
+counting type <span class="math inline">\kappa</span>. Then the
+Necessity of Arithmetic holds at every counting type. The two map
+records take <span class="math inline">\kappa=e</span> and <span
+class="math inline">\kappa=t</span>.</p>
+<p><strong>At <span class="math inline">\kappa</span>.</strong> In C,
+<span class="math inline">I^*_\kappa</span> is equivalent to Potential
+Infinity at <span class="math inline">\kappa</span>, so <span
+class="math inline">\Box I^*_\kappa</span>, and Arithmetic Necessitism
+makes <span class="math inline">\mathbb N_\kappa</span> rigid. Its weak
+inextensibility is the conclusion of Goodsell’s Lemma 8 for every
+property of numbers, and that lemma is the only use of Countable Boolean
+Completeness in his proof of Theorem 9. His induction therefore gives
+<span class="math inline">\Box(I_\kappa\to A)\lor\Box(I_\kappa\to\neg
+A)</span> for every arithmetical sentence <span
+class="math inline">A</span> at <span class="math inline">\kappa</span>;
+since <span class="math inline">\Box I_\kappa</span>, either <span
+class="math inline">\Box A</span> or <span class="math inline">\Box\neg
+A</span>. <a href="../index.html#background/arithmetic">Frege arithmetic
+and its guard</a> · <a
+href="countable-boolean-completeness-implies-necessity-of-arithmetic.html">Goodsell’s
+Lemma 8 and Theorem 9</a></p>
+<p><strong>At another type <span
+class="math inline">\sigma</span>.</strong> Let <span
+class="math inline">A</span> be an arithmetical sentence at <span
+class="math inline">\sigma</span>, and <span
+class="math inline">A_\kappa</span> the same sentence at <span
+class="math inline">\kappa</span>. Suppose <span
+class="math inline">I_\sigma</span>. Then <span
+class="math inline">I^*_\sigma</span>, and both number systems are
+Peano. The least relation containing the two zeros and closed under
+taking successors on both sides is a bijection between the two kinds of
+number, by the two induction principles, injectivity of successor, and
+the fact that zero is not a successor; this is the natural-number part
+of the map’s isomorphism proof for real number structures. It respects
+sum and product, whose graphs are fixed by the same recursions, and so
+it preserves every arithmetical formula: <span
+class="math inline">A\leftrightarrow A_\kappa</span>. This holds
+necessarily, so whichever of <span class="math inline">\Box
+A_\kappa</span> and <span class="math inline">\Box\neg A_\kappa</span>
+holds gives <span class="math inline">\Box(I_\sigma\to A)</span> or
+<span class="math inline">\Box(I_\sigma\to\neg A)</span>. <a
+href="../index.html#background/arithmetic/real-structures-isomorphic">Cross-type
+isomorphism</a></p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026. Two
+further GPT-6 agents independently checked the ordinary proof.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: <a href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI 10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024, 28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K plus Countable Boolean Completeness) and shows that Boolean Completeness is inconsistent with the maximalization of any recursively enumerable extension of HK consistent with I, answering the question of Classicism, §2.6. Locators still refer to the draft’s pages and numbering, pending a check against the published version. — Definitions 3–9, Frege arithmetical sentences</li>
+<li><strong>Background: <a
+href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is
+Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is
+Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI
+10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024,
+28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K
+plus Countable Boolean Completeness) and shows that Boolean Completeness
+is inconsistent with the maximalization of any recursively enumerable
+extension of HK consistent with I, answering the question of Classicism,
+§2.6. Locators still refer to the draft’s pages and numbering, pending a
+check against the published version. — Definitions 3–9, Frege
+arithmetical sentences</li>
 </ul>
 </body></html>

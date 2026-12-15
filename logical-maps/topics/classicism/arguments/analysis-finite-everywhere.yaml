@@ -23,3 +23,10 @@ revisions:
   note: >-
     Reworded for real number structures as numbers and reals with a membership relation (Background,
     Analysis), in place of complete ordered fields. The verdict is unchanged.
+lean:
+- holds: analytic-necessitism
+  ref: Classicism.Map.Arguments.analysis_finite_everywhere.analytic_necessitism
+- holds: second-order-analytic-necessitism
+  ref: Classicism.Map.Arguments.analysis_finite_everywhere.second_order_analytic_necessitism
+- holds: necessity-of-second-order-analysis
+  ref: Classicism.Map.Arguments.analysis_finite_everywhere.necessity_of_second_order_analysis

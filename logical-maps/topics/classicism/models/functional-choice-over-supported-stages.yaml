@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) researchers independently checked the typed retraction and the three accessible choice failures. The power counterexample, ordinal bound and represented powers of the continuum received independent review.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Functional Choice with supported stages and returns, 27 November 2026.
 source_names:

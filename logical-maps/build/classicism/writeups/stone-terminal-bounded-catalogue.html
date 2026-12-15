@@ -327,55 +327,175 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Stone terminals over the bounded Boolean algebra catalogue</h1></header><p class="cert">
-Model — Source: Misc., Lean <code>Classicism.Meta.Coalesced.StoneFan.CatalogueModel.certificate</code>; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two independent OpenAI Codex (GPT-6) agents reviewed the ordinal guard, order graph and signature scope..
+Model — Source: Misc., Lean
+<code>Classicism.Meta.Coalesced.StoneFan.CatalogueModel.certificate</code>;
+produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two
+independent OpenAI Codex (GPT-6) agents reviewed the ordinal guard,
+order graph and signature scope..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Maximalism (pure).</strong> Every closed pure identity not provable in C is false. The non-theorem condition is metalinguistic.</li>
-<li><strong>Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
-<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>Well-Ordering.</strong> Every type, including e, is well-ordered by some relation.</li>
-<li><strong>Strong Actuality.</strong> There is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is an atom.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for every natural number there could be at least that many individuals.</li>
-<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for every natural number there could be at least that many propositions.</li>
-<li><strong>¬ B for pure sentences.</strong> The B instance for every closed sentence in the pure language.</li>
+<li><strong>Maximalism (pure).</strong> Every closed pure identity not
+provable in C is false. The non-theorem condition is
+metalinguistic.</li>
+<li><strong>Maximalism (signature Σ).</strong> The Maximalism schema for
+the fixed nonlogical signature Σ: every closed identity of its language
+not provable in C(Σ) is false.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>Well-Ordering.</strong> Every type, including e, is
+well-ordered by some relation.</li>
+<li><strong>Strong Actuality.</strong> There is a true strong atom: a
+true proposition that necessarily entails every proposition or its
+negation.</li>
+<li><strong>Truths are ND-necessary.</strong> Every truth is
+ND-necessary, that is, necessary under the distinctness-preserving
+modality.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for
+every natural number there could be at least that many individuals.</li>
+<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
+every natural number there could be at least that many
+propositions.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Add a <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a> in front of the old components and of a <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">Stone catalogue</a>: for each ultrafilter of a Boolean algebra, usually a product of complete Boolean algebras, one <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a> to a full one-world <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminal</a> (unless the catalogue says otherwise). Take μ to be the beth strong limit above the fixed ordinal bound, and one factor for each Boolean algebra structure on each subset of the chosen type representing μ; label the terminals by the prime spectrum of the Boolean ring of the product, with its Stone topology. Each terminal has the full type hierarchy over a single individual, to which every root individual goes. Use the map’s canonical Maximalist model, the coalesced sum of the canonical family of the Lean library, for the signature with one proposition name, with identity entrance on individuals. Only the identity loop is present. Its extension is unrestricted. At each relational type a root entity consists of its extensions at the root loops, a whole value at each old component, and whole values at the terminals forming a locally constant section, all chosen independently. Use the prescribed old coordinates for the signature constants, constant loop tables, and homogeneous terminal interpretations. Evaluate at the identity of the root.</p>
-<p><a class="xref" data-xref="stone-terminal-maximalist" data-default="1" href="stone-terminal-maximalist.html">Stone terminals over the signature-definable coalesced point</a> with the bounded catalogue: the catalogue case of its write-up, proved in Lean. The same theorem works for every countable signature of closed types.</p>
-<p><em>A member of the group Roots with Stone catalogues of terminals, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Add a
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a>
+in front of the old components and of a
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">Stone
+catalogue</a>: for each ultrafilter of a Boolean algebra, usually a
+product of complete Boolean algebras, one
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>
+to a full one-world
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminal</a>
+(unless the catalogue says otherwise). Take μ to be the beth strong
+limit above the fixed ordinal bound, and one factor for each Boolean
+algebra structure on each subset of the chosen type representing μ;
+label the terminals by the prime spectrum of the Boolean ring of the
+product, with its Stone topology. Each terminal has the full type
+hierarchy over a single individual, to which every root individual goes.
+Use the map’s canonical Maximalist model, the coalesced sum of the
+canonical family of the Lean library, for the signature with one
+proposition name, with identity entrance on individuals. Only the
+identity loop is present. Its extension is unrestricted. At each
+relational type a root entity consists of its extensions at the root
+loops, a whole value at each old component, and whole values at the
+terminals forming a locally constant section, all chosen independently.
+Use the prescribed old coordinates for the signature constants, constant
+loop tables, and homogeneous terminal interpretations. Evaluate at the
+identity of the root.</p>
+<p><a class="xref" data-xref="stone-terminal-maximalist" data-default="1" href="stone-terminal-maximalist.html">Stone
+terminals over the signature-definable coalesced point</a> with the
+bounded catalogue: the catalogue case of its write-up, proved in Lean.
+The same theorem works for every countable signature of closed
+types.</p>
+<p><em>A member of the group Roots with Stone catalogues of terminals,
+which supplies this definition with the record’s settings, and the
+arguments marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-maximalism-pure-maximalism-signature-σ-mathematical-possibilism.">Holds Maximalism (pure), Maximalism (signature Σ), Mathematical Possibilism.</h3>
-<p>The old entrance preserves signature and pure Maximalism. Native rigidity bounds the actual inexact ordinals independently of the terminal space. Each current set of size at least μ contains a power-closed subcarrier of size μ, using full actual extensions for its membership graphs. Hence each revised-small complete Boolean algebra occurs in the catalogue. The interval below the unit of its factor has precisely its order and the root admits the graph of the representing bijection.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. Address: <code>stone-terminal-bounded-catalogue#bounded-catalogue</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-mathematical-possibilism.">Holds Mathematical Possibilism.</h3>
-<p>Rigid-family limits preserve constancy across the homogeneous terminals. The admitted ordinal closure test bounds the root inexact ordinals before the terminal space is chosen. Every revised-small algebra then has size below μ and occurs as its own principal interval.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#small-algebra-intervals</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-maximalism-pure-maximalism-signature-σ-mathematical-possibilism.">Holds
+Maximalism (pure), Maximalism (signature Σ), Mathematical
+Possibilism.</h3>
+<p>The old entrance preserves signature and pure Maximalism. Native
+rigidity bounds the actual inexact ordinals independently of the
+terminal space. Each current set of size at least μ contains a
+power-closed subcarrier of size μ, using full actual extensions for its
+membership graphs. Hence each revised-small complete Boolean algebra
+occurs in the catalogue. The interval below the unit of its factor has
+precisely its order and the root admits the graph of the representing
+bijection.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+Address:
+<code>stone-terminal-bounded-catalogue#bounded-catalogue</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-mathematical-possibilism.">Holds Mathematical
+Possibilism.</h3>
+<p>Rigid-family limits preserve constancy across the homogeneous
+terminals. The admitted ordinal closure test bounds the root inexact
+ordinals before the terminal space is chosen. Every revised-small
+algebra then has size below μ and occurs as its own principal
+interval.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#small-algebra-intervals</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h3 id="holds-well-ordering.">Holds Well-Ordering.</h3>
-<p>The current graph of an external well-order at any type is admitted with constant loop table and empty entrance coordinates.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#current-graphs</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-self-atoms-are-atoms-type-t-atomicity-type-t.">Fails Self-atoms are atoms (type t), Atomicity (type t).</h3>
-<p>The proposition supported on the regular-open Cantor algebra factor has no atom below it. Wherever it is true it is the top of a two-valued terminal, so it is a self-atom.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#terminal-self-atom</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<p>The current graph of an external well-order at any type is admitted
+with constant loop table and empty entrance coordinates.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#current-graphs</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-self-atoms-are-atoms-type-t-atomicity-type-t.">Fails
+Self-atoms are atoms (type t), Atomicity (type t).</h3>
+<p>The proposition supported on the regular-open Cantor algebra factor
+has no atom below it. Wherever it is true it is the top of a two-valued
+terminal, so it is a self-atom.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#terminal-self-atom</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h3 id="holds-strong-actuality.">Holds Strong Actuality.</h3>
-<p>The proposition supported at the identity loop is true and a strong atom. Along each loop it remains a singleton and on every entrance it becomes bottom.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#isolated-identity</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-truths-are-nd-necessary.">Holds Truths are ND-necessary.</h3>
-<p>The identity-only proposition witnesses the distinctness-preserving necessity of each current truth. Outside the root it cannot return to truth.</p>
-<p><em>From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#isolated-truths</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-axiom-of-infinity-type-t.-fails-potential-infinity-type-e-potential-infinity-type-t-b-for-pure-sentences.">Holds Axiom of Infinity (type t). Fails □Potential Infinity (type e), □Potential Infinity (type t), B for pure sentences.</h3>
-<p>Actual extensions admit the standard-numeral cut, and the Stone algebra gives infinitely many root propositions. At an ordinary terminal there is one individual and there are two propositions. The second and third Frege numerals respectively count nothing even possibly. A contingent truth exists at the root, but its existence is impossible at that terminal.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#finite-terminal-carriers</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<p>The proposition supported at the identity loop is true and a strong
+atom. Along each loop it remains a singleton and on every entrance it
+becomes bottom.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#isolated-identity</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-truths-are-nd-necessary.">Holds Truths are
+ND-necessary.</h3>
+<p>The identity-only proposition witnesses the distinctness-preserving
+necessity of each current truth. Outside the root it cannot return to
+truth.</p>
+<p><em>From the group </em>Roots with Stone catalogues of terminals<em>,
+shared argument <code>stone-terminal-roots#isolated-truths</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-axiom-of-infinity-type-t.-fails-potential-infinity-type-e-potential-infinity-type-t-b-for-pure-sentences.">Holds
+Axiom of Infinity (type t). Fails □Potential Infinity (type e),
+□Potential Infinity (type t), B for pure sentences.</h3>
+<p>Actual extensions admit the standard-numeral cut, and the Stone
+algebra gives infinitely many root propositions. At an ordinary terminal
+there is one individual and there are two propositions. The second and
+third Frege numerals respectively count nothing even possibly. A
+contingent truth exists at the root, but its existence is impossible at
+that terminal.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#finite-terminal-carriers</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Kodsi and Codex, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, bounded catalogue construction and native Lean proof, 27 November 2026.</li>
-<li><strong>Bacon, PR 28 finite powers</strong> — Andrew Bacon’s revised Mathematical Possibilism and the PR 28 finite-power cardinal formulation.</li>
+<li><strong>Kodsi and Codex, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, bounded catalogue construction and native Lean
+proof, 27 November 2026.</li>
+<li><strong>Bacon, PR 28 finite powers</strong> — Andrew Bacon’s revised
+Mathematical Possibilism and the PR 28 finite-power cardinal
+formulation.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/stone-terminal-bounded-catalogue.yaml</code>
+Record:
+<code>topics/classicism/models/stone-terminal-bounded-catalogue.yaml</code>
 </p>
 </body></html>

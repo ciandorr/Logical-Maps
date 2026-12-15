@@ -94,6 +94,11 @@ conditions:
   text: >-
     Forcing with $A$ adds a real: some subset of $\omega$ in $V^A$ is not in the universe of the
     construction.
+- id: adds-no-countable-sequences
+  text: >-
+    Forcing with $A$ adds no countable sequence of ground elements ($A$ is
+    $(\omega,\infty)$-distributive): for every nonzero $d\in A$ and countably many partitions of $d$
+    there is a nonzero $d'\le d$ below one member of each.
 - id: new-in-zfc
   text: >-
     The member's construction, carried out in an arbitrary model of ZFC, is not, up to isomorphism,
@@ -175,3 +180,45 @@ arguments:
     note: >-
       Now requires adds-a-real: the argument uses a Cohen real over $L$, and the group's countably
       closed members add no reals.
+
+- id: necessary-countable-boolean-completeness-t-new-real
+  requires: [adds-a-real]
+  fails: [necessary-countable-boolean-completeness-t]
+  choice: uses
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-12'
+  writeup: countable-completeness-in-full-boolean-valued-models
+  text: >-
+    Write $\pi,\rho$ for the projections of $B=\mathbf 2\times A$. As $A$ adds a real there are $c_n\in A$
+    and a nonzero $d_0\in A$ such that no nonzero $d\le d_0$ lies below $c_n$ or $\neg c_n$ for every $n$.
+    Take pairwise disjoint nonzero $a_n\in A$, put $w_n:=(0,a_n)$, and let $X\in D_{tt}$ send $w_n$ to
+    $(0,c_n)$ and everything else to $\bot$. The crisp relation pairing $w_n$ with the $n$-th numeral at
+    $t$ (the numerals at $t$ are crisply the standard ones, pairwise distinct) makes
+    $\operatorname{Ctbl}_{t,t}(X)$ have value $\top$. With $S_q:=\{n:w_n\le q\}$, $q$ is an upper bound of
+    $X$ with value $u(q)=(1,\bigwedge_{n\notin S_q}\neg c_n)$, and
+    $\operatorname{LUB}_t(p,X)$ has value $u(p)\land\bigwedge_{q\not\ge p}\neg u(q)$, $\le$ being crisp. If
+    its $\rho$-value met $d_0$ in a nonzero $d$, then $d\le\neg c_n$ for $n\notin S_p$, and for $m\in S_p$,
+    taking $q:=p\land\neg w_m$, so that $S_q=S_p\setminus\{m\}$, $d\le c_m$: $d$ would decide every
+    $c_n$. So $\rho[\![\exists p\,.\,\operatorname{LUB}_t(p,X)]\!]\land d_0=0_A$, the closed instance at
+    $\sigma=t$ is not $\top$, and as $\Box p$ is $p=\top$ its box fails. In $V[G]$: for a new real $r$,
+    $\{a_n:n\in r\}$ has no supremum in $\check A$, which would make $\{n:a_n\le p\}$ the least ground
+    set containing $r$.
+
+- id: necessary-countable-boolean-completeness-no-new-sequences
+  requires: [adds-no-countable-sequences]
+  holds: [necessary-countable-boolean-completeness-r]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-12'
+  writeup: countable-completeness-in-full-boolean-valued-models
+  text: >-
+    $B=\mathbf 2\times A$ inherits the distributivity of $A$ (below the atom take the atom). Fix
+    $\tau\ne e$, $\sigma$, $X\in D_{\tau t}$ and $R\in D_{\tau\nu_\sigma t}$, and let $e$ be the value that
+    $R$ injects $X$ into $\mathbb N_\sigma$, which is crisply the set of numerals $\bar k$. Below $e$, for
+    each $k$ the elements $X(y)\land R(y,\bar k)$ are pairwise disjoint in $y$, and $X(y)\le\bigvee_k
+    R(y,\bar k)$. Given nonzero $d\le e$, these give countably many partitions $W_k$ of $d$; take a nonzero
+    $d'\le d$ below one member of each, let $Y_0$ be the set of the $y_k$ with $d'\le X(y_k)\land
+    R(y_k,\bar k)$, a countable ground set, and $p$ its pointwise supremum in $D_\tau$. Then $d'\le\neg
+    X(r)$ for every $r\not\le p$, and for $q\not\ge p$ some $y_k\not\le q$ has $X(y_k)\ge d'$; as
+    $\le_\tau$ is crisp, $d'$ is below the value of $\operatorname{LUB}_\tau(p,X)$. By density every instance
+    has value $\top$, and so does its box.

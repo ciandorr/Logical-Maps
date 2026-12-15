@@ -4,6 +4,7 @@
 
 ## Package
 
+- **McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **□Atomicity.** Necessarily, every non-bottom entity of each relational type has an atom below it.
@@ -13,18 +14,21 @@
 - **Relational Choice.** Every serial binary relation has a functional subrelation.
 - **Actuality.** There is a true proposition that entails every true proposition.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
+- **¬ □McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Intensional Choice.** If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
 - **¬ □Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
 - **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
 - **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **¬ Analytic Necessitism.** If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type $\sigma$.
+- **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
 - **¬ Self-atoms are atoms (type t).** Every self-atom is an atom.
 - **¬ Self-atoms are strong atoms (type t).** Every self-atom is a strong atom.
 - **¬ □Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
 - **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
 - **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **¬ □Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
@@ -45,6 +49,12 @@ Interpretation of Σ, fixed for this record: every constant of Σ is relational,
 *A member of the group Coalesced sums, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Holds McKinsey. Fails □McKinsey.
+
+A root proposition transports along the entrance into $A$ to a proposition of $A$, and McKinsey holds at the root of $A$ ([[symmetry-constrained-full-all-maps]]: the collapses form a dead end up to symmetry). So for each $p$ some world of $A$ has $\Box p$ or $\Box\neg p$, and McKinsey holds at the root. McKinsey fails at the root of $B$ ([[full-infinite-s5]]), a world the root sees, so it is not necessary.
+
+*Address: `coalesced-all-maps-and-countable-s5-root#mckinsey-through-a-component`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Fails Mathematical Possibilism.
 
@@ -95,6 +105,12 @@ Distinctness-Necessity at $t$ fails at the root and holds at every world of $B$,
 At type $t$. There are continuum many root propositions and every set of root tuples is a root extension, so there is a real number structure at the root. A rigid one necessarily a real number structure would carry one in $A$, whose domains are finite.
 
 *Address: `coalesced-all-maps-and-countable-s5-root#analytic-necessitism`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-28.*
+
+### Fails Grz.
+
+Let Grz fail at the point of $C$ for $q$: $q$ holds there, and after every $q$-world of $C$ some $\neg q$-world is followed by a $q$-world. Let $p$ be true at the root, $q$ in $C$ and false elsewhere. The $p$-worlds after the root are the root and the $q$-worlds of $C$; neither witnesses Grz, since the root sees the point of $C$ and so the pattern that follows it. So Grz fails at the root.
+
+*From the group *Coalesced sums*, shared argument `coalesced-sums#component-fails-grz-root`. It requires that The root's only arrow to itself is its identity; every other arrow out of it is an entrance into a component followed by an arrow of that component; no arrow returns to the root. A root proposition holds at such an arrow just when its transport along the entrance, a proposition of the component, holds at the component arrow. Here: Definition E.2: the root has only its identity loop, every other arrow out of it is a distinguished arrow followed by a component arrow, and the components have no arrows back; a root entity is its actual extension with its transports. It requires that For each component $C$ and proposition $q$ of $C$ at the point its entrance reaches, some root proposition is true at the root, has transport $q$ into $C$, and is false throughout every other component. Here: Choose $q$ for $C$, the false proposition for every other component, and truth at the root. It requires that Grz fails at the point of some component that its entrance reaches. Here: Grz fails in [[full-infinite-s5]], the component $B$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Holds Relational Choice.
 
@@ -149,6 +165,12 @@ For a true $p$, $a\le p$, since $a$ entails every truth. Take $q:=a$ in the defi
 *General argument `arguments/nd-necessity-isolated-actual-world`. It requires that The actual-world proposition $a$ is in the domain and entails every truth, and no world outside $a$ sees a world in $a$. Here: The singleton root proposition, true at the root's identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 2026-09-23.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The finite-support, symmetric and full action models' copies (eight records) stated once for the topic; what varied, why no world outside the actual world sees back into it, is each record's reason for meeting actual-world-isolated.
+
+### Fails .2.
+
+Take two of the components, $A$ and $B$, and let $p$ be the root proposition true throughout $A$ and false throughout the other components, with either value at the root; the root domain contains it. A world inside $A$ sees only worlds of $A$, so $\Box p$ holds there, and $\Box\neg p$ holds inside $B$: $\Diamond\Box p\land\Diamond\Box\neg p$ at the root, against .2.
+
+*General argument `arguments/separate-components-dot-two`. It requires that At least two components are action models whose roots satisfy Actuality, and the root domain contains every family of component propositions with a truth value at the root (the fullest root domains). Here: $A$ and $B$ are action models whose roots satisfy Actuality, and the root domains are the fullest. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
 

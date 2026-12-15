@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026
   checked_by: []
   date: '2026-09-17'
-  lean: none
+  lean: stated
   # migration: the `trawl` block moves to
   # provenance/admission-c0a37bbe6b6c45cc985428b174812564.yaml, which holds the blocks of the eight
   # records admitted together: this record's discovery and evidence in its entry, and the
@@ -43,6 +43,14 @@ settings:
   sigma: top
 
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, pinned down by finite sets, persistent since a later arrow keeps identified points identified; the monotone surjection merging $\{0,1,2\}$ is in $p\setminus q$, and the one merging $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    The constant map $c_0$ is an arrow, and $c_0\circ h=c_0$ for every $h$.
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}$: after any arrow come the constants $c_0$ and $c_1$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -101,6 +109,14 @@ meets:
 # Only the verdicts the engine needs to derive the rest are recorded, the source's first. Lead-ins
 # naming the verdict, and attribution sentences, are dropped from the texts, their content being in
 # holds, fails, by and date.
+  recurrent-arrow-colouring: >-
+    Colour an arrow $k$ by $k(0)$. After $h$ comes $i\circ h$ for $i$ the constant map with value $n$, a
+    monotone map identifying $0$ and $1$, so arrows of every colour. The colour depends only on the
+    arrow's value at the point $0$, so the entities carried by the colouring are pinned down by $\{0\}$
+    and are in the ideally full domain.
+  individuals-settled-for-analysis: >-
+    (a): with the individuals $\mathbb N$, the model is ideally full, hence extensionally full, and the
+    individuals are countable; with one individual, every object has finitely many individuals.
 arguments:
 - holds:
   - necessary-atoms-are-self-atoms-r
@@ -245,10 +261,29 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.mono01
   meets:
+    split-by-a-point: Classicism.Meta.Intensional.Monoids.mono01_split
+    crossing-persistent-propositions: Classicism.Meta.Intensional.Monoids.mono01_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.mono01_crossing
+    directed-arrows: Classicism.Meta.Intensional.Monoids.mono01_directed
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono01)
     actual-world-pinned: Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Mono01.onePinned
     collapse-unpinned: Classicism.Map.Meets.finite_support_identity_or_collapse.collapse_unpinned
     positive-preserving: Classicism.Map.Meets.finite_support_identity_or_collapse.positive_preserving
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.mono01)
+    infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.mono01)'
+    infinitely-many-individuals: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono01)'
+    infinitely-many-propositions: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono01)'
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.mono01_noLeastPinnedCover
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_monoid (Classicism.Meta.Intensional.MonoidModel.actualWorldPinned_of_onePinned _ Classicism.Meta.Intensional.Monoids.Mono01.onePinned) (Classicism.Map.Meets.finite_support_identity_or_collapse.collapse_unpinned).2.1'
+    independent-pair: 'Classicism.Meta.Intensional.R3.mono01_independentPair'
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _
+    irreversible-arrow: Classicism.Meta.Intensional.IntegrationR3.mono01_irreversibleArrow
   verdicts:
   - fails: boolean-completeness-r
     ref: Classicism.Map.Models.finite_support_identity_or_collapse.boolean_completeness_r

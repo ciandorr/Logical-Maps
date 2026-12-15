@@ -327,59 +327,221 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Cardinal-ideal retraction with a Cohen forcing excursion</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two further GPT-6 researchers independently checked the missing countable join, the analytical sentence, and the two CH signs..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by Two further GPT-6 researchers independently checked
+the missing countable join, the analytical sentence, and the two CH
+signs..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Functional Choice.</strong> Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.</li>
-<li><strong>Gallin Extensional Comprehension.</strong> Every relation is coextensive with one that is persistent and has a persistent pointwise negation. This is the source’s comparison with Gallin’s different rigidity convention.</li>
-<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a relation that is necessarily a well-order of it.</li>
-<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>□Weakly Inextensible Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with a weakly inextensible one.</li>
-<li><strong>Countable Boolean Completeness.</strong> Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type <span class="math inline">\sigma</span> when it injects into the finite cardinalities of properties of type <span class="math inline">\sigma</span>; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
-<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>□Self-atoms are strong atoms.</strong> Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>Non-contingency of the Continuum Hypothesis.</strong> Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>¬ □Countable Boolean Completeness.</strong> Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type <span class="math inline">\sigma</span> as in Countable Boolean Completeness; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Boolean Completeness (type t).</strong> Every property of propositions has a greatest lower bound.</li>
-<li><strong>¬ Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Necessity of Analysis.</strong> Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each first-order analytical sentence.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ Self-Atomicity (type t).</strong> Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.</li>
+<li><strong>Functional Choice.</strong> Every serial binary relation
+admits a selecting operation. Its output type is relational, as required
+by the type system.</li>
+<li><strong>Gallin Extensional Comprehension.</strong> Every relation is
+coextensive with one that is persistent and has a persistent pointwise
+negation. This is the source’s comparison with Gallin’s different
+rigidity convention.</li>
+<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a
+relation that is necessarily a well-order of it.</li>
+<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid
+relation, including a proposition, is rigid.</li>
+<li><strong>□Weakly Inextensible Comprehension.</strong> Necessarily,
+every relation, including a proposition, is coextensive with a weakly
+inextensible one.</li>
+<li><strong>Countable Boolean Completeness.</strong> Every countable
+property of entities of a relational type has a least upper bound in
+that type, where a property is countable relative to a type <span
+class="math inline">\sigma</span> when it injects into the finite
+cardinalities of properties of type <span
+class="math inline">\sigma</span>; one instance for each <span
+class="math inline">\sigma</span>.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
+<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each
+relational type, every atom is a strong atom: it necessarily entails
+every entity of the type or its negation.</li>
+<li><strong>□Self-atoms are strong atoms.</strong> Necessarily, at each
+relational type, every self-atom is a strong atom: it necessarily
+entails every entity of the type or its negation.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>Non-contingency of the Continuum Hypothesis.</strong> Either
+necessarily every real number structure satisfies the continuum
+hypothesis, or necessarily every real number structure falsifies it:
+that every subproperty of the continuum either injects into the natural
+numbers or is in bijection with the continuum. One sentence for each
+type <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the
+property of being a rigid relation that entails it.</li>
+<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly
+rigid, so is the property of being a weakly rigid relation that entails
+it.</li>
+<li><strong>¬ □Countable Boolean Completeness.</strong> Necessarily,
+every countable property of entities of a relational type has a least
+upper bound in that type, with countability relative to a type <span
+class="math inline">\sigma</span> as in Countable Boolean Completeness;
+one instance for each <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Boolean Completeness (type t).</strong> Every property of
+propositions has a greatest lower bound.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Necessity of Analysis.</strong> Every first-order
+analytical sentence is either true in every real number structure in
+every possible world or false in every real number structure in every
+possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each first-order analytical
+sentence.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ Self-Atomicity (type t).</strong> Every possible
+proposition is entailed by a self-atom: a possible proposition that
+necessarily, if true, is an atom, that is, one that entails that it is
+the actual world.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Start with the transitive collapse of a countable elementary substructure of a sufficiently large regular <span class="math inline">H_\theta</span> of the constructible universe, so that the ground satisfies GCH. Two kinds of <a class="xref" data-xref="core-and-stages" href="../index.html#background/models/core-and-stages">stage</a> alternate, roots <span class="math inline">r</span> and sites <span class="math inline">s</span>: a step from a root to a site is an <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>, and a step from a site to a root is a <a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">return</a>. The entrance indices are <span class="math inline">\lambda^+</span> for <span class="math inline">\lambda=2^{\aleph_0}</span>, and <span class="math inline">J</span> is the ideal of sets of size at most <span class="math inline">\lambda</span>, both computed in the ground. At a root an entity of relational type consists of an arbitrary actual extension and the <a class="xref" data-xref="reduced-returns" href="../index.html#background/models/reduced-returns">germ</a> of a sequence, indexed by the entrance indices, of extensions at the entrances on site arguments, two sequences being identified when their whole extensions agree off a set in <span class="math inline">J</span>. For every generic ultrapower of the ground by the quotient of <span class="math inline">\mathcal P(\lambda^+)</span> by <span class="math inline">J</span> there is an entrance, which takes the extension at the generic index. Iterate along finite histories. At a site an entity of relational type consists of an arbitrary actual extension and a return coordinate, an entity of the corresponding root sort: an entrance gives it the image in the ultrapower of the entire root entity, and the return projects to that coordinate, a fresh root. Add to each root relation a name for its actual extension at a Cohen forcing site, given by the forcing below. A forcing-site relation consists of an arbitrary actual extension in the extension and one entire ground root entity. The forcing entrance reads the name and retains the entire ground entity, to which the deterministic return goes back, as in <a class="xref" data-xref="cardinal-ideal-retraction-with-continuum-collapse" data-default="1" href="cardinal-ideal-retraction-with-continuum-collapse.html">Cardinal-ideal retraction with a continuum-collapse excursion</a>. Use finite partial functions adding one Cohen real. There are no <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminals</a>. Both kinds of stage have the ground’s internal natural numbers as individuals. The designated point is the initial root. Individual names denote zero and relational names top.</p>
-<p><em>A member of the group Reduced-power retractions, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Start with the transitive collapse of a countable elementary
+substructure of a sufficiently large regular <span
+class="math inline">H_\theta</span> of the constructible universe, so
+that the ground satisfies GCH. Two kinds of
+<a class="xref" data-xref="core-and-stages" href="../index.html#background/models/core-and-stages">stage</a>
+alternate, roots and sites: an
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>
+leads from a root to a site, and a
+<a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">return</a>
+from a site to a root. The entrance indices are <span
+class="math inline">\lambda^+</span> for <span
+class="math inline">\lambda=2^{\aleph_0}</span>, and <span
+class="math inline">J</span> is the ideal of sets of size at most <span
+class="math inline">\lambda</span>, both computed in the ground. At a
+root an entity of relational type has two coordinates. One is its actual
+extension, an arbitrary set of tuples of root arguments. The other is
+the
+<a class="xref" data-xref="reduced-returns" href="../index.html#background/models/reduced-returns">germ</a>
+of a sequence of sets of tuples of site arguments, one set for each
+entrance index: two sequences have the same germ when their terms agree,
+as whole sets, off a set of indices in <span
+class="math inline">J</span>. No loops are added at the roots. At a site
+an entity of relational type also has two coordinates: its actual
+extension, an arbitrary set of tuples of site arguments, and a return
+coordinate, an entity of the corresponding root type. The two are
+independent, so a site has many entities with the same return
+coordinate. An entity that arrives by an entrance has as its return
+coordinate the image in the ultrapower of the entire root entity it came
+from. The return sends each site entity to its return coordinate, and
+leads to a fresh root, not back to the root that the entrance left. For
+every generic ultrapower of the ground by the quotient of <span
+class="math inline">\mathcal P(\lambda^+)</span> by <span
+class="math inline">J</span> there is an entrance, which takes the
+extension at the generic index. Iterate along finite histories. Add to
+each root relation a name for its actual extension at a Cohen forcing
+site, given by the forcing below. A forcing-site relation consists of an
+arbitrary actual extension in the extension and one entire ground root
+entity. The forcing entrance reads the name and retains the entire
+ground entity, to which the deterministic return goes back, as in
+<a class="xref" data-xref="cardinal-ideal-retraction-with-continuum-collapse" data-default="1" href="cardinal-ideal-retraction-with-continuum-collapse.html">Cardinal-ideal
+retraction with a continuum-collapse excursion</a>. Use finite partial
+functions adding one Cohen real. There are no entrances into
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">sinks</a>
+or old models. Both kinds of stage have the ground’s internal natural
+numbers as individuals. The designated point is the initial root.
+Individual names denote zero and relational names top.</p>
+<p><em>A member of the group Reduced-power retractions, which supplies
+this definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-functional-choice-gallin-extensional-comprehension-modal-well-ordering-tame-rigidity-weakly-inextensible-comprehension.-fails-rigid-power-weakly-rigid-power.">Holds Functional Choice, Gallin Extensional Comprehension, Modal Well-Ordering, □Tame Rigidity, □Weakly Inextensible Comprehension. Fails Rigid Power, Weakly Rigid Power.</h3>
-<p>Ground selectors extend to both entrances by their return tags. Weakly rigid bounds at a root have size at most the ground continuum and have exact images. At a forcing site the return of a weakly rigid bound is itself weakly rigid. The high entrance produces a rigid subproperty that no ground power test can lift.</p>
-<p><em>Write-up: <a href="cohen-returns-and-countable-joins.html">cohen-returns-and-countable-joins</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#selection-and-rigid-bounds</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-countable-boolean-completeness-arithmetic-necessitism-necessity-of-arithmetic-axiom-of-infinity-type-e-axiom-of-infinity-type-t.-fails-countable-boolean-completeness-boolean-completeness-type-t-analytic-necessitism-necessity-of-analysis.">Holds Countable Boolean Completeness, Arithmetic Necessitism, Necessity of Arithmetic, □Axiom of Infinity (type e), □Axiom of Infinity (type t). Fails □Countable Boolean Completeness, Boolean Completeness (type t), Analytic Necessitism, Necessity of Analysis.</h3>
-<p>Root joins of internally countable families are coordinatewise. At the forcing site a Cohen real picks from an old disjoint sequence. Its join in the return coordinate would recover that real in the ground. All numbers remain standard. Every real is constructible in the ground, and the same analytical sentence is false at the forcing site. A rigid real structure from the ground also misses the new subset of its number labels.</p>
-<p><em>Write-up: <a href="cohen-returns-and-countable-joins.html">cohen-returns-and-countable-joins</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#new-real-and-missing-join</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-atoms-are-strong-atoms-self-atoms-are-strong-atoms-strong-actuality.-fails-atomicity-type-t-self-atomicity-type-t.">Holds □Atoms are strong atoms, □Self-atoms are strong atoms, □Strong Actuality. Fails Atomicity (type t), Self-Atomicity (type t).</h3>
-<p>The forcing algebra and high quotient are atomless. Root atoms are current singletons. A site atom is a current singleton or supported on an atom of the return coordinate. The same computation gives necessary strength of self-atoms.</p>
-<p><em>Write-up: <a href="cohen-returns-and-countable-joins.html">cohen-returns-and-countable-joins</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#atoms</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-non-contingency-of-the-continuum-hypothesis.">Holds Non-contingency of the Continuum Hypothesis.</h3>
-<p>Every ground satisfies CH, as does its extension by one Cohen real. Actual real structures compute that sign from the full internal extensions.</p>
-<p><em>Write-up: <a href="cohen-returns-and-countable-joins.html">cohen-returns-and-countable-joins</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#continuum-fixed</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-functional-choice-gallin-extensional-comprehension-modal-well-ordering-tame-rigidity-weakly-inextensible-comprehension.-fails-rigid-power-weakly-rigid-power.">Holds
+Functional Choice, Gallin Extensional Comprehension, Modal
+Well-Ordering, □Tame Rigidity, □Weakly Inextensible Comprehension. Fails
+Rigid Power, Weakly Rigid Power.</h3>
+<p>Ground selectors extend to both entrances by their return tags.
+Weakly rigid bounds at a root have size at most the ground continuum and
+have exact images. At a forcing site the return of a weakly rigid bound
+is itself weakly rigid. The high entrance produces a rigid subproperty
+that no ground power test can lift.</p>
+<p><em>Write-up: <a
+href="cohen-returns-and-countable-joins.html">cohen-returns-and-countable-joins</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#selection-and-rigid-bounds</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-countable-boolean-completeness-arithmetic-necessitism-necessity-of-arithmetic-axiom-of-infinity-type-e-axiom-of-infinity-type-t.-fails-countable-boolean-completeness-boolean-completeness-type-t-analytic-necessitism-necessity-of-analysis.">Holds
+Countable Boolean Completeness, Arithmetic Necessitism, Necessity of
+Arithmetic, □Axiom of Infinity (type e), □Axiom of Infinity (type t).
+Fails □Countable Boolean Completeness, Boolean Completeness (type t),
+Analytic Necessitism, Necessity of Analysis.</h3>
+<p>Root joins of internally countable families are coordinatewise. At
+the forcing site a Cohen real picks from an old disjoint sequence. Its
+join in the return coordinate would recover that real in the ground. All
+numbers remain standard. Every real is constructible in the ground, and
+the same analytical sentence is false at the forcing site. A rigid real
+structure from the ground also misses the new subset of its number
+labels.</p>
+<p><em>Write-up: <a
+href="cohen-returns-and-countable-joins.html">cohen-returns-and-countable-joins</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#new-real-and-missing-join</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-atoms-are-strong-atoms-self-atoms-are-strong-atoms-strong-actuality.-fails-atomicity-type-t-self-atomicity-type-t.">Holds
+□Atoms are strong atoms, □Self-atoms are strong atoms, □Strong
+Actuality. Fails Atomicity (type t), Self-Atomicity (type t).</h3>
+<p>The forcing algebra and high quotient are atomless. Root atoms are
+current singletons. A site atom is a current singleton or supported on
+an atom of the return coordinate. The same computation gives necessary
+strength of self-atoms.</p>
+<p><em>Write-up: <a
+href="cohen-returns-and-countable-joins.html">cohen-returns-and-countable-joins</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#atoms</code>. By OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-non-contingency-of-the-continuum-hypothesis.">Holds
+Non-contingency of the Continuum Hypothesis.</h3>
+<p>Every ground satisfies CH, as does its extension by one Cohen real.
+Actual real structures compute that sign from the full internal
+extensions.</p>
+<p><em>Write-up: <a
+href="cohen-returns-and-countable-joins.html">cohen-returns-and-countable-joins</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#continuum-fixed</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Codex via Kodsi</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</li>
-<li><strong>Cardinal-ideal retraction</strong> — The cardinal-ideal retraction with a continuum-collapse return.</li>
+<li><strong>Codex via Kodsi</strong> — OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, 27 November 2026.</li>
+<li><strong>Cardinal-ideal retraction</strong> — The cardinal-ideal
+retraction with a continuum-collapse return.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/cardinal-ideal-retraction-with-cohen-returns.yaml</code>
+Record:
+<code>topics/classicism/models/cardinal-ideal-retraction-with-cohen-returns.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, intensional action models.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, intensional action models.</li>
 </ul>
 </body></html>

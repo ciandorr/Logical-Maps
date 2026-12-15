@@ -20,3 +20,7 @@ text: >-
   which are the transports along $j$ of the numbers at $v$, so any $X$ that necessarily holds of the
   numbers at $v$ holds at $u$ of the numbers there. So $\mathbb N_\sigma$ is rigid, and Arithmetic
   Necessitism holds at every type. No choice is used.
+# Proved in Lean (Classicism/MapR1Arguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: arithmetic-necessitism
+  ref: Classicism.Map.Arguments.arithmetic_necessitism_extensionally_full.arithmetic_necessitism

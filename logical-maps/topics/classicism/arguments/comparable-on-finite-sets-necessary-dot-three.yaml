@@ -1,0 +1,9 @@
+id: comparable-on-finite-sets-necessary-dot-three
+requires: [comparable-on-finite-sets-everywhere]
+choice: free
+holds: [necessary-modal-dot-three]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-11'
+text: >-
+  The argument comparable-on-finite-sets-dot-three at the identity of every reachable object gives .3
+  there, so .3 is necessary.

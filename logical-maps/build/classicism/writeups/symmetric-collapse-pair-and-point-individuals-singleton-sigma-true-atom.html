@@ -327,117 +327,1037 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Symmetric ideally-full model: collapsers of a fixed pair, and a point [one individual; Σ true atom]</h1></header><p class="cert">
-Model — Source: Misc.; produced by Cian Dorr (the construction), 29 October 2026; Claude Opus 5.5 (Anthropic), prompted by Cian Dorr (the verification); recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026.
+Model — Source: Misc.; produced by Cian Dorr (the construction), 29
+October 2026; Claude Opus 5.5 (Anthropic), prompted by Cian Dorr (the
+verification); recorded by Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 29 October 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>BF.</strong> The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>□Boolean Completeness (type t).</strong> Necessarily, every property of propositions has a greatest lower bound.</li>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>Actuality.</strong> There is a true proposition that entails every true proposition.</li>
-<li><strong>Boolean Completeness.</strong> Every property of entities of a relational type has a greatest lower bound in that type.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
-<li><strong>□Potential Infinity (type t).</strong> Necessarily, for every natural number there could be at least that many propositions.</li>
-<li><strong>¬ □BF (type t).</strong> Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>¬ Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.</li>
-<li><strong>¬ Potential Infinity (type e).</strong> For every natural number, there could be at least that many individuals: each number counted at type <span class="math inline">e</span> possibly holds of some property of individuals.</li>
-<li><strong>¬ B for sentences of Σ.</strong> The B instance for every closed sentence of the language of the fixed signature Sigma.</li>
-<li><strong>¬ Modal Freedom (signature Σ).</strong> For pure formulas P and Q with free variables among the disjoint tuples x and y, and distinct constants c and d of matching types, if P is possible at c and Q is possible at d then P and Q are jointly possible there.</li>
-<li><strong>¬ No Contingency (signature Σ).</strong> Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>BF.</strong> The Barcan Formula at every type. The predicate
+formulation closes the formula schema using lambda abstraction.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>□Boolean Completeness (type t).</strong> Necessarily, every
+property of propositions has a greatest lower bound.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>Actuality.</strong> There is a true proposition that entails
+every true proposition.</li>
+<li><strong>Boolean Completeness.</strong> Every property of entities of
+a relational type has a greatest lower bound in that type.</li>
+<li><strong>Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>Second-Order Analytic Necessitism.</strong> If there could
+be a real number structure, there is a rigid one, necessarily a real
+number structure, together with represented powers of every arity up to
+<span class="math inline">n</span>: rigid properties of rigid relations
+among the structure’s numbers and reals that necessarily represent every
+relation on them. One sentence for each type <span
+class="math inline">\sigma</span> and each <span
+class="math inline">n\ge1</span>.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>.2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>□.2.</strong> Necessarily, whatever is possibly necessary is
+necessarily possible.</li>
+<li><strong>Truths are ND-necessary.</strong> Every truth is
+ND-necessary, that is, necessary under the distinctness-preserving
+modality.</li>
+<li><strong>□Potential Infinity (type t).</strong> Necessarily, for
+every natural number there could be at least that many
+propositions.</li>
+<li><strong>¬ □BF (type t).</strong> Necessarily, if every proposition
+necessarily has a property, then necessarily every proposition has
+it.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there
+are not finitely many individuals.</li>
+<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there
+are not finitely many propositions.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are
+not finitely many individuals: the Axiom of Infinity at this type, under
+a diamond.</li>
+<li><strong>¬ Potential Infinity (type e).</strong> For every natural
+number, there could be at least that many individuals: each number
+counted at type <span class="math inline">e</span> possibly holds of
+some property of individuals.</li>
+<li><strong>¬ B for sentences of Σ.</strong> The B instance for every
+closed sentence of the language of the fixed signature Sigma.</li>
+<li><strong>¬ Modal Freedom (signature Σ).</strong> For pure formulas P
+and Q with free variables among the disjoint tuples x and y, and
+distinct constants c and d of matching types, if P is possible at c and
+Q is possible at d then P and Q are jointly possible there.</li>
+<li><strong>¬ No Contingency (signature Σ).</strong> Each closed
+sentence of the language of the fixed signature Sigma, if true, is
+necessary. A sentence schema, standing to No Pure Contingency as
+Possibility Maximalism (signature Σ) stands to Possibility Maximalism
+(pure).</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
+<li><strong>¬ McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>A symmetric ideally-full model in the sense of Dorr’s draft (Definitions 15–18): each object <span class="math inline">V</span> carries a group <span class="math inline">G_V</span> of arrows <span class="math inline">V\to V</span>, its <a class="xref" data-xref="symmetry-constraint" href="../index.html#background/models/symmetry-constraint">symmetries</a>, the arrows act on a base of points (usually the individuals), and the pinning sets at each object are its finite sets of base points. The relational domains hold exactly the symmetric intensions <a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">pinned down</a> by a finite set.</p>
-<p>A symmetric ideally-full model on two objects. <span class="math inline">W_0</span> has base <span class="math inline">\mathbb N</span> with a fixed pair <span class="math inline">\{0,1\}</span>, and <span class="math inline">W_1</span> has base <span class="math inline">\{0\}</span>. The arrows <span class="math inline">W_0\to W_0</span> are the permutations preserving <span class="math inline">\{0,1\}</span> setwise, the surjections <span class="math inline">h</span> with <span class="math inline">h0=h1</span> (the collapsers), and the constant maps <span class="math inline">k_n</span>; there is one arrow <span class="math inline">!:W_0\to W_1</span>, an arrow <span class="math inline">c_n:W_1\to W_0</span> with value <span class="math inline">n</span> for each <span class="math inline">n</span>, and the identity of <span class="math inline">W_1</span>. These are closed under composition: <span class="math inline">c_n\circ!=k_n</span>, <span class="math inline">!\circ c_n=1_{W_1}</span>, <span class="math inline">h\circ c_n=c_{hn}</span>, and a composite with a collapser or a constant collapses <span class="math inline">\{0,1\}</span> and is a surjection or a constant. The symmetry group is the permutations preserving <span class="math inline">\{0,1\}</span> at <span class="math inline">W_0</span> and trivial at <span class="math inline">W_1</span>. Both objects carry the ideal of finite sets. Evaluation point: <span class="math inline">1_{W_0}</span>. <span class="math inline">W_0</span> is the one-object model <a class="xref" data-xref="symmetric-collapse-pair" data-default="1" href="symmetric-collapse-pair.html">Symmetric ideally-full model: permutations and collapsers of a fixed pair (Base 2)</a>, with a point added as in <a class="xref" data-xref="symmetric-two-object-all-maps" data-default="1" href="symmetric-two-object-all-maps.html">Symmetric ideally-full model: N and a point, all maps</a>.</p>
-<p>Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.</p>
-<p>Interpretation of Σ, fixed for this record: one designated relational constant <span class="math inline">c</span> of type <span class="math inline">\tau=\bar\sigma t</span> denotes <span class="math inline">\lambda\bar x\, .\,a</span>, where <span class="math inline">a</span> is the unique true atom of the model, the actual-world proposition, the symmetry group; a second designated constant <span class="math inline">d</span> of the same type denotes <span class="math inline">\lambda\bar x\, .\,\neg a</span>; every other constant of Σ, of which there is at least one, is relational and denotes the top element of its type.</p>
-<p><em>A member of the group Symmetric ideally-full models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>A symmetric ideally-full model in the sense of Dorr’s draft
+(Definitions 15–18): each object <span class="math inline">V</span>
+carries a group <span class="math inline">G_V</span> of arrows <span
+class="math inline">V\to V</span>, its
+<a class="xref" data-xref="symmetry-constraint" href="../index.html#background/models/symmetry-constraint">symmetries</a>,
+the arrows act on a base of points (usually the individuals), and the
+pinning sets at each object are its finite sets of base points. The
+relational domains hold exactly the symmetric intensions
+<a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">pinned
+down</a> by a finite set.</p>
+<p>A symmetric ideally-full model on two objects. <span
+class="math inline">W_0</span> has base <span
+class="math inline">\mathbb N</span> with a fixed pair <span
+class="math inline">\{0,1\}</span>, and <span
+class="math inline">W_1</span> has base <span
+class="math inline">\{0\}</span>. The arrows <span
+class="math inline">W_0\to W_0</span> are the permutations preserving
+<span class="math inline">\{0,1\}</span> setwise, the surjections <span
+class="math inline">h</span> with <span class="math inline">h0=h1</span>
+(the collapsers), and the constant maps <span
+class="math inline">k_n</span>; there is one arrow <span
+class="math inline">!:W_0\to W_1</span>, an arrow <span
+class="math inline">c_n:W_1\to W_0</span> with value <span
+class="math inline">n</span> for each <span
+class="math inline">n</span>, and the identity of <span
+class="math inline">W_1</span>. These are closed under composition:
+<span class="math inline">c_n\circ!=k_n</span>, <span
+class="math inline">!\circ c_n=1_{W_1}</span>, <span
+class="math inline">h\circ c_n=c_{hn}</span>, and a composite with a
+collapser or a constant collapses <span
+class="math inline">\{0,1\}</span> and is a surjection or a constant.
+The symmetry group is the permutations preserving <span
+class="math inline">\{0,1\}</span> at <span
+class="math inline">W_0</span> and trivial at <span
+class="math inline">W_1</span>. Both objects carry the ideal of finite
+sets. Evaluation point: <span class="math inline">1_{W_0}</span>. <span
+class="math inline">W_0</span> is the one-object model
+<a class="xref" data-xref="symmetric-collapse-pair" data-default="1" href="symmetric-collapse-pair.html">Symmetric
+ideally-full model: permutations and collapsers of a fixed pair (Base
+2)</a>, with a point added as in
+<a class="xref" data-xref="symmetric-two-object-all-maps" data-default="1" href="symmetric-two-object-all-maps.html">Symmetric
+ideally-full model: N and a point, all maps</a>.</p>
+<p>Individuals, fixed for this record: there is a single individual at
+every object. The arrows still act on the base as the construction says,
+and the base still supplies the pinning sets and the symmetry
+groups.</p>
+<p>Interpretation of Σ, fixed for this record: one designated relational
+constant <span class="math inline">c</span> of type <span
+class="math inline">\tau=\bar\sigma t</span> denotes <span
+class="math inline">\lambda\bar x\, .\,a</span>, where <span
+class="math inline">a</span> is the unique true atom of the model, the
+actual-world proposition, the symmetry group; a second designated
+constant <span class="math inline">d</span> of the same type denotes
+<span class="math inline">\lambda\bar x\, .\,\neg a</span>; every other
+constant of Σ, of which there is at least one, is relational and denotes
+the top element of its type.</p>
+<p><em>A member of the group Symmetric ideally-full models, which
+supplies this definition with the record’s settings, and the arguments
+marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
 <h3 id="holds-bf.">Holds BF.</h3>
-<p>At every type, at <span class="math inline">W_0</span>. Every arrow out of <span class="math inline">W_0</span> agrees on any finite set <span class="math inline">S</span> with a surjective arrow: a symmetry, a collapser and <span class="math inline">!</span> are surjective, and <span class="math inline">k_n</span> agrees on <span class="math inline">S</span> with the collapser sending <span class="math inline">S\cup\{0,1\}</span> to <span class="math inline">n</span> and the remaining points onto <span class="math inline">\mathbb N</span>. So the argument of symmetric-two-object-all-maps applies: if <span class="math inline">\forall x\,\Box Fx</span> with <span class="math inline">F</span> pinned down by <span class="math inline">S</span>, and <span class="math inline">y</span> is an entity at the target of an arrow <span class="math inline">h</span>, take a surjective <span class="math inline">h^{\prime}</span> agreeing with <span class="math inline">h</span> on <span class="math inline">S</span>; by the section construction of the group’s argument barcan-surjective, <span class="math inline">y=h^{\prime}\cdot x</span> for an entity <span class="math inline">x</span> at <span class="math inline">W_0</span>, so <span class="math inline">y</span> is in <span class="math inline">F_{h^{\prime}}</span>, which is <span class="math inline">F_h</span>.</p>
-<p><em>Address: <code>symmetric-collapse-pair-and-point-individuals-singleton-sigma-true-atom#barcan-at-root</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
+<p>At every type, at <span class="math inline">W_0</span>. Every arrow
+out of <span class="math inline">W_0</span> agrees on any finite set
+<span class="math inline">S</span> with a surjective arrow: a symmetry,
+a collapser and <span class="math inline">!</span> are surjective, and
+<span class="math inline">k_n</span> agrees on <span
+class="math inline">S</span> with the collapser sending <span
+class="math inline">S\cup\{0,1\}</span> to <span
+class="math inline">n</span> and the remaining points onto <span
+class="math inline">\mathbb N</span>. So the argument of
+symmetric-two-object-all-maps applies: if <span
+class="math inline">\forall x\,\Box Fx</span> with <span
+class="math inline">F</span> pinned down by <span
+class="math inline">S</span>, and <span class="math inline">y</span> is
+an entity at the target of an arrow <span class="math inline">h</span>,
+take a surjective <span class="math inline">h^{\prime}</span> agreeing
+with <span class="math inline">h</span> on <span
+class="math inline">S</span>; by the section construction of the group’s
+argument barcan-surjective, <span class="math inline">y=h^{\prime}\cdot
+x</span> for an entity <span class="math inline">x</span> at <span
+class="math inline">W_0</span>, so <span class="math inline">y</span> is
+in <span class="math inline">F_{h^{\prime}}</span>, which is <span
+class="math inline">F_h</span>.</p>
+<p><em>Address:
+<code>symmetric-collapse-pair-and-point-individuals-singleton-sigma-true-atom#barcan-at-root</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-29.</em></p>
 <h3 id="fails-bf-type-t.">Fails □BF (type t).</h3>
-<p>At <span class="math inline">W_1</span> a proposition is a set <span class="math inline">A</span> of points closed under the symmetries of <span class="math inline">W_0</span> (a union of the orbits <span class="math inline">\{0,1\}</span> and <span class="math inline">\mathbb N\setminus\{0,1\}</span>), given as the <span class="math inline">c_n</span> with <span class="math inline">n\in A</span>, together with a bit for <span class="math inline">1_{W_1}</span>: eight propositions <span class="math inline">q</span>. Their transports along <span class="math inline">c_n</span> are <span class="math inline">c_n\cdot q=\{h:W_0\to W_0 : hn\in A\}</span>, with <span class="math inline">!</span> added if the bit is set. The intension <span class="math inline">F</span> of type <span class="math inline">t\to t</span> with all eight at <span class="math inline">1_{W_1}</span> and the eight <span class="math inline">c_n\cdot q</span> at each <span class="math inline">c_n</span> is pinned down by <span class="math inline">\{0\}</span> and symmetric, since <span class="math inline">g\cdot(c_n\cdot q)=c_{gn}\cdot q</span>; so every proposition at <span class="math inline">W_1</span> necessarily has it. But at <span class="math inline">c_2</span> the proposition <span class="math inline">\{h:h2=h3\}</span>, symmetric and pinned down by <span class="math inline">\{2,3\}</span>, does not: it contains every constant map, so it could only be a <span class="math inline">c_2\cdot q</span> with <span class="math inline">A=\mathbb N</span>, which contains the identity. So BF at type <span class="math inline">t</span> fails at <span class="math inline">W_1</span>, which <span class="math inline">!</span> reaches.</p>
-<p><em>Address: <code>symmetric-collapse-pair-and-point-individuals-singleton-sigma-true-atom#barcan-fails-at-point</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="holds-strong-actuality-boolean-completeness-type-t.">Holds □Strong Actuality, □Boolean Completeness (type t).</h3>
-<p>At <span class="math inline">W_0</span> the symmetry group is a true strong atom: its transport along a symmetry is itself, an atom, and along a collapser, a constant or <span class="math inline">!</span> it is empty. At <span class="math inline">W_1</span>, which has eight propositions, Boolean Completeness holds at type <span class="math inline">t</span>, and <span class="math inline">\{1_{W_1}\}</span> is a true strong atom: its transport along <span class="math inline">c_n</span> is <span class="math inline">\{!\}</span>, an atom at <span class="math inline">W_0</span>. Every world is an arrow into <span class="math inline">W_0</span> or <span class="math inline">W_1</span>, so Strong Actuality and, with the group’s argument boolean-completeness at <span class="math inline">W_0</span>, Boolean Completeness at type <span class="math inline">t</span> are necessary.</p>
-<p><em>Address: <code>symmetric-collapse-pair-and-point-individuals-singleton-sigma-true-atom#point-actuality</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
+<p>At <span class="math inline">W_1</span> a proposition is a set <span
+class="math inline">A</span> of points closed under the symmetries of
+<span class="math inline">W_0</span> (a union of the orbits <span
+class="math inline">\{0,1\}</span> and <span class="math inline">\mathbb
+N\setminus\{0,1\}</span>), given as the <span
+class="math inline">c_n</span> with <span class="math inline">n\in
+A</span>, together with a bit for <span
+class="math inline">1_{W_1}</span>: eight propositions <span
+class="math inline">q</span>. Their transports along <span
+class="math inline">c_n</span> are <span class="math inline">c_n\cdot
+q=\{h:W_0\to W_0 : hn\in A\}</span>, with <span
+class="math inline">!</span> added if the bit is set. The intension
+<span class="math inline">F</span> of type <span
+class="math inline">t\to t</span> with all eight at <span
+class="math inline">1_{W_1}</span> and the eight <span
+class="math inline">c_n\cdot q</span> at each <span
+class="math inline">c_n</span> is pinned down by <span
+class="math inline">\{0\}</span> and symmetric, since <span
+class="math inline">g\cdot(c_n\cdot q)=c_{gn}\cdot q</span>; so every
+proposition at <span class="math inline">W_1</span> necessarily has it.
+But at <span class="math inline">c_2</span> the proposition <span
+class="math inline">\{h:h2=h3\}</span>, symmetric and pinned down by
+<span class="math inline">\{2,3\}</span>, does not: it contains every
+constant map, so it could only be a <span class="math inline">c_2\cdot
+q</span> with <span class="math inline">A=\mathbb N</span>, which
+contains the identity. So BF at type <span class="math inline">t</span>
+fails at <span class="math inline">W_1</span>, which <span
+class="math inline">!</span> reaches.</p>
+<p><em>Address:
+<code>symmetric-collapse-pair-and-point-individuals-singleton-sigma-true-atom#barcan-fails-at-point</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-29.</em></p>
+<h3 id="holds-strong-actuality-boolean-completeness-type-t.">Holds
+□Strong Actuality, □Boolean Completeness (type t).</h3>
+<p>At <span class="math inline">W_0</span> the symmetry group is a true
+strong atom: its transport along a symmetry is itself, an atom, and
+along a collapser, a constant or <span class="math inline">!</span> it
+is empty. At <span class="math inline">W_1</span>, which has eight
+propositions, Boolean Completeness holds at type <span
+class="math inline">t</span>, and <span
+class="math inline">\{1_{W_1}\}</span> is a true strong atom: its
+transport along <span class="math inline">c_n</span> is <span
+class="math inline">\{!\}</span>, an atom at <span
+class="math inline">W_0</span>. Every world is an arrow into <span
+class="math inline">W_0</span> or <span class="math inline">W_1</span>,
+so Strong Actuality and, with the group’s argument boolean-completeness
+at <span class="math inline">W_0</span>, Boolean Completeness at type
+<span class="math inline">t</span> are necessary.</p>
+<p><em>Address:
+<code>symmetric-collapse-pair-and-point-individuals-singleton-sigma-true-atom#point-actuality</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-29.</em></p>
 <h3 id="fails-atomicity-type-t.">Fails Atomicity (type t).</h3>
-<p>As in symmetric-collapse-pair: the proposition <span class="math inline">\{h:W_0\to W_0 : h0=h1\}</span> has no atom below it. A proposition <span class="math inline">q</span> below it containing <span class="math inline">h</span> and pinned down by <span class="math inline">S\supseteq\{0,1\}</span> contains every arrow agreeing with <span class="math inline">h</span> on <span class="math inline">S</span>; for <span class="math inline">x\notin S</span> two collapsers agreeing with <span class="math inline">h</span> on <span class="math inline">S</span> send <span class="math inline">x</span> to <span class="math inline">h0</span> and outside <span class="math inline">h[S]</span> respectively, and they are separated by <span class="math inline">\{h\in q : hx=h0\}</span>, symmetric and pinned down by <span class="math inline">S\cup\{x\}</span>.</p>
-<p><em>Address: <code>symmetric-collapse-pair-and-point-individuals-singleton-sigma-true-atom#atomicity</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="fails-mathematical-possibilism.">Fails Mathematical Possibilism.</h3>
-<p>The symmetry group and the unique exit to the point give two atoms. A finite restriction of any remaining map, including a constant, extends to collapsers differing on a fresh merge. Mathematical Possibilism would require arbitrarily many propositional atoms by representing the finite power algebras.</p>
-<p><em>Write-up: <a href="finite-scalar-atoms-exclude-mathematical-possibilism.html">finite-scalar-atoms-exclude-mathematical-possibilism</a>. Address: <code>symmetric-collapse-pair-and-point-individuals-singleton-sigma-true-atom#finite-scalar-atom-obstruction</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-axiom-of-infinity-type-t.">Holds Axiom of Infinity (type t).</h3>
-<p>The propositions <span class="math inline">C_{n,m}:=\{h : hn=hm\}</span>, that an arrow collapses <span class="math inline">n</span> and <span class="math inline">m</span>, are symmetric, since relabelling the individuals of a world by a member of the symmetry group keeps identities among them, and each is pinned down by <span class="math inline">\{n,m\}</span>; by the condition infinitely many of them are pairwise distinct, so there are infinitely many propositions. The set of numerals at type <span class="math inline">t</span> is fixed by every arrow, hence symmetric and pinned down by the empty set, so finite cardinality is standard and no finite cardinality holds of the universal property.</p>
-<p><em>From the group </em>Symmetric ideally-full models<em>, shared argument <code>symmetric-ideally-full#axiom-of-infinity-t</code>. It requires that There are infinitely many pairs of individuals such that, for any two of these pairs, some arrow collapses the one and not the other. Here: The pairs <span class="math inline">\{n,m\}</span> with <span class="math inline">n,m\ge2</span>: a surjection that collapses <span class="math inline">0</span> with <span class="math inline">1</span> and <span class="math inline">n</span> with <span class="math inline">m</span>, and nothing else, is an arrow. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Replaces the members’ argument of 20 September (Claude Fable 5.1), which used the propositions <span class="math inline">\{h : hn=n\}</span> that an arrow fixes a given individual. Those are not symmetric when the symmetry group moves <span class="math inline">n</span>: symmetry asks that <span class="math inline">h\in p</span> imply <span class="math inline">g\circ h\in p</span>, and <span class="math inline">(g\circ h)n=gn</span>.</p>
+<p>As in symmetric-collapse-pair: the proposition <span
+class="math inline">\{h:W_0\to W_0 : h0=h1\}</span> has no atom below
+it. A proposition <span class="math inline">q</span> below it containing
+<span class="math inline">h</span> and pinned down by <span
+class="math inline">S\supseteq\{0,1\}</span> contains every arrow
+agreeing with <span class="math inline">h</span> on <span
+class="math inline">S</span>; for <span class="math inline">x\notin
+S</span> two collapsers agreeing with <span class="math inline">h</span>
+on <span class="math inline">S</span> send <span
+class="math inline">x</span> to <span class="math inline">h0</span> and
+outside <span class="math inline">h[S]</span> respectively, and they are
+separated by <span class="math inline">\{h\in q : hx=h0\}</span>,
+symmetric and pinned down by <span
+class="math inline">S\cup\{x\}</span>.</p>
+<p><em>Address:
+<code>symmetric-collapse-pair-and-point-individuals-singleton-sigma-true-atom#atomicity</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-29.</em></p>
+<h3 id="fails-mathematical-possibilism.">Fails Mathematical
+Possibilism.</h3>
+<p>The symmetry group and the unique exit to the point give two atoms. A
+finite restriction of any remaining map, including a constant, extends
+to collapsers differing on a fresh merge. Mathematical Possibilism would
+require arbitrarily many propositional atoms by representing the finite
+power algebras.</p>
+<p><em>Write-up: <a
+href="finite-scalar-atoms-exclude-mathematical-possibilism.html">finite-scalar-atoms-exclude-mathematical-possibilism</a>.
+Address:
+<code>symmetric-collapse-pair-and-point-individuals-singleton-sigma-true-atom#finite-scalar-atom-obstruction</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t.">Holds Axiom of Infinity (type
+t).</h3>
+<p>The propositions <span class="math inline">C_{n,m}:=\{h :
+hn=hm\}</span>, that an arrow collapses <span
+class="math inline">n</span> and <span class="math inline">m</span>, are
+symmetric, since relabelling the individuals of a world by a member of
+the symmetry group keeps identities among them, and each is pinned down
+by <span class="math inline">\{n,m\}</span>; by the condition infinitely
+many of them are pairwise distinct, so there are infinitely many
+propositions. The set of numerals at type <span
+class="math inline">t</span> is fixed by every arrow, hence symmetric
+and pinned down by the empty set, so finite cardinality is standard and
+no finite cardinality holds of the universal property.</p>
+<p><em>From the group </em>Symmetric ideally-full models<em>, shared
+argument <code>symmetric-ideally-full#axiom-of-infinity-t</code>. It
+requires that There are infinitely many pairs of individuals such that,
+for any two of these pairs, some arrow collapses the one and not the
+other. Here: The pairs <span class="math inline">\{n,m\}</span> with
+<span class="math inline">n,m\ge2</span>: a surjection that collapses
+<span class="math inline">0</span> with <span
+class="math inline">1</span> and <span class="math inline">n</span> with
+<span class="math inline">m</span>, and nothing else, is an arrow. By
+Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
+2026-10-02.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Replaces the members’ argument of 20 September (Claude
+Fable 5.1), which used the propositions <span class="math inline">\{h :
+hn=n\}</span> that an arrow fixes a given individual. Those are not
+symmetric when the symmetry group moves <span
+class="math inline">n</span>: symmetry asks that <span
+class="math inline">h\in p</span> imply <span class="math inline">g\circ
+h\in p</span>, and <span class="math inline">(g\circ h)n=gn</span>.</p>
 <h3 id="holds-actuality.">Holds Actuality.</h3>
-<p>The symmetry group is the smallest symmetric set of arrows containing the identity, and by the condition it is pinned down by a finite set, so it is a proposition in the domain, and an atom entailing every truth.</p>
-<p><em>Source: Boolean Completeness does not imply Rigid Comprehension, Proposition 24, p. 13; §7.1, p. 21; §8, pp. 23–26. From the group </em>Symmetric ideally-full models<em>, shared argument <code>symmetric-ideally-full#actuality</code>. It requires that The symmetry group, the smallest symmetric set of arrows containing the identity, is pinned down by a finite set. Here: Pinned down by <span class="math inline">\{0,1\}</span>: an arrow into <span class="math inline">W_0</span> that does not collapse <span class="math inline">0</span> and <span class="math inline">1</span> is in the symmetry group, and every composite with an arrow that does collapses them; there is one arrow into <span class="math inline">W_1</span>. By Cian Dorr, 2026-09-19.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The three members’ versions stated once; what pins the group down is each member’s reason for meeting symmetry-group-pinned.</p>
+<p>The symmetry group is the smallest symmetric set of arrows containing
+the identity, and by the condition it is pinned down by a finite set, so
+it is a proposition in the domain, and an atom entailing every
+truth.</p>
+<p><em>Source: Boolean Completeness does not imply Rigid Comprehension,
+Proposition 24, p. 13; §7.1, p. 21; §8, pp. 23–26. From the group
+</em>Symmetric ideally-full models<em>, shared argument
+<code>symmetric-ideally-full#actuality</code>. It requires that The
+symmetry group, the smallest symmetric set of arrows containing the
+identity, is pinned down by a finite set. Here: Pinned down by <span
+class="math inline">\{0,1\}</span>: an arrow into <span
+class="math inline">W_0</span> that does not collapse <span
+class="math inline">0</span> and <span class="math inline">1</span> is
+in the symmetry group, and every composite with an arrow that does
+collapses them; there is one arrow into <span
+class="math inline">W_1</span>. By Cian Dorr, 2026-09-19.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The three members’ versions stated once; what pins the
+group down is each member’s reason for meeting
+symmetry-group-pinned.</p>
 <h3 id="holds-boolean-completeness.">Holds Boolean Completeness.</h3>
-<p>At every relational type: a property <span class="math inline">F</span> of type-<span class="math inline">\tau</span> entities has a least upper bound, the union of the hulls of its instances. Let <span class="math inline">F</span> be pinned down by <span class="math inline">N\supseteq M_0</span>. For each instance <span class="math inline">u</span> of <span class="math inline">F</span> at the identity, its hull is the closure of <span class="math inline">u</span> under the arrows that <span class="math inline">N</span> does not separate from the identity, transported along the arrows agreeing with the identity on <span class="math inline">N</span>; it is symmetric, pinned down by <span class="math inline">N</span> (by (B1), which splices an arrow agreeing with <span class="math inline">h&#39;</span> on the instance’s pinning set with <span class="math inline">h</span> on <span class="math inline">N</span>), and an upper bound of <span class="math inline">u</span>. Every upper bound <span class="math inline">z</span> of all the instances, pinned down by <span class="math inline">N&#39;</span>, contains every hull: given a member of a hull, (B2) supplies a symmetry fixing <span class="math inline">N</span> and moving the instance’s pinning set off <span class="math inline">N&#39;</span>, whose image is again an instance (by the orbit lemma, Lemma 35), lying under <span class="math inline">z</span>; and <span class="math inline">z</span>, pinned down by <span class="math inline">N&#39;</span>, cannot tell the moved instance’s tuple from the original. The union of the hulls is pinned down by <span class="math inline">N</span> and symmetric, so it is in the domain, and it is the least upper bound.</p>
-<p><em>Source: Boolean Completeness does not imply Rigid Comprehension, Theorem 36, p. 18; Corollary 37, p. 19. From the group </em>Symmetric ideally-full models<em>, shared argument <code>symmetric-ideally-full#boolean-completeness</code>. It requires that There is a finite set <span class="math inline">M_0</span> of individuals at the evaluation object such that: (B1) for every finite <span class="math inline">M\supseteq M_0</span> and every arrow <span class="math inline">h</span> from the evaluation object to itself that <span class="math inline">M</span> does not separate (some arrow <span class="math inline">k\notin G</span> agrees with <span class="math inline">h</span> on <span class="math inline">M</span>, or <span class="math inline">h\in G</span>), every arrow <span class="math inline">h&#39;</span> agreeing with <span class="math inline">h</span> on <span class="math inline">M</span>, and finite <span class="math inline">P,Q</span> with <span class="math inline">P\cap Q\subseteq M</span>, some arrow agrees with <span class="math inline">h&#39;</span> on <span class="math inline">P</span> and with <span class="math inline">h</span> on <span class="math inline">Q</span>; and (B2) for finite <span class="math inline">N\supseteq M_0</span> and finite <span class="math inline">P,Q</span>, some member of the symmetry group fixes <span class="math inline">N</span> pointwise and moves every member of <span class="math inline">P</span> outside <span class="math inline">N</span> off <span class="math inline">Q</span>. The arrows in (B1) go from the evaluation object to any one object, and <span class="math inline">M</span> separates <span class="math inline">h</span> when every arrow agreeing with <span class="math inline">h</span> on <span class="math inline">M</span> is a member of the symmetry group of the evaluation object. These are the hypotheses of Dorr’s main theorem (draft, Definitions 28–30, Theorem 36). Here: With <span class="math inline">M_0=\{0,1\}</span>. (B1) For <span class="math inline">M\supseteq\{0,1\}</span>, an arrow into <span class="math inline">W_0</span> agreeing with a symmetry on <span class="math inline">M</span> does not collapse the pair, so is a symmetry: the symmetries are separated, and an arrow <span class="math inline">h</span> that is not collapses the pair, as does any <span class="math inline">h^{\prime}</span> agreeing with it on <span class="math inline">M</span>. For <span class="math inline">P\cap Q\subseteq M</span>, prescribe <span class="math inline">h^{\prime}</span> on <span class="math inline">P</span>, <span class="math inline">h</span> on <span class="math inline">Q</span> and <span class="math inline">h0=h1</span> on the pair (consistent, the pair lying in <span class="math inline">M</span>), and extend to a surjection: it is a collapser. There is one arrow into <span class="math inline">W_1</span>. (B2) As for symmetric-collapse-pair: a permutation fixing <span class="math inline">N\supseteq\{0,1\}</span> pointwise preserves the pair and moves the finitely many points of <span class="math inline">P\setminus N</span> off <span class="math inline">Q</span>. By Cian Dorr, 2026-09-19.</em></p>
-<p><em>Revised 2026-10-06 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The draft’s main theorem, which the all-surjections and collapse-pair models each applied in an argument of their own, stated once; what each member does to meet its hypotheses is its reason for meeting hull-conditions. Proved in Lean (SymBase.lub_of_hull).</p>
-<p><em>Revised 2026-10-06 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> No longer requires one-object-action-model: as the draft notes (proof of Proposition 40), nothing in the theorem uses a single object, pinning, separation, amalgamability and hulls all quantifying over arrows with a fixed target; the condition hull-conditions now says so.</p>
-<h3 id="holds-arithmetic-necessitism.">Holds Arithmetic Necessitism.</h3>
-<p>As the argument arithmetic-necessitism-extensionally-full, with the property of being a numeral supplied by pinning. The intension <span class="math inline">Z</span> whose value at each arrow <span class="math inline">k</span> out of the evaluation object is the set of numerals <span class="math inline">\mathbf 0_\sigma,\operatorname{Suc}_\sigma\mathbf 0_\sigma,\ldots</span> at the target of <span class="math inline">k</span> is pinned down by the empty set, its value depending on the arrow only through its target, and is symmetric, transport along a permutation of the points carrying numerals to numerals, as transport along any arrow does, numerals being closed terms; so it is in the domain, and so is its transport <span class="math inline">k\cdot Z</span> to any reachable object, whose extension there is exactly the numerals. Hence at every reachable object the numbers at <span class="math inline">\sigma</span>, the instances of the least inductive property, are exactly the numerals, which transport to numerals; persistence and, given <span class="math inline">\Box I^*_\sigma</span>, necessary distinctness are theorems of C, and inextensibility follows as in that argument. So Arithmetic Necessitism holds at every type. No choice is used.</p>
-<p><em>General argument <code>arguments/arithmetic-necessitism-finitely-pinned</code>. It requires that Write an entity of relational type at the evaluation object as its intension <span class="math inline">k\mapsto Y_k</span> over the arrows <span class="math inline">k</span> out of it, so that <span class="math inline">Y\bar a</span> holds at <span class="math inline">k</span> iff <span class="math inline">k\cdot\bar a\in Y_k</span>; <span class="math inline">Y</span> is pinned down by a finite set <span class="math inline">N</span> of the points the arrows act on when <span class="math inline">Y_k=Y_{k^{\prime}}</span> for any arrows <span class="math inline">k,k^{\prime}</span> agreeing on <span class="math inline">N</span>. Every entity in a domain is pinned down by a finite set, in the sense that <span class="math inline">k\cdot x=k^{\prime}\cdot x</span> for arrows agreeing on it, and the domain of each relational type at the evaluation object holds every intension pinned down by a finite set (in a symmetric model, every symmetric one). Here: The domains hold every symmetric intension pinned down by a finite set, and every entity in them is one. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.</em></p>
-<h3 id="fails-axiom-of-infinity-type-e.">Fails □Axiom of Infinity (type e).</h3>
-<p>At the identity arrow of a reachable object <span class="math inline">v</span> with <span class="math inline">n</span> individuals there are not <span class="math inline">n+1</span> individuals any two of which are distinct, distinctness implying literal distinctness, identity being reflexive. So the Infinity schema at type <span class="math inline">e</span> fails there, and with it the Axiom of Infinity at type <span class="math inline">e</span>, which implies it in C (axiom-of-infinity-e-implies-infinity-e). A closed sentence holds at an arrow out of the evaluation object exactly when it holds at the identity arrow of the arrow’s target (at the world seen, in a Kripke-style model), so the arrow into <span class="math inline">v</span> is a world at which the Axiom fails, and its necessitation fails at the evaluation point.</p>
-<p><em>General argument <code>arguments/finitely-many-individuals-somewhere</code>. It requires that Some object reachable from the evaluation point has finitely many individuals. Here: The object <span class="math inline">W_1</span>, reached by <span class="math inline">!</span>, has the single individual <span class="math inline">0</span> (with either choice of individuals). By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
-<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type t).</h3>
-<p>As for individuals (finitely-many-individuals-somewhere), at type <span class="math inline">t</span>: at the identity arrow of a reachable object with <span class="math inline">n</span> propositions the Infinity schema at type <span class="math inline">t</span> fails, and so does the Axiom of Infinity at type <span class="math inline">t</span>, which implies it in C (axiom-of-infinity-t-implies-infinity-t); so its necessitation fails at the evaluation point.</p>
-<p><em>General argument <code>arguments/finitely-many-propositions-somewhere</code>. It requires that Some object reachable from the evaluation point has finitely many propositions. Here: At <span class="math inline">W_1</span>, reached by <span class="math inline">!</span>, every set of arrows is pinned down by the base <span class="math inline">\{0\}</span>, and a symmetric one is a union of the orbits <span class="math inline">\{1_{W_1}\}</span>, <span class="math inline">\{c_0,c_1\}</span> and <span class="math inline">\{c_n:n\ge2\}</span> under post-composition with the permutations preserving <span class="math inline">\{0,1\}</span>: there are eight propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
-<h3 id="holds-truths-are-nd-necessary.">Holds Truths are ND-necessary.</h3>
-<p>For a true <span class="math inline">p</span>, <span class="math inline">a\le p</span>, since <span class="math inline">a</span> entails every truth. Take <span class="math inline">q:=a</span> in the definition of <span class="math inline">\Box_{\ne}p</span>: at a world in <span class="math inline">a</span>, <span class="math inline">p</span> holds; at a world outside <span class="math inline">a</span>, <span class="math inline">\Diamond a</span> fails. So every truth is <span class="math inline">\Box_{\ne}</span>-necessary.</p>
-<p><em>General argument <code>arguments/nd-necessity-isolated-actual-world</code>. It requires that The actual-world proposition <span class="math inline">a</span> is in the domain and entails every truth, and no world outside <span class="math inline">a</span> sees a world in <span class="math inline">a</span>. Here: The actual-world proposition is the symmetry group, pinned down by <span class="math inline">\{0,1\}</span>; every world outside it is a collapser, a constant or <span class="math inline">!</span>, and every composite with one of these collapses <span class="math inline">\{0,1\}</span> or lands in <span class="math inline">W_1</span>. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 2026-09-23.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The finite-support, symmetric and full action models’ copies (eight records) stated once for the topic; what varied, why no world outside the actual world sees back into it, is each record’s reason for meeting actual-world-isolated.</p>
-<h3 id="holds-potential-infinity-type-t.">Holds □Potential Infinity (type t).</h3>
-<p>As for individuals (the argument necessary-potential-infinity-individuals), at type <span class="math inline">t</span>. Let <span class="math inline">v</span> be an object reachable from the evaluation point, and <span class="math inline">u</span> an object with infinitely many propositions to which <span class="math inline">v</span> has an arrow. The Axiom of Infinity at type <span class="math inline">t</span> holds at the identity arrow of <span class="math inline">u</span>, by the argument necessary-axiom-of-infinity-propositions at the reachable object <span class="math inline">u</span>; so it holds at the arrow from <span class="math inline">v</span> to <span class="math inline">u</span>, and Possible Infinity (type <span class="math inline">t</span>) holds at the identity arrow of <span class="math inline">v</span>. Potential Infinity (type <span class="math inline">t</span>) follows from it in C (<a class="xref" data-xref="possible-infinity-t-implies-potential-infinity-t" data-default="1" href="../index.html#result/possible-infinity-t-implies-potential-infinity-t">Possible Infinity (type t) ⇒ Potential Infinity (type t)</a>), and the model is a model of C. So Potential Infinity holds at the identity arrow of every reachable object, and its necessitation at the evaluation point. No choice is used.</p>
-<p><em>General argument <code>arguments/necessary-potential-infinity-propositions</code>. It requires that At every object <span class="math inline">v</span> reachable from the evaluation point, and for <span class="math inline">\sigma=e</span> and <span class="math inline">\sigma=t</span>: identity at type <span class="math inline">\sigma</span> is literal at the identity arrow of <span class="math inline">v</span>, and some entity of type <span class="math inline">(\sigma t)t</span> in the domain at <span class="math inline">v</span> holds, at the identity arrow of <span class="math inline">v</span>, of exactly those entities of type <span class="math inline">\sigma t</span> in the domain there whose extension at that arrow is finite. Extensional fullness at every object gives this, and so does codomain-intensions, the intension with value <span class="math inline">S_U</span> at every arrow into <span class="math inline">U</span> being in the domain for any sets <span class="math inline">S_U</span>. Here: Every object’s domains hold the symmetric intensions pinned down by a finite set. The intension holding at each arrow, into <span class="math inline">U</span>, of exactly the entities of type <span class="math inline">\sigma t</span> at <span class="math inline">U</span> with finite extension at <span class="math inline">1_U</span> depends only on the codomain and is preserved by the symmetries, which preserve finiteness, so it is symmetric and pinned down by <span class="math inline">\emptyset</span>; the haecceity of an entity is symmetric and pinned down by the set pinning the entity, so identity is literal. It requires that Every object reachable from the evaluation point has an arrow to an object with infinitely many propositions. Here: <span class="math inline">W_0</span> has infinitely many propositions, the <span class="math inline">C_{n,m}</span> of the shared argument axiom-of-infinity-t, and <span class="math inline">W_1</span> has the arrows <span class="math inline">c_n</span> to <span class="math inline">W_0</span>. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
-<h3 id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).</h3>
-<p>No two individuals are distinct, and the numeral <span class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the universal property at type <span class="math inline">e</span> at every world.</p>
-<p><em>General argument <code>arguments/one-individual</code>. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic.</p>
-<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type e).</h3>
-<p>The numeral <span class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type <span class="math inline">e</span>) fails, at that number. This is the strongest of the failures of infinity at type <span class="math inline">e</span> in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.</p>
-<p><em>General argument <code>arguments/potential-infinity-one-individual</code>. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<p>At every relational type: a property <span
+class="math inline">F</span> of type-<span
+class="math inline">\tau</span> entities has a least upper bound, the
+union of the hulls of its instances. Let <span
+class="math inline">F</span> be pinned down by <span
+class="math inline">N\supseteq M_0</span>. For each instance <span
+class="math inline">u</span> of <span class="math inline">F</span> at
+the identity, its hull is the closure of <span
+class="math inline">u</span> under the arrows that <span
+class="math inline">N</span> does not separate from the identity,
+transported along the arrows agreeing with the identity on <span
+class="math inline">N</span>; it is symmetric, pinned down by <span
+class="math inline">N</span> (by (B1), which splices an arrow agreeing
+with <span class="math inline">h&#39;</span> on the instance’s pinning
+set with <span class="math inline">h</span> on <span
+class="math inline">N</span>), and an upper bound of <span
+class="math inline">u</span>. Every upper bound <span
+class="math inline">z</span> of all the instances, pinned down by <span
+class="math inline">N&#39;</span>, contains every hull: given a member
+of a hull, (B2) supplies a symmetry fixing <span
+class="math inline">N</span> and moving the instance’s pinning set off
+<span class="math inline">N&#39;</span>, whose image is again an
+instance (by the orbit lemma, Lemma 35), lying under <span
+class="math inline">z</span>; and <span class="math inline">z</span>,
+pinned down by <span class="math inline">N&#39;</span>, cannot tell the
+moved instance’s tuple from the original. The union of the hulls is
+pinned down by <span class="math inline">N</span> and symmetric, so it
+is in the domain, and it is the least upper bound.</p>
+<p><em>Source: Boolean Completeness does not imply Rigid Comprehension,
+Theorem 36, p. 18; Corollary 37, p. 19. From the group </em>Symmetric
+ideally-full models<em>, shared argument
+<code>symmetric-ideally-full#boolean-completeness</code>. It requires
+that There is a finite set <span class="math inline">M_0</span> of
+individuals at the evaluation object such that: (B1) for every finite
+<span class="math inline">M\supseteq M_0</span> and every arrow <span
+class="math inline">h</span> from the evaluation object to itself that
+<span class="math inline">M</span> does not separate (some arrow <span
+class="math inline">k\notin G</span> agrees with <span
+class="math inline">h</span> on <span class="math inline">M</span>, or
+<span class="math inline">h\in G</span>), every arrow <span
+class="math inline">h&#39;</span> agreeing with <span
+class="math inline">h</span> on <span class="math inline">M</span>, and
+finite <span class="math inline">P,Q</span> with <span
+class="math inline">P\cap Q\subseteq M</span>, some arrow agrees with
+<span class="math inline">h&#39;</span> on <span
+class="math inline">P</span> and with <span class="math inline">h</span>
+on <span class="math inline">Q</span>; and (B2) for finite <span
+class="math inline">N\supseteq M_0</span> and finite <span
+class="math inline">P,Q</span>, some member of the symmetry group fixes
+<span class="math inline">N</span> pointwise and moves every member of
+<span class="math inline">P</span> outside <span
+class="math inline">N</span> off <span class="math inline">Q</span>. The
+arrows in (B1) go from the evaluation object to any one object, and
+<span class="math inline">M</span> separates <span
+class="math inline">h</span> when every arrow agreeing with <span
+class="math inline">h</span> on <span class="math inline">M</span> is a
+member of the symmetry group of the evaluation object. These are the
+hypotheses of Dorr’s main theorem (draft, Definitions 28–30, Theorem
+36). Here: With <span class="math inline">M_0=\{0,1\}</span>. (B1) For
+<span class="math inline">M\supseteq\{0,1\}</span>, an arrow into <span
+class="math inline">W_0</span> agreeing with a symmetry on <span
+class="math inline">M</span> does not collapse the pair, so is a
+symmetry: the symmetries are separated, and an arrow <span
+class="math inline">h</span> that is not collapses the pair, as does any
+<span class="math inline">h^{\prime}</span> agreeing with it on <span
+class="math inline">M</span>. For <span class="math inline">P\cap
+Q\subseteq M</span>, prescribe <span
+class="math inline">h^{\prime}</span> on <span
+class="math inline">P</span>, <span class="math inline">h</span> on
+<span class="math inline">Q</span> and <span
+class="math inline">h0=h1</span> on the pair (consistent, the pair lying
+in <span class="math inline">M</span>), and extend to a surjection: it
+is a collapser. There is one arrow into <span
+class="math inline">W_1</span>. (B2) As for symmetric-collapse-pair: a
+permutation fixing <span class="math inline">N\supseteq\{0,1\}</span>
+pointwise preserves the pair and moves the finitely many points of <span
+class="math inline">P\setminus N</span> off <span
+class="math inline">Q</span>. By Cian Dorr, 2026-09-19.</em></p>
+<p><em>Revised 2026-10-06 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The draft’s main theorem, which the all-surjections and
+collapse-pair models each applied in an argument of their own, stated
+once; what each member does to meet its hypotheses is its reason for
+meeting hull-conditions. Proved in Lean (SymBase.lub_of_hull).</p>
+<p><em>Revised 2026-10-06 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> No longer requires one-object-action-model: as the draft
+notes (proof of Proposition 40), nothing in the theorem uses a single
+object, pinning, separation, amalgamability and hulls all quantifying
+over arrows with a fixed target; the condition hull-conditions now says
+so.</p>
+<h3
+id="holds-analytic-necessitism-second-order-analytic-necessitism.">Holds
+Analytic Necessitism, Second-Order Analytic Necessitism.</h3>
+<p>Every instance; the several-object form of
+analytic-necessitism-symmetric-few-fixed-entities (write-up, §§1, 4 and
+6). At types <span class="math inline">e</span>, <span
+class="math inline">t</span> and <span class="math inline">e^mt</span>
+the instances are vacuous by the second condition. Every other type is
+<span class="math inline">\bar\sigma t</span> with an argument type
+<span class="math inline">\sigma_i</span> that is <span
+class="math inline">t</span> or relational. At an object <span
+class="math inline">U</span> with a sequence <span
+class="math inline">p^U_n</span> as in the third condition, the entities
+<span class="math inline">\lambda\bar x\,.\,p^U_n</span> of type <span
+class="math inline">\sigma_i</span> lie in pairwise distinct orbits
+<span class="math inline">O^U_n</span> under transport by <span
+class="math inline">G_U</span>; let <span
+class="math inline">S^U_A</span> be the set of <span
+class="math inline">\bar\sigma</span>-tuples at <span
+class="math inline">U</span> whose <span class="math inline">i</span>th
+entry lies in <span class="math inline">O^U_n</span> for some <span
+class="math inline">n\in A</span>, and at the other objects let <span
+class="math inline">S^U_A</span> be empty. Each <span
+class="math inline">S^U_A</span> is closed under transport by <span
+class="math inline">G_U</span>, so the intension <span
+class="math inline">d_A</span> whose extension at every arrow into <span
+class="math inline">U</span> is <span class="math inline">S^U_A</span>
+is in the domain. Its transport along an arrow into <span
+class="math inline">U&#39;</span> is the like intension at <span
+class="math inline">U&#39;</span>; these are pairwise distinct for
+distinct <span class="math inline">A</span>, an object with a sequence
+being reachable from <span class="math inline">U&#39;</span>. The
+relations whose extension at an arrow into <span
+class="math inline">U</span> is a set of tuples of the <span
+class="math inline">d_A</span> of <span class="math inline">U</span>,
+and the properties of those relations, depend only on the codomain, with
+values closed under <span class="math inline">G_U</span> (a member of
+<span class="math inline">G_U</span> carries the <span
+class="math inline">d_A</span> of <span class="math inline">U</span> to
+itself), so they are in the domain. The <span
+class="math inline">d_A</span> thus carry a structure that is at every
+arrow an isomorphic copy of the numbers and their sets, a real number
+structure there, rigid, with necessarily distinct numbers and reals and
+with represented powers of every arity. So Analytic Necessitism and its
+second-order form hold. No choice is used.</p>
+<p><em>Write-up: <a
+href="analytic-necessitism-instance-by-instance.html">analytic-necessitism-instance-by-instance</a>.
+General argument
+<code>arguments/analytic-necessitism-invariant-codomain-intensions</code>.
+It requires that Write <span class="math inline">G_U</span> for the
+symmetry group of an object <span class="math inline">U</span> (its
+identity alone in a model without symmetries), a group of arrows <span
+class="math inline">U\to U</span> acting on the domains at <span
+class="math inline">U</span> by transport. At every object reachable
+from the evaluation point the domain of each relational type holds every
+intension whose value at an arrow depends only on the arrow’s codomain
+<span class="math inline">U</span> and is a set of tuples of entities at
+<span class="math inline">U</span> closed under transport by <span
+class="math inline">G_U</span>; and identity at every type is literal at
+the identity arrow of the evaluation object. Here: Every pinning ideal
+contains <span class="math inline">\varnothing</span>, and an intension
+whose value at an arrow depends only on the arrow’s codomain is pinned
+down by <span class="math inline">\varnothing</span>; if its value at
+each arrow into <span class="math inline">U</span> is closed under
+transport by <span class="math inline">G_U</span> it is symmetric, so it
+is in the domain at every object. The haecceity <span
+class="math inline">j\mapsto\{j\cdot x\}</span> of an entity of any type
+is symmetric and pinned down by the set pinning <span
+class="math inline">x</span>, and two entities are identical at an
+identity arrow only if equal, so identity is literal there. It requires
+that At no object reachable from the evaluation point is there a real
+number structure at type <span class="math inline">e</span>, at type
+<span class="math inline">t</span>, or at a type <span
+class="math inline">e^mt</span> with <span
+class="math inline">m\ge1</span>: as at an object with finitely many
+entities of these types, or at one whose entities are symmetric and
+finitely pinned and where only finitely many entities of each of these
+types are fixed by the symmetries fixing any given finite set of points
+(including some fixed finite set) pointwise (write-up
+analytic-necessitism-instance-by-instance, Lemma 6). Here: At <span
+class="math inline">W_1</span> these types have finitely many entities:
+the arrows out of it are its identity and the <span
+class="math inline">c_n</span>, a symmetric proposition contains <span
+class="math inline">c_n</span> together with every <span
+class="math inline">c_{g(n)}</span>, <span class="math inline">g</span>
+a symmetry of <span class="math inline">W_0</span>, there is one
+individual, and an entity of type <span class="math inline">e^mt</span>
+is determined by whether it contains the one tuple tagged at the
+identity and by a set of orbits, under the symmetries of <span
+class="math inline">W_0</span>, of tuples <span
+class="math inline">(\bar x,n)</span> tagged at <span
+class="math inline">c_n</span>, of which there are finitely many. At
+<span class="math inline">W_0</span> every entity is symmetric and
+pinned down by a finite set, and Lemma 6 of the write-up
+analytic-necessitism- instance-by-instance applies with <span
+class="math inline">F_0=\{0,1\}</span>: let <span
+class="math inline">F\supseteq\{0,1\}</span> be finite and let a
+proposition <span class="math inline">p</span>, pinned down by <span
+class="math inline">N</span>, be fixed by the symmetries fixing <span
+class="math inline">F</span> pointwise; it is then pinned down by <span
+class="math inline">g(N)</span> for each such <span
+class="math inline">g</span>. Arrows <span
+class="math inline">k,k^{\prime}:W_0\to W_0</span> agreeing on <span
+class="math inline">F</span> are both permutations preserving the pair
+or both identify <span class="math inline">0</span> and <span
+class="math inline">1</span>. Take <span class="math inline">g</span>
+with <span class="math inline">g(N)\cap N\subseteq F</span> and, in the
+first case, with <span class="math inline">k^{\prime}(g(N\setminus
+F))</span> disjoint from <span class="math inline">k(N)</span>: in the
+first case the two restrictions are jointly injective and extend to a
+permutation preserving the pair, in the second a surjection agreeing
+with <span class="math inline">k</span> on <span
+class="math inline">N</span> and with <span
+class="math inline">k^{\prime}</span> on <span
+class="math inline">g(N)</span> is a collapser. So <span
+class="math inline">p</span> is pinned down by <span
+class="math inline">F</span> and, being symmetric, is one of finitely
+many. Likewise an entity of type <span class="math inline">e^mt</span>
+fixed by them is pinned down by <span class="math inline">F</span>, with
+its extension at <span class="math inline">k</span> invariant under the
+symmetries fixing <span class="math inline">k(F)</span> pointwise; and
+the individuals fixed by them are the members of <span
+class="math inline">F</span>. It requires that Write <span
+class="math inline">G_U</span> for the symmetry group of an object <span
+class="math inline">U</span>. At some of the objects <span
+class="math inline">U</span> reachable from the evaluation point a
+sequence <span class="math inline">p^U_1,p^U_2,\dots</span> of
+propositions is given no two of which are carried to one another by
+transport along a member of <span class="math inline">G_U</span>, and
+from every reachable object such an object is reachable. Here: At <span
+class="math inline">W_0</span>, which is reachable from <span
+class="math inline">W_1</span>: the propositions <span
+class="math inline">E_n</span> (<span class="math inline">n\ge1</span>)
+that the arrow is constant on <span
+class="math inline">\{0,\dots,n\}</span>, a set including the pair,
+symmetric and pinned down by that set. Transport along a symmetry <span
+class="math inline">g</span> carries being constant on <span
+class="math inline">N</span> to being constant on <span
+class="math inline">g(N)</span>, and these differ for sets <span
+class="math inline">N\ne N^{\prime}</span> including the pair, a
+collapser constant on <span class="math inline">N</span> and injective
+off it with other values there being constant on no set not included in
+<span class="math inline">N</span>. So <span
+class="math inline">E_n</span> and <span class="math inline">E_m</span>
+are in different orbits for <span class="math inline">n\ne m</span>. By
+Claude Fable 5.2 (Anthropic), prompted by Cian Dorr; the
+codomain-intension construction at the relational types with rich
+argument tuples was suggested by Cian Dorr, 2026-12-12.</em></p>
+<h3 id="holds-arithmetic-necessitism.">Holds Arithmetic
+Necessitism.</h3>
+<p>As the argument arithmetic-necessitism-extensionally-full, with the
+property of being a numeral supplied by pinning. The intension <span
+class="math inline">Z</span> whose value at each arrow <span
+class="math inline">k</span> out of the evaluation object is the set of
+numerals <span class="math inline">\mathbf
+0_\sigma,\operatorname{Suc}_\sigma\mathbf 0_\sigma,\ldots</span> at the
+target of <span class="math inline">k</span> is pinned down by the empty
+set, its value depending on the arrow only through its target, and is
+symmetric, transport along a permutation of the points carrying numerals
+to numerals, as transport along any arrow does, numerals being closed
+terms; so it is in the domain, and so is its transport <span
+class="math inline">k\cdot Z</span> to any reachable object, whose
+extension there is exactly the numerals. Hence at every reachable object
+the numbers at <span class="math inline">\sigma</span>, the instances of
+the least inductive property, are exactly the numerals, which transport
+to numerals; persistence and, given <span class="math inline">\Box
+I^*_\sigma</span>, necessary distinctness are theorems of C, and
+inextensibility follows as in that argument. So Arithmetic Necessitism
+holds at every type. No choice is used.</p>
+<p><em>General argument
+<code>arguments/arithmetic-necessitism-finitely-pinned</code>. It
+requires that Write an entity of relational type at the evaluation
+object as its intension <span class="math inline">k\mapsto Y_k</span>
+over the arrows <span class="math inline">k</span> out of it, so that
+<span class="math inline">Y\bar a</span> holds at <span
+class="math inline">k</span> iff <span class="math inline">k\cdot\bar
+a\in Y_k</span>; <span class="math inline">Y</span> is pinned down by a
+finite set <span class="math inline">N</span> of the points the arrows
+act on when <span class="math inline">Y_k=Y_{k^{\prime}}</span> for any
+arrows <span class="math inline">k,k^{\prime}</span> agreeing on <span
+class="math inline">N</span>. Every entity in a domain is pinned down by
+a finite set, in the sense that <span class="math inline">k\cdot
+x=k^{\prime}\cdot x</span> for arrows agreeing on it, and the domain of
+each relational type at the evaluation object holds every intension
+pinned down by a finite set (in a symmetric model, every symmetric one).
+Here: The domains hold every symmetric intension pinned down by a finite
+set, and every entity in them is one. By Claude Fable 5.1 (Anthropic),
+prompted by Zachary Goodsell, 2026-10-23.</em></p>
+<h3 id="fails-.3.">Fails .3.</h3>
+<p>Let <span class="math inline">h\in p\setminus q</span> and <span
+class="math inline">h^{\prime}\in q\setminus p</span>. Since <span
+class="math inline">p</span> is persistent, every world after <span
+class="math inline">h</span> is in <span class="math inline">p</span>,
+so <span class="math inline">\Box p\land\neg q</span> holds at <span
+class="math inline">h</span>; symmetrically <span
+class="math inline">\Box q\land\neg p</span> holds at <span
+class="math inline">h^{\prime}</span>. So <span
+class="math inline">\Diamond(\Box p\land\neg q)\land\Diamond(\Box
+q\land\neg p)</span> holds at the evaluation point, against .3. This is
+incomparable-dot-three without fullness: in a full model the sets of
+worlds after two incomparable arrows are such propositions, and in a
+restricted model it is enough that some persistent propositions cross,
+such as the sets of arrows identifying two given points.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-dot-three</code>. It requires that
+Two propositions <span class="math inline">p,q</span> at the evaluation
+object are persistent, <span class="math inline">h\in p</span> implying
+<span class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span> (and likewise for <span
+class="math inline">q</span>), and neither includes the other. Here:
+<span class="math inline">p=\{k:k(1)=k(2)\}</span> and <span
+class="math inline">q=\{k:k(2)=k(3)\}</span>, symmetric, pinned down by
+finite sets, and persistent, since a later arrow keeps identified points
+identified; a surjection collapsing <span
+class="math inline">\{0,1,2\}</span> and nothing else is in <span
+class="math inline">p\setminus q</span>, one collapsing <span
+class="math inline">\{0,1\}</span> and <span
+class="math inline">\{2,3\}</span> in <span
+class="math inline">q\setminus p</span>. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.3.-1">Fails □.3.</h3>
+<p>The argument crossing-persistent-dot-three at the identity of that
+object refutes .3 there; an arrow into it is a world at which .3
+fails.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-necessary-dot-three</code>. It
+requires that At some object reachable from the evaluation point, two
+persistent propositions neither of which includes the other, as in
+crossing-persistent-propositions. Here: At <span
+class="math inline">W_0</span>, as in crossing-persistent-propositions.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-11.</em></p>
+<h3 id="holds-.2.">Holds .2.</h3>
+<p>Suppose <span class="math inline">\Box p</span> holds at an arrow
+<span class="math inline">h</span>, so <span
+class="math inline">p</span> holds at every <span
+class="math inline">m\circ h</span>. Every arrow <span
+class="math inline">h^{\prime}</span> has a later world <span
+class="math inline">m^{\prime}\circ h^{\prime}=m\circ h</span> in common
+with <span class="math inline">h</span>, at which <span
+class="math inline">p</span> holds; so <span
+class="math inline">\Box\Diamond p</span> holds at the evaluation point.
+This is .2, and no fullness is needed.</p>
+<p><em>General argument <code>arguments/directed-dot-two</code>. It
+requires that Any two arrows <span
+class="math inline">h,h^{\prime}</span> out of the evaluation object
+have a common later world: <span class="math inline">m\circ
+h=m^{\prime}\circ h^{\prime}</span> for some arrows <span
+class="math inline">m,m^{\prime}</span>. Here: Every arrow out of <span
+class="math inline">W_0</span> leads to <span
+class="math inline">k_0</span>. By Claude Opus 5.5 (Anthropic), prompted
+by Cian Dorr, 2026-12-09.</em></p>
+<h3 id="holds-.2.-1">Holds □.2.</h3>
+<p>The argument directed-dot-two at the identity of every reachable
+object gives .2 there, so .2 is necessary.</p>
+<p><em>General argument
+<code>arguments/directed-necessary-dot-two</code>. It requires that At
+every object reachable from the evaluation point, any two arrows <span
+class="math inline">h,h^{\prime}</span> out of it have a common later
+world, <span class="math inline">m\circ h=m^{\prime}\circ
+h^{\prime}</span> for some arrows <span
+class="math inline">m,m^{\prime}</span>. Here: Out of <span
+class="math inline">W_0</span> every arrow leads to <span
+class="math inline">k_0</span>; out of <span
+class="math inline">W_1</span> every arrow leads back to its identity,
+<span class="math inline">!\circ c_n=1_{W_1}</span>. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-09.</em></p>
+<h3 id="fails-axiom-of-infinity-type-e.">Fails □Axiom of Infinity (type
+e).</h3>
+<p>At the identity arrow of a reachable object <span
+class="math inline">v</span> with <span class="math inline">n</span>
+individuals there are not <span class="math inline">n+1</span>
+individuals any two of which are distinct, distinctness implying literal
+distinctness, identity being reflexive. So the Infinity schema at type
+<span class="math inline">e</span> fails there, and with it the Axiom of
+Infinity at type <span class="math inline">e</span>, which implies it in
+C (axiom-of-infinity-e-implies-infinity-e). A closed sentence holds at
+an arrow out of the evaluation object exactly when it holds at the
+identity arrow of the arrow’s target (at the world seen, in a
+Kripke-style model), so the arrow into <span
+class="math inline">v</span> is a world at which the Axiom fails, and
+its necessitation fails at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/finitely-many-individuals-somewhere</code>. It requires
+that Some object reachable from the evaluation point has finitely many
+individuals. Here: The object <span class="math inline">W_1</span>,
+reached by <span class="math inline">!</span>, has the single individual
+<span class="math inline">0</span> (with either choice of individuals).
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-31.</em></p>
+<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type
+t).</h3>
+<p>As for individuals (finitely-many-individuals-somewhere), at type
+<span class="math inline">t</span>: at the identity arrow of a reachable
+object with <span class="math inline">n</span> propositions the Infinity
+schema at type <span class="math inline">t</span> fails, and so does the
+Axiom of Infinity at type <span class="math inline">t</span>, which
+implies it in C (axiom-of-infinity-t-implies-infinity-t); so its
+necessitation fails at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/finitely-many-propositions-somewhere</code>. It requires
+that Some object reachable from the evaluation point has finitely many
+propositions. Here: At <span class="math inline">W_1</span>, reached by
+<span class="math inline">!</span>, every set of arrows is pinned down
+by the base <span class="math inline">\{0\}</span>, and a symmetric one
+is a union of the orbits <span class="math inline">\{1_{W_1}\}</span>,
+<span class="math inline">\{c_0,c_1\}</span> and <span
+class="math inline">\{c_n:n\ge2\}</span> under post-composition with the
+permutations preserving <span class="math inline">\{0,1\}</span>: there
+are eight propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 2026-10-31.</em></p>
+<h3 id="holds-truths-are-nd-necessary.">Holds Truths are
+ND-necessary.</h3>
+<p>For a true <span class="math inline">p</span>, <span
+class="math inline">a\le p</span>, since <span
+class="math inline">a</span> entails every truth. Take <span
+class="math inline">q:=a</span> in the definition of <span
+class="math inline">\Box_{\ne}p</span>: at a world in <span
+class="math inline">a</span>, <span class="math inline">p</span> holds;
+at a world outside <span class="math inline">a</span>, <span
+class="math inline">\Diamond a</span> fails. So every truth is <span
+class="math inline">\Box_{\ne}</span>-necessary.</p>
+<p><em>General argument
+<code>arguments/nd-necessity-isolated-actual-world</code>. It requires
+that The actual-world proposition <span class="math inline">a</span> is
+in the domain and entails every truth, and no world outside <span
+class="math inline">a</span> sees a world in <span
+class="math inline">a</span>. Here: The actual-world proposition is the
+symmetry group, pinned down by <span class="math inline">\{0,1\}</span>;
+every world outside it is a collapser, a constant or <span
+class="math inline">!</span>, and every composite with one of these
+collapses <span class="math inline">\{0,1\}</span> or lands in <span
+class="math inline">W_1</span>. By Claude Fable 5.1 (Anthropic),
+prompted by Cian Dorr, 2026-09-23.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The finite-support, symmetric and full action models’
+copies (eight records) stated once for the topic; what varied, why no
+world outside the actual world sees back into it, is each record’s
+reason for meeting actual-world-isolated.</p>
+<h3 id="holds-potential-infinity-type-t.">Holds □Potential Infinity
+(type t).</h3>
+<p>As for individuals (the argument
+necessary-potential-infinity-individuals), at type <span
+class="math inline">t</span>. Let <span class="math inline">v</span> be
+an object reachable from the evaluation point, and <span
+class="math inline">u</span> an object with infinitely many propositions
+to which <span class="math inline">v</span> has an arrow. The Axiom of
+Infinity at type <span class="math inline">t</span> holds at the
+identity arrow of <span class="math inline">u</span>, by the argument
+necessary-axiom-of-infinity-propositions at the reachable object <span
+class="math inline">u</span>; so it holds at the arrow from <span
+class="math inline">v</span> to <span class="math inline">u</span>, and
+Possible Infinity (type <span class="math inline">t</span>) holds at the
+identity arrow of <span class="math inline">v</span>. Potential Infinity
+(type <span class="math inline">t</span>) follows from it in C
+(<a class="xref" data-xref="possible-infinity-t-implies-potential-infinity-t" data-default="1" href="../index.html#result/possible-infinity-t-implies-potential-infinity-t">Possible
+Infinity (type t) ⇒ Potential Infinity (type t)</a>), and the model is a
+model of C. So Potential Infinity holds at the identity arrow of every
+reachable object, and its necessitation at the evaluation point. No
+choice is used.</p>
+<p><em>General argument
+<code>arguments/necessary-potential-infinity-propositions</code>. It
+requires that At every object <span class="math inline">v</span>
+reachable from the evaluation point, and for <span
+class="math inline">\sigma=e</span> and <span
+class="math inline">\sigma=t</span>: identity at type <span
+class="math inline">\sigma</span> is literal at the identity arrow of
+<span class="math inline">v</span>, and some entity of type <span
+class="math inline">(\sigma t)t</span> in the domain at <span
+class="math inline">v</span> holds, at the identity arrow of <span
+class="math inline">v</span>, of exactly those entities of type <span
+class="math inline">\sigma t</span> in the domain there whose extension
+at that arrow is finite. Extensional fullness at every object gives
+this, and so does codomain-intensions, the intension with value <span
+class="math inline">S_U</span> at every arrow into <span
+class="math inline">U</span> being in the domain for any sets <span
+class="math inline">S_U</span>. Here: Every object’s domains hold the
+symmetric intensions pinned down by a finite set. The intension holding
+at each arrow, into <span class="math inline">U</span>, of exactly the
+entities of type <span class="math inline">\sigma t</span> at <span
+class="math inline">U</span> with finite extension at <span
+class="math inline">1_U</span> depends only on the codomain and is
+preserved by the symmetries, which preserve finiteness, so it is
+symmetric and pinned down by <span class="math inline">\emptyset</span>;
+the haecceity of an entity is symmetric and pinned down by the set
+pinning the entity, so identity is literal. It requires that Every
+object reachable from the evaluation point has an arrow to an object
+with infinitely many propositions. Here: <span
+class="math inline">W_0</span> has infinitely many propositions, the
+<span class="math inline">C_{n,m}</span> of the shared argument
+axiom-of-infinity-t, and <span class="math inline">W_1</span> has the
+arrows <span class="math inline">c_n</span> to <span
+class="math inline">W_0</span>. By Claude Fable 5.2 (Anthropic),
+prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3
+id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails
+Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity
+(type e).</h3>
+<p>No two individuals are distinct, and the numeral <span
+class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the
+universal property at type <span class="math inline">e</span> at every
+world.</p>
+<p><em>General argument <code>arguments/one-individual</code>. It
+requires that There is exactly one individual, at every world. Here:
+There is a single individual at every object. By Claude Opus 5.5
+(Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic.</p>
+<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type
+e).</h3>
+<p>The numeral <span
+class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>,
+a finite cardinality, holds of no property at any world: a property it
+holds of has two distinct instances, and no two individuals are
+distinct. So Potential Infinity (type <span
+class="math inline">e</span>) fails, at that number. This is the
+strongest of the failures of infinity at type <span
+class="math inline">e</span> in such a model, the Axiom of Infinity and
+Possible Infinity each implying Potential Infinity.</p>
+<p><em>General argument
+<code>arguments/potential-infinity-one-individual</code>. It requires
+that There is exactly one individual, at every world. Here: There is a
+single individual at every object. By Claude Fable 5.2 (Anthropic),
+prompted by Zachary Goodsell, 2026-11-24.</em></p>
 <h3 id="fails-b-for-sentences-of-σ.">Fails B for sentences of Σ.</h3>
-<p>B for sentences of Σ fails: the Σ-sentence <span class="math inline">\forall\bar x\, .\,c\bar x</span> denotes <span class="math inline">a</span>, which is true, and under an arrow from which no world in <span class="math inline">a</span> is accessible <span class="math inline">\Diamond a</span> is false, so <span class="math inline">\Box\Diamond a</span> fails.</p>
-<p><em>General argument <code>arguments/sigma-true-atom-b</code>. It requires that Σ has a designated relational constant <span class="math inline">c</span> of type <span class="math inline">\tau=\bar\sigma t</span> denoting <span class="math inline">\lambda\bar x\, .\,a</span>, where <span class="math inline">a</span> is the actual-world proposition, the unique true atom, and a second designated constant <span class="math inline">d</span> of the same type denoting <span class="math inline">\lambda\bar x\, .\,\neg a</span>; every other constant, of which there is at least one, is relational and denotes the top element of its type. Here: This is the interpretation. It requires that The actual-world proposition <span class="math inline">a</span>, the strongest truth, is in the domain; it is necessary at no world, and some arrow does not fix it. Here: The symmetry group is in the domain; from every world a collapser leads outside it, and a collapser carries it to the empty proposition. It requires that Some world sees no world at which the actual-world proposition is true. Here: A collapser, or <span class="math inline">!</span>; no composite with either is in the symmetry group. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The B clause of the records’ Σ-as-true-atom argument, stated once for the topic.</p>
-<h3 id="fails-modal-freedom-signature-σ.">Fails Modal Freedom (signature Σ).</h3>
-<p>Let <span class="math inline">P(X)</span> be the pure formula <span class="math inline">\forall\bar x\, .\,X\bar x</span>. Then <span class="math inline">P(c)</span> denotes <span class="math inline">a</span>, which is true, so possible, and <span class="math inline">P(d)</span> denotes <span class="math inline">\neg a</span>, which is possible because the actual world is contingent. But <span class="math inline">P(c)\land P(d)</span> denotes <span class="math inline">a\land\neg a</span>, which is impossible. Since <span class="math inline">c</span> and <span class="math inline">d</span> are distinct constants, this is a failing instance of Modal Freedom (signature Σ). The second constant changes no other verdict: <span class="math inline">d</span> denotes what <span class="math inline">\neg c</span> does, so every sentence of the signature means what one without <span class="math inline">d</span> means.</p>
-<p><em>General argument <code>arguments/sigma-true-atom-modal-freedom</code>. It requires that Σ has a designated relational constant <span class="math inline">c</span> of type <span class="math inline">\tau=\bar\sigma t</span> denoting <span class="math inline">\lambda\bar x\, .\,a</span>, where <span class="math inline">a</span> is the actual-world proposition, the unique true atom, and a second designated constant <span class="math inline">d</span> of the same type denoting <span class="math inline">\lambda\bar x\, .\,\neg a</span>; every other constant, of which there is at least one, is relational and denotes the top element of its type. Here: This is the interpretation. It requires that The actual-world proposition <span class="math inline">a</span>, the strongest truth, is in the domain; it is necessary at no world, and some arrow does not fix it. Here: The symmetry group is in the domain; from every world a collapser leads outside it, and a collapser carries it to the empty proposition. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-02.</em></p>
-<h3 id="fails-no-contingency-signature-σ-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails No Contingency (signature Σ), Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>No Contingency (signature Σ) fails, since the Σ-sentence <span class="math inline">\forall\bar x\, .\,c\bar x</span> denotes <span class="math inline">a</span>, true and contingent; Witnessed Possibility fails for the pure formula <span class="math inline">x=\top_\tau</span>, witnessed by <span class="math inline">\top_\tau</span>, since <span class="math inline">\Diamond(c=\top_\tau)</span> is <span class="math inline">\Diamond\Box a</span> and <span class="math inline">a</span> is necessary at no world; Separated Structure fails with it, being equivalent to Possibly Witnessed Possibility; Independence (signature Σ) and Distinctness Maximalism (signature Σ) fail through the other relational constants: such a constant <span class="math inline">c&#39;</span> of type <span class="math inline">\tau&#39;</span> denotes what the closed pure term <span class="math inline">\top_{\tau&#39;}</span> denotes, and <span class="math inline">c&#39;=\top_{\tau&#39;}</span> is a true identity that C(Σ) does not prove. The designated constant refutes neither: closed pure terms denote entities fixed by every arrow (Classicism, §3.5, p. 58), whereas some arrow does not fix <span class="math inline">a</span>, so no closed pure term denotes <span class="math inline">\lambda\bar x\, .\,a</span>.</p>
-<p><em>General argument <code>arguments/sigma-true-atom</code>. It requires that Σ has a designated relational constant <span class="math inline">c</span> of type <span class="math inline">\tau=\bar\sigma t</span> denoting <span class="math inline">\lambda\bar x\, .\,a</span>, where <span class="math inline">a</span> is the actual-world proposition, the unique true atom, and a second designated constant <span class="math inline">d</span> of the same type denoting <span class="math inline">\lambda\bar x\, .\,\neg a</span>; every other constant, of which there is at least one, is relational and denotes the top element of its type. Here: This is the interpretation. It requires that The actual-world proposition <span class="math inline">a</span>, the strongest truth, is in the domain; it is necessary at no world, and some arrow does not fix it. Here: The symmetry group is in the domain; from every world a collapser leads outside it, and a collapser carries it to the empty proposition. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The verbatim copies in ten records (finite-support, symmetric and full action models) stated once for the topic. Its B clause is now sigma-true-atom-b, which needs an arrow from which the actual world is out of reach. “<span class="math inline">a</span> is fixed by no arrow but the identity” became “some arrow does not fix <span class="math inline">a</span>”: in a symmetric model the actual-world proposition is the symmetry group, which its members fix, and the conclusion needs only the weaker claim.</p>
+<p>B for sentences of Σ fails: the Σ-sentence <span
+class="math inline">\forall\bar x\, .\,c\bar x</span> denotes <span
+class="math inline">a</span>, which is true, and under an arrow from
+which no world in <span class="math inline">a</span> is accessible <span
+class="math inline">\Diamond a</span> is false, so <span
+class="math inline">\Box\Diamond a</span> fails.</p>
+<p><em>General argument <code>arguments/sigma-true-atom-b</code>. It
+requires that Σ has a designated relational constant <span
+class="math inline">c</span> of type <span
+class="math inline">\tau=\bar\sigma t</span> denoting <span
+class="math inline">\lambda\bar x\, .\,a</span>, where <span
+class="math inline">a</span> is the actual-world proposition, the unique
+true atom, and a second designated constant <span
+class="math inline">d</span> of the same type denoting <span
+class="math inline">\lambda\bar x\, .\,\neg a</span>; every other
+constant, of which there is at least one, is relational and denotes the
+top element of its type. Here: This is the interpretation. It requires
+that The actual-world proposition <span class="math inline">a</span>,
+the strongest truth, is in the domain; it is necessary at no world, and
+some arrow <span class="math inline">k</span> out of the evaluation
+object takes it to a proposition false at <span
+class="math inline">k</span>’s target (<span class="math inline">1\notin
+k\cdot a</span>). Here: The symmetry group is in the domain; from every
+world a collapser leads outside it, and a collapser carries it to the
+empty proposition. It requires that Some world sees no world at which
+the actual-world proposition is true. Here: A collapser, or <span
+class="math inline">!</span>; no composite with either is in the
+symmetry group. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request,
+2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The B clause of the records’ Σ-as-true-atom argument,
+stated once for the topic.</p>
+<h3 id="fails-modal-freedom-signature-σ.">Fails Modal Freedom (signature
+Σ).</h3>
+<p>Let <span class="math inline">P(X)</span> be the pure formula <span
+class="math inline">\forall\bar x\, .\,X\bar x</span>. Then <span
+class="math inline">P(c)</span> denotes <span
+class="math inline">a</span>, which is true, so possible, and <span
+class="math inline">P(d)</span> denotes <span class="math inline">\neg
+a</span>, which is possible because the actual world is contingent. But
+<span class="math inline">P(c)\land P(d)</span> denotes <span
+class="math inline">a\land\neg a</span>, which is impossible. Since
+<span class="math inline">c</span> and <span
+class="math inline">d</span> are distinct constants, this is a failing
+instance of Modal Freedom (signature Σ). The second constant changes no
+other verdict: <span class="math inline">d</span> denotes what <span
+class="math inline">\neg c</span> does, so every sentence of the
+signature means what one without <span class="math inline">d</span>
+means.</p>
+<p><em>General argument
+<code>arguments/sigma-true-atom-modal-freedom</code>. It requires that Σ
+has a designated relational constant <span class="math inline">c</span>
+of type <span class="math inline">\tau=\bar\sigma t</span> denoting
+<span class="math inline">\lambda\bar x\, .\,a</span>, where <span
+class="math inline">a</span> is the actual-world proposition, the unique
+true atom, and a second designated constant <span
+class="math inline">d</span> of the same type denoting <span
+class="math inline">\lambda\bar x\, .\,\neg a</span>; every other
+constant, of which there is at least one, is relational and denotes the
+top element of its type. Here: This is the interpretation. It requires
+that The actual-world proposition <span class="math inline">a</span>,
+the strongest truth, is in the domain; it is necessary at no world, and
+some arrow <span class="math inline">k</span> out of the evaluation
+object takes it to a proposition false at <span
+class="math inline">k</span>’s target (<span class="math inline">1\notin
+k\cdot a</span>). Here: The symmetry group is in the domain; from every
+world a collapser leads outside it, and a collapser carries it to the
+empty proposition. By Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 2026-12-02.</em></p>
+<h3
+id="fails-no-contingency-signature-σ-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+No Contingency (signature Σ), Witnessed Possibility, Separated
+Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
+<p>No Contingency (signature Σ) fails, since the Σ-sentence <span
+class="math inline">\forall\bar x\, .\,c\bar x</span> denotes <span
+class="math inline">a</span>, true and contingent; Witnessed Possibility
+fails for the pure formula <span class="math inline">x=\top_\tau</span>,
+witnessed by <span class="math inline">\top_\tau</span>, since <span
+class="math inline">\Diamond(c=\top_\tau)</span> is <span
+class="math inline">\Diamond\Box a</span> and <span
+class="math inline">a</span> is necessary at no world; Separated
+Structure fails with it, being equivalent to Possibly Witnessed
+Possibility; Independence (signature Σ) and Distinctness Maximalism
+(signature Σ) fail through the other relational constants: such a
+constant <span class="math inline">c&#39;</span> of type <span
+class="math inline">\tau&#39;</span> denotes what the closed pure term
+<span class="math inline">\top_{\tau&#39;}</span> denotes, and <span
+class="math inline">c&#39;=\top_{\tau&#39;}</span> is a true identity
+that C(Σ) does not prove. These two failures need only the other
+constants, not the designated ones.</p>
+<p><em>General argument <code>arguments/sigma-true-atom</code>. It
+requires that Σ has a designated relational constant <span
+class="math inline">c</span> of type <span
+class="math inline">\tau=\bar\sigma t</span> denoting <span
+class="math inline">\lambda\bar x\, .\,a</span>, where <span
+class="math inline">a</span> is the actual-world proposition, the unique
+true atom, and a second designated constant <span
+class="math inline">d</span> of the same type denoting <span
+class="math inline">\lambda\bar x\, .\,\neg a</span>; every other
+constant, of which there is at least one, is relational and denotes the
+top element of its type. Here: This is the interpretation. It requires
+that The actual-world proposition <span class="math inline">a</span>,
+the strongest truth, is in the domain; it is necessary at no world, and
+some arrow <span class="math inline">k</span> out of the evaluation
+object takes it to a proposition false at <span
+class="math inline">k</span>’s target (<span class="math inline">1\notin
+k\cdot a</span>). Here: The symmetry group is in the domain; from every
+world a collapser leads outside it, and a collapser carries it to the
+empty proposition. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s
+request, 2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The verbatim copies in ten records (finite-support,
+symmetric and full action models) stated once for the topic. Its B
+clause is now sigma-true-atom-b, which needs an arrow from which the
+actual world is out of reach. “<span class="math inline">a</span> is
+fixed by no arrow but the identity” became “some arrow does not fix
+<span class="math inline">a</span>”: in a symmetric model the
+actual-world proposition is the symmetry group, which its members fix,
+and the conclusion needs only the weaker claim.</p>
+<p><em>Revised 2026-12-12 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> Dropped the closing remark that no closed pure term
+denotes <span class="math inline">\lambda\bar x\, .\,a</span>. It is
+false in some models meeting the conditions: in the full two-object
+chain <span class="math inline">W_0\to W_1</span> the closed pure
+sentence <span class="math inline">\exists p\,(\Diamond
+p\wedge\Diamond\neg p)</span> denotes the actual-world proposition. No
+verdict depended on it (found by the Lean work of 12 December 2026).</p>
+<h3 id="fails-mckinsey.">Fails McKinsey.</h3>
+<p>Every world sees a <span class="math inline">p</span>-world and a
+<span class="math inline">\neg p</span>-world, so <span
+class="math inline">\Box\Diamond p\land\Box\Diamond\neg p</span>,
+against McKinsey.</p>
+<p><em>General argument
+<code>arguments/split-by-a-point-mckinsey</code>. It requires that For
+some point <span class="math inline">a</span> and set <span
+class="math inline">E</span> of points, the set <span
+class="math inline">p</span> of arrows <span
+class="math inline">h</span> out of the evaluation object with <span
+class="math inline">h(a)\in E</span> is in the domain, and after every
+arrow there are a later arrow in <span class="math inline">p</span> and
+a later arrow outside it. Here: <span class="math inline">a</span> any
+point, <span class="math inline">E</span> the fixed pair: every world
+sees <span class="math inline">k_0</span>, with value in the pair, and
+<span class="math inline">k_2</span>, with value outside it. By Claude
+Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.</em></p>
 <h2 id="notes">Notes</h2>
-<p>Cian Dorr’s suggestion of 29 October 2026: the one-object model symmetric-collapse-pair as <span class="math inline">W_0</span>, with a point <span class="math inline">W_1</span> added as in symmetric-two-object-all-maps. The constant maps forced by composition do not spoil BF at <span class="math inline">W_0</span>, since each agrees on any finite set with a surjective collapser. BF, Boolean Completeness, and necessarily Strong Actuality and Boolean Completeness at type <span class="math inline">t</span>, hold at <span class="math inline">W_0</span>; BF at type <span class="math inline">t</span> fails at <span class="math inline">W_1</span>.</p>
+<p>Cian Dorr’s suggestion of 29 October 2026: the one-object model
+symmetric-collapse-pair as <span class="math inline">W_0</span>, with a
+point <span class="math inline">W_1</span> added as in
+symmetric-two-object-all-maps. The constant maps forced by composition
+do not spoil BF at <span class="math inline">W_0</span>, since each
+agrees on any finite set with a surjective collapser. BF, Boolean
+Completeness, and necessarily Strong Actuality and Boolean Completeness
+at type <span class="math inline">t</span>, hold at <span
+class="math inline">W_0</span>; BF at type <span
+class="math inline">t</span> fails at <span
+class="math inline">W_1</span>.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr 29 Oct</strong> — Cian Dorr, construction of 29 October 2026, in conversation with Claude Opus 5.5 (Anthropic).</li>
-<li><strong>BC does not imply RC</strong> — Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, draft of 30 July 2026, §3.1, p. 9 (Base 2); Definitions 15–18, p. 8; Theorem 36, p. 18.</li>
+<li><strong>Dorr 29 Oct</strong> — Cian Dorr, construction of 29 October
+2026, in conversation with Claude Opus 5.5 (Anthropic).</li>
+<li><strong>BC does not imply RC</strong> — Cian Dorr, Boolean
+Completeness does not imply Rigid Comprehension, draft of 30 July 2026,
+§3.1, p. 9 (Base 2); Definitions 15–18, p. 8; Theorem 36, p. 18.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/symmetric-collapse-pair-and-point.yaml</code>
+Record:
+<code>topics/classicism/models/symmetric-collapse-pair-and-point.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — §3.1, p. 9; Definitions 15–18, p. 8; Theorem 36, p. 18. Base 2, which is the object <span class="math inline">W_0</span> here, and the hull theorem.</li>
+<li><strong>Background: Boolean Completeness does not imply Rigid
+Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply
+Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27
+pages. All page, proposition and lemma locators for this source refer to
+that draft. Parts of the draft were drafted with AI assistance; its
+mathematical claims are attributed to the author. — §3.1, p. 9;
+Definitions 15–18, p. 8; Theorem 36, p. 18. Base 2, which is the object
+<span class="math inline">W_0</span> here, and the hull theorem.</li>
 </ul>
 </body></html>

@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional OpenAI Codex (GPT-6) researchers independently checked the one-component power lift and the two readings of Frege arithmetic.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr's coalesced sum of two disagreeing extensional arithmetics, 19 October 2026.
 - The map's full group actions and singleton-individual ordinal bound.
@@ -33,4 +33,21 @@ settings:
 definition: >-
   The single-entrance counterpart of Dorr's two-component model
   [[coalesced-two-extensional-arithmetics-root]].
+meets:
+  comparable-arrows: >-
+    The arrows out of the root are its identity and the entrance.
+  comparable-arrows-everywhere: >-
+    Out of the root, the identity and the entrance; out of the component only its identity.
+  maximal-partial-order: >-
+    The worlds are the identity and the entrance, which sees only itself.
+  maximal-partial-order-everywhere: >-
+    At the root as in maximal-partial-order; the component has one world.
+  dead-end-arrow: >-
+    The entrance, the component having only its identity.
+  dead-end-arrows-everywhere: >-
+    The entrance out of the root, and the identity of the component.
+  directed-arrows: >-
+    Every arrow out of the root leads to the entrance.
+  directed-arrows-everywhere: >-
+    Out of the root every arrow leads to the entrance; the component has one arrow.
 arguments: []

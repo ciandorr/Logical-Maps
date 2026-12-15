@@ -11,3 +11,8 @@ text: >-
   this is a failing instance of Modal Freedom (signature Σ). The second constant changes no other
   verdict: $d$ denotes what $\neg c$ does, so every sentence of the signature means what one without
   $d$ means.
+# cloud/r3-sigma-interpretations (12 December 2026): proved in Lean (Classicism/MapR3Arguments.lean),
+# for every intensional action model meeting the conditions.
+lean:
+- fails: modal-freedom-signature-r
+  ref: Classicism.Map.Arguments.sigma_true_atom_modal_freedom.modal_freedom_signature_r

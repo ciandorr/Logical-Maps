@@ -11,11 +11,15 @@
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
 - **□Well-Ordering.** Necessarily, every type, including e, is well-ordered by some relation.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
+- **McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **□McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
 - **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **Axiom of Infinity (type t).** There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
 - **Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **□Intensional Choice.** Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.
+- **Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **□Grz.** Necessarily, every truth could be true and necessarily impossible if false.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **□Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
 - **□Transversal Choice.** Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.
@@ -28,13 +32,15 @@
 - **¬ ND (type t).** Distinct propositions are necessarily distinct.
 - **¬ 5.** Every possible proposition is necessarily possible.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
-- **¬ Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **¬ □Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
 - **¬ □Potential Infinity (type t).** Necessarily, for every natural number there could be at least that many propositions.
+- **¬ Finite Rigidity.** Every rigid relation, including a proposition, is finite.
 - **¬ □Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **¬ □Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
+- **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
@@ -88,7 +94,7 @@ At $W_0$ extensional fullness makes a well-order of the domain at the identity a
 
 *Address: `finite-support-cantor-fan#well-ordering`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.*
 
-### Fails Boolean Completeness (type t), Countable Boolean Completeness, Mathematical Possibilism, B for pure sentences.
+### Fails Boolean Completeness (type t), Countable Boolean Completeness (type t), Mathematical Possibilism, B for pure sentences.
 
 The propositions at $W_0$ are $\{1_{W_0}\}$ or not with a clopen subset of Cantor space, so the family $a_{2m}$ of finite-support-sections-and-projection has no least upper bound; it is countable relative to $e$, the numerals at $e$ being standard and distinct, and the relation pairing $a_{2m}$ with the $m$th numeral being an extension. $\{1_{W_0}\}$ is the only atom, so no proposition has exactly four below it, though $\bot$, $\{1_{W_0}\}$, its negation and $\top$ form a complete algebra. And there are at least three individuals at $W_0$ and not at $V$, which every $k_u$ sees alone.
 
@@ -111,6 +117,30 @@ Let $v$ and $n$ be as the condition says. By the argument boundedly-many-individ
 As for individuals (the argument boundedly-many-individuals-somewhere), at type $t$. With $v$ and $n$ as the condition says, the numeral $\operatorname{Suc}^{n+1}_t\mathbf 0_t$ is a finite cardinality at $v$ and holds of no property of propositions at the identity arrow of any object reachable from $v$, so Potential Infinity (type $t$) fails at the identity arrow of $v$, and at the arrow into $v$; its necessitation fails at the evaluation point. No choice is used.
 
 *General argument `arguments/boundedly-many-propositions-somewhere`. It requires that There are an object $v$ reachable from the evaluation point and a natural number $n$ such that every object reachable from $v$ has at most $n$ propositions. Here: The terminal object $V$, reached by every $k_u$, has the two propositions $\varnothing$ and $\{1_V\}$, and only its identity leaves it. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
+
+### Holds McKinsey.
+
+At a dead end $h$ the only world seen is $h$ itself, so for every proposition $p$ at the evaluation object, $\Box p$ holds at $h$ if $p$ does and $\Box\neg p$ if not. So $\Diamond(\Box p\lor\Box\neg p)$ holds at the evaluation point for every $p$: the settled form of McKinsey. No fullness is needed.
+
+*General argument `arguments/dead-end-mckinsey`. It requires that Some arrow $h$ out of the evaluation object is a dead end, a world that sees only itself: $m\circ h=h$ for every arrow $m$ out of its target. Here: Each $k_u$, since $V$ has only its identity. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □McKinsey.
+
+The argument dead-end-mckinsey at the identity of every reachable object gives McKinsey there; a closed sentence holds at an arrow out of the evaluation object just when it holds at the identity of the arrow's target, so McKinsey is necessary.
+
+*General argument `arguments/dead-end-necessary-mckinsey`. It requires that Out of every object reachable from the evaluation point there is a dead-end arrow $h$, with $m\circ h=h$ for every arrow $m$ out of its target. Here: Each $k_u$ out of $W_0$; the identity of $V$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Fails Finite Rigidity.
+
+Call an intension *codomain-constant* if its value at an arrow depends only on the arrow's codomain. Transport keeps such an entity codomain-constant, with the same value at each codomain. Let $C$ be the codomain-constant entity of type $(et)t$ whose value at each arrow is the set of codomain-constant properties of individuals at the arrow's codomain. $C$ is rigid. It is persistent, since transport keeps a property codomain-constant. For inextensibility at a world $k$ into $U$: every codomain-constant property $B$ at $U$ is $k\cdot Y$ for the codomain-constant $Y$ at the evaluation object whose value at an arrow is $B$'s value at that arrow's codomain (empty at codomains not reachable from $U$), and $Y$ is a current member of $C$; so a tester necessarily true of the members of $C$ is true at $k$ of every member of $C$ there, and likewise at every world. The actual extension of $C$ is infinite, since each set of the infinitely many individuals is the value at the identity of a codomain-constant property. Nor is $C$ [[finite-relations|finite]] in the model: the codomain-constant property of cardinalities true, at each arrow, of those that hold at the identity of its codomain only of relations with finite extension there holds of $\mathbf 0$ and is closed under successor, so a finite cardinality holding of $C$ would give it a finite extension. So Finite Rigidity fails at type $(et)t$.
+
+*General argument `arguments/finite-rigidity-codomain-constants-individuals`. It requires that At every object reachable from the evaluation point, the domain contains every intension whose value at an arrow depends only on the arrow's codomain. Here: An intension depending only on the codomain is pinned down by $\varnothing$, and the model is ideally full. It requires that There are infinitely many individuals at the evaluation world. Here: The individuals at $W_0$ are the natural numbers. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.*
+
+### Fails Finite Rigidity.
+
+As in [[finite-rigidity-codomain-constants-individuals]], with propositions in place of individuals: the codomain-constant entity $C$ of type $(tt)t$ whose value at each arrow is the set of codomain-constant properties of propositions at the arrow's codomain is rigid, its actual extension is infinite since each set of the infinitely many propositions is the value at the identity of such a property, and it is not [[finite-relations|finite]] in the model. So Finite Rigidity fails at type $(tt)t$.
+
+*General argument `arguments/finite-rigidity-codomain-constants-propositions`. It requires that At every object reachable from the evaluation point, the domain contains every intension whose value at an arrow depends only on the arrow's codomain. Here: An intension depending only on the codomain is pinned down by $\varnothing$, and the model is ideally full. It requires that There are infinitely many propositions at the evaluation world. Here: The clopen subsets of Cantor space. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.*
 
 ### Fails □Axiom of Infinity (type e).
 
@@ -142,6 +172,18 @@ For each object $U$ and type $\sigma$ fix a well-ordering $<_U$ of the domain $D
 
 *General argument `arguments/intensional-choice-well-ordering`. It requires that At every object reachable from the evaluation point, the domain contains every intension whose value at an arrow depends only on the arrow's codomain. Here: An intension depending only on the codomain is pinned down by $\varnothing$, and the model is ideally full. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, at Cian Dorr's suggestion, 2026-10-03.*
 
+### Holds Grz.
+
+Let $p$ be a proposition true at the evaluation point, and $x$ a maximal member of the set of worlds where $p$ holds. If a world $y$ after $x$ had $\neg p$ and a world $z$ after $y$ had $p$, then $z$ would be after $x$ and in the set, so $z=x$ by maximality; then $x$ and $y$ are each after the other, so $y=x$ by antisymmetry, against $\neg p$ at $y$. So $p\land\Box(\neg p\to\Box\neg p)$ holds at $x$, and Grz holds. Grz is valid on such a frame, so no fullness is needed: it holds whatever propositions the domain contains. Maximal members are taken outright, so no choice is used.
+
+*General argument `arguments/maximal-partial-order-grz`. It requires that The arrows out of the evaluation object, each seeing its later arrows $m\circ h$, form a partial order in which every nonempty set of arrows has a maximal member: no two distinct arrows are each later than the other, and every nonempty set contains an arrow after which no other member of the set comes. Here: The arrows out of $W_0$ are its identity and the dead ends $k_u$, each after the identity: a set containing some $k_u$ has it as a maximal member, and otherwise it is the identity alone. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □Grz.
+
+The argument maximal-partial-order-grz at the identity of every reachable object gives Grz there, so Grz is necessary.
+
+*General argument `arguments/maximal-partial-order-necessary-grz`. It requires that At every object reachable from the evaluation point, the arrows out of it form a partial order in which every nonempty set has a maximal member, as in maximal-partial-order. Here: At $W_0$ as stated; $V$ has only its identity. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
 ### Holds Truths are ND-necessary.
 
 For a true $p$, $a\le p$, since $a$ entails every truth. Take $q:=a$ in the definition of $\Box_{\ne}p$: at a world in $a$, $p$ holds; at a world outside $a$, $\Diamond a$ fails. So every truth is $\Box_{\ne}$-necessary.
@@ -171,6 +213,12 @@ Let $v$ be any object reachable from the evaluation point and $\mathfrak R$ a re
 *General argument `arguments/second-order-analysis-extensionally-full`. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: At $W_0$ the identity is the only arrow into $W_0$, so an intension with any value at the identity and $\varnothing$ at the $k_u$ is pinned down by $\varnothing$; at $V$ the domain is full. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.*
 
 *Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:* Reworded for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The verdict is unchanged. Huntington's theorem is no longer used: the structure is standard because its numbers are the closure of zero under successor and its reals correspond to all the sets of them.
+
+### Fails .2.
+
+$\Diamond\Box p\land\Diamond\Box\neg p$ holds at the evaluation point, against .2.
+
+*General argument `arguments/separated-by-a-point-dot-two`. It requires that For some point $a$ and set $E$ of points, the set $p$ of arrows $h$ out of the evaluation object with $h(a)\in E$ is in the domain, some arrow has all its later arrows in $p$, and some arrow has all its later arrows outside $p$. Here: $a=0$, $E=\{0\}$: $k_u$ with $u(0)=0$ is a dead end inside $p$, $k_u$ with $u(0)=1$ one outside it. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
 

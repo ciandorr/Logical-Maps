@@ -8,7 +8,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 14 October 2026
   checked_by: []
   date: '2026-10-14'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr and Claude Fable 5.1 (Anthropic), conversation of 14 October 2026 (transcript in the private
   notes); writeups/full-double-retraction-glued-constants.md.
@@ -55,6 +55,18 @@ purpose: >-
   adjoining the free sites of [[full-free-monoid-glued-constants]] to Cian Dorr's two-object retract with two
   retractions, [[full-two-object-double-retraction]].
 meets:
+  undirected-arrows: >-
+    $f_1$ and $f_2$: no reduction reaches the first syllable of a reduced word, so $m\circ f_1\ne m^{\prime}\circ f_2$.
+  undirected-arrows-somewhere: >-
+    At $W_0$, as in undirected-arrows.
+  incomparable-arrows: >-
+    $f_1$ and $f_2$, as in undirected-arrows.
+  incomparable-arrows-somewhere: >-
+    At $W_0$, as in incomparable-arrows.
+  split-proposition: >-
+    The set of arrows whose reduced word has a last syllable beginning with $f_1$, a proposition since the model is full: after any arrow come one into $W_0$ (via $j_1$ if needed) followed by $f_1$, in it, and followed by $f_2$, not.
+  split-proposition-somewhere: >-
+    At $W_0$, as in split-proposition.
   infinitely-many-propositions-everywhere: >-
     The model is full, and infinitely many arrows leave each object: the words $f_k$ at $W_0$, and
     $f_k\circ j_1$ at $W_1$.
@@ -91,6 +103,14 @@ meets:
     and neither $\mathcal C$ nor $F$ has a non-identity invertible element ($h\circ j_i=e_i\ne1$).
   irreversible-arrow: 'The world $f_1$: no arrow $x$ has $x\circ f_1=1_{W_0}$, so no world after $f_1$
     makes the actual-world proposition true.'
+  recurrent-arrow-colouring: >-
+    Colour an arrow out of $W_0$ by $n$ if it ends at $W_0$ and the letter of its reduced word applied
+    last is the free generator $f_{n+1}$, and by $0$ otherwise. After an arrow $h$ ending at $W_0$ comes
+    $f_{n+1}\circ h$, and after one ending at $W_1$ comes $f_{n+1}\circ j_1\circ h$; in both $f_{n+1}$
+    is applied last and does not cancel, $F$ being free. The model is full, so the entities carried by
+    the colouring are in the domain.
+  individuals-settled-for-analysis: >-
+    (a): there is one individual at every object.
 sigma_scope: "any countable Σ with a propositional constant"
 arguments:
 - id: witnessed-possibility
@@ -142,6 +162,12 @@ notes: 'Built on 14 October 2026 to separate Witnessed Possibility from Separate
 lean:
   param: Classicism.Meta.Intensional.doubleRetractionSites
   meets:
+    undirected-arrows: Classicism.Meta.Intensional.FreeMonoidMembers.dr_undirected
+    undirected-arrows-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.dr_undirected_somewhere
+    incomparable-arrows: Classicism.Meta.Intensional.FreeMonoidMembers.dr_incomparable
+    incomparable-arrows-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.dr_incomparable_somewhere
+    split-proposition: Classicism.Meta.Intensional.FreeMonoidMembers.dr_split
+    split-proposition-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.dr_split_somewhere
     identity-singletons: Classicism.Meta.Intensional.DoubleRetractionSites.identity_singletons
     one-individual: Classicism.Meta.Intensional.DoubleRetractionSites.one_individual
     infinitely-many-propositions: Classicism.Meta.Intensional.DoubleRetractionSites.infinitely_many_propositions
@@ -150,6 +176,8 @@ lean:
     returning-arrow: Classicism.Meta.Intensional.DoubleRetractionSites.returning
     separated-retractions: Classicism.Meta.Intensional.DoubleRetractionSites.separated
     unretracted-arrow: Classicism.Meta.Intensional.DoubleRetractionSites.unretracted
+    # cloud/l6-topic-arguments (12 December 2026)
+    rigid-haecceity-disjunctions: Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.doubleRetractionSites))
   verdicts:
   - holds: witnessed-possibility-r
     ref: Classicism.Map.Models.full_double_retraction_glued_constants.witnessed_possibility_r

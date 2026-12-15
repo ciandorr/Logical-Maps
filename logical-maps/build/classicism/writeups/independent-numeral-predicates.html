@@ -327,22 +327,163 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>An independent relation preserving a model&#x27;s pure theory</h1></header><p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</p>
-<p>Let <span class="math inline">M</span> be a C-model. Suppose that for one of <span class="math inline">\sigma=e,t</span> the standard Frege numerals <span class="math inline">0_\sigma,S_\sigma0_\sigma,\ldots</span> are pairwise distinct entities at the evaluation point. There is a model with exactly the same complete pure theory and one nonlogical relational constant <span class="math inline">c</span> in which Independence holds and Witnessed Possibility fails. If <span class="math inline">M</span> satisfies pure B, the new model satisfies signature B. If <span class="math inline">M</span> satisfies No Pure Contingency, it satisfies No Contingency for the signature and Modal Freedom.</p>
-<p><strong>The infinite family.</strong> Write <span class="math inline">\nu_\sigma=(\sigma t)t</span>, and introduce <span class="math inline">c</span> at type <span class="math inline">\nu_\sigma t</span>. For each external natural <span class="math inline">j</span> let <span class="math inline">H_j=\lambda y^{\nu_\sigma}.(y=\bar j_\sigma)</span>. These are closed pure terms. The <span class="math inline">H_j</span> are pairwise distinct at the designated point, by application to one of the two numerals. Each <span class="math inline">H_j</span> is nonempty at every future point because <span class="math inline">\bar j_\sigma</span> belongs to its own singleton.</p>
-<p>The numerical hypothesis follows if for each standard <span class="math inline">k</span> there can be at least <span class="math inline">k</span> distinct <span class="math inline">\sigma</span>-entities. In a point with sufficiently many entities, take a property with exactly <span class="math inline">j</span> instances by a finite disjunction of haecceities. It satisfies <span class="math inline">\bar j_\sigma</span> and fails every different standard numeral. A present identity between two of the closed numerals would persist to that point, which is impossible. The Infinity Schema at <span class="math inline">\sigma</span> supplies the required finite configurations at the source itself. Potential Infinity supplies them at accessible points. Possible Infinity also suffices since an actually infinite carrier in the quantified sense cannot be exhausted by any standard finite list.</p>
-<p><strong>Compactness.</strong> Take the full pure theory of the designated point, together with <span class="math inline">c\ne A</span> for every closed pure <span class="math inline">A</span> of the type of <span class="math inline">c</span>, and <span class="math inline">\Box\exists y\,cy</span>. Add the signature B schema when <span class="math inline">M</span> satisfies pure B, and the signature No Contingency schema when it satisfies No Pure Contingency. In a finite part of this theory only finitely many <span class="math inline">A</span> are forbidden. Each equals at most one <span class="math inline">H_j</span> at the source. Interpret <span class="math inline">c</span> by some <span class="math inline">H_j</span> outside this finite list. Substituting this single closed pure term throughout each signature sentence turns every requested B or No Contingency instance into an instance of the corresponding pure schema. The entire finite part holds.</p>
-<p>Finitary Henkin compactness gives a model of the joint theory. Its only nonlogical symbol is <span class="math inline">c</span>, so every instance of Independence is one of the inequalities included above. The pure formula <span class="math inline">\neg\exists y\,Xy</span> has a current witness, the bottom predicate, and its instance at <span class="math inline">c</span> is impossible. This refutes Witnessed Possibility. Equality of the complete pure theories preserves both positive and negative pure schematic verdicts, as failure of a schema has a particular false instance. Where the source construction uses a relative consistency hypothesis, the finite-substitution argument uses the same hypothesis. Compactness concerns the Henkin theory in the external metatheory.</p>
-<p>For Modal Freedom there is a further observation applying to any one-constant signature. In an instance with disjoint tuples of constants, at least one of the two formulas is closed and pure. If No Pure Contingency holds, its possibility implies its necessity. Conjoining it to the other formula therefore preserves that formula’s possibility.</p>
-<p><strong>Two finite models.</strong> A different construction applies to the default models on a point and three individuals, both the <a class="xref" data-xref="symmetry-constrained-full-point-and-three-forward" data-default="1" href="symmetry-constrained-full-point-and-three-forward.html">Symmetry-constrained full model: a one-point object, its maps into three individuals, and their permutations</a> and the <a class="xref" data-xref="symmetry-constrained-full-point-and-three" data-default="1" href="symmetry-constrained-full-point-and-three.html">Symmetry-constrained full model: a one-point object and all maps to three individuals</a>. Their root has one individual <span class="math inline">a</span>, with entrances <span class="math inline">h_0,h_1</span> into the same old object carrying <span class="math inline">a</span> to different individuals. Take the rooted category whose objects are arrows <span class="math inline">f</span> from the source and whose arrows out of <span class="math inline">f</span> are the old continuations <span class="math inline">k</span>, leading to <span class="math inline">kf</span>. Use the old domains at the target of <span class="math inline">f</span>, their original transport and the original truth evaluation. Each old continuation is available at its corresponding copy, so induction on pure terms, including quantification and necessity, gives the old denotations. This also preserves literal identity at each type.</p>
-<p>In this rooted model interpret the sole predicate <span class="math inline">c^{et}</span> at every <span class="math inline">f</span> by the haecceity of <span class="math inline">f(a)</span>. These interpretations are coherent under continuation. If <span class="math inline">c</span> equalled a closed pure predicate at the root, their transports along <span class="math inline">h_0,h_1</span> would agree. The closed pure term has the same old denotation at their common target, whereas the haecceities of <span class="math inline">h_0(a)</span> and <span class="math inline">h_1(a)</span> differ. Thus Independence holds. Once again <span class="math inline">c</span> is necessarily nonempty, and the empty-predicate instance refutes Witnessed Possibility.</p>
-<h2 id="two-independent-disjoint-proposition-names">Two independent disjoint proposition names</h2>
-<p><em>The model this section supported, independent-disjoint-propositions, was retired on 2 December 2026: the independent-pair interpretations of the <a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">ideally full</a>, symmetric and full action model groups refute everything it refuted. The argument is kept for the record.</em></p>
-<p>Let a pure action model have infinitely many propositions at its evaluation point. There is a model with the same complete pure theory and exactly two nonlogical constants <span class="math inline">c,d</span> of type <span class="math inline">t</span>, satisfying Independence but refuting Modal Freedom, No Contingency for the signature, and Witnessed Possibility.</p>
-<p>An infinite Boolean algebra has arbitrarily large finite families of pairwise disjoint nonzero elements. Otherwise take one of maximum size. Its join is top, and each member is an atom, since a nonzero remainder or a further split would enlarge the family. Every element would be the join of some subfamily and the algebra would be finite.</p>
-<p>For a finite list of <span class="math inline">m</span> Independence instances choose such a family <span class="math inline">a_1,\ldots,a_k</span> with <span class="math inline">k&gt;m+1</span>. Consider the <span class="math inline">k(k-1)</span> assignments <span class="math inline">c=a_i</span>, <span class="math inline">d=a_j</span> for <span class="math inline">i\ne j</span>. Each forbidden equation is either that one of these names equals a closed pure term, or that it equals a closed pure function of the other name. For each fixed value of the other name there is at most one forbidden value; at most <span class="math inline">k</span> pairs are lost per equation. Some pair therefore avoids every equation. Name this pair in the category of arrows from the evaluation point as in the finite construction above, transporting both values from the source. Compactness applied to the complete pure theory, all Independence instances, <span class="math inline">c\ne\bot</span>, <span class="math inline">d\ne\bot</span> and <span class="math inline">c\land d=\bot</span> gives the claimed model.</p>
-<p>Both names are possible and their conjunction is impossible, contradicting Modal Freedom with the disjoint one-variable formulas <span class="math inline">P(x)=x</span> and <span class="math inline">Q(y)=y</span>. Each name is contingent since the other is nonzero and disjoint from it. The pure conjunction <span class="math inline">x\land y</span> has the actual witness pair <span class="math inline">(\top,\top)</span>, whereas its instance at <span class="math inline">(c,d)</span> is impossible. This is the failing Witnessed Possibility instance.</p>
+<p>Let <span class="math inline">M</span> be a C-model. Suppose that for
+one of <span class="math inline">\sigma=e,t</span> the standard Frege
+numerals <span
+class="math inline">0_\sigma,S_\sigma0_\sigma,\ldots</span> are pairwise
+distinct entities at the evaluation point. There is a model with exactly
+the same complete pure theory and one nonlogical relational constant
+<span class="math inline">c</span> in which Independence holds and
+Witnessed Possibility fails. If <span class="math inline">M</span>
+satisfies pure B, the new model satisfies signature B. If <span
+class="math inline">M</span> satisfies No Pure Contingency, it satisfies
+No Contingency for the signature and Modal Freedom.</p>
+<p><strong>The infinite family.</strong> Write <span
+class="math inline">\nu_\sigma=(\sigma t)t</span>, and introduce <span
+class="math inline">c</span> at type <span
+class="math inline">\nu_\sigma t</span>. For each external natural <span
+class="math inline">j</span> let <span class="math inline">H_j=\lambda
+y^{\nu_\sigma}.(y=\bar j_\sigma)</span>. These are closed pure terms.
+The <span class="math inline">H_j</span> are pairwise distinct at the
+designated point, by application to one of the two numerals. Each <span
+class="math inline">H_j</span> is nonempty at every future point because
+<span class="math inline">\bar j_\sigma</span> belongs to its own
+singleton.</p>
+<p>The numerical hypothesis follows if for each standard <span
+class="math inline">k</span> there can be at least <span
+class="math inline">k</span> distinct <span
+class="math inline">\sigma</span>-entities. In a point with sufficiently
+many entities, take a property with exactly <span
+class="math inline">j</span> instances by a finite disjunction of
+haecceities. It satisfies <span class="math inline">\bar j_\sigma</span>
+and fails every different standard numeral. A present identity between
+two of the closed numerals would persist to that point, which is
+impossible. The Infinity Schema at <span
+class="math inline">\sigma</span> supplies the required finite
+configurations at the source itself. Potential Infinity supplies them at
+accessible points. Possible Infinity also suffices since an actually
+infinite carrier in the quantified sense cannot be exhausted by any
+standard finite list.</p>
+<p><strong>Compactness.</strong> Take the full pure theory of the
+designated point, together with <span class="math inline">c\ne A</span>
+for every closed pure <span class="math inline">A</span> of the type of
+<span class="math inline">c</span>, and <span
+class="math inline">\Box\exists y\,cy</span>. Add the signature B schema
+when <span class="math inline">M</span> satisfies pure B, and the
+signature No Contingency schema when it satisfies No Pure Contingency.
+In a finite part of this theory only finitely many <span
+class="math inline">A</span> are forbidden. Each equals at most one
+<span class="math inline">H_j</span> at the source. Interpret <span
+class="math inline">c</span> by some <span
+class="math inline">H_j</span> outside this finite list. Substituting
+this single closed pure term throughout each signature sentence turns
+every requested B or No Contingency instance into an instance of the
+corresponding pure schema. The entire finite part holds.</p>
+<p>Finitary Henkin compactness gives a model of the joint theory. Its
+only nonlogical symbol is <span class="math inline">c</span>, so every
+instance of Independence is one of the inequalities included above. The
+pure formula <span class="math inline">\neg\exists y\,Xy</span> has a
+current witness, the bottom predicate, and its instance at <span
+class="math inline">c</span> is impossible. This refutes Witnessed
+Possibility. Equality of the complete pure theories preserves both
+positive and negative pure schematic verdicts, as failure of a schema
+has a particular false instance. Where the source construction uses a
+relative consistency hypothesis, the finite-substitution argument uses
+the same hypothesis. Compactness concerns the Henkin theory in the
+external metatheory.</p>
+<p>For Modal Freedom there is a further observation applying to any
+one-constant signature. In an instance with disjoint tuples of
+constants, at least one of the two formulas is closed and pure. If No
+Pure Contingency holds, its possibility implies its necessity.
+Conjoining it to the other formula therefore preserves that formula’s
+possibility.</p>
+<p><strong>Two finite models.</strong> A different construction applies
+to the default models on a point and three individuals, both the
+<a class="xref" data-xref="symmetry-constrained-full-point-and-three-forward" data-default="1" href="symmetry-constrained-full-point-and-three-forward.html">Symmetry-constrained
+full model: a one-point object, its maps into three individuals, and
+their permutations</a> and the
+<a class="xref" data-xref="symmetry-constrained-full-point-and-three" data-default="1" href="symmetry-constrained-full-point-and-three.html">Symmetry-constrained
+full model: a one-point object and all maps to three individuals</a>.
+Their root has one individual <span class="math inline">a</span>, with
+entrances <span class="math inline">h_0,h_1</span> into the same old
+object carrying <span class="math inline">a</span> to different
+individuals. Take the rooted category whose objects are arrows <span
+class="math inline">f</span> from the source and whose arrows out of
+<span class="math inline">f</span> are the old continuations <span
+class="math inline">k</span>, leading to <span
+class="math inline">kf</span>. Use the old domains at the target of
+<span class="math inline">f</span>, their original transport and the
+original truth evaluation. Each old continuation is available at its
+corresponding copy, so induction on pure terms, including quantification
+and necessity, gives the old denotations. This also preserves literal
+identity at each type.</p>
+<p>In this rooted model interpret the sole predicate <span
+class="math inline">c^{et}</span> at every <span
+class="math inline">f</span> by the haecceity of <span
+class="math inline">f(a)</span>. These interpretations are coherent
+under continuation. If <span class="math inline">c</span> equalled a
+closed pure predicate at the root, their transports along <span
+class="math inline">h_0,h_1</span> would agree. The closed pure term has
+the same old denotation at their common target, whereas the haecceities
+of <span class="math inline">h_0(a)</span> and <span
+class="math inline">h_1(a)</span> differ. Thus Independence holds. Once
+again <span class="math inline">c</span> is necessarily nonempty, and
+the empty-predicate instance refutes Witnessed Possibility.</p>
+<h2 id="two-independent-disjoint-proposition-names">Two independent
+disjoint proposition names</h2>
+<p><em>The model this section supported,
+independent-disjoint-propositions, was retired on 2 December 2026: the
+independent-pair interpretations of the
+<a class="xref" data-xref="pinning" href="../index.html#background/models/pinning">ideally
+full</a>, symmetric and full action model groups refute everything it
+refuted. The argument is kept for the record.</em></p>
+<p>Let a pure action model have infinitely many propositions at its
+evaluation point. There is a model with the same complete pure theory
+and exactly two nonlogical constants <span
+class="math inline">c,d</span> of type <span
+class="math inline">t</span>, satisfying Independence but refuting Modal
+Freedom, No Contingency for the signature, and Witnessed
+Possibility.</p>
+<p>An infinite Boolean algebra has arbitrarily large finite families of
+pairwise disjoint nonzero elements. Otherwise take one of maximum size.
+Its join is top, and each member is an atom, since a nonzero remainder
+or a further split would enlarge the family. Every element would be the
+join of some subfamily and the algebra would be finite.</p>
+<p>For a finite list of <span class="math inline">m</span> Independence
+instances choose such a family <span
+class="math inline">a_1,\ldots,a_k</span> with <span
+class="math inline">k&gt;m+1</span>. Consider the <span
+class="math inline">k(k-1)</span> assignments <span
+class="math inline">c=a_i</span>, <span class="math inline">d=a_j</span>
+for <span class="math inline">i\ne j</span>. Each forbidden equation is
+either that one of these names equals a closed pure term, or that it
+equals a closed pure function of the other name. For each fixed value of
+the other name there is at most one forbidden value; at most <span
+class="math inline">k</span> pairs are lost per equation. Some pair
+therefore avoids every equation. Name this pair in the category of
+arrows from the evaluation point as in the finite construction above,
+transporting both values from the source. Compactness applied to the
+complete pure theory, all Independence instances, <span
+class="math inline">c\ne\bot</span>, <span
+class="math inline">d\ne\bot</span> and <span class="math inline">c\land
+d=\bot</span> gives the claimed model.</p>
+<p>Both names are possible and their conjunction is impossible,
+contradicting Modal Freedom with the disjoint one-variable formulas
+<span class="math inline">P(x)=x</span> and <span
+class="math inline">Q(y)=y</span>. Each name is contingent since the
+other is nonzero and disjoint from it. The pure conjunction <span
+class="math inline">x\land y</span> has the actual witness pair <span
+class="math inline">(\top,\top)</span>, whereas its instance at <span
+class="math inline">(c,d)</span> is impossible. This is the failing
+Witnessed Possibility instance.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.5, pp. 37–39, signature schemata.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §2.5,
+pp. 37–39, signature schemata.</li>
 </ul>
 </body></html>

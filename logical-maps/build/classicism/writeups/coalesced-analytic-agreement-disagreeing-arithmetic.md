@@ -19,6 +19,7 @@
 - **¬ Infinity Schema (type e).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ □Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
 - **¬ Modalized Relational Choice.** Every necessarily serial relation is entailed by a necessarily functional relation.
+- **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
@@ -57,6 +58,12 @@ With a singleton individual throughout, uniform extensional order and field tabl
 Its first generic-class component has a serial scalar relation asking for a different classmate. A transposition fixing a selector pin and its input exchanges the chosen output with a fresh member. The unrestricted actual extension at the outer source gives local choice. The accessible failure prevents both boxed and modalized Relational Choice.
 
 *Write-up: [analysis-with-disagreeing-arithmetic](analysis-with-disagreeing-arithmetic.html). Address: `coalesced-analytic-agreement-disagreeing-arithmetic#generic-classmate-choice`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Fails Grz.
+
+Let Grz fail at the point of $C$ for $q$: $q$ holds there, and after every $q$-world of $C$ some $\neg q$-world is followed by a $q$-world. Let $p$ be true at the root, $q$ in $C$ and false elsewhere. The $p$-worlds after the root are the root and the $q$-worlds of $C$; neither witnesses Grz, since the root sees the point of $C$ and so the pattern that follows it. So Grz fails at the root.
+
+*From the group *Coalesced sums*, shared argument `coalesced-sums#component-fails-grz-root`. It requires that The root's only arrow to itself is its identity; every other arrow out of it is an entrance into a component followed by an arrow of that component; no arrow returns to the root. A root proposition holds at such an arrow just when its transport along the entrance, a proposition of the component, holds at the component arrow. Here: Definition E.2: the root has only its identity loop, every other arrow out of it is a distinguished arrow followed by a component arrow, and the components have no arrows back; a root entity is its actual extension with its transports. It requires that For each component $C$ and proposition $q$ of $C$ at the point its entrance reaches, some root proposition is true at the root, has transport $q$ into $C$, and is false throughout every other component. Here: Choose $q$ for $C$, the false proposition for every other component, and truth at the root. It requires that Grz fails at the point of some component that its entrance reaches. Here: $K_0$ is a one-object group model with infinitely many propositions: its worlds form a single cluster, and a proposition true at its root and false somewhere refutes Grz there. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Holds Relational Choice.
 

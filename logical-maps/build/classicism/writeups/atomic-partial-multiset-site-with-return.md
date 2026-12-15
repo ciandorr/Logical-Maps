@@ -17,7 +17,7 @@
 - **¬ Relational Choice.** Every serial binary relation has a functional subrelation.
 - **¬ Weakly Rigid Power.** If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
-- **¬ Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ □Truths are two-hat necessary.** Necessarily, every truth is two-hat necessary. In C this is the identity $\hat{\hat\Box}=\lambda p\, .\,p$.
@@ -55,7 +55,7 @@ Any ordinary instantiation at a site splits on two finite tags. A self-atom can 
 
 *Write-up: [atomic-partial-injection-and-multiset-returns](atomic-partial-injection-and-multiset-returns.html). From the group *Split-return roots over stages*, shared argument `atomic-partial-injection-and-multiset-returns#unique-returns`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
 
-### Fails Actuality, Transversal, Transversal Choice, Relational Choice, Weakly Rigid Power, Rigid Power, Countable Boolean Completeness, Boolean Completeness (type t).
+### Fails Actuality, Transversal, Transversal Choice, Relational Choice, Weakly Rigid Power, Rigid Power, Countable Boolean Completeness (type t), Boolean Completeness (type t).
 
 The bounded partial injections obstruct class selectors, classmate choice and coextension representatives. Every currently true scalar splits at finite tags. The even tags give a countable family with no join. Grafting an uncountably indexed family of words onto distinct multiset addresses obstructs both powers of an explicitly rigid bound.
 

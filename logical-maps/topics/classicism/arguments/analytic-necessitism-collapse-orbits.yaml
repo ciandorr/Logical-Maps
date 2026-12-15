@@ -15,3 +15,22 @@ text: >-
   all parameters fixed, a real number structure on the $Y_A$ by constant relations is one at every world,
   rigid with necessarily distinct instances, and the constant intensions of the sets of its constant
   relations are represented powers. So Analytic Necessitism and its second-order form hold.
+withdrawn:
+  date: '2026-12-12'
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, after the report of a subagent (M6)
+  reason: >-
+    Analytic Necessitism and its second-order form are schemas, one sentence for each type $\sigma$, and
+    hold only if every instance does. The argument builds a rigid real number structure at $tt$ alone, so it
+    proves only that instance. The instances at other types are not settled by it, and at the base types
+    they can fail: in a one-object model the only propositions fixed by every arrow are $\bot$ and $\top$,
+    so constant intensions cannot carry a rigid continuum at type $t$, and where arrows collapse
+    individuals none is possible at type $e$ (as in the graded-maps models, whose own argument refutes the
+    instance at $e$ and so conflicted with this one). The construction is kept: it still gives the instance
+    at its type, and with it, by categoricity across types ([[real-structures-isomorphic]]), the necessity
+    of every (second-order) analytical sentence at every type, which other arguments already record.
+notes: >-
+  Pointer added 12 December 2026 by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr: the orbit
+  construction is now run at every relational type with an argument type other than $e$, and the
+  instances at $e$, $t$ and $e^mt$ are shown vacuous, in analytic-necessitism-symmetric-few-fixed-
+  entities (one object) and analytic-necessitism-invariant-codomain-intensions (several). See the
+  write-up analytic-necessitism-instance-by-instance.

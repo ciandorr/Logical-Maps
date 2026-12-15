@@ -1,6 +1,6 @@
 id: tame-rigidity-r
 name: Tame Rigidity
-category: comprehension
+category: rigidity
 statement: Every weakly rigid relation, including a proposition, is rigid.
 formal: $\forall F^{\bar\sigma t}\, .\,\operatorname{WeaklyRigid}(F)\to\operatorname{Rigid}(F)$
 date: '2026-10-02'

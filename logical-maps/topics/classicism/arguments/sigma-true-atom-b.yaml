@@ -13,3 +13,8 @@ revisions:
   by: Claude Opus 5.5 (Anthropic), at Cian Dorr's direction
   note: >-
     The B clause of the records' Σ-as-true-atom argument, stated once for the topic.
+# cloud/r3-sigma-interpretations (12 December 2026): proved in Lean (Classicism/MapR3Arguments.lean),
+# for every intensional action model meeting the conditions.
+lean:
+- fails: signature-b-r
+  ref: Classicism.Map.Arguments.sigma_true_atom_b.signature_b_r

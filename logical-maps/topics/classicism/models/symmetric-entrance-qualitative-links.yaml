@@ -149,6 +149,9 @@ lean:
   - fails: barcan-relational
     ref: Classicism.Map.Models.symmetric_entrance_qualitative_links.barcan_relational
     status: verified
+  # cloud/r5-coalesced-symmetric (12 December 2026)
+  meets:
+    one-individual: Classicism.Meta.Intensional.FixedPointEntrance.Qualitative.individual_singleton
 notes: >-
   Rigid Comprehension, Weakly Rigid Power, Atomicity, Relational Choice and □Strong Actuality do not make
   Tame Rigidity necessary. Recorded with one individual, as built; the base at $A$ being the single point

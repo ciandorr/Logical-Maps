@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independent GPT-6 researchers checked the modal guards, rank saturation, countable-pin joins, choice and the two Boolean representation arguments.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, the class-pattern guard in the symmetric model with class-reflecting surjections, 16 October 2026.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, partial injections on equivalence classes and their modal comparisons, 27 November 2026.
@@ -28,3 +28,17 @@ purpose: >-
   trade atomicity for Countable Boolean Completeness, Mathematical Possibilism or a complete atomless scalar algebra.
 sigma_scope: "Σ consisting of a single propositional constant"
 arguments: []
+# Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6), for the general
+# argument finite-rigidity-invariant-proposition-classes; true at every observation value.
+meets:
+  invariant-codomain-intensions: >-
+    There is one object, and the symmetries are the units with the empty word and a class automorphism
+    as coefficient (and, where tags are kept, tag $\infty$). The domains hold exactly the extensions
+    determined by the word, the tag information and the coefficient's restriction to a pin, equivariant
+    under postcomposition by the class automorphisms; the empty pin is a pin, so every constant intension
+    whose value is invariant under the class automorphisms is admitted (as the write-up's S5 operator
+    is). The haecceity of an entity is admitted, pinned where the entity is, so identity is literal at
+    the identity.
+  infinitely-many-propositions: >-
+    The propositions $p_x$ that the site $x$ is live, one for each site, are pairwise distinct, as the
+    partial identity on $\{x\}$ shows (write-up, Selection).

@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026
   checked_by: []
   date: '2026-10-25'
-  lean: none
+  lean: stated
 sources:
 - Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, survey of Strong Atomicity results under Self-Atomicity,
   25 October 2026 (session transcript).
@@ -31,6 +31,18 @@ purpose: >-
   Built to separate Self-Atomicity from Strong Atomicity: every singleton is a self-atom, but $h$ is
   not epic, so [[self-atomicity-t]] holds and [[strong-atomicity-t]] fails.  □Strong Actuality and Rigid Power hold.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$, $h=h\circ1$ and $d=g_1\circ h$.
+  incomparable-arrows-somewhere: >-
+    At $V$, $g_1$ and $g_2$: $U$ has only its identity.
+  dead-end-arrow: >-
+    $d=g_1\circ h$, since $U$ has only its identity.
+  dead-end-arrows-everywhere: >-
+    $d$ out of $W_0$, $g_1$ out of $V$, and the identity of $U$.
+  directed-arrows: >-
+    Every arrow out of $W_0$ leads to $d$.
+  undirected-arrows-somewhere: >-
+    At $V$, the arrows $g_1,g_2$ are distinct dead ends.
   boundedly-many-propositions: >-
     Eight propositions at $W_0$ and at $V$, two at $U$, and there is no other object.
   finitely-many-arrows-everywhere: Three arrows out of $W_0$, three out of $V$, one out of $U$.
@@ -53,6 +65,19 @@ meets:
     left multiple of the one before.'
   free-nonepic-composite: $d=g_1\circ h=g_2\circ h$ with $g_1\ne g_2$, and $d$ is fixed only by $1_U$.
 arguments:
+- id: grz-finite-partial-orders
+  holds: [necessary-grz]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    Out of each object the arrows, ordered by $x\le m\circ x$, form a finite partial order: out of
+    $W_0$ the chain $1<h<d$, out of $V$ the identity below $g_1$ and $g_2$, and out of $U$ the identity
+    alone, no arrow leading back. In a full model every set of arrows out of an object is a proposition
+    there, and when the arrows out of the object form a finite partial order Grz holds at its identity:
+    given $p$ true there, take a world in $p$ with no later world in $p$ but itself, where $p$ is true
+    and, once lost, cannot be regained. A closed sentence holds at an arrow just when it holds at the
+    identity of its target, so Grz holds at every world.
+
 - fails:
   - necessary-self-atoms-are-atoms-t
   by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026
@@ -67,3 +92,81 @@ notes: 'Built to separate Self-Atomicity from Strong Atomicity: every arrow is f
   □Strong Actuality, □Rigid Comprehension and Rigid Power all holding, it shows that no result deriving
   BF, or Strong Atomicity, from them can replace the latter by Self-Atomicity with any
   of those added. Self-atoms are atoms holds at $W_0$ but not at $V$.'
+
+# Lean model added 11 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+# (Classicism/Models/SmallFull/).
+lean:
+  model: Classicism.Meta.Intensional.SmallFull.forkModel
+  is_model: Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _
+  meets:
+    full-model: Classicism.Meta.Intensional.FullActionModels.unitModel_full _
+    full-action-model: Classicism.Meta.Intensional.FullActionModels.unitModel_full _
+    extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    one-individual: Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _
+    nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.fork_nonidentity
+    unretracted-arrow: Classicism.Meta.Intensional.SmallFull.fork_unretracted
+    nonepic-arrow: Classicism.Meta.Intensional.SmallFull.fork_nonepic
+    actual-world-isolated: Classicism.Meta.Intensional.SmallFull.fork_isolated
+    unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.fork_unique_retractions
+    finitely-many-propositions-everywhere: Classicism.Meta.Intensional.SmallFull.fork_finitely_many_everywhere
+    finitely-many-propositions: Classicism.Meta.Intensional.SmallFull.fork_finitely_many
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.fork_comparable'
+    directed-arrows: 'Classicism.Meta.Intensional.SmallFull.fork_directed'
+    dead-end-arrow: 'Classicism.Meta.Intensional.SmallFull.fork_dead_end'
+    dead-end-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.fork_dead_end_everywhere'
+    incomparable-arrows-somewhere: 'Classicism.Meta.Intensional.SmallFull.fork_incomparable_somewhere'
+    undirected-arrows-somewhere: 'Classicism.Meta.Intensional.SmallFull.fork_undirected_somewhere'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full _))'
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _'
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
+    boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _)'
+    trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_fork_trivStab'
+    comparable-free-arrows: 'Classicism.Meta.Intensional.SmallFull.r2_fork_comparableFree'
+    free-nonepic-composite: 'Classicism.Meta.Intensional.SmallFull.r2_fork_freeNonepic'
+    retracted-arrows-invertible-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_fork_retractedInv'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_nonidentity)'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.SmallFull.forkModel) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.SmallFull.fork_unretracted)'
+  variants:
+    individuals-fixed-infinite:
+      model: Classicism.Meta.Intensional.SmallFull.forkNatModel
+      is_model: Classicism.Meta.Intensional.SmallFull.fullModel_isModel _ _ _
+      meets:
+        full-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        full-action-model: Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _
+        extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)
+        nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.fork_nonidentity
+        unretracted-arrow: Classicism.Meta.Intensional.SmallFull.fork_unretracted
+        nonepic-arrow: Classicism.Meta.Intensional.SmallFull.fork_nonepic
+        actual-world-isolated: Classicism.Meta.Intensional.SmallFull.fork_isolated
+        unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.fork_unique_retractions
+        finitely-many-propositions-everywhere: Classicism.Meta.Intensional.SmallFull.fork_finitely_many_everywhere
+        finitely-many-propositions: Classicism.Meta.Intensional.SmallFull.fork_finitely_many
+        infinitely-many-individuals: Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals _
+        # integration 12 December 2026: frame conditions (L2) and L6 conditions
+        comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.fork_comparable'
+        directed-arrows: 'Classicism.Meta.Intensional.SmallFull.fork_directed'
+        dead-end-arrow: 'Classicism.Meta.Intensional.SmallFull.fork_dead_end'
+        dead-end-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.fork_dead_end_everywhere'
+        incomparable-arrows-somewhere: 'Classicism.Meta.Intensional.SmallFull.fork_incomparable_somewhere'
+        undirected-arrows-somewhere: 'Classicism.Meta.Intensional.SmallFull.fork_undirected_somewhere'
+        codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
+        rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _)'
+        finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _))'
+        infinitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.SmallFull.natModel_infinitely_many_individuals_everywhere _'
+        # cloud/r2-finite-counting (12 December 2026)
+        finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _'
+        boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.vtable_finitelyManyArrowsEverywhere _ _)'
+        trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_fork_trivStab'
+        comparable-free-arrows: 'Classicism.Meta.Intensional.SmallFull.r2_fork_comparableFree'
+        free-nonepic-composite: 'Classicism.Meta.Intensional.SmallFull.r2_fork_freeNonepic'
+        retracted-arrows-invertible-everywhere: 'Classicism.Meta.Intensional.SmallFull.r2_fork_retractedInv'
+        # cloud/r3-sigma-interpretations (12 December 2026)
+        actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_nonidentity)'
+        irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.SmallFull.forkNatModel) (Classicism.Meta.Intensional.SmallFull.fullModel_full _ _ _) (Classicism.Meta.Intensional.SmallFull.fork_unretracted)'

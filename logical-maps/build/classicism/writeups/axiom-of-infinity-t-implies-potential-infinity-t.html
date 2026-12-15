@@ -327,25 +327,64 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Axiom of Infinity (type t) ⇒ Potential Infinity (type t)</h1></header><p class="cert">
-Result — Source: Misc., Lean <code>Classicism.Map.axiom_of_infinity_t_implies_potential_infinity_t</code>; produced by Zachary Goodsell (the principle and the claim), 24 November 2026; proof by Claude Fable 5.2 (Anthropic); recorded by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 24 November 2026.
+Result — Source: Misc., Lean
+<code>Classicism.Map.axiom_of_infinity_t_implies_potential_infinity_t</code>;
+produced by Zachary Goodsell (the principle and the claim), 24 November
+2026; proof by Claude Fable 5.2 (Anthropic); recorded by Claude Fable
+5.2 (Anthropic), prompted by Zachary Goodsell, 24 November 2026.
 </p>
 <h2 id="premises">Premises</h2>
 <ul>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
 </ul>
 <h2 id="conclusion">Conclusion</h2>
 <ul>
-<li><strong>Potential Infinity (type t).</strong> For every natural number, there could be at least that many propositions: each number counted at type <span class="math inline">t</span> possibly holds of some property of propositions.</li>
+<li><strong>Potential Infinity (type t).</strong> For every natural
+number, there could be at least that many propositions: each number
+counted at type <span class="math inline">t</span> possibly holds of
+some property of propositions.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Background, <a class="xref" data-xref="potential-infinity-forms" data-default="1" href="../index.html#background/arithmetic/potential-infinity-forms">Lemma (the forms of Potential Infinity)</a>, part 3, at <span class="math inline">\sigma=t</span>. By the induction that <span class="math inline">\operatorname{FiniteCardinality}_t</span> provides, every number <span class="math inline">n</span> counted at type <span class="math inline">t</span> holds of some property. The empty property has cardinality <span class="math inline">\mathbf 0_t</span>. If a number <span class="math inline">k</span> holds of <span class="math inline">X</span>, then <span class="math inline">X</span> is not coextensive with <span class="math inline">\lambda u^t\, .\,\top</span>, of which no number holds, by the Axiom and since a finite cardinality respects coextension; so <span class="math inline">\neg Xy</span> for some <span class="math inline">y</span>, and <span class="math inline">\operatorname{Suc}_tk</span> holds of <span class="math inline">X</span> with <span class="math inline">y</span> added, <span class="math inline">y</span> witnessing it. What holds of some property possibly does, by T.</p>
+<p>Background,
+<a class="xref" data-xref="potential-infinity-forms" data-default="1" href="../index.html#background/arithmetic/potential-infinity-forms">Lemma
+(the forms of Potential Infinity)</a>, part 3, at <span
+class="math inline">\sigma=t</span>. By the induction that <span
+class="math inline">\operatorname{FiniteCardinality}_t</span> provides,
+every number <span class="math inline">n</span> counted at type <span
+class="math inline">t</span> holds of some property. The empty property
+has cardinality <span class="math inline">\mathbf 0_t</span>. If a
+number <span class="math inline">k</span> holds of <span
+class="math inline">X</span>, then <span class="math inline">X</span> is
+not coextensive with <span class="math inline">\lambda u^t\,
+.\,\top</span>, of which no number holds, by the Axiom and since a
+finite cardinality respects coextension; so <span
+class="math inline">\neg Xy</span> for some <span
+class="math inline">y</span>, and <span
+class="math inline">\operatorname{Suc}_tk</span> holds of <span
+class="math inline">X</span> with <span class="math inline">y</span>
+added, <span class="math inline">y</span> witnessing it. What holds of
+some property possibly does, by T.</p>
 <h2 id="notes">Notes</h2>
-<p>The proof gives more than is asked: under the Axiom every number holds of some property outright. The converse fails. Potential Infinity (type <span class="math inline">t</span>) asks only that the propositions could be ever more numerous, and it holds at a world with finitely many propositions that sees one with infinitely many, since Possible Infinity already implies it (<a class="xref" data-xref="possible-infinity-t-implies-potential-infinity-t" data-default="1" href="../index.html#result/possible-infinity-t-implies-potential-infinity-t">Possible Infinity (type t) ⇒ Potential Infinity (type t)</a>).</p>
+<p>The proof gives more than is asked: under the Axiom every number
+holds of some property outright. The converse fails. Potential Infinity
+(type <span class="math inline">t</span>) asks only that the
+propositions could be ever more numerous, and it holds at a world with
+finitely many propositions that sees one with infinitely many, since
+Possible Infinity already implies it
+(<a class="xref" data-xref="possible-infinity-t-implies-potential-infinity-t" data-default="1" href="../index.html#result/possible-infinity-t-implies-potential-infinity-t">Possible
+Infinity (type t) ⇒ Potential Infinity (type t)</a>).</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Goodsell 24 Nov</strong> — Zachary Goodsell, suggestion of 24 November 2026 (Potential Infinity as a named principle, entailed by the Axiom of Infinity); proof by Claude Fable 5.2 (Anthropic), 24 November 2026.</li>
+<li><strong>Goodsell 24 Nov</strong> — Zachary Goodsell, suggestion of
+24 November 2026 (Potential Infinity as a named principle, entailed by
+the Axiom of Infinity); proof by Claude Fable 5.2 (Anthropic), 24
+November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/results/axiom-of-infinity-t-implies-potential-infinity-t.yaml</code>
+Record:
+<code>topics/classicism/results/axiom-of-infinity-t-implies-potential-infinity-t.yaml</code>
 </p>
 </body></html>

@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional GPT-6 research agents independently reviewed the ordinal and typed Barcan arguments.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, countable terminal fan, 26 November 2026.
 - The map's full two-object chain with a new individual and the bounded-individual ordinal test.
@@ -40,6 +40,16 @@ purpose: >-
 # the full-model conditions are the group's; sigma-apart and irreversible-arrow added, opening the
 # Σ-true-atom variant.
 meets:
+  maximal-partial-order: >-
+    The worlds are the identity and the entrances, which see only themselves; no entrance leads back, and a set containing an entrance has it as a maximal member.
+  maximal-partial-order-everywhere: >-
+    At the root as in maximal-partial-order; each terminal has only its identity.
+  dead-end-arrow: >-
+    Each arrow into a terminal object.
+  dead-end-arrows-everywhere: >-
+    At the root, each arrow into a terminal object; each terminal object has only its identity.
+  undirected-arrows: >-
+    Two arrows into distinct terminal objects, each a dead end.
   sigma-apart: The construction does not mention Σ.
   irreversible-arrow: A world reached by an entrance sees only itself, a terminal, at which the
     actual-world proposition is false.
@@ -77,3 +87,31 @@ arguments:
     automatic. At $e$, a root tester with full actual extension and just the image
     individual at every terminal necessarily holds of each current individual;
     the second individual fails it at each entrance.
+
+# Lean model added 11 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+# (Classicism/Models/SmallFull/).
+lean:
+  model: Classicism.Meta.Intensional.SmallFull.fanModel
+  is_model: Classicism.Meta.Intensional.SmallFull.fan_isModel
+  meets:
+    full-model: Classicism.Meta.Intensional.SmallFull.fan_full
+    full-action-model: Classicism.Meta.Intensional.SmallFull.fan_full
+    extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.fan_full
+    identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.fan_full
+    infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.fan_infinitely_many
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    dead-end-arrow: 'Classicism.Meta.Intensional.SmallFull.fan_dead_end'
+    dead-end-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.fan_dead_end_everywhere'
+    maximal-partial-order: 'Classicism.Meta.Intensional.SmallFull.fan_maximal_partial_order'
+    maximal-partial-order-everywhere: 'Classicism.Meta.Intensional.SmallFull.fan_maximal_partial_order_everywhere'
+    undirected-arrows: 'Classicism.Meta.Intensional.SmallFull.fan_undirected'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.fan_full)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.fan_full)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.fan_full))'
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.fan_finitelyManyIndividualsEverywhere'
+    boundedly-many-individuals: 'Classicism.Meta.Intensional.R2Meets.fan_boundedlyManyIndividuals'
+    relationally-epic-arrows: 'Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.fan_actualityContingent'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.fan_irreversibleArrow'

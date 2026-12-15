@@ -26,6 +26,10 @@ changes:
     is unchanged.
 variants:
 - id: dual
+  lean:
+    ref: (Classicism.Meta.AxiomSet.R3.modalFreedomDual _)
+    equivalence_ref: Classicism.Map.modal_freedom_signature_r.dual
+    status: verified
   name: Dual form
   statement: If a disjunction of pure formulas about disjoint constants is necessary, one of the disjuncts
     is necessary.

@@ -7,3 +7,7 @@ by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
 date: '2026-11-26'
 text: >-
   In a closed sentence of the signature replace every constant of type $\tau$ by the closed pure term $\top_\tau$. Its denotation at every arrow is the denotation of the resulting pure sentence. The pure B instance for the replacement gives the signature B instance for the original sentence.
+# Proved in Lean (Classicism/MapL6Arguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: signature-b-r
+  ref: Classicism.Map.Arguments.sigma_top_pure_b.signature_b_r

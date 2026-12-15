@@ -326,13 +326,77 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Finite multisets with free words and an involution</h1></header><p>For every set-sized signature, Logical Necessity is consistent with necessary Strong Atomicity at every relational type and a true proposition that fails to be 5-necessary. Hence even the additional necessary Strong Actuality, Barcan Formula and Countable Boolean Completeness below do not make every truth 5-necessary.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Finite multisets with free words and an involution</h1></header><p>For every set-sized signature, Logical Necessity is consistent with
+necessary Strong Atomicity at every relational type and a true
+proposition that fails to be 5-necessary. Hence even the additional
+necessary Strong Actuality, Barcan Formula and Countable Boolean
+Completeness below do not make every truth 5-necessary.</p>
 <h2 id="adding-the-involution">Adding the involution</h2>
-<p>Take the <a href="finite-multisets-free-words.html">finite-multiset model</a>, with its one individual and one object, and replace its arrow monoid <span class="math inline">M</span> by <span class="math inline">M\times C_2</span>. Write <span class="math inline">1</span> for the identity and <span class="math inline">s</span> for the unit with zero multiset, empty word, and bit one. Thus <span class="math inline">s^2=1</span>. Retain the same type recursion, comparing two profile extensions on a pin when their multiset sizes, words, and <em>bits</em> are the same. Postcomposition preserves these comparisons, so the original parameter-pin argument gives closure under all terms.</p>
-<p>Each single arrow is still isolated by its multiset size, the multiplicities on its finite support, its word, and its bit. Each nonzero relational entity therefore contains a single-arrow, single-tuple atom. Every arrow remains right-cancellable, so a transport of this atom is either bottom or another singleton. This proves necessary Strong Atomicity at all relational types; the proposition supported at <span class="math inline">1</span> is a true strong atom.</p>
-<p>For the Barcan Formula, use the original lift by subtracting the incoming multiset and stripping the incoming word suffix. For the input bit of the lifted extension subtract the incoming bit in <span class="math inline">C_2</span>. This adds no pins and gives surjectivity at all types. To obtain Logical Necessity, glue the realizing assignments on their designated final letters exactly as in the original model, retaining the bit coordinate of each assigned profile. The resolving one-letter arrows have zero multiset and bit zero. Necessary Countable Boolean Completeness follows by the same proof as before: all current sets of standard numeral values are admitted inductive extensions, so each internally countable family is externally at most countable and the union of its profiles is pinned. Propositional Boolean Completeness still fails. Use the original family of size-one, empty-word atoms with the additional bit fixed at zero. A join must distinguish the two unbounded sets of indices outside its pin.</p>
-<h2 id="a-true-proposition-with-a-failing-s5-test">A true proposition with a failing S5 test</h2>
-<p>Let <span class="math inline">X^{tt}</span> have at every arrow the constant extension <span class="math display">\{p\in D_t:p(1)\ \text{and}\ p(s)\}.</span> This entity has empty pin and all arrows transport it to itself. By the application rule, at any arrow <span class="math inline">h</span> one has <span class="math display">(Xp)(h)\quad\Longleftrightarrow\quad p(h)\land p(sh).</span> The operator satisfies each of the map’s three S5 conditions at every arrow. For N, a necessarily true proposition holds in particular at both <span class="math inline">h</span> and <span class="math inline">sh</span>. For K, pointwise modus ponens works at both. For B, if <span class="math inline">p(h)</span> holds, then <span class="math inline">\neg X\neg p</span> holds at <span class="math inline">h</span> and at <span class="math inline">sh</span>: each two-point test includes <span class="math inline">h</span>, since <span class="math inline">s^2=1</span>. Thus <span class="math inline">X\neg X\neg p</span> holds at <span class="math inline">h</span>. These checks apply to every current proposition at the sole object, including each new assignment at an arrow. Hence <span class="math inline">\operatorname{S5}(X)</span>.</p>
-<p>Now take <span class="math inline">p</span> true just at <span class="math inline">1</span>. It is actually true but false at <span class="math inline">s</span>, so <span class="math inline">Xp</span> fails. As <span class="math inline">\Box_5 p</span> requires every S5 operator to accept <span class="math inline">p</span>, it too fails. The pure counterexample repeats at the sole object. By the ordering <span class="math inline">\Box_{\ne}\le\hat{\hat\Box}\le\Box_5</span>, the same <span class="math inline">p</span> also fails the two-hat and distinctness-preserving necessity tests.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, produced this variation on 26 November 2026. Two additional OpenAI Codex agents independently checked the construction and the modal separation.</p>
+<p>Take the <a href="finite-multisets-free-words.html">finite-multiset
+model</a>, with its one individual and one object, and replace its arrow
+monoid <span class="math inline">M</span> by <span
+class="math inline">M\times C_2</span>. Write <span
+class="math inline">1</span> for the identity and <span
+class="math inline">s</span> for the unit with zero multiset, empty
+word, and bit one. Thus <span class="math inline">s^2=1</span>. Retain
+the same type recursion, comparing two profile extensions on a pin when
+their multiset sizes, words, and <em>bits</em> are the same.
+Postcomposition preserves these comparisons, so the original
+parameter-pin argument gives closure under all terms.</p>
+<p>Each single arrow is still isolated by its multiset size, the
+multiplicities on its finite support, its word, and its bit. Each
+nonzero relational entity therefore contains a single-arrow,
+single-tuple atom. Every arrow remains right-cancellable, so a transport
+of this atom is either bottom or another singleton. This proves
+necessary Strong Atomicity at all relational types; the proposition
+supported at <span class="math inline">1</span> is a true strong
+atom.</p>
+<p>For the Barcan Formula, use the original lift by subtracting the
+incoming multiset and stripping the incoming word suffix. For the input
+bit of the lifted extension subtract the incoming bit in <span
+class="math inline">C_2</span>. This adds no pins and gives surjectivity
+at all types. To obtain Logical Necessity, glue the realizing
+assignments on their designated final letters exactly as in the original
+model, retaining the bit coordinate of each assigned profile. The
+resolving one-letter arrows have zero multiset and bit zero. Necessary
+Countable Boolean Completeness follows by the same proof as before: all
+current sets of standard numeral values are admitted inductive
+extensions, so each internally countable family is externally at most
+countable and the union of its profiles is pinned. Propositional Boolean
+Completeness still fails. Use the original family of size-one,
+empty-word atoms with the additional bit fixed at zero. A join must
+distinguish the two unbounded sets of indices outside its pin.</p>
+<h2 id="a-true-proposition-with-a-failing-s5-test">A true proposition
+with a failing S5 test</h2>
+<p>Let <span class="math inline">X^{tt}</span> have at every arrow the
+constant extension <span class="math display">\{p\in D_t:p(1)\
+\text{and}\ p(s)\}.</span> This entity has empty pin and all arrows
+transport it to itself. By the application rule, at any arrow <span
+class="math inline">h</span> one has <span
+class="math display">(Xp)(h)\quad\Longleftrightarrow\quad p(h)\land
+p(sh).</span> The operator satisfies each of the map’s three S5
+conditions at every arrow. For N, a necessarily true proposition holds
+in particular at both <span class="math inline">h</span> and <span
+class="math inline">sh</span>. For K, pointwise modus ponens works at
+both. For B, if <span class="math inline">p(h)</span> holds, then <span
+class="math inline">\neg X\neg p</span> holds at <span
+class="math inline">h</span> and at <span class="math inline">sh</span>:
+each two-point test includes <span class="math inline">h</span>, since
+<span class="math inline">s^2=1</span>. Thus <span
+class="math inline">X\neg X\neg p</span> holds at <span
+class="math inline">h</span>. These checks apply to every current
+proposition at the sole object, including each new assignment at an
+arrow. Hence <span class="math inline">\operatorname{S5}(X)</span>.</p>
+<p>Now take <span class="math inline">p</span> true just at <span
+class="math inline">1</span>. It is actually true but false at <span
+class="math inline">s</span>, so <span class="math inline">Xp</span>
+fails. As <span class="math inline">\Box_5 p</span> requires every S5
+operator to accept <span class="math inline">p</span>, it too fails. The
+pure counterexample repeats at the sole object. By the ordering <span
+class="math inline">\Box_{\ne}\le\hat{\hat\Box}\le\Box_5</span>, the
+same <span class="math inline">p</span> also fails the two-hat and
+distinctness-preserving necessity tests.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, produced this
+variation on 26 November 2026. Two additional OpenAI Codex agents
+independently checked the construction and the modal separation.</p>
 </body></html>

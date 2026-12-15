@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional GPT-6 agents independently reviewed the reduced construction and finite-ordinal argument.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, mixed reduced-power retraction, 26 November 2026.
 - The map's reduced-power retraction and retraction with countably many sections.
@@ -24,6 +24,7 @@ settings:
   bound:
     text: >-
       Partition the countable set of entrance indices into infinite $A,B$ and let $J$ be the ideal of finite subsets of $B$. In particular all principal ultrafilters on $A$ and free ultrafilters on $B$ are available.
+  loops: none
   entrances: all-ultrafilters
   return: deterministic
   excursion: none
@@ -40,7 +41,7 @@ purpose: >-
 arguments:
 - id: possibilism-and-incompleteness
   holds: [forcing-possibilism]
-  fails: [countable-boolean-completeness-r, boolean-completeness-t, atomicity-t]
+  fails: [countable-boolean-completeness-t, boolean-completeness-t, atomicity-t]
   choice: uses
   writeup: mixed-reduced-power-retraction
   text: >-

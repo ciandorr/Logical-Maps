@@ -327,74 +327,342 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Full Boolean-valued model: one atom and the countably closed collapse of the continuum [in ZFC]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two further OpenAI Codex (GPT-6) agents independently reviewed rigid real structures, both Boolean completeness verdicts and the forcing argument..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by Two further OpenAI Codex (GPT-6) agents independently
+reviewed rigid real structures, both Boolean completeness verdicts and
+the forcing argument..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>□Countable Boolean Completeness.</strong> Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type <span class="math inline">\sigma</span> as in Countable Boolean Completeness; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>Boolean Completeness.</strong> Every property of entities of a relational type has a greatest lower bound in that type.</li>
-<li><strong>Functional Choice.</strong> Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.</li>
-<li><strong>Rigid Comprehension.</strong> Every relation, including a proposition, is coextensive with a rigid one.</li>
-<li><strong>□Intensional Choice.</strong> Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.</li>
-<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a relation that is necessarily a well-order of it.</li>
-<li><strong>□ND.</strong> Necessarily, distinct things of any type are necessarily distinct.</li>
-<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
-<li><strong>Strong Actuality.</strong> There is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>¬ □Boolean Completeness (type t).</strong> Necessarily, every property of propositions has a greatest lower bound.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>¬ Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.</li>
-<li><strong>¬ Potential Infinity (type e).</strong> For every natural number, there could be at least that many individuals: each number counted at type <span class="math inline">e</span> possibly holds of some property of individuals.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>□Countable Boolean Completeness.</strong> Necessarily, every
+countable property of entities of a relational type has a least upper
+bound in that type, with countability relative to a type <span
+class="math inline">\sigma</span> as in Countable Boolean Completeness;
+one instance for each <span class="math inline">\sigma</span>.</li>
+<li><strong>Boolean Completeness.</strong> Every property of entities of
+a relational type has a greatest lower bound in that type.</li>
+<li><strong>Functional Choice.</strong> Every serial binary relation
+admits a selecting operation. Its output type is relational, as required
+by the type system.</li>
+<li><strong>Rigid Comprehension.</strong> Every relation, including a
+proposition, is coextensive with a rigid one.</li>
+<li><strong>□Intensional Choice.</strong> Necessarily, if a property is
+necessarily instantiated, then some property entailing it is necessarily
+uniquely instantiated.</li>
+<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a
+relation that is necessarily a well-order of it.</li>
+<li><strong>□ND.</strong> Necessarily, distinct things of any type are
+necessarily distinct.</li>
+<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every
+type. The predicate formulation closes the formula schema using lambda
+abstraction.</li>
+<li><strong>Strong Actuality.</strong> There is a true strong atom: a
+true proposition that necessarily entails every proposition or its
+negation.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
+<li><strong>¬ □Boolean Completeness (type t).</strong> Necessarily,
+every property of propositions has a greatest lower bound.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are
+not finitely many individuals: the Axiom of Infinity at this type, under
+a diamond.</li>
+<li><strong>¬ Potential Infinity (type e).</strong> For every natural
+number, there could be at least that many individuals: each number
+counted at type <span class="math inline">e</span> possibly holds of
+some property of individuals.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>The construction of <a class="xref" data-xref="full-boolean-valued-atom-and-atomless" data-default="1" href="full-boolean-valued-atom-and-atomless.html">Full Boolean-valued model: one atom and an atomless component</a>, with its algebra replaced: let <span class="math inline">A</span> be the regular-open algebra of the countably closed collapse <span class="math inline">\operatorname{Col}(\omega_1,2^{\aleph_0})</span> of the old continuum to <span class="math inline">\omega_1</span>, whose conditions are the countable partial functions from <span class="math inline">\omega_1</span> to <span class="math inline">2^{\aleph_0}</span>. Interpret all relational types in the full Boolean-valued model over <span class="math inline">B=\mathbf 2\times A</span>, with crisp identity, one individual, and the two-element projection as designated truth (evaluation at the atom <span class="math inline">(1,0_A)</span>). Take every signature constant relational and interpreted by top.</p>
-<p>Universe, fixed for this record: the construction is carried out in an arbitrary model of ZFC.</p>
-<p><em>A member of the group Full Boolean-valued models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>The construction of
+<a class="xref" data-xref="full-boolean-valued-atom-and-atomless" data-default="1" href="full-boolean-valued-atom-and-atomless.html">Full
+Boolean-valued model: one atom and an atomless component</a>, with its
+algebra replaced: let <span class="math inline">A</span> be the
+regular-open algebra of the countably closed collapse <span
+class="math inline">\operatorname{Col}(\omega_1,2^{\aleph_0})</span> of
+the old continuum to <span class="math inline">\omega_1</span>, whose
+conditions are the countable partial functions from <span
+class="math inline">\omega_1</span> to <span
+class="math inline">2^{\aleph_0}</span>. Interpret all relational types
+in the full Boolean-valued model over <span
+class="math inline">B=\mathbf 2\times A</span>, with crisp identity, one
+individual, and the two-element projection as designated truth
+(evaluation at the atom <span class="math inline">(1,0_A)</span>). Take
+every signature constant relational and interpreted by top.</p>
+<p>Universe, fixed for this record: the construction is carried out in
+an arbitrary model of ZFC.</p>
+<p><em>A member of the group Full Boolean-valued models, which supplies
+this definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
 <h3 id="holds-analytic-necessitism.">Holds Analytic Necessitism.</h3>
-<p>A ground antichain supplies distinct labels for the numbers and all ground reals at every relational type by constant lifts. Their crisp characteristic functions and graphs are rigid. Countable closure prevents new sets of numbers, so this is a necessary real number structure. The individual type is too small.</p>
-<p><em>Write-up: <a href="boolean-valued-collapse-without-new-reals.html">boolean-valued-collapse-without-new-reals</a>. Address: <code>boolean-valued-collapse-without-new-reals-universe-zfc#no-new-reals</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:</em> Its last sentence, on CH, is now the argument ch-changed, which applies only over a ground where CH fails; this argument applies in every universe, countable closure not depending on CH.</p>
-<h3 id="holds-countable-boolean-completeness-boolean-completeness.-fails-boolean-completeness-type-t.">Holds □Countable Boolean Completeness, Boolean Completeness. Fails □Boolean Completeness (type t).</h3>
-<p>Every forcing-countable family is a ground family because the forcing adds no countable sequences of ground elements and the internal numbers lie in the standard numeral orbit. Its ground pointwise bounds work. For the uncountable antichain indexed by omega-one, any ground meet for complements selected by the generic subset of omega-one would recover that subset in the ground model.</p>
-<p><em>Write-up: <a href="boolean-valued-collapse-without-new-reals.html">boolean-valued-collapse-without-new-reals</a>. Address: <code>boolean-valued-collapse-without-new-reals-universe-zfc#countable-and-uncountable-meets</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-functional-choice-rigid-comprehension-intensional-choice-modal-well-ordering-nd-bf-strong-actuality.-fails-atomicity-type-t-mathematical-possibilism-infinity-schema-type-e.">Holds Functional Choice, Rigid Comprehension, □Intensional Choice, Modal Well-Ordering, □ND, □BF, Strong Actuality. Fails Atomicity (type t), Mathematical Possibilism, Infinity Schema (type e).</h3>
-<p>Crisp characteristic functions rigidify the designated extensions. Full function domains admit choice at the designated atom. Ground well-orders persist and disjoint refinements select Boolean singletons. Ground identity and constant domains give boxed ND and Barcan. The atomless factor has no nonzero finite interval, and the other factor has just one atom. No four-element interval exists.</p>
-<p><em>Write-up: <a href="boolean-valued-collapse-without-new-reals.html">boolean-valued-collapse-without-new-reals</a>. Address: <code>boolean-valued-collapse-without-new-reals-universe-zfc#rigid-coextensions-and-choice</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-axiom-of-infinity-type-t.">Holds □Axiom of Infinity (type t).</h3>
-<p>As <span class="math inline">\Box p</span> is <span class="math inline">p=\top</span>, it suffices that the Axiom of Infinity at type <span class="math inline">t</span> has value <span class="math inline">\top</span>. Let <span class="math inline">\Phi\in D_{(tt)t}</span> send <span class="math inline">X\in B^{B}</span> to <span class="math inline">\bigvee_F\bigwedge_{b\notin F}\neg X(b)</span>, the join over the finite sets <span class="math inline">F\subseteq B</span>: the value of the claim that <span class="math inline">X</span> holds of only finitely many propositions. It is in the domain, which holds every function, and so is <span class="math inline">W:=\lambda Y\, .\,\forall X\, .\,YX\to\Phi X</span>, whose value at <span class="math inline">Y</span> is <span class="math inline">\bigwedge_X(Y(X)\to\Phi(X))</span>. <span class="math inline">W\mathbf 0_t</span> has value <span class="math inline">\top</span>, since <span class="math inline">\mathbf 0_t(X)=\bigwedge_b\neg X(b)\le\Phi(X)</span>, taking <span class="math inline">F=\varnothing</span>. And <span class="math inline">WY\le W(\operatorname{Suc}_tY)</span>: <span class="math inline">\operatorname{Suc}_tY(X)=\bigvee_y X(y)\land Y(X_y)</span>, where <span class="math inline">X_y</span>, the value of <span class="math inline">\lambda u\, .\,Xu\land u\ne y</span>, agrees with <span class="math inline">X</span> except that <span class="math inline">X_y(y)=0</span>, equality being crisp; so <span class="math inline">\Phi(X_y)\le\Phi(X)</span>, each <span class="math inline">F</span> for <span class="math inline">X_y</span> giving <span class="math inline">F\cup\{y\}</span> for <span class="math inline">X</span>. Hence the value of <span class="math inline">\operatorname{FiniteCardinality}_t(Z)</span> is at most that of <span class="math inline">WZ</span>, and that of <span class="math inline">\operatorname{FiniteCardinality}_t(Z)\land Z(\lambda u\, .\,\top)</span> is at most <span class="math inline">\Phi(\lambda u\, .\,\top)=\bigvee_F\bigwedge_{b\notin F}\bot=\bot</span>, <span class="math inline">B</span> being infinite, as <span class="math inline">A</span> is in every member. So the existential has value <span class="math inline">\bot</span> and the Axiom value <span class="math inline">\top</span>.</p>
-<p><em>From the group </em>Full Boolean-valued models<em>, shared argument <code>full-boolean-valued#necessary-axiom-of-infinity-t</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
-<h3 id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).</h3>
-<p>No two individuals are distinct, and the numeral <span class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the universal property at type <span class="math inline">e</span> at every world.</p>
-<p><em>General argument <code>arguments/one-individual</code>. It requires that There is exactly one individual, at every world. Here: There is one individual. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic.</p>
-<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type e).</h3>
-<p>The numeral <span class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type <span class="math inline">e</span>) fails, at that number. This is the strongest of the failures of infinity at type <span class="math inline">e</span> in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.</p>
-<p><em>General argument <code>arguments/potential-infinity-one-individual</code>. It requires that There is exactly one individual, at every world. Here: There is one individual. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
-<h3 id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>Let <span class="math inline">c\in\Sigma</span> have relational type <span class="math inline">\tau</span>, so <span class="math inline">c=\top_\tau</span> necessarily. Witnessed Possibility fails for the pure formula <span class="math inline">x\ne\top_\tau</span>, witnessed by <span class="math inline">\bot_\tau</span> but impossible of <span class="math inline">c</span>; Separated Structure fails since <span class="math inline">\lambda x\, .\,x</span> and <span class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span class="math inline">c</span> and differ; Independence (signature Σ) fails since <span class="math inline">c</span> denotes what the closed pure term <span class="math inline">\top_\tau</span> denotes; Distinctness Maximalism (signature Σ) fails since <span class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does not prove.</p>
-<p><em>General argument <code>arguments/sigma-top</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: Every signature constant is relational and denotes top. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic; it uses nothing about the model.</p>
+<p>A ground antichain supplies distinct labels for the numbers and all
+ground reals at every relational type by constant lifts. Their crisp
+characteristic functions and graphs are rigid. Countable closure
+prevents new sets of numbers, so this is a necessary real number
+structure. The individual type is too small.</p>
+<p><em>Write-up: <a
+href="boolean-valued-collapse-without-new-reals.html">boolean-valued-collapse-without-new-reals</a>.
+Address:
+<code>boolean-valued-collapse-without-new-reals-universe-zfc#no-new-reals</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> Its last sentence, on CH, is now the argument
+ch-changed, which applies only over a ground where CH fails; this
+argument applies in every universe, countable closure not depending on
+CH.</p>
+<h3
+id="holds-countable-boolean-completeness-boolean-completeness.-fails-boolean-completeness-type-t.">Holds
+□Countable Boolean Completeness, Boolean Completeness. Fails □Boolean
+Completeness (type t).</h3>
+<p>Every forcing-countable family is a ground family because the forcing
+adds no countable sequences of ground elements and the internal numbers
+lie in the standard numeral orbit. Its ground pointwise bounds work. For
+the uncountable antichain indexed by omega-one, any ground meet for
+complements selected by the generic subset of omega-one would recover
+that subset in the ground model.</p>
+<p><em>Write-up: <a
+href="boolean-valued-collapse-without-new-reals.html">boolean-valued-collapse-without-new-reals</a>.
+Address:
+<code>boolean-valued-collapse-without-new-reals-universe-zfc#countable-and-uncountable-meets</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-functional-choice-rigid-comprehension-intensional-choice-modal-well-ordering-nd-bf-strong-actuality.-fails-atomicity-type-t-mathematical-possibilism-infinity-schema-type-e.">Holds
+Functional Choice, Rigid Comprehension, □Intensional Choice, Modal
+Well-Ordering, □ND, □BF, Strong Actuality. Fails Atomicity (type t),
+Mathematical Possibilism, Infinity Schema (type e).</h3>
+<p>Crisp characteristic functions rigidify the designated extensions.
+Full function domains admit choice at the designated atom. Ground
+well-orders persist and disjoint refinements select Boolean singletons.
+Ground identity and constant domains give boxed ND and Barcan. The
+atomless factor has no nonzero finite interval, and the other factor has
+just one atom. No four-element interval exists.</p>
+<p><em>Write-up: <a
+href="boolean-valued-collapse-without-new-reals.html">boolean-valued-collapse-without-new-reals</a>.
+Address:
+<code>boolean-valued-collapse-without-new-reals-universe-zfc#rigid-coextensions-and-choice</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t.">Holds □Axiom of Infinity (type
+t).</h3>
+<p>As <span class="math inline">\Box p</span> is <span
+class="math inline">p=\top</span>, it suffices that the Axiom of
+Infinity at type <span class="math inline">t</span> has value <span
+class="math inline">\top</span>. Let <span class="math inline">\Phi\in
+D_{(tt)t}</span> send <span class="math inline">X\in B^{B}</span> to
+<span class="math inline">\bigvee_F\bigwedge_{b\notin F}\neg
+X(b)</span>, the join over the finite sets <span
+class="math inline">F\subseteq B</span>: the value of the claim that
+<span class="math inline">X</span> holds of only finitely many
+propositions. It is in the domain, which holds every function, and so is
+<span class="math inline">W:=\lambda Y\, .\,\forall X\, .\,YX\to\Phi
+X</span>, whose value at <span class="math inline">Y</span> is <span
+class="math inline">\bigwedge_X(Y(X)\to\Phi(X))</span>. <span
+class="math inline">W\mathbf 0_t</span> has value <span
+class="math inline">\top</span>, since <span class="math inline">\mathbf
+0_t(X)=\bigwedge_b\neg X(b)\le\Phi(X)</span>, taking <span
+class="math inline">F=\varnothing</span>. And <span
+class="math inline">WY\le W(\operatorname{Suc}_tY)</span>: <span
+class="math inline">\operatorname{Suc}_tY(X)=\bigvee_y X(y)\land
+Y(X_y)</span>, where <span class="math inline">X_y</span>, the value of
+<span class="math inline">\lambda u\, .\,Xu\land u\ne y</span>, agrees
+with <span class="math inline">X</span> except that <span
+class="math inline">X_y(y)=0</span>, equality being crisp; so <span
+class="math inline">\Phi(X_y)\le\Phi(X)</span>, each <span
+class="math inline">F</span> for <span class="math inline">X_y</span>
+giving <span class="math inline">F\cup\{y\}</span> for <span
+class="math inline">X</span>. Hence the value of <span
+class="math inline">\operatorname{FiniteCardinality}_t(Z)</span> is at
+most that of <span class="math inline">WZ</span>, and that of <span
+class="math inline">\operatorname{FiniteCardinality}_t(Z)\land Z(\lambda
+u\, .\,\top)</span> is at most <span class="math inline">\Phi(\lambda
+u\, .\,\top)=\bigvee_F\bigwedge_{b\notin F}\bot=\bot</span>, <span
+class="math inline">B</span> being infinite, as <span
+class="math inline">A</span> is in every member. So the existential has
+value <span class="math inline">\bot</span> and the Axiom value <span
+class="math inline">\top</span>.</p>
+<p><em>From the group </em>Full Boolean-valued models<em>, shared
+argument <code>full-boolean-valued#necessary-axiom-of-infinity-t</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-31.</em></p>
+<h3 id="holds-countable-boolean-completeness.">Holds □Countable Boolean
+Completeness.</h3>
+<p><span class="math inline">B=\mathbf 2\times A</span> inherits the
+distributivity of <span class="math inline">A</span> (below the atom
+take the atom). Fix <span class="math inline">\tau\ne e</span>, <span
+class="math inline">\sigma</span>, <span class="math inline">X\in
+D_{\tau t}</span> and <span class="math inline">R\in D_{\tau\nu_\sigma
+t}</span>, and let <span class="math inline">e</span> be the value that
+<span class="math inline">R</span> injects <span
+class="math inline">X</span> into <span class="math inline">\mathbb
+N_\sigma</span>, which is crisply the set of numerals <span
+class="math inline">\bar k</span>. Below <span
+class="math inline">e</span>, for each <span
+class="math inline">k</span> the elements <span
+class="math inline">X(y)\land R(y,\bar k)</span> are pairwise disjoint
+in <span class="math inline">y</span>, and <span
+class="math inline">X(y)\le\bigvee_k R(y,\bar k)</span>. Given nonzero
+<span class="math inline">d\le e</span>, these give countably many
+partitions <span class="math inline">W_k</span> of <span
+class="math inline">d</span>; take a nonzero <span
+class="math inline">d&#39;\le d</span> below one member of each, let
+<span class="math inline">Y_0</span> be the set of the <span
+class="math inline">y_k</span> with <span class="math inline">d&#39;\le
+X(y_k)\land R(y_k,\bar k)</span>, a countable ground set, and <span
+class="math inline">p</span> its pointwise supremum in <span
+class="math inline">D_\tau</span>. Then <span
+class="math inline">d&#39;\le\neg X(r)</span> for every <span
+class="math inline">r\not\le p</span>, and for <span
+class="math inline">q\not\ge p</span> some <span
+class="math inline">y_k\not\le q</span> has <span
+class="math inline">X(y_k)\ge d&#39;</span>; as <span
+class="math inline">\le_\tau</span> is crisp, <span
+class="math inline">d&#39;</span> is below the value of <span
+class="math inline">\operatorname{LUB}_\tau(p,X)</span>. By density
+every instance has value <span class="math inline">\top</span>, and so
+does its box.</p>
+<p><em>Write-up: <a
+href="countable-completeness-in-full-boolean-valued-models.html">countable-completeness-in-full-boolean-valued-models</a>.
+From the group </em>Full Boolean-valued models<em>, shared argument
+<code>full-boolean-valued#necessary-countable-boolean-completeness-no-new-sequences</code>.
+It requires that Forcing with <span class="math inline">A</span> adds no
+countable sequence of ground elements (<span
+class="math inline">A</span> is <span
+class="math inline">(\omega,\infty)</span>-distributive): for every
+nonzero <span class="math inline">d\in A</span> and countably many
+partitions of <span class="math inline">d</span> there is a nonzero
+<span class="math inline">d&#39;\le d</span> below one member of each.
+Here: <span
+class="math inline">\operatorname{Col}(\omega_1,2^{\aleph_0})</span> is
+countably closed. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-12.</em></p>
+<h3
+id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails
+Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity
+(type e).</h3>
+<p>No two individuals are distinct, and the numeral <span
+class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the
+universal property at type <span class="math inline">e</span> at every
+world.</p>
+<p><em>General argument <code>arguments/one-individual</code>. It
+requires that There is exactly one individual, at every world. Here:
+There is one individual. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction, 2026-10-02.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic.</p>
+<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type
+e).</h3>
+<p>The numeral <span
+class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>,
+a finite cardinality, holds of no property at any world: a property it
+holds of has two distinct instances, and no two individuals are
+distinct. So Potential Infinity (type <span
+class="math inline">e</span>) fails, at that number. This is the
+strongest of the failures of infinity at type <span
+class="math inline">e</span> in such a model, the Axiom of Infinity and
+Possible Infinity each implying Potential Infinity.</p>
+<p><em>General argument
+<code>arguments/potential-infinity-one-individual</code>. It requires
+that There is exactly one individual, at every world. Here: There is one
+individual. By Claude Fable 5.2 (Anthropic), prompted by Zachary
+Goodsell, 2026-11-24.</em></p>
+<h3
+id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+Witnessed Possibility, Separated Structure, Independence (signature Σ),
+Maximalism (signature Σ).</h3>
+<p>Let <span class="math inline">c\in\Sigma</span> have relational type
+<span class="math inline">\tau</span>, so <span
+class="math inline">c=\top_\tau</span> necessarily. Witnessed
+Possibility fails for the pure formula <span
+class="math inline">x\ne\top_\tau</span>, witnessed by <span
+class="math inline">\bot_\tau</span> but impossible of <span
+class="math inline">c</span>; Separated Structure fails since <span
+class="math inline">\lambda x\, .\,x</span> and <span
+class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span
+class="math inline">c</span> and differ; Independence (signature Σ)
+fails since <span class="math inline">c</span> denotes what the closed
+pure term <span class="math inline">\top_\tau</span> denotes;
+Distinctness Maximalism (signature Σ) fails since <span
+class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does
+not prove.</p>
+<p><em>General argument <code>arguments/sigma-top</code>. It requires
+that Every constant of Σ is relational, and each denotes the top element
+of its type. Here: Every signature constant is relational and denotes
+top. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request,
+2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic; it uses nothing about the model.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Bacon, Boolean-valued model</strong> — Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, full Boolean-valued semantics.</li>
-<li><strong>Barton and Goodsell, Theorem 20</strong> — Neil Barton and Zachary Goodsell, Continuum Contingency, Theorem 20, for the continuum collapse.</li>
-<li><strong>Kodsi and Codex, 26 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the no-new-reals specialization, its rigid real structures and the missing uncountable meet, 26 November 2026.</li>
+<li><strong>Bacon, Boolean-valued model</strong> — Andrew Bacon, Could
+the truths of mathematics have been different?, online appendix §B.2,
+full Boolean-valued semantics.</li>
+<li><strong>Barton and Goodsell, Theorem 20</strong> — Neil Barton and
+Zachary Goodsell, Continuum Contingency, Theorem 20, for the continuum
+collapse.</li>
+<li><strong>Kodsi and Codex, 26 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, the no-new-reals specialization, its rigid
+real structures and the missing uncountable meet, 26 November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/boolean-valued-collapse-without-new-reals.yaml</code>
+Record:
+<code>topics/classicism/models/boolean-valued-collapse-without-new-reals.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Proof: <a href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Could the truths of mathematics have been different?</a>.</strong> Bacon, Andrew (2025). Could the truths of mathematics have been different? Draft dated 9 October 2025, with online appendix; published in Philosophical Review 135(3), 2026, pp. 221–285, as cited by Barton and Goodsell. Locators refer to the draft. The full Boolean-valued construction is in appendix §B.2, pp. 7–9 of the separately paginated appendix (PDF pp. 41–43); Theorem 4.4 and its proof (Appendix C.1) and Lemma C.6 (Appendix C.2) were read directly on 19 October 2026. — Online appendix §B.2, Lemmas B.1–B.4</li>
-<li><strong>Background: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §§7–8, Theorem 20</li>
+<li><strong>Proof: <a
+href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Could
+the truths of mathematics have been different?</a>.</strong> Bacon,
+Andrew (2025). Could the truths of mathematics have been different?
+Draft dated 9 October 2025, with online appendix; published in
+Philosophical Review 135(3), 2026, pp. 221–285, as cited by Barton and
+Goodsell. Locators refer to the draft. The full Boolean-valued
+construction is in appendix §B.2, pp. 7–9 of the separately paginated
+appendix (PDF pp. 41–43); Theorem 4.4 and its proof (Appendix C.1) and
+Lemma C.6 (Appendix C.2) were read directly on 19 October 2026. — Online
+appendix §B.2, Lemmas B.1–B.4</li>
+<li><strong>Background: Continuum Contingency.</strong> Barton, Neil,
+and Zachary Goodsell. Continuum Contingency. Draft dated 14 October
+2026, 47 pages. Stitches a ground model of set theory to the canonical
+model of a forcing extension to show that Classicism with □Rigid
+Comprehension, □Relational Choice and an axiom of infinity is consistent
+with first- and second-order continuum contingency, together with
+□Atomicity at type t (Theorem 21) or with Recombination (Theorem 22,
+which refutes Atomicity at type t, Corollary 23); formalizes the
+coin-toss argument (Theorem 9). Read directly on 19 October 2026;
+locators refer to this draft. — §§7–8, Theorem 20</li>
 </ul>
 </body></html>

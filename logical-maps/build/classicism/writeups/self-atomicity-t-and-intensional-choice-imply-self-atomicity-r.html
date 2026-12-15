@@ -327,26 +327,54 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Self-Atomicity (type t) ∧ Intensional Choice ⇒ Self-Atomicity</h1></header><p class="cert">
-Result — Source: Misc., Lean <code>Classicism.Map.self_atomicity_t_and_intensional_choice_imply_self_atomicity_r</code>; produced by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 30 October 2026, on the pattern of Cian Dorr’s argument for Atomicity; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 30 October 2026.
+Result — Source: Misc., Lean
+<code>Classicism.Map.self_atomicity_t_and_intensional_choice_imply_self_atomicity_r</code>;
+produced by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 30
+October 2026, on the pattern of Cian Dorr’s argument for Atomicity;
+recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 30
+October 2026.
 </p>
 <h2 id="premises">Premises</h2>
 <ul>
-<li><strong>Self-Atomicity (type t).</strong> Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.</li>
-<li><strong>Intensional Choice.</strong> If a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.</li>
+<li><strong>Self-Atomicity (type t).</strong> Every possible proposition
+is entailed by a self-atom: a possible proposition that necessarily, if
+true, is an atom, that is, one that entails that it is the actual
+world.</li>
+<li><strong>Intensional Choice.</strong> If a property is necessarily
+instantiated, then some property entailing it is necessarily uniquely
+instantiated.</li>
 </ul>
 <h2 id="conclusion">Conclusion</h2>
 <ul>
-<li><strong>Self-Atomicity.</strong> At each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.</li>
+<li><strong>Self-Atomicity.</strong> At each relational type, every
+possible entity (one distinct from bottom) is entailed by a self-atom: a
+possible entity that necessarily, if instantiated, is an atom.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Let <span class="math inline">X^{\bar\sigma t}\ne\bot</span>, so that <span class="math inline">\Diamond\exists\bar x\, .\,X\bar x</span> by Intensionality. Self-Atomicity (type t) gives a self-atom <span class="math inline">w\le\exists\bar x\, .\,X\bar x</span>. Intensional Choice (polyadic form), applied to <span class="math inline">\lambda\bar x\, .\,w\to X\bar x</span>, which is necessarily instantiated, gives a necessarily uniquely instantiated <span class="math inline">G</span> with <span class="math inline">A_w:=\lambda\bar x\, .\,w\land G\bar x\le X</span>. By <a class="xref" data-xref="unique-instance-copies" data-default="1" href="../index.html#background/atoms/unique-instance-copies">Lemma (copies of propositions along a uniquely instantiated property)</a>, <span class="math inline">A_w</span> is a self-atom because <span class="math inline">w</span> is one.</p>
+<p>Let <span class="math inline">X^{\bar\sigma t}\ne\bot</span>, so that
+<span class="math inline">\Diamond\exists\bar x\, .\,X\bar x</span> by
+Intensionality. Self-Atomicity (type t) gives a self-atom <span
+class="math inline">w\le\exists\bar x\, .\,X\bar x</span>. Intensional
+Choice (polyadic form), applied to <span class="math inline">\lambda\bar
+x\, .\,w\to X\bar x</span>, which is necessarily instantiated, gives a
+necessarily uniquely instantiated <span class="math inline">G</span>
+with <span class="math inline">A_w:=\lambda\bar x\, .\,w\land G\bar x\le
+X</span>. By
+<a class="xref" data-xref="unique-instance-copies" data-default="1" href="../index.html#background/atoms/unique-instance-copies">Lemma
+(copies of propositions along a uniquely instantiated property)</a>,
+<span class="math inline">A_w</span> is a self-atom because <span
+class="math inline">w</span> is one.</p>
 <h2 id="notes">Notes</h2>
-<p>The Intensional Choice counterpart of <a class="xref" data-xref="self-atomicity-t-and-bf-imply-self-atomicity-r" data-default="1" href="../index.html#result/self-atomicity-t-and-bf-imply-self-atomicity-r">Self-Atomicity (type t) ∧ BF ⇒ Self-Atomicity</a>.</p>
+<p>The Intensional Choice counterpart of
+<a class="xref" data-xref="self-atomicity-t-and-bf-imply-self-atomicity-r" data-default="1" href="../index.html#result/self-atomicity-t-and-bf-imply-self-atomicity-r">Self-Atomicity
+(type t) ∧ BF ⇒ Self-Atomicity</a>.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr 30 Oct</strong> — Cian Dorr, observation of 30 October 2026 (session transcript).</li>
+<li><strong>Dorr 30 Oct</strong> — Cian Dorr, observation of 30 October
+2026 (session transcript).</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/results/self-atomicity-t-and-intensional-choice-imply-self-atomicity-r.yaml</code>
+Record:
+<code>topics/classicism/results/self-atomicity-t-and-intensional-choice-imply-self-atomicity-r.yaml</code>
 </p>
 </body></html>

@@ -326,50 +326,661 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Functional Choice and strong atoms without the Barcan Formula</h1></header><p>At the designated point Functional Choice holds and the Barcan Formula fails at every input type. Necessarily every atom is a strong atom, at every relational type, and necessarily there is a true strong atom. The construction uses ZFC.</p>
-<h2 id="actual-extensions-and-extensions-at-the-entrances-and-returns">Actual extensions, and extensions at the entrances and returns</h2>
-<p>Let <span class="math inline">E_e^r=\{0\}</span> and <span class="math inline">E_e^s=\{0,1\}</span>. Let <span class="math inline">j</span> collapse the latter set to the former, and let each <span class="math inline">h_i</span>, for <span class="math inline">i\in\mathbb N</span>, send <span class="math inline">0</span> to <span class="math inline">0</span>. For a relational type <span class="math inline">\tau=\alpha_1\ldots\alpha_d t</span>, write <span class="math inline">A^b=\prod_k E_{\alpha_k}^b</span>, also allowing the empty tuple. Inductively set <span class="math display">E_\tau^r=\mathcal P(A^r)\times
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Functional Choice and strong atoms without the Barcan Formula</h1></header><p>At the designated point Functional Choice holds and the Barcan
+Formula fails at every input type. Necessarily every atom is a strong
+atom, at every relational type, and necessarily there is a true strong
+atom. The construction uses ZFC.</p>
+<h2 id="the-two-domains">The two domains</h2>
+<p>There are two kinds of stage, <em>roots</em> (kind <span
+class="math inline">r</span>) and <em>sites</em> (kind <span
+class="math inline">s</span>), and for each kind a domain at every type.
+The individuals are <span class="math inline">E_e^r=\{0\}</span> at a
+root and <span class="math inline">E_e^s=\{0,1\}</span> at a site. For a
+relational type <span class="math inline">\tau=\alpha_1\ldots\alpha_d
+t</span>, write <span class="math inline">A^b=\prod_k
+E_{\alpha_k}^b</span> for the tuples of arguments at kind <span
+class="math inline">b</span>, also allowing the empty tuple. Inductively
+set <span class="math display">E_\tau^r=\mathcal P(A^r)\times
   \big(\mathcal P(A^s)^{\mathbb N}/{=^*}\big),
- \qquad E_\tau^s=\mathcal P(A^s)\times E_\tau^r.</span> Two sequences agree modulo <span class="math inline">=^*</span> when their entire extensions coincide at all but finitely many indices. The first coordinate gives the actual extension. Write <span class="math inline">j(S,x)=x</span>. For each <span class="math inline">x=(R,[U])</span> at <span class="math inline">r</span> choose one representative sequence <span class="math inline">U^x</span> and put <span class="math display">h_i x=(U^x_i,x).</span> Thus <span class="math inline">jh_i x=x</span> at every type. Each individual <span class="math inline">h_i</span> uses chosen representatives. Only the aggregate along a free ultrafilter defines an arrow. The reduced sequence factor replaces the individually observable extensions at the entrances of the <a href="full-two-object-retract.html">full retraction</a>.</p>
-<h2 id="the-action-model">The action model</h2>
-<p>At the initial stage the base kind is <span class="math inline">r</span> and the index ultrafilter is principal on a singleton. The typed domains at a stage of kind <span class="math inline">b</span> with index ultrafilter <span class="math inline">D</span> on <span class="math inline">I</span> are the ultrapowers <span class="math inline">(E_\tau^b)^I/D</span>. Interpret current application pointwise modulo <span class="math inline">D</span>. A stage of kind <span class="math inline">r</span> has, for every family of free ultrafilters <span class="math inline">U_l</span> on <span class="math inline">\mathbb N</span> indexed by <span class="math inline">l\in I</span>, a successor of kind <span class="math inline">s</span>. Its indices are <span class="math inline">(l,i)\in I\times\mathbb N</span>, and a set is large if its fiber at <span class="math inline">l</span> belongs to <span class="math inline">U_l</span> for <span class="math inline">D</span>-almost every <span class="math inline">l</span>. The arrow sends <span class="math inline">[x_l]</span> to <span class="math inline">[h_i x_l]_{(l,i)}</span>. At <span class="math inline">s</span> a single step to kind <span class="math inline">r</span> retains <span class="math inline">I,D</span> and sends <span class="math inline">[z_l]</span> to <span class="math inline">[jz_l]</span>. Take finite histories as objects and finite paths as arrows, with identities and concatenation. This is a set. All the maps on classes are well-defined. Changing the chosen representatives changes each <span class="math inline">i\mapsto h_i x_l</span> at only finitely many indices, so it has no effect on any entrance map.</p>
-<p>Distinct relational entities have different extensions at some continuation. At an <span class="math inline">r</span>-stage, on a <span class="math inline">D</span>-large set of indices either the actual extensions differ, or the entrance sequences of extensions differ on infinitely many indices. In the first case choose a distinguishing argument tuple at each good index. In the second choose <span class="math inline">U_l</span> containing the infinite set of disagreements at each good <span class="math inline">l</span>, and choose a distinguishing tuple at the successor. An ultrafilter makes one orientation of the disagreement large, so the family of tuples separates the two extensions there. At an <span class="math inline">s</span>-stage a difference is in either the actual extensions or the return coordinates on a large set of indices. In the latter case take the deterministic return and apply the <span class="math inline">r</span> argument. Equal entities remain coextensive by well-definedness. This proves the required intensional identity criterion, including for propositions.</p>
-<p>Here are the details of term closure. Evaluate a variable by its value; local truth uses current application, entity equality, ordinary Boolean operations and quantifiers over the current base carrier. For <span class="math inline">L=\lambda\bar y.\phi(\bar y,\bar a)</span> on <span class="math inline">r</span>-parameters, set its actual extension to <span class="math inline">\{\bar y:\phi_r(\bar y,\bar a)\}</span> and its <span class="math inline">i</span>th extension at the entrance to <span class="math display">\{\bar z:\phi_s(\bar z,h_i\bar a)\}.</span> On <span class="math inline">s</span>-parameters <span class="math inline">\bar b</span>, give <span class="math inline">L</span> its local extension at <span class="math inline">s</span> and give it as return coordinate the <span class="math inline">r</span>-value of this abstract on <span class="math inline">j\bar b</span>. At each term form the <span class="math inline">r</span>-case first. It requires just the current evaluations of proper subterms; hence the <span class="math inline">s</span>-case can use that <span class="math inline">r</span>-case without circularity. A compound proposition uses the same construction with the empty tuple, performing its local connective, equality, application or quantifier. Partial application reads the relevant extensions on the transported supplied arguments, leaving the remaining argument places free.</p>
-<p>The <span class="math inline">j</span>-coordinate of each term at <span class="math inline">s</span> is its <span class="math inline">r</span>-denotation on the returned parameters. At <span class="math inline">r</span>, the actual extension of <span class="math inline">h_i L</span> and the actual extension of the abstract on <span class="math inline">h_i\bar a</span> coincide for cofinitely many <span class="math inline">i</span> as entire extensions, uniformly in the newly bound arguments. The return coordinates coincide because <span class="math inline">jh_i\bar a=\bar a</span>. For partial application the same calculation uses a finite intersection of the cofinite sets for the operator and supplied arguments. Thus denotations commute with the deterministic return and with every genuine ultrafilter entrance. Interpret a term at each iterated stage by the family of its base denotations. The ordinary Łoś induction gives the current truth computation for every formula; existential witnesses at the good indices form an admitted ultrapower element. The transport computation makes each abstract’s extensions at all continuations those required by the action semantics. Together with extensional separation this yields a C model. In particular the defined ordinary box agrees with truth at all continuations. Compare the <a href="iterated-ultrafilter-fronts.html">varying-ultrafilter separation argument</a>.</p>
+\qquad E_\tau^s=\mathcal P(A^s)\times E_\tau^r.</span></p>
+<ul>
+<li>A <strong>root entity</strong> is a pair <span
+class="math inline">(R,[U])</span>. Its first coordinate <span
+class="math inline">R</span> is its actual extension, any set of root
+tuples. Its second is a sequence <span
+class="math inline">U_0,U_1,\ldots</span> of sets of site tuples, taken
+modulo <span class="math inline">=^*</span>: two sequences agree modulo
+<span class="math inline">=^*</span> when their entire extensions
+coincide at all but finitely many indices. The class <span
+class="math inline">[U]</span> is the entity’s <em>germ</em>. It
+forecasts the entity’s extension at a site, but only for almost all
+indices: a germ has no value at any one index.</li>
+<li>A <strong>site entity</strong> is a pair <span
+class="math inline">(S,x)</span>. Its first coordinate <span
+class="math inline">S</span> is its actual extension, any set of site
+tuples. Its second is a root entity <span class="math inline">x</span>
+of the same type, its <em>return coordinate</em>. The two coordinates
+are independent.</li>
+</ul>
+<p>Two families of maps connect the domains. The <em>return</em> is
+<span class="math inline">j(S,x)=x</span>, and on individuals <span
+class="math inline">j</span> collapses <span
+class="math inline">\{0,1\}</span> to <span
+class="math inline">\{0\}</span>. In the other direction, for each <span
+class="math inline">x=(R,[U])</span> at <span
+class="math inline">r</span> choose one representative sequence <span
+class="math inline">U^x</span> and put <span class="math display">h_i
+x=(U^x_i,x),</span> with each <span class="math inline">h_i</span>
+sending the individual <span class="math inline">0</span> to <span
+class="math inline">0</span>. So <span class="math inline">h_ix</span>
+has the <span class="math inline">i</span>th term of the forecast of
+<span class="math inline">x</span> as its actual extension and remembers
+<span class="math inline">x</span>, and <span class="math inline">jh_i
+x=x</span> at every type. Each individual <span
+class="math inline">h_i</span> uses chosen representatives, so it is not
+an arrow of the model. Only the aggregate along a free ultrafilter
+defines an arrow. The reduced sequence factor replaces the individually
+observable extensions at the entrances of the <a
+href="full-two-object-retract.html">full retraction</a>.</p>
+<h2 id="how-a-root-and-a-site-differ">How a root and a site differ</h2>
+<p>A root has only what the pairs <span
+class="math inline">(R,[U])</span> record. A root entity settles its
+extension now, and its extension at a site only at almost all indices.
+The root propositions, for instance, form <span
+class="math inline">\mathbf 2\times(\mathcal P(\mathbb
+N)/\mathrm{Fin})</span>: a truth value now, and a set of indices up to
+finite changes, those at which the proposition is true at a site.</p>
+<p>A site has far more. Over each root entity <span
+class="math inline">x</span> it has a site entity <span
+class="math inline">(S,x)</span> for every set <span
+class="math inline">S</span> of site tuples, and only one of these,
+<span class="math inline">h_ix</span>, is the arrival of <span
+class="math inline">x</span> at the index <span
+class="math inline">i</span>. The rest are new. They are why the Barcan
+Formula fails: a root relation can hold of every arrival and fail of a
+new site entity. They are also temporary. The return sends every site
+entity over <span class="math inline">x</span> to <span
+class="math inline">x</span>, so site entities that differ only in their
+actual extensions become one, and a site relation whose return
+coordinate is bottom becomes empty.</p>
+<p>Two propositions show the pattern. At a root, <span
+class="math inline">(1,[\varnothing])</span> is true now and at no site.
+It says “this is a root”, and it is the root’s one atom and its
+actual-world proposition. At a site, the proposition with actual value
+<span class="math inline">1</span> and bottom return coordinate says
+“this is this site”, and it is impossible from the return on.</p>
+<h2 id="the-stages">The stages</h2>
+<p>A stage is given by a kind <span class="math inline">b</span>, an
+index set <span class="math inline">I</span> and an ultrafilter <span
+class="math inline">D</span> on <span class="math inline">I</span>. Its
+typed domains are the ultrapowers <span
+class="math inline">(E_\tau^b)^I/D</span>, and current application is
+interpreted pointwise modulo <span class="math inline">D</span>. At the
+initial stage the kind is <span class="math inline">r</span> and the
+index ultrafilter is principal on a singleton, so the domains are the
+<span class="math inline">E_\tau^r</span> themselves.</p>
+<ul>
+<li><strong>Entrances.</strong> A stage of kind <span
+class="math inline">r</span> has, for every family of free ultrafilters
+<span class="math inline">U_l</span> on <span
+class="math inline">\mathbb N</span> indexed by <span
+class="math inline">l\in I</span>, a successor of kind <span
+class="math inline">s</span>. Its indices are <span
+class="math inline">(l,i)\in I\times\mathbb N</span>, and a set is large
+if its fiber at <span class="math inline">l</span> belongs to <span
+class="math inline">U_l</span> for <span
+class="math inline">D</span>-almost every <span
+class="math inline">l</span>. The arrow sends <span
+class="math inline">[x_l]</span> to <span class="math inline">[h_i
+x_l]_{(l,i)}</span>.</li>
+<li><strong>Returns.</strong> A stage of kind <span
+class="math inline">s</span> has a single successor, of kind <span
+class="math inline">r</span>. It retains <span
+class="math inline">I,D</span>, and the arrow sends <span
+class="math inline">[z_l]</span> to <span
+class="math inline">[jz_l]</span>.</li>
+</ul>
+<p>Take finite histories as objects and finite paths as arrows, with
+identities and concatenation. This is a set. All the maps on classes are
+well-defined. Changing the chosen representatives changes each <span
+class="math inline">i\mapsto h_i x_l</span> at only finitely many
+indices, so it has no effect on any entrance map.</p>
+<p>The first stages, for a free ultrafilter <span
+class="math inline">U</span> and then a sequence <span
+class="math inline">V</span> of free ultrafilters <span
+class="math inline">V_i</span>, with <span class="math inline">U\otimes
+V</span> the ultrafilter of the large sets just described:</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Depth</th>
+<th>Kind</th>
+<th>Indices</th>
+<th>Domains</th>
+<th>Reached by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>root</td>
+<td>one</td>
+<td><span class="math inline">E_\tau^r</span></td>
+<td></td>
+</tr>
+<tr>
+<td>1</td>
+<td>site</td>
+<td><span class="math inline">\mathbb N</span></td>
+<td><span class="math inline">(E_\tau^s)^{\mathbb N}/U</span></td>
+<td>the entrance for <span class="math inline">U</span>, <span
+class="math inline">x\mapsto[h_ix]_i</span></td>
+</tr>
+<tr>
+<td>2</td>
+<td>root</td>
+<td><span class="math inline">\mathbb N</span></td>
+<td><span class="math inline">(E_\tau^r)^{\mathbb N}/U</span></td>
+<td>the return, <span
+class="math inline">[(S_i,x_i)]\mapsto[x_i]</span></td>
+</tr>
+<tr>
+<td>3</td>
+<td>site</td>
+<td><span class="math inline">\mathbb N\times\mathbb N</span></td>
+<td><span class="math inline">(E_\tau^s)^{\mathbb N\times\mathbb
+N}/(U\otimes V)</span></td>
+<td>the entrance for <span class="math inline">V</span>, <span
+class="math inline">[x_i]\mapsto[h_{i&#39;}x_i]_{(i,i&#39;)}</span></td>
+</tr>
+<tr>
+<td>4</td>
+<td>root</td>
+<td><span class="math inline">\mathbb N\times\mathbb N</span></td>
+<td><span class="math inline">(E_\tau^r)^{\mathbb N\times\mathbb
+N}/(U\otimes V)</span></td>
+<td>the return</td>
+</tr>
+</tbody>
+</table>
+<p>Three points about this structure are used throughout.</p>
+<ol type="1">
+<li>The stages form a tree. The kinds alternate along each branch, the
+branching is all at roots, and no arrow leads back to an earlier stage.
+A return is so called for what it does to entities, not because it
+revisits an object.</li>
+<li>An entrance followed by its return sends <span
+class="math inline">x</span> to the constant sequence <span
+class="math inline">[x]</span>. This is the diagonal embedding of a
+root’s domains into their ultrapowers, so the fresh root satisfies the
+same formulas about the old entities as the root they left. It also has
+entities that are not constant sequences, such as the number given by
+the sequence of the standard numerals.</li>
+<li>Every stage is an ultrapower of one of the two base domains, and by
+the Łoś induction of the next section a formula holds at a stage of
+<span class="math inline">[x_l]</span> just when it holds in the base
+domain of <span class="math inline">x_l</span> for <span
+class="math inline">D</span>-almost every <span
+class="math inline">l</span>. So the later sections argue at <span
+class="math inline">r</span> and at <span class="math inline">s</span>,
+in the base domains, and transfer their conclusions to every stage.
+There a continuation is called <em>even</em> or <em>odd</em> by the
+number of steps taken to reach it, so from a root the even continuations
+are roots and the odd ones are sites.</li>
+</ol>
+<h2 id="why-this-is-a-model-of-c">Why this is a model of C</h2>
+<p>Distinct relational entities have different extensions at some
+continuation. At an <span class="math inline">r</span>-stage, on a <span
+class="math inline">D</span>-large set of indices either the actual
+extensions differ, or the entrance sequences of extensions differ on
+infinitely many indices. In the first case choose a distinguishing
+argument tuple at each good index. In the second choose <span
+class="math inline">U_l</span> containing the infinite set of
+disagreements at each good <span class="math inline">l</span>, and
+choose a distinguishing tuple at the successor. An ultrafilter makes one
+orientation of the disagreement large, so the family of tuples separates
+the two extensions there. At an <span class="math inline">s</span>-stage
+a difference is in either the actual extensions or the return
+coordinates on a large set of indices. In the latter case take the
+deterministic return and apply the <span class="math inline">r</span>
+argument. Equal entities remain coextensive by well-definedness. This
+proves the required intensional identity criterion, including for
+propositions.</p>
+<p>Here are the details of term closure. Evaluate a variable by its
+value; local truth uses current application, entity equality, ordinary
+Boolean operations and quantifiers over the current base carrier. For
+<span class="math inline">L=\lambda\bar y.\phi(\bar y,\bar a)</span> on
+<span class="math inline">r</span>-parameters, set its actual extension
+to <span class="math inline">\{\bar y:\phi_r(\bar y,\bar a)\}</span> and
+its <span class="math inline">i</span>th extension at the entrance to
+<span class="math display">\{\bar z:\phi_s(\bar z,h_i\bar a)\}.</span>
+On <span class="math inline">s</span>-parameters <span
+class="math inline">\bar b</span>, give <span
+class="math inline">L</span> its local extension at <span
+class="math inline">s</span> and give it as return coordinate the <span
+class="math inline">r</span>-value of this abstract on <span
+class="math inline">j\bar b</span>. At each term form the <span
+class="math inline">r</span>-case first. It requires just the current
+evaluations of proper subterms; hence the <span
+class="math inline">s</span>-case can use that <span
+class="math inline">r</span>-case without circularity. A compound
+proposition uses the same construction with the empty tuple, performing
+its local connective, equality, application or quantifier. Partial
+application reads the relevant extensions on the transported supplied
+arguments, leaving the remaining argument places free.</p>
+<p>The <span class="math inline">j</span>-coordinate of each term at
+<span class="math inline">s</span> is its <span
+class="math inline">r</span>-denotation on the returned parameters. At
+<span class="math inline">r</span>, the actual extension of <span
+class="math inline">h_i L</span> and the actual extension of the
+abstract on <span class="math inline">h_i\bar a</span> coincide for
+cofinitely many <span class="math inline">i</span> as entire extensions,
+uniformly in the newly bound arguments. The return coordinates coincide
+because <span class="math inline">jh_i\bar a=\bar a</span>. For partial
+application the same calculation uses a finite intersection of the
+cofinite sets for the operator and supplied arguments. Thus denotations
+commute with the deterministic return and with every genuine ultrafilter
+entrance. Interpret a term at each iterated stage by the family of its
+base denotations. The ordinary Łoś induction gives the current truth
+computation for every formula; existential witnesses at the good indices
+form an admitted ultrapower element. The transport computation makes
+each abstract’s extensions at all continuations those required by the
+action semantics. Together with extensional separation this yields a C
+model. In particular the defined ordinary box agrees with truth at all
+continuations. Compare the <a
+href="iterated-ultrafilter-fronts.html">varying-ultrafilter separation
+argument</a>.</p>
 <h2 id="functional-choice">Functional Choice</h2>
-<p>Given a serial current relation at the initial <span class="math inline">r</span>-stage, choose an allowed <span class="math inline">Y_a\in E_\tau^r</span> for each input <span class="math inline">a\in E_\sigma^r</span>, where <span class="math inline">\tau=\beta_1\ldots\beta_d t</span>. To define the selecting operation <span class="math inline">X</span> at type <span class="math inline">\sigma\beta_1\ldots\beta_d t</span>, give <span class="math inline">X</span> the extension at the root prescribed on <span class="math inline">(a,\bar z)</span> by the actual extension of <span class="math inline">Y_a</span> at <span class="math inline">\bar z</span>. Prescribe its <span class="math inline">i</span>th extension at the entrance at <span class="math inline">(h_i a,\bar w)</span> by the actual extension of <span class="math inline">h_iY_a</span> at <span class="math inline">\bar w</span>, and give value false on other inputs. Each <span class="math inline">h_i</span> is injective by <span class="math inline">jh_i=1</span>, so this determines an extension. Every sequence of such extensions is admitted. For each fixed <span class="math inline">a</span> the current and entrance data of <span class="math inline">X(a)</span> agree with those of <span class="math inline">Y_a</span> up to eventual equality of entire extensions. Thus <span class="math inline">X(a)=Y_a</span> as an entity, giving Functional Choice at every admitted output type.</p>
+<p>Given a serial current relation at the initial <span
+class="math inline">r</span>-stage, choose an allowed <span
+class="math inline">Y_a\in E_\tau^r</span> for each input <span
+class="math inline">a\in E_\sigma^r</span>, where <span
+class="math inline">\tau=\beta_1\ldots\beta_d t</span>. To define the
+selecting operation <span class="math inline">X</span> at type <span
+class="math inline">\sigma\beta_1\ldots\beta_d t</span>, give <span
+class="math inline">X</span> the extension at the root prescribed on
+<span class="math inline">(a,\bar z)</span> by the actual extension of
+<span class="math inline">Y_a</span> at <span class="math inline">\bar
+z</span>. Prescribe its <span class="math inline">i</span>th extension
+at the entrance at <span class="math inline">(h_i a,\bar w)</span> by
+the actual extension of <span class="math inline">h_iY_a</span> at <span
+class="math inline">\bar w</span>, and give value false on other inputs.
+Each <span class="math inline">h_i</span> is injective by <span
+class="math inline">jh_i=1</span>, so this determines an extension.
+Every sequence of such extensions is admitted. For each fixed <span
+class="math inline">a</span> the current and entrance data of <span
+class="math inline">X(a)</span> agree with those of <span
+class="math inline">Y_a</span> up to eventual equality of entire
+extensions. Thus <span class="math inline">X(a)=Y_a</span> as an entity,
+giving Functional Choice at every admitted output type.</p>
 <h2 id="strong-atoms">Strong atoms</h2>
-<p>The Boolean orders of relational entities at the two base kinds are the coordinate orders in the displayed products, with eventual inclusion in the sequence component. This follows from componentwise Boolean operations, or from the separation calculation. The sequence algebra has no atoms. For any nonzero sequence, partition the infinite set of its nonempty extensions into two infinite parts and restrict the sequence to each. Consequently an <span class="math inline">r</span>-atom has the form <span class="math inline">(\{\bar b\},[\varnothing])</span>. At an entrance it is represented almost everywhere by an <span class="math inline">s</span>-atom with empty actual extension and that singleton as its return coordinate. A return sends it back to the <span class="math inline">r</span>-atom. The other <span class="math inline">s</span>-atoms are singletons in the actual extension at <span class="math inline">s</span> with bottom return component. These go to bottom on a return and remain there.</p>
-<p>At every stage an atom is represented by base atoms almost everywhere by Łoś. The preceding calculations show that it transports through any finite path to a family consisting almost everywhere of atoms or bottom. Each decides every tester available there, which gives strong atomhood. This proves the boxed atom principle. Both base kinds have a true current singleton at <span class="math inline">t</span>, also giving necessary Strong Actuality. The root proposition algebra is <span class="math inline">\mathbf 2\times(\mathcal P(\mathbb N)/\mathrm{Fin})</span> and has one atom.</p>
-<h2 id="failure-of-barcan-at-every-type">Failure of Barcan at every type</h2>
-<p>At input type <span class="math inline">\sigma</span>, let the tester have full actual extension at <span class="math inline">r</span> and let its <span class="math inline">i</span>th extension at the entrance be <span class="math inline">h_i[E_\sigma^r]</span>. It holds necessarily of each current input. At an entrance the input is in the indicated image, up to representative changes at finitely many indices; at a return it recovers the original input by <span class="math inline">jh_i=1</span>. The same calculation applies at every subsequent stage. But the first entrance has a family of inputs outside those images. At <span class="math inline">e</span> take the new individual <span class="math inline">1</span> at every index. At a relational type fix <span class="math inline">a\in E_\sigma^r</span> and give <span class="math inline">z_i\in E_\sigma^s</span> return coordinate <span class="math inline">a</span> but an actual extension different from that of <span class="math inline">h_i a</span>. The common left inverse implies <span class="math inline">z_i</span> is outside the entire image of <span class="math inline">h_i</span>. The input <span class="math inline">[z_i]</span> fails the tester. This gives <span class="math inline">\forall x\,\Box Xx</span> and <span class="math inline">\neg\Box\forall x\,Xx</span>.</p>
-<h2 id="finite-weakly-rigid-bounds-at-the-root">Finite weakly rigid bounds at the root</h2>
-<p>Suppose a weakly rigid <span class="math inline">F</span> at <span class="math inline">r</span> has infinitely many current tuples. Choose distinct tuples <span class="math inline">x_n</span> from its extension. By weak persistence, the set of <span class="math inline">i</span> such that <span class="math inline">h_i x_n</span> lies in <span class="math inline">F</span>’s <span class="math inline">i</span>th extension at the entrance must be cofinite for each fixed <span class="math inline">n</span>: any infinite complement would be contained in a free ultrafilter at the first entrance. Denote these cofinite sets by <span class="math inline">A_n</span>. For <span class="math inline">i\in A_0</span>, take the largest <span class="math inline">k(i)\le i</span> with <span class="math inline">i\in\bigcap_{n\le k(i)}A_n</span>. This index tends to infinity modulo the cofinite filter. On these <span class="math inline">i</span> give a tester full extension at the entrance except for the single tuple <span class="math inline">h_i x_{k(i)}</span>; give it full extensions at the other indices and at the root. For a fixed current tuple <span class="math inline">x</span>, injectivity of <span class="math inline">h_i</span> implies that any exclusion of <span class="math inline">h_i x</span> requires <span class="math inline">x=x_{k(i)}</span>. This can happen at only finitely many indices, so the tester necessarily holds of each current tuple through any number of rounds. At the first free-ultrafilter entrance the family <span class="math inline">h_i x_{k(i)}</span> (filled arbitrarily off <span class="math inline">A_0</span>) is in <span class="math inline">F</span> and fails the tester. This contradicts weak inextensibility.</p>
-<p>Every root weakly rigid bound therefore has a finite actual extension. It equals the corresponding finite union of tuple haecceities by weak persistence and weak inextensibility. In particular it is rigid. The finite-bound theorem gives rigidity of both canonical power predicates for such bounds, proving Tame Rigidity, Weakly Rigid Power and Rigid Power at the designated root. <a href="https://github.com/dkodsi/Logical-Maps/blob/b92c3eb1029588b4634fce94ec0c39e73e06de7a/logical-maps/topics/classicism/background/rigidity.md#internally-finite-bounds">Finite weakly rigid bounds and their canonical powers</a></p>
-<h2 id="weak-rigidity-at-a-return-and-both-necessary-powers">Weak rigidity at a return and both necessary powers</h2>
-<p>At the base kind <span class="math inline">s</span>, the relation <span class="math inline">G=(S,H)</span> is weakly rigid exactly when <span class="math inline">H</span> is rigid at <span class="math inline">r</span> with finite actual extension <span class="math inline">j[S]</span>. To see necessity, weak persistence includes <span class="math inline">j[S]</span> in the actual extension of <span class="math inline">H</span>, and weak inextensibility gives the reverse inclusion by the return tester in the next section. For any <span class="math inline">r</span>-tester <span class="math inline">T</span> necessarily holding on each <span class="math inline">j[S]</span>-member, lift it to the tester <span class="math inline">(\top,T)</span> at <span class="math inline">s</span>. This necessarily holds on <span class="math inline">S</span>, so <span class="math inline">H\le T</span>. Weak persistence of <span class="math inline">H</span> follows by taking for each of its current members a preimage in <span class="math inline">S</span> and applying weak persistence of <span class="math inline">G</span>. The finite-bounds argument at <span class="math inline">r</span> now makes <span class="math inline">H</span> a finite union of the haecceities of exactly <span class="math inline">j[S]</span>. Conversely, given rigid <span class="math inline">H</span> with this actual extension, each member of <span class="math inline">S</span> persists at and beyond the return by persistence of <span class="math inline">H</span>. A tester holding necessarily on each member of <span class="math inline">S</span> has return coordinate necessarily holding on each member of <span class="math inline">j[S]</span>, and that coordinate bounds <span class="math inline">H</span> by weak inextensibility. The current inclusion also holds. Thus <span class="math inline">G</span> is weakly rigid and is fully rigid since every proper continuation goes through its rigid return. This proves Tame Rigidity at both base kinds and, by Łoś, necessarily.</p>
-<p>For either canonical power of <span class="math inline">G</span>, consider any weakly rigid subrelation <span class="math inline">Z</span> below a later image of <span class="math inline">G</span> along a proper path <span class="math inline">fj</span>. There <span class="math inline">fH</span> is a finite union of haecceities. The current members of <span class="math inline">Z</span> form a subset of the finite tuple images from <span class="math inline">j[S]</span>; weak rigidity identifies <span class="math inline">Z</span> itself with their haecceity union. Choose <span class="math inline">D\subseteq j[S]</span> with precisely these images, and put <span class="math inline">S&#39;=S\cap j^{-1}[D]</span>. Then the relation <span class="math inline">(S&#39;,\bigvee_{d\in D}H_d)</span> is rigid at <span class="math inline">s</span> by the characterization just proved. It lies below <span class="math inline">G</span> and transports to <span class="math inline">Z</span>. At the identity take <span class="math inline">Z</span> itself. Thus any tester necessarily accepting each current power member accepts each future member of the corresponding power. The power property is also weakly persistent because weak rigidity and rigidity coincide throughout the cone and inclusion persists. Tame Rigidity upgrades this to rigidity. Both powers hold at each base kind and hence necessarily.</p>
+<p>The Boolean orders of relational entities at the two base kinds are
+the coordinate orders in the displayed products, with eventual inclusion
+in the sequence component. This follows from componentwise Boolean
+operations, or from the separation calculation. The sequence algebra has
+no atoms. For any nonzero sequence, partition the infinite set of its
+nonempty extensions into two infinite parts and restrict the sequence to
+each. Consequently an <span class="math inline">r</span>-atom has the
+form <span class="math inline">(\{\bar b\},[\varnothing])</span>. At an
+entrance it is represented almost everywhere by an <span
+class="math inline">s</span>-atom with empty actual extension and that
+singleton as its return coordinate. A return sends it back to the <span
+class="math inline">r</span>-atom. The other <span
+class="math inline">s</span>-atoms are singletons in the actual
+extension at <span class="math inline">s</span> with bottom return
+component. These go to bottom on a return and remain there.</p>
+<p>At every stage an atom is represented by base atoms almost everywhere
+by Łoś. The preceding calculations show that it transports through any
+finite path to a family consisting almost everywhere of atoms or bottom.
+Each decides every tester available there, which gives strong atomhood.
+This proves the boxed atom principle. Both base kinds have a true
+current singleton at <span class="math inline">t</span>, also giving
+necessary Strong Actuality. The root proposition algebra is <span
+class="math inline">\mathbf 2\times(\mathcal P(\mathbb
+N)/\mathrm{Fin})</span> and has one atom.</p>
+<h2 id="failure-of-barcan-at-every-type">Failure of Barcan at every
+type</h2>
+<p>At input type <span class="math inline">\sigma</span>, let the tester
+have full actual extension at <span class="math inline">r</span> and let
+its <span class="math inline">i</span>th extension at the entrance be
+<span class="math inline">h_i[E_\sigma^r]</span>. It holds necessarily
+of each current input. At an entrance the input is in the indicated
+image, up to representative changes at finitely many indices; at a
+return it recovers the original input by <span
+class="math inline">jh_i=1</span>. The same calculation applies at every
+subsequent stage. But the first entrance has a family of inputs outside
+those images. At <span class="math inline">e</span> take the new
+individual <span class="math inline">1</span> at every index. At a
+relational type fix <span class="math inline">a\in E_\sigma^r</span> and
+give <span class="math inline">z_i\in E_\sigma^s</span> return
+coordinate <span class="math inline">a</span> but an actual extension
+different from that of <span class="math inline">h_i a</span>. The
+common left inverse implies <span class="math inline">z_i</span> is
+outside the entire image of <span class="math inline">h_i</span>. The
+input <span class="math inline">[z_i]</span> fails the tester. This
+gives <span class="math inline">\forall x\,\Box Xx</span> and <span
+class="math inline">\neg\Box\forall x\,Xx</span>.</p>
+<h2 id="finite-weakly-rigid-bounds-at-the-root">Finite weakly rigid
+bounds at the root</h2>
+<p>Suppose a weakly rigid <span class="math inline">F</span> at <span
+class="math inline">r</span> has infinitely many current tuples. Choose
+distinct tuples <span class="math inline">x_n</span> from its extension.
+By weak persistence, the set of <span class="math inline">i</span> such
+that <span class="math inline">h_i x_n</span> lies in <span
+class="math inline">F</span>’s <span class="math inline">i</span>th
+extension at the entrance must be cofinite for each fixed <span
+class="math inline">n</span>: any infinite complement would be contained
+in a free ultrafilter at the first entrance. Denote these cofinite sets
+by <span class="math inline">A_n</span>. For <span
+class="math inline">i\in A_0</span>, take the largest <span
+class="math inline">k(i)\le i</span> with <span
+class="math inline">i\in\bigcap_{n\le k(i)}A_n</span>. This index tends
+to infinity modulo the cofinite filter. On these <span
+class="math inline">i</span> give a tester full extension at the
+entrance except for the single tuple <span class="math inline">h_i
+x_{k(i)}</span>; give it full extensions at the other indices and at the
+root. For a fixed current tuple <span class="math inline">x</span>,
+injectivity of <span class="math inline">h_i</span> implies that any
+exclusion of <span class="math inline">h_i x</span> requires <span
+class="math inline">x=x_{k(i)}</span>. This can happen at only finitely
+many indices, so the tester necessarily holds of each current tuple
+through any number of rounds. At the first free-ultrafilter entrance the
+family <span class="math inline">h_i x_{k(i)}</span> (filled arbitrarily
+off <span class="math inline">A_0</span>) is in <span
+class="math inline">F</span> and fails the tester. This contradicts weak
+inextensibility.</p>
+<p>Every root weakly rigid bound therefore has a finite actual
+extension. It equals the corresponding finite union of tuple haecceities
+by weak persistence and weak inextensibility. In particular it is rigid.
+The finite-bound theorem gives rigidity of both canonical power
+predicates for such bounds, proving Tame Rigidity, Weakly Rigid Power
+and Rigid Power at the designated root. <a
+href="https://github.com/dkodsi/Logical-Maps/blob/b92c3eb1029588b4634fce94ec0c39e73e06de7a/logical-maps/topics/classicism/background/rigidity.md#internally-finite-bounds">Finite
+weakly rigid bounds and their canonical powers</a></p>
+<h2 id="weak-rigidity-at-a-return-and-both-necessary-powers">Weak
+rigidity at a return and both necessary powers</h2>
+<p>At the base kind <span class="math inline">s</span>, the relation
+<span class="math inline">G=(S,H)</span> is weakly rigid exactly when
+<span class="math inline">H</span> is rigid at <span
+class="math inline">r</span> with finite actual extension <span
+class="math inline">j[S]</span>. To see necessity, weak persistence
+includes <span class="math inline">j[S]</span> in the actual extension
+of <span class="math inline">H</span>, and weak inextensibility gives
+the reverse inclusion by the return tester in the next section. For any
+<span class="math inline">r</span>-tester <span
+class="math inline">T</span> necessarily holding on each <span
+class="math inline">j[S]</span>-member, lift it to the tester <span
+class="math inline">(\top,T)</span> at <span
+class="math inline">s</span>. This necessarily holds on <span
+class="math inline">S</span>, so <span class="math inline">H\le
+T</span>. Weak persistence of <span class="math inline">H</span> follows
+by taking for each of its current members a preimage in <span
+class="math inline">S</span> and applying weak persistence of <span
+class="math inline">G</span>. The finite-bounds argument at <span
+class="math inline">r</span> now makes <span
+class="math inline">H</span> a finite union of the haecceities of
+exactly <span class="math inline">j[S]</span>. Conversely, given rigid
+<span class="math inline">H</span> with this actual extension, each
+member of <span class="math inline">S</span> persists at and beyond the
+return by persistence of <span class="math inline">H</span>. A tester
+holding necessarily on each member of <span class="math inline">S</span>
+has return coordinate necessarily holding on each member of <span
+class="math inline">j[S]</span>, and that coordinate bounds <span
+class="math inline">H</span> by weak inextensibility. The current
+inclusion also holds. Thus <span class="math inline">G</span> is weakly
+rigid and is fully rigid since every proper continuation goes through
+its rigid return. This proves Tame Rigidity at both base kinds and, by
+Łoś, necessarily.</p>
+<p>For either canonical power of <span class="math inline">G</span>,
+consider any weakly rigid subrelation <span class="math inline">Z</span>
+below a later image of <span class="math inline">G</span> along a proper
+path <span class="math inline">fj</span>. There <span
+class="math inline">fH</span> is a finite union of haecceities. The
+current members of <span class="math inline">Z</span> form a subset of
+the finite tuple images from <span class="math inline">j[S]</span>; weak
+rigidity identifies <span class="math inline">Z</span> itself with their
+haecceity union. Choose <span class="math inline">D\subseteq j[S]</span>
+with precisely these images, and put <span
+class="math inline">S&#39;=S\cap j^{-1}[D]</span>. Then the relation
+<span class="math inline">(S&#39;,\bigvee_{d\in D}H_d)</span> is rigid
+at <span class="math inline">s</span> by the characterization just
+proved. It lies below <span class="math inline">G</span> and transports
+to <span class="math inline">Z</span>. At the identity take <span
+class="math inline">Z</span> itself. Thus any tester necessarily
+accepting each current power member accepts each future member of the
+corresponding power. The power property is also weakly persistent
+because weak rigidity and rigidity coincide throughout the cone and
+inclusion persists. Tame Rigidity upgrades this to rigidity. Both powers
+hold at each base kind and hence necessarily.</p>
 <h2 id="inextensible-comprehension">Inextensible comprehension</h2>
-<p>At the initial stage a set of tuples admits an inextensible coextension exactly when it is finite. Finite unions of tuple haecceities are rigid. For the converse, write <span class="math inline">F=(R,[U_i])</span> and suppose <span class="math inline">F</span> is inextensible, so it is weakly inextensible throughout the cone.</p>
-<p>At base kind <span class="math inline">s</span>, weak inextensibility of <span class="math inline">G=(S,(R,[U]))</span> implies <span class="math inline">R\subseteq j[S]</span>. Indeed, take a tester that is full currently, has actual extension at the return <span class="math inline">j[S]</span>, and has full extensions at the entrances in that return coordinate. It necessarily accepts every tuple <span class="math inline">b\in S</span>: all odd returns from <span class="math inline">s</span> test <span class="math inline">jb\in j[S]</span>, and all other extensions are full. Hence every tuple in the extension at the return <span class="math inline">R</span> satisfies the tester. Applying Łoś to weak inextensibility at each possible first free-ultrafilter stage shows that <span class="math inline">h_iF</span> satisfies this base assertion for cofinitely many <span class="math inline">i</span>. Thus <span class="math inline">R\subseteq j[U_i]</span> for all such <span class="math inline">i</span>, simultaneously for the entire extension <span class="math inline">R</span>.</p>
-<p>If <span class="math inline">R</span> is infinite, choose distinct <span class="math inline">x_i\in R</span> and, at every good <span class="math inline">i</span>, some <span class="math inline">b_i\in U_i</span> with <span class="math inline">jb_i=x_i</span>. Make a tester full at the root and throughout its extensions at the entrances except for the single exclusion <span class="math inline">b_i</span> at each good <span class="math inline">i</span>. For each fixed old tuple <span class="math inline">x</span>, the equation <span class="math inline">h_ix=b_i</span> implies <span class="math inline">x=x_i</span>, which occurs at most once. Every old tuple thus necessarily passes the tester through arbitrarily many rounds. At the first free-ultrafilter entrance the tuple represented by the <span class="math inline">b_i</span> belongs to <span class="math inline">F</span> and fails the tester, a contradiction. The universal property on the infinite proposition sort consequently has no inextensible coextension.</p>
-<p>Weakly Inextensible Comprehension holds necessarily. At <span class="math inline">r</span> the coextension <span class="math inline">(R,[\varnothing])</span> works for every actual extension <span class="math inline">R</span>. Any tester necessarily accepting every member of <span class="math inline">R</span> already contains <span class="math inline">R</span> in its actual extension. At each even continuation its transported actual extension contains the entire iterated ultrapower of <span class="math inline">R</span>; at odd steps the coextension has empty extension. At <span class="math inline">s</span> an arbitrary actual extension with bottom return coordinate has no members at any nonidentity continuation. These base computations transfer by Łoś.</p>
-<h2 id="infinity-arithmetic-and-analysis">Infinity, arithmetic and analysis</h2>
-<p>At each base kind all subsets of each current carrier occur as current predicate extensions. In particular the extension consisting of the standard Frege numerals at a given type is available as an inductive test. The least inductive property therefore consists precisely of the standard numeral denotations there. At <span class="math inline">t</span> the carrier is infinite at each kind, and arbitrary actual extensions realize all standard finite sizes. Thus the Peano guard and the Axiom of Infinity at <span class="math inline">t</span> hold necessarily by Łoś. The root number property at this type has infinitely many members and fails weak rigidity by the finite-bounds result. This refutes Arithmetic Necessitism.</p>
-<p>The root proposition sort has continuum many entities. At this sort choose a countable number domain, codes for all its subsets, and the usual successor and membership relations; all required actual extensions are admitted. Every actual real number structure has an infinite number extension, since its standard successor iterates are distinct. The number extension therefore cannot be weakly rigid. Both Analytic Necessitism and Second-Order Analytic Necessitism fail already at <span class="math inline">t</span>.</p>
-<p>The sentence-level Necessity of Arithmetic and Necessity of Second-Order Analysis hold. In either base kind, wherever the Peano guard holds, the preceding inductive test makes the successive standard numerals exactly the distinct numbers, giving standard arithmetic. Wherever a real number structure exists, the full current predicates force its numbers to be a copy of the standard naturals and its reals to represent exactly their full powerset. Full actual extensions at every arity also represent all external relations on those domains. Thus each guarded arithmetic or analytical sentence has the same truth value at both kinds wherever instantiated; each such fixed sentence passes to all the iterated stages by Łoś.</p>
-<h2 id="countable-completeness-well-ordering-and-the-signature">Countable completeness, well-ordering and the signature</h2>
-<p>Let <span class="math inline">\mathbb N</span> be partitioned into disjoint infinite sets <span class="math inline">B_n</span>. In the root proposition algebra take <span class="math inline">p_n=(0,[B_n])</span>. Given any upper bound <span class="math inline">(b,[J])</span>, each <span class="math inline">J\cap B_n</span> is cofinite in <span class="math inline">B_n</span>. Delete from <span class="math inline">J</span> one element of each <span class="math inline">J\cap B_n</span>. The result is strictly smaller modulo finite differences and still bounds every <span class="math inline">B_n</span>. The <span class="math inline">p_n</span> therefore have no join. A current predicate picks out this family and an admitted current graph sends <span class="math inline">p_n</span> to the distinct <span class="math inline">n</span>th Frege numeral counted at <span class="math inline">t</span>. This refutes Countable Boolean Completeness and Boolean Completeness already at <span class="math inline">t</span>. The same atomless quotient contains nonzero propositions with no atom below them, refuting Atomicity at <span class="math inline">t</span>.</p>
-<p>For each sort choose a set-theoretic well-order on each of its two base carriers. The relation with that current <span class="math inline">r</span>-order and constant extension at the entrance the <span class="math inline">s</span>-order is a necessary well-order. At every subsequent stage the internal well-order sentence follows by Łoś from the base assertions.</p>
-<p>Use one propositional name <span class="math inline">c</span>. Countably many closed pure propositional terms denote only countably many entities, whereas <span class="math inline">\mathbf2\times(\mathcal P(\mathbb N)/\mathrm{Fin})</span> has size continuum. Interpret <span class="math inline">c</span> outside their denotations, and transport its value along the unique history to each stage. This gives Independence for this single-name signature.</p>
-<h2 id="self-atoms-two-hat-necessity-and-mathematical-possibilism">Self-atoms, two-hat necessity and Mathematical Possibilism</h2>
-<p>Every self-atom is a strong atom at every relational type throughout the model. At <span class="math inline">r</span>, any nonzero entrance component of <span class="math inline">F</span> gives a first free-ultrafilter successor where <span class="math inline">F</span> is instantiated and both its current and return components are nonzero. It is not an atom there. A self-atom at <span class="math inline">r</span> therefore has empty entrance component and must be a singleton in the actual extension. At <span class="math inline">s</span> a self-atom with nonempty actual extension must already be an atom. A self-atom with empty actual extension must have a nonzero return coordinate; that coordinate is a self-atom at <span class="math inline">r</span> and therefore an atom. In this case it too is an <span class="math inline">s</span>-atom. The hereditary strong-atom calculation now applies.</p>
-<p>Every truth is two-hat necessary at every stage. At <span class="math inline">r</span> let <span class="math inline">a</span> be the true current-only propositional atom. It holds exactly at the even continuations, where every true root proposition still holds by the diagonal returns. At each odd continuation of kind <span class="math inline">s</span>, there is a new true current-only proposition <span class="math inline">v</span> whose return coordinate is bottom. Once the deterministic return occurs, <span class="math inline">v</span> becomes impossible. No future <span class="math inline">a</span>-point can therefore see a <span class="math inline">v</span>-point from there. At the odd continuation <span class="math inline">v</span> witnesses <span class="math inline">\neg\Diamond_{\ne}a</span>, by the dual definition <span class="math inline">\Diamond_{\ne}a=\forall v\,(v\to\Diamond(a\land\Diamond v))</span>. Thus <span class="math inline">a</span> witnesses two-hat necessity of every root truth. At <span class="math inline">s</span> use its own <span class="math inline">v</span> as the witness: <span class="math inline">v</span> is impossible at every proper continuation. Applying Łoś proves the assertion at all stages.</p>
-<p>Mathematical Possibilism fails. On four current propositions use a current predicate and order coding the four-element Boolean algebra. It is small: no nonempty finite <span class="math inline">k</span>-element set is power-closed, because a subset of size <span class="math inline">k-1</span> has <span class="math inline">2^{k-1}\ge k</span> subsets, all available as actual extensions. The empty set cannot be larger than the ordinal benchmark. The root proposition algebra has only one atom, so no principal ideal can be a four-element Boolean algebra.</p>
-<p>Throughout, the individual sort at each stage has exactly one or two members, since finite fixed carriers retain their sizes in ultrapowers. The third standard finite count is never instantiated. Both Potential Infinity and Possible Infinity at <span class="math inline">e</span> fail.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed this construction on 26 November 2026. Two additional GPT-6 research agents independently checked the ordinary mathematical proofs.</p>
+<p>At the initial stage a set of tuples admits an inextensible
+coextension exactly when it is finite. Finite unions of tuple
+haecceities are rigid. For the converse, write <span
+class="math inline">F=(R,[U_i])</span> and suppose <span
+class="math inline">F</span> is inextensible, so it is weakly
+inextensible throughout the cone.</p>
+<p>At base kind <span class="math inline">s</span>, weak inextensibility
+of <span class="math inline">G=(S,(R,[U]))</span> implies <span
+class="math inline">R\subseteq j[S]</span>. Indeed, take a tester that
+is full currently, has actual extension at the return <span
+class="math inline">j[S]</span>, and has full extensions at the
+entrances in that return coordinate. It necessarily accepts every tuple
+<span class="math inline">b\in S</span>: all odd returns from <span
+class="math inline">s</span> test <span class="math inline">jb\in
+j[S]</span>, and all other extensions are full. Hence every tuple in the
+extension at the return <span class="math inline">R</span> satisfies the
+tester. Applying Łoś to weak inextensibility at each possible first
+free-ultrafilter stage shows that <span class="math inline">h_iF</span>
+satisfies this base assertion for cofinitely many <span
+class="math inline">i</span>. Thus <span class="math inline">R\subseteq
+j[U_i]</span> for all such <span class="math inline">i</span>,
+simultaneously for the entire extension <span
+class="math inline">R</span>.</p>
+<p>If <span class="math inline">R</span> is infinite, choose distinct
+<span class="math inline">x_i\in R</span> and, at every good <span
+class="math inline">i</span>, some <span class="math inline">b_i\in
+U_i</span> with <span class="math inline">jb_i=x_i</span>. Make a tester
+full at the root and throughout its extensions at the entrances except
+for the single exclusion <span class="math inline">b_i</span> at each
+good <span class="math inline">i</span>. For each fixed old tuple <span
+class="math inline">x</span>, the equation <span
+class="math inline">h_ix=b_i</span> implies <span
+class="math inline">x=x_i</span>, which occurs at most once. Every old
+tuple thus necessarily passes the tester through arbitrarily many
+rounds. At the first free-ultrafilter entrance the tuple represented by
+the <span class="math inline">b_i</span> belongs to <span
+class="math inline">F</span> and fails the tester, a contradiction. The
+universal property on the infinite proposition sort consequently has no
+inextensible coextension.</p>
+<p>Weakly Inextensible Comprehension holds necessarily. At <span
+class="math inline">r</span> the coextension <span
+class="math inline">(R,[\varnothing])</span> works for every actual
+extension <span class="math inline">R</span>. Any tester necessarily
+accepting every member of <span class="math inline">R</span> already
+contains <span class="math inline">R</span> in its actual extension. At
+each even continuation its transported actual extension contains the
+entire iterated ultrapower of <span class="math inline">R</span>; at odd
+steps the coextension has empty extension. At <span
+class="math inline">s</span> an arbitrary actual extension with bottom
+return coordinate has no members at any nonidentity continuation. These
+base computations transfer by Łoś.</p>
+<h2 id="infinity-arithmetic-and-analysis">Infinity, arithmetic and
+analysis</h2>
+<p>At each base kind all subsets of each current carrier occur as
+current predicate extensions. In particular the extension consisting of
+the standard Frege numerals at a given type is available as an inductive
+test. The least inductive property therefore consists precisely of the
+standard numeral denotations there. At <span
+class="math inline">t</span> the carrier is infinite at each kind, and
+arbitrary actual extensions realize all standard finite sizes. Thus the
+Peano guard and the Axiom of Infinity at <span
+class="math inline">t</span> hold necessarily by Łoś. The root number
+property at this type has infinitely many members and fails weak
+rigidity by the finite-bounds result. This refutes Arithmetic
+Necessitism.</p>
+<p>The root proposition sort has continuum many entities. At this sort
+choose a countable number domain, codes for all its subsets, and the
+usual successor and membership relations; all required actual extensions
+are admitted. Every actual real number structure has an infinite number
+extension, since its standard successor iterates are distinct. The
+number extension therefore cannot be weakly rigid. Both Analytic
+Necessitism and Second-Order Analytic Necessitism fail already at <span
+class="math inline">t</span>.</p>
+<p>The sentence-level Necessity of Arithmetic and Necessity of
+Second-Order Analysis hold. In either base kind, wherever the Peano
+guard holds, the preceding inductive test makes the successive standard
+numerals exactly the distinct numbers, giving standard arithmetic.
+Wherever a real number structure exists, the full current predicates
+force its numbers to be a copy of the standard naturals and its reals to
+represent exactly their full powerset. Full actual extensions at every
+arity also represent all external relations on those domains. Thus each
+guarded arithmetic or analytical sentence has the same truth value at
+both kinds wherever instantiated; each such fixed sentence passes to all
+the iterated stages by Łoś.</p>
+<h2
+id="countable-completeness-well-ordering-and-the-signature">Countable
+completeness, well-ordering and the signature</h2>
+<p>Let <span class="math inline">\mathbb N</span> be partitioned into
+disjoint infinite sets <span class="math inline">B_n</span>. In the root
+proposition algebra take <span class="math inline">p_n=(0,[B_n])</span>.
+Given any upper bound <span class="math inline">(b,[J])</span>, each
+<span class="math inline">J\cap B_n</span> is cofinite in <span
+class="math inline">B_n</span>. Delete from <span
+class="math inline">J</span> one element of each <span
+class="math inline">J\cap B_n</span>. The result is strictly smaller
+modulo finite differences and still bounds every <span
+class="math inline">B_n</span>. The <span class="math inline">p_n</span>
+therefore have no join. A current predicate picks out this family and an
+admitted current graph sends <span class="math inline">p_n</span> to the
+distinct <span class="math inline">n</span>th Frege numeral counted at
+<span class="math inline">t</span>. This refutes Countable Boolean
+Completeness and Boolean Completeness already at <span
+class="math inline">t</span>. The same atomless quotient contains
+nonzero propositions with no atom below them, refuting Atomicity at
+<span class="math inline">t</span>.</p>
+<p>For each sort choose a set-theoretic well-order on each of its two
+base carriers. The relation with that current <span
+class="math inline">r</span>-order and constant extension at the
+entrance the <span class="math inline">s</span>-order is a necessary
+well-order. At every subsequent stage the internal well-order sentence
+follows by Łoś from the base assertions.</p>
+<p>Use one propositional name <span class="math inline">c</span>.
+Countably many closed pure propositional terms denote only countably
+many entities, whereas <span class="math inline">\mathbf2\times(\mathcal
+P(\mathbb N)/\mathrm{Fin})</span> has size continuum. Interpret <span
+class="math inline">c</span> outside their denotations, and transport
+its value along the unique history to each stage. This gives
+Independence for this single-name signature.</p>
+<h2
+id="self-atoms-two-hat-necessity-and-mathematical-possibilism">Self-atoms,
+two-hat necessity and Mathematical Possibilism</h2>
+<p>Every self-atom is a strong atom at every relational type throughout
+the model. At <span class="math inline">r</span>, any nonzero entrance
+component of <span class="math inline">F</span> gives a first
+free-ultrafilter successor where <span class="math inline">F</span> is
+instantiated and both its current and return components are nonzero. It
+is not an atom there. A self-atom at <span class="math inline">r</span>
+therefore has empty entrance component and must be a singleton in the
+actual extension. At <span class="math inline">s</span> a self-atom with
+nonempty actual extension must already be an atom. A self-atom with
+empty actual extension must have a nonzero return coordinate; that
+coordinate is a self-atom at <span class="math inline">r</span> and
+therefore an atom. In this case it too is an <span
+class="math inline">s</span>-atom. The hereditary strong-atom
+calculation now applies.</p>
+<p>Every truth is two-hat necessary at every stage. At <span
+class="math inline">r</span> let <span class="math inline">a</span> be
+the true current-only propositional atom. It holds exactly at the even
+continuations, where every true root proposition still holds by the
+diagonal returns. At each odd continuation of kind <span
+class="math inline">s</span>, there is a new true current-only
+proposition <span class="math inline">v</span> whose return coordinate
+is bottom. Once the deterministic return occurs, <span
+class="math inline">v</span> becomes impossible. No future <span
+class="math inline">a</span>-point can therefore see a <span
+class="math inline">v</span>-point from there. At the odd continuation
+<span class="math inline">v</span> witnesses <span
+class="math inline">\neg\Diamond_{\ne}a</span>, by the dual definition
+<span class="math inline">\Diamond_{\ne}a=\forall
+v\,(v\to\Diamond(a\land\Diamond v))</span>. Thus <span
+class="math inline">a</span> witnesses two-hat necessity of every root
+truth. At <span class="math inline">s</span> use its own <span
+class="math inline">v</span> as the witness: <span
+class="math inline">v</span> is impossible at every proper continuation.
+Applying Łoś proves the assertion at all stages.</p>
+<p>Mathematical Possibilism fails. On four current propositions use a
+current predicate and order coding the four-element Boolean algebra. It
+is small: no nonempty finite <span class="math inline">k</span>-element
+set is power-closed, because a subset of size <span
+class="math inline">k-1</span> has <span class="math inline">2^{k-1}\ge
+k</span> subsets, all available as actual extensions. The empty set
+cannot be larger than the ordinal benchmark. The root proposition
+algebra has only one atom, so no principal ideal can be a four-element
+Boolean algebra.</p>
+<p>Throughout, the individual sort at each stage has exactly one or two
+members, since finite fixed carriers retain their sizes in ultrapowers.
+The third standard finite count is never instantiated. Both Potential
+Infinity and Possible Infinity at <span class="math inline">e</span>
+fail.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed this
+construction on 26 November 2026. Two additional GPT-6 research agents
+independently checked the ordinary mathematical proofs.</p>
+<p>The sections “The two domains”, “How a root and a site differ” and
+“The stages” were rewritten for clarity by Claude Fable 5.2 (Anthropic),
+prompted by Cian Dorr, on 10 December 2026. They describe the same
+construction; the table, the three numbered points and the comparison of
+roots and sites are new exposition, and the rest of the write-up is
+unchanged.</p>
+<h2 id="irrecoverability-fails-at-sites">□Irrecoverability fails at
+sites</h2>
+<p>Added by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12
+December 2026. Irrecoverability holds at the root, since Functional
+Choice gives Plenitude, hence ND, 5 and B. It fails at every site, so
+□Irrecoverability fails.</p>
+<p>At a site let <span class="math inline">x</span> be the root
+proposition <span class="math inline">(0,[\mathbb N])</span>, false now
+and true at almost every site, and let <span
+class="math inline">p</span> be the site proposition with actual value
+<span class="math inline">1</span> and return coordinate <span
+class="math inline">x</span>. The return sends <span
+class="math inline">p</span> to <span class="math inline">x</span>, the
+diagonal round trips keep <span class="math inline">x</span>, so <span
+class="math inline">p</span> is false at every later root; at every site
+entered from one of those roots its actual value is a term of the full
+germ, so it is true. So the worlds the site sees where <span
+class="math inline">p</span> is true are sites. At such a site <span
+class="math inline">w</span> let <span class="math inline">q</span> be
+the proposition with actual value <span class="math inline">1</span> and
+bottom return coordinate, true at <span class="math inline">w</span> and
+bottom from the return on. The path from <span
+class="math inline">w</span> through its return (where <span
+class="math inline">p</span> is false) and an entrance (where <span
+class="math inline">p</span> is true again and <span
+class="math inline">q</span> is impossible) shows that <span
+class="math inline">w</span> does not witness Irrecoverability for <span
+class="math inline">p</span>.</p>
+<p>The argument uses only that a site has, over every root entity, a
+site entity with any actual extension, that returns are deterministic,
+and that from every later root some entrance reads a full germ. It is
+the group’s shared argument <code>site-current-truths</code>, applied to
+every member in the universe of sets: with Cantor loops <span
+class="math inline">x</span> has the same value at every loop, and
+terminals and old models see it as bottom.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §§3.4–3.5, pp. 55–61, typed intensional action models</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+§§3.4–3.5, pp. 55–61, typed intensional action models</li>
 </ul>
 </body></html>

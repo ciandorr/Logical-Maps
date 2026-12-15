@@ -30,6 +30,10 @@ aliases:
 - Necessity transfer
 variants:
 - id: dual
+  lean:
+    ref: (Classicism.Meta.AxiomSet.R3.possiblyWitnessedPossibilityDual _)
+    equivalence_ref: Classicism.Map.possibly_witnessed_possibility_r.dual
+    status: verified
   name: Dual form
   statement: If a pure formula is necessary of distinct constants, it is necessary that it holds of everything.
   formal: $\Box P[\bar c/\bar x]\to\Box(\forall\bar x\, .\,P)\quad(P\text{ pure, free variables among

@@ -65,3 +65,4 @@ changes:
     structure define each other rigidly at each type (Background, [[real-structures-and-fields]]), so
     every instance says what it said. Notes updated for Bacon's forcing result, now stated for real number
     structures.
+lean_def: (Classicism.Meta.AxiomSet.ofPure Classicism.Meta.AxiomSet.nonContingencyOfCH)

@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional OpenAI Codex (GPT-6) agents independently checked the typed domains, iterated generic ultrapowers, selection operation and both rigid-power failures.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
 - The reduced-power retraction and its typed entrance and return construction.
@@ -19,7 +19,7 @@ references:
   role: background
   locator: §§3.4–3.5, pp. 55–61, typed intensional action models
 group: reduced-power-retractions
-settings: {ground: elementary, bound: countable, entrances: generic, return: deterministic, excursion: none, terminals: none, individuals: internal-naturals, names: propositional-germ}
+settings: {ground: elementary, bound: countable, loops: none, entrances: generic, return: deterministic, excursion: none, terminals: none, individuals: internal-naturals, names: propositional-germ}
 purpose: >-
   Replaces the finite ideal of [[reduced-power-retraction]] by the countable ideal on the first
   uncountable ordinal, with generic entrances, so that Functional Choice holds at the designated

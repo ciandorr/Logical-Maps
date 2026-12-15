@@ -36,6 +36,10 @@ changes:
     is unchanged.
 variants:
 - id: dual
+  lean:
+    ref: (Classicism.Meta.AxiomSet.R3.witnessedPossibilityDual _)
+    equivalence_ref: Classicism.Map.witnessed_possibility_r.dual
+    status: verified
   name: Dual form
   statement: If a pure formula is necessary of distinct constants, it holds of everything.
   formal: $\Box P[\bar c/\bar x]\to(\forall\bar x\, .\,P)\quad(P\text{ pure, free variables among }\bar

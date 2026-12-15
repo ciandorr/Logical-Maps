@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026
   checked_by: []
   date: '2026-09-17'
-  lean: none
+  lean: stated
   # migration: the `trawl` block moves to
   # provenance/admission-c0a37bbe6b6c45cc985428b174812564.yaml, which holds the blocks of the eight
   # records admitted together: this record's discovery and evidence in its entry, and the
@@ -44,6 +44,18 @@ purpose: >-
   One of the examples of full action models in Classicism (§3.5, p. 59, first paragraph): one
   object with a single non-identity arrow $k$, idempotent, so that the world $k$ sees only itself.
 meets:
+  comparable-arrows: >-
+    The arrows are $1$ and $k=k\circ1$.
+  comparable-arrows-everywhere: >-
+    There is one object, with the arrows $1$ and $k=k\circ1$.
+  dead-end-arrow: >-
+    $k$, since $1\circ k=k\circ k=k$.
+  dead-end-arrows-everywhere: >-
+    There is one object, and $k$ is a dead end out of it.
+  directed-arrows: >-
+    Both arrows lead to $k$.
+  directed-arrows-everywhere: >-
+    There is one object, and both arrows out of it lead to $k$.
   boundedly-many-propositions: >-
     There is one object, with four propositions, the sets of the two arrows.
   fixed-arrow: >-
@@ -75,7 +87,15 @@ meets:
   irreversible-arrow: >-
     The arrow $k$: $x\circ k=k$ for both arrows $x$, so no composite with it is the identity.
 
-arguments: []
+arguments:
+- id: grz-two-worlds
+  holds: [grz]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    The worlds are $1$ and $k$; $1$ sees $k$, and $k$ sees only $k\circ k=k$. Let $p$ be true at $1$. If
+    $k\in p$, at $k$ the proposition $p$ is true and cannot be lost. Otherwise $p$ is false only at $k$,
+    from which it is never regained, so $p\land\Box(\neg p\to\Box\neg p)$ holds at $1$.
 
 # 6 October 2026 (Claude Opus 5.5, at Cian Dorr's direction): verdicts now given by the topic's
 # general arguments (full-atomicity, full-rigid-comprehension, full-epic-barcan, invertible-arrows,
@@ -204,6 +224,12 @@ lean:
   model: Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem
   is_model: Classicism.Meta.Intensional.MSet.model_isModel Classicism.Meta.Intensional.Idem
   meets:
+    comparable-arrows: Classicism.Meta.Intensional.Idem.comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.Idem.comparable_everywhere
+    dead-end-arrow: Classicism.Meta.Intensional.Idem.dead_end
+    dead-end-arrows-everywhere: Classicism.Meta.Intensional.Idem.dead_end_everywhere
+    directed-arrows: Classicism.Meta.Intensional.Idem.directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.Idem.directed_everywhere
     nonepic-arrow: Classicism.Meta.Intensional.FullActionModels.idem_nonepic
     finitely-many-propositions-everywhere: Classicism.Meta.Intensional.FullActionModels.mset_finitely_many_everywhere Classicism.Meta.Intensional.Idem
     unretracted-arrow: Classicism.Map.Meets.full_idempotent_monoid.unretracted
@@ -215,6 +241,19 @@ lean:
     extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem)
     actual-world-isolated: Classicism.Map.Meets.full_idempotent_monoid.actual_world_isolated
     one-object-action-model: Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem)
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem)'
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere'
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _)'
+    boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.idem_finitelyManyArrowsEverywhere)'
+    fixed-arrow: 'Classicism.Meta.Intensional.R2Meets.idem_fixedArrow'
+    comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.idem_comparableFreeArrowsEverywhere'
+    uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.idem_uniquelyFactoredFreeArrowsEverywhere'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.FullActionModels.mset_nonidentity Classicism.Meta.Intensional.Idem.k Classicism.Meta.Intensional.Idem.k_ne_one)'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.MSet.model Classicism.Meta.Intensional.Idem) (Classicism.Meta.Intensional.MSet.model_full Classicism.Meta.Intensional.Idem) (Classicism.Map.Meets.full_idempotent_monoid.unretracted)'
   verdicts:
   - fails: atoms-are-self-atoms-t
     ref: Classicism.Map.Models.full_idempotent_monoid.atoms_are_self_atoms_t

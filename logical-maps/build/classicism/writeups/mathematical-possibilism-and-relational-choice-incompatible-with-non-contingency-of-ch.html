@@ -326,11 +326,38 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Cardinal CH under Mathematical Possibilism</h1></header><p>Andrew Bacon’s forcing argument, formalized by OpenAI Codex (GPT-6), prompted by Andrew Bacon.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Cardinal CH under Mathematical Possibilism</h1></header><p>Andrew Bacon’s forcing argument, formalized by OpenAI Codex (GPT-6),
+prompted by Andrew Bacon.</p>
 <blockquote>
-<p><em>Editorial note, 26 November 2026 (Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell).</em> The map states this result for real number structures: under the premises the continuum hypothesis possibly holds and possibly fails in a real number structure, so that Non-contingency of the Continuum Hypothesis fails. What follows is Bacon’s proof, unchanged. It proves the cardinal statement for one structure, the at-least numbers <span class="math inline">N</span> over individuals with their rigid properties <span class="math inline">S</span>. □Rigid Comprehension and □Potential Infinity (type e) make <span class="math inline">S</span> the reals of a real number structure whose numbers are the members of <span class="math inline">N</span>, each represented by the property of being it, and the continuum hypothesis of that structure is the claim <span class="math inline">C</span> below (Background, <a class="xref" data-xref="rigid-power-of-the-numbers" data-default="1" href="../index.html#background/arithmetic/rigid-power-of-the-numbers">Lemma (the rigid properties of the numbers are the reals of a real number structure)</a>).</p>
+<p><em>Editorial note, 26 November 2026 (Claude Fable 5.2 (Anthropic),
+prompted by Zachary Goodsell).</em> The map states this result for real
+number structures: under the premises the continuum hypothesis possibly
+holds and possibly fails in a real number structure, so that
+Non-contingency of the Continuum Hypothesis fails. What follows is
+Bacon’s proof, unchanged. It proves the cardinal statement for one
+structure, the at-least numbers <span class="math inline">N</span> over
+individuals with their rigid properties <span
+class="math inline">S</span>. □Rigid Comprehension and □Potential
+Infinity (type e) make <span class="math inline">S</span> the reals of a
+real number structure whose numbers are the members of <span
+class="math inline">N</span>, each represented by the property of being
+it, and the continuum hypothesis of that structure is the claim <span
+class="math inline">C</span> below (Background,
+<a class="xref" data-xref="rigid-power-of-the-numbers" data-default="1" href="../index.html#background/arithmetic/rigid-power-of-the-numbers">Lemma
+(the rigid properties of the numbers are the reals of a real number
+structure)</a>).</p>
 </blockquote>
-<p>Let <span class="math inline">N</span> be the inductive property of the at-least cardinalities over individuals, generated from <span class="math inline">\lambda A.\top</span> by cardinal successor. Let <span class="math inline">S</span> consist of its rigid subproperties. Write <span class="math inline">C</span> for the assertion that every subcollection of <span class="math inline">S</span> either embeds into <span class="math inline">N</span> or admits a bijection with <span class="math inline">S</span>. All maps are relations at the evaluation world. Necessary lower-Peano says that necessarily the zero of <span class="math inline">N</span> is outside the range of successor and successor is injective on <span class="math inline">N</span>.</p>
+<p>Let <span class="math inline">N</span> be the inductive property of
+the at-least cardinalities over individuals, generated from <span
+class="math inline">\lambda A.\top</span> by cardinal successor. Let
+<span class="math inline">S</span> consist of its rigid subproperties.
+Write <span class="math inline">C</span> for the assertion that every
+subcollection of <span class="math inline">S</span> either embeds into
+<span class="math inline">N</span> or admits a bijection with <span
+class="math inline">S</span>. All maps are relations at the evaluation
+world. Necessary lower-Peano says that necessarily the zero of <span
+class="math inline">N</span> is outside the range of successor and
+successor is injective on <span class="math inline">N</span>.</p>
 <table>
 <colgroup>
 <col style="width: 50%" />
@@ -339,7 +366,8 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <thead>
 <tr>
 <th>Conclusion</th>
-<th>Premises in addition to Mathematical Possibilism, necessary Rigid Comprehension, Intensional Choice and necessary lower-Peano</th>
+<th>Premises in addition to Mathematical Possibilism, necessary Rigid
+Comprehension, Intensional Choice and necessary lower-Peano</th>
 </tr>
 </thead>
 <tbody>
@@ -357,11 +385,63 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 </tr>
 </tbody>
 </table>
-<h3 id="why-the-two-forcing-algebras-qualify">Why the two forcing algebras qualify</h3>
-<p>Put <span class="math inline">H=\mathrm{Ordinal}_e</span>, the inductively generated inexact order predicates over individuals. A carrier is small if it has no power-closed subcollection strictly larger than <span class="math inline">H</span>. Suppose <span class="math inline">Y</span> is power-closed and <span class="math inline">H&lt;Y</span>. Every carrier represented by a finite succession of powers starting from <span class="math inline">H</span> is smaller than <span class="math inline">Y</span>. For the induction step, embed the preceding carrier as a subcollection of <span class="math inline">Y</span>; power closure supplies a smaller subcollection coding every subset of the image, with one code per extension. Transporting the codes along the embedding proves the step without a choice of representatives. A carrier which embeds into any of these finite powers is therefore small. Coding the forcing graphs, their conditions and the regular-open completions by finitely many such powers establishes the two instances of Mathematical Possibilism required below. This argument supplies the size bounds internally.</p>
+<h3 id="why-the-two-forcing-algebras-qualify">Why the two forcing
+algebras qualify</h3>
+<p>Put <span class="math inline">H=\mathrm{Ordinal}_e</span>, the
+inductively generated inexact order predicates over individuals. A
+carrier is small if it has no power-closed subcollection strictly larger
+than <span class="math inline">H</span>. Suppose <span
+class="math inline">Y</span> is power-closed and <span
+class="math inline">H&lt;Y</span>. Every carrier represented by a finite
+succession of powers starting from <span class="math inline">H</span> is
+smaller than <span class="math inline">Y</span>. For the induction step,
+embed the preceding carrier as a subcollection of <span
+class="math inline">Y</span>; power closure supplies a smaller
+subcollection coding every subset of the image, with one code per
+extension. Transporting the codes along the embedding proves the step
+without a choice of representatives. A carrier which embeds into any of
+these finite powers is therefore small. Coding the forcing graphs, their
+conditions and the regular-open completions by finitely many such powers
+establishes the two instances of Mathematical Possibilism required
+below. This argument supplies the size bounds internally.</p>
 <h3 id="possible-failure">Possible failure</h3>
-<p>Use finite Cohen conditions indexed by the second Hartogs carrier. The formalization well-orders the conditions from the Hartogs presentation, constructs the regular-open completion and represents it as a principal entailment interval. The top condition is nonzero and the interval is nontrivial. The Cohen names give a subcollection of the rigid power which does not embed into <span class="math inline">N</span>; the whole rigid power cannot embed into that subcollection. The first obstruction rules out the countable disjunct of <span class="math inline">C</span>, the second rules out a bijection with <span class="math inline">S</span>. The forcing proposition thus yields <span class="math inline">\Diamond\neg C</span>. Rigid Comprehension and Intensional Choice occur in the construction and interpretation of names. There is no Relational Choice premise in this derivation.</p>
+<p>Use finite Cohen conditions indexed by the second Hartogs carrier.
+The formalization well-orders the conditions from the Hartogs
+presentation, constructs the regular-open completion and represents it
+as a principal entailment interval. The top condition is nonzero and the
+interval is nontrivial. The Cohen names give a subcollection of the
+rigid power which does not embed into <span
+class="math inline">N</span>; the whole rigid power cannot embed into
+that subcollection. The first obstruction rules out the countable
+disjunct of <span class="math inline">C</span>, the second rules out a
+bijection with <span class="math inline">S</span>. The forcing
+proposition thus yields <span class="math inline">\Diamond\neg C</span>.
+Rigid Comprehension and Intensional Choice occur in the construction and
+interpretation of names. There is no Relational Choice premise in this
+derivation.</p>
 <h3 id="possible-truth">Possible truth</h3>
-<p>Use countable partial collapse conditions, ordered by extension, and represent their regular-open completion by a second application of Mathematical Possibilism. The stable first Hartogs presentation comes from necessary lower-Peano and Rigid Comprehension. The first instance of Relational Choice selects codes for a sequence of countable domains. The second selects extensions meeting successive dense requirements. The countable fusion argument and the collapse names give the cardinal dichotomy for every subcollection of the rigid power on a nonzero proposition. This yields <span class="math inline">\Diamond C</span>. Conjoining the two possibility conclusions proves contingency for the same <span class="math inline">N</span> and <span class="math inline">S</span>.</p>
-<p>The proof files are <code>FinitePowerSmallness.lean</code>, <code>SmallForcingCompletions.lean</code>, <code>SmallPositiveForcing.lean</code>, <code>SmallNegativeForcing.lean</code>, and <code>FinitePowerCHContingency.lean</code> in the companion Lean contribution, under <code>Classicism/Results/MathematicalContingency/</code>. Checkpoint 151 version 349 contains the three closed object-language derivations. The original structural claim in <em>Could the truths of mathematics have been different?</em>, §6, Theorem 6.1, concerned possible real-field structures. The corrected conclusions above use a fixed cardinal formulation.</p>
+<p>Use countable partial collapse conditions, ordered by extension, and
+represent their regular-open completion by a second application of
+Mathematical Possibilism. The stable first Hartogs presentation comes
+from necessary lower-Peano and Rigid Comprehension. The first instance
+of Relational Choice selects codes for a sequence of countable domains.
+The second selects extensions meeting successive dense requirements. The
+countable fusion argument and the collapse names give the cardinal
+dichotomy for every subcollection of the rigid power on a nonzero
+proposition. This yields <span class="math inline">\Diamond C</span>.
+Conjoining the two possibility conclusions proves contingency for the
+same <span class="math inline">N</span> and <span
+class="math inline">S</span>.</p>
+<p>The proof files are <code>FinitePowerSmallness.lean</code>,
+<code>SmallForcingCompletions.lean</code>,
+<code>SmallPositiveForcing.lean</code>,
+<code>SmallNegativeForcing.lean</code>, and
+<code>FinitePowerCHContingency.lean</code> in the companion Lean
+contribution, under
+<code>Classicism/Results/MathematicalContingency/</code>. Checkpoint 151
+version 349 contains the three closed object-language derivations. The
+original structural claim in <em>Could the truths of mathematics have
+been different?</em>, §6, Theorem 6.1, concerned possible real-field
+structures. The corrected conclusions above use a fixed cardinal
+formulation.</p>
 </body></html>

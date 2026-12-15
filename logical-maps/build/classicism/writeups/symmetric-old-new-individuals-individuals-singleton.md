@@ -18,6 +18,8 @@
 - **Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **□Countable Boolean Completeness.** Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type $\sigma$ as in Countable Boolean Completeness; one instance for each $\sigma$.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
+- **□.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **¬ Strong Atomicity (type t).** Every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
 - **¬ Infinity Schema (type t).** There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.
 - **¬ Two-hat necessities are ND-necessary.** Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.
@@ -134,6 +136,18 @@ As the argument arithmetic-necessitism-extensionally-full, with the property of 
 As for individuals (the argument boundedly-many-individuals), at type $t$. Let $n$ bound the number of propositions at the objects reachable from the evaluation point. The numeral $\operatorname{Suc}^{n+1}_t\mathbf 0_t$ denotes a finite cardinality, and at the identity arrow of a reachable object it holds of no property of propositions, a property it holds of having $n+1$ instances any two of which are distinct, hence literally distinct. A closed sentence holds at an arrow exactly when it holds at the identity arrow of the arrow's target, so at no world does that numeral hold of a property, and Potential Infinity (type $t$) fails. No choice is used.
 
 *General argument `arguments/boundedly-many-propositions`. It requires that There is a natural number $n$ such that every object reachable from the evaluation point has at most $n$ propositions. Here: $E$ has four propositions and $O$ eight, and there is no other object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.*
+
+### Holds □.3.
+
+The argument comparable-on-finite-sets-dot-three at the identity of every reachable object gives .3 there, so .3 is necessary.
+
+*General argument `arguments/comparable-on-finite-sets-necessary-dot-three`. It requires that At every object reachable from the evaluation point the condition comparable-on-finite-sets holds. Here: At either object, if one arrow is a permutation in $G_O$, the other is a later arrow after it; otherwise follow one arrow by an injection of the same kind as the other, into $E$ or into the old individuals of $O$, and the two are injective on $N$ with values of the same kind, so a symmetry carries the one to the other on $N$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds □.2.
+
+The argument directed-dot-two at the identity of every reachable object gives .2 there, so .2 is necessary.
+
+*General argument `arguments/directed-necessary-dot-two`. It requires that At every object reachable from the evaluation point, any two arrows $h,h^{\prime}$ out of it have a common later world, $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: At each object, two arrows into $E$ have a common later world: follow one by an injection of $\mathbb N$ into the even numbers and the other by the matching injection, sending the rest of its range to odd numbers; every arrow leads to an arrow into $E$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Fails Possible Infinity (type t).
 

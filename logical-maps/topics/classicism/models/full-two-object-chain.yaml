@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026
   checked_by: []
   date: '2026-09-17'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, §3.5, p. 59, fourth paragraph; p. 61.
 source_names:
@@ -25,6 +25,18 @@ purpose: >-
   One of the examples of full action models in Classicism (§3.5, p. 59, fourth paragraph): the
   simplest category in which a world sees a world that cannot see it back.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and $h=h\circ1$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ the arrows are $1$ and $h=h\circ1$; out of $W_1$ only $1$.
+  dead-end-arrow: >-
+    $h$, since $W_1$ has only its identity.
+  dead-end-arrows-everywhere: >-
+    $h$ out of $W_0$, and the identity of $W_1$, its only arrow.
+  directed-arrows: >-
+    The identity of $W_0$ leads to $h$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every arrow leads to $h$; $W_1$ has one arrow.
   comparable-free-arrows-everywhere: >-
     Out of $W_0$ the arrows are $1$ and $h=h\circ1$; out of $W_1$ only $1$.
   uniquely-factored-free-arrows-everywhere: >-
@@ -46,7 +58,16 @@ meets:
   trivial-isomorphisms-everywhere: The only arrows are the identities and $W_0\to W_1$, which has no inverse.
   retracted-arrows-invertible-everywhere: 'No non-identity arrow has a retraction: nothing returns from
     $W_1$.'
-arguments: []
+arguments:
+- id: grz-two-worlds
+  holds: [grz]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    At $W_0$ the worlds are the identity and $h$, and $h$ sees only itself. Let $p$ be true at the
+    identity. If $h\in p$, at $h$ the proposition $p$ is true and cannot be lost. Otherwise $p$ is false
+    only at $h$, from which it is never regained, so $p\land\Box(\neg p\to\Box\neg p)$ holds at the
+    identity.
 notes: The cited construction is a model of the map’s relational-type framework. The description identifies
   its evaluation point; construction and verification are given at the PDF locations in References. Everything
   that implies these fails with them.
@@ -131,6 +152,12 @@ lean:
   model: Classicism.Meta.Intensional.FullActionModels.chain
   is_model: Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _
   meets:
+    comparable-arrows: Classicism.Meta.Intensional.FullActionModels.chain_comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.FullActionModels.chain_comparable_everywhere
+    dead-end-arrow: Classicism.Meta.Intensional.FullActionModels.chain_dead_end
+    dead-end-arrows-everywhere: Classicism.Meta.Intensional.FullActionModels.chain_dead_end_everywhere
+    directed-arrows: Classicism.Meta.Intensional.FullActionModels.chain_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.FullActionModels.chain_directed_everywhere
     fewer-propositions-after: Classicism.Meta.Intensional.FullActionModels.chain_fewer_propositions_after
     finitely-many-propositions-everywhere: Classicism.Meta.Intensional.FullActionModels.chain_finitely_many_everywhere
     epic-arrows: Classicism.Meta.Intensional.FullActionModels.chain_epic
@@ -143,3 +170,13 @@ lean:
     one-individual: Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _
     finitely-many-propositions: Classicism.Meta.Intensional.FullActionModels.chain_finitely_many_propositions
     actual-world-isolated: Classicism.Meta.Intensional.FullActionModels.chain_actual_world_isolated
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.chain_finitelyManyArrowsEverywhere'
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
+    comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _'
+    uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.preorder_uniquelyFactoredFreeArrowsEverywhere _'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.FullActionModels.chain) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.chain_nonidentity)'

@@ -327,89 +327,484 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Full Boolean-valued model: one atom and the Cohen algebra, with infinitely many individuals [built in L]</h1></header><p class="cert">
-Model — Source: Misc.; produced by Andrew Bacon (underlying Boolean-valued construction and analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026 (the Cohen algebra over L, with the additional premises); recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026.
+Model — Source: Misc.; produced by Andrew Bacon (underlying
+Boolean-valued construction and analytical contingency); GPT-6 Astra
+(OpenAI), prompted by Daniel Kodsi, 25 October 2026 (the Cohen algebra
+over L, with the additional premises); recorded by Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 28 October 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>BF.</strong> The Barcan Formula at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
-<li><strong>Functional Choice.</strong> Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.</li>
-<li><strong>□Intensional Choice.</strong> Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.</li>
-<li><strong>□Transversal Choice.</strong> Necessarily, every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.</li>
-<li><strong>Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>Non-contingency of the Continuum Hypothesis.</strong> Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ □Boolean Completeness (type t).</strong> Necessarily, every property of propositions has a greatest lower bound.</li>
-<li><strong>¬ □Countable Boolean Completeness.</strong> Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type <span class="math inline">\sigma</span> as in Countable Boolean Completeness; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>¬ Necessity of Analysis.</strong> Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each first-order analytical sentence.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>BF.</strong> The Barcan Formula at every type. The predicate
+formulation closes the formula schema using lambda abstraction.</li>
+<li><strong>Functional Choice.</strong> Every serial binary relation
+admits a selecting operation. Its output type is relational, as required
+by the type system.</li>
+<li><strong>□Intensional Choice.</strong> Necessarily, if a property is
+necessarily instantiated, then some property entailing it is necessarily
+uniquely instantiated.</li>
+<li><strong>□Transversal Choice.</strong> Necessarily, every equivalence
+relation, at any type including e, has a transversal, that is, a
+property with exactly one instance in each of its cells.</li>
+<li><strong>Axiom of Infinity (type e).</strong> There are not finitely
+many individuals. No finite cardinality holds of the universal property,
+so the domain of the type cannot be exhausted by finitely many steps
+from the empty property.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Non-contingency of the Continuum Hypothesis.</strong> Either
+necessarily every real number structure satisfies the continuum
+hypothesis, or necessarily every real number structure falsifies it:
+that every subproperty of the continuum either injects into the natural
+numbers or is in bijection with the continuum. One sentence for each
+type <span class="math inline">\sigma</span>.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ □Boolean Completeness (type t).</strong> Necessarily,
+every property of propositions has a greatest lower bound.</li>
+<li><strong>¬ □Countable Boolean Completeness.</strong> Necessarily,
+every countable property of entities of a relational type has a least
+upper bound in that type, with countability relative to a type <span
+class="math inline">\sigma</span> as in Countable Boolean Completeness;
+one instance for each <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>¬ Necessity of Analysis.</strong> Every first-order
+analytical sentence is either true in every real number structure in
+every possible world or false in every real number structure in every
+possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each first-order analytical
+sentence.</li>
+<li><strong>¬ □Countable Boolean Completeness (type t).</strong>
+Necessarily, every countable property of propositions has a least upper
+bound, with countability relative to a type <span
+class="math inline">\sigma</span> as in Countable Boolean Completeness
+(type t); one instance for each <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>The construction of <a class="xref" data-xref="full-boolean-valued-atom-and-atomless" data-default="1" href="full-boolean-valued-atom-and-atomless.html">Full Boolean-valued model: one atom and an atomless component</a>, with infinitely many individuals and a fixed algebra: Bacon’s full Boolean-valued construction of §B.2 with <span class="math inline">A:=\operatorname{RO}(\operatorname{Add}(\omega,1))</span>, the algebra adding one Cohen real. Set <span class="math inline">B=\mathbf 2\times A</span>, <span class="math inline">D_e=\omega</span>, <span class="math inline">D_t=B</span>, and <span class="math inline">D_{\sigma\to\tau}=D_\tau^{D_\sigma}</span> for every admitted function type. Use ordinary application and abstraction, Boolean connectives, quantifiers given by meets and joins, and crisp equality. Evaluation point: the atom <span class="math inline">a=(1,0_A)</span>; a proposition is true iff its first coordinate is <span class="math inline">1</span>.</p>
-<p>Interpretation of Σ, fixed for this record: every constant of Σ is relational, and each denotes the top element of its type.</p>
-<p>Universe, fixed for this record: the construction is carried out inside Gödel’s constructible universe <span class="math inline">L</span>, which ZFC proves to be a model of ZFC + <span class="math inline">V=L</span>. Read in the ambient universe, the result is still a Boolean-valued model of the same kind, with the same values: every element of the algebra lies in <span class="math inline">L</span>, and every clause of the semantics takes the meet or join of a family that lies in <span class="math inline">L</span> (by induction on formulas), whose meet or join in <span class="math inline">L</span> is its meet or join outright, since every candidate bound is itself an element of the algebra, hence in <span class="math inline">L</span>. Its domains are full in the sense of <span class="math inline">L</span>, and every argument for the member, being a proof in ZFC about the model’s values, holds of it. In particular <span class="math inline">L\models\mathrm{CH}</span>, so an algebra chosen by cases on CH is the one for CH.</p>
-<p><em>A member of the group Full Boolean-valued models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>The construction of
+<a class="xref" data-xref="full-boolean-valued-atom-and-atomless" data-default="1" href="full-boolean-valued-atom-and-atomless.html">Full
+Boolean-valued model: one atom and an atomless component</a>, with
+infinitely many individuals and a fixed algebra: Bacon’s full
+Boolean-valued construction of §B.2 with <span
+class="math inline">A:=\operatorname{RO}(\operatorname{Add}(\omega,1))</span>,
+the algebra adding one Cohen real. Set <span
+class="math inline">B=\mathbf 2\times A</span>, <span
+class="math inline">D_e=\omega</span>, <span
+class="math inline">D_t=B</span>, and <span
+class="math inline">D_{\sigma\to\tau}=D_\tau^{D_\sigma}</span> for every
+admitted function type. Use ordinary application and abstraction,
+Boolean connectives, quantifiers given by meets and joins, and crisp
+equality. Evaluation point: the atom <span
+class="math inline">a=(1,0_A)</span>; a proposition is true iff its
+first coordinate is <span class="math inline">1</span>.</p>
+<p>Interpretation of Σ, fixed for this record: every constant of Σ is
+relational, and each denotes the top element of its type.</p>
+<p>Universe, fixed for this record: the construction is carried out
+inside Gödel’s constructible universe <span
+class="math inline">L</span>, which ZFC proves to be a model of ZFC +
+<span class="math inline">V=L</span>. Read in the ambient universe, the
+result is still a Boolean-valued model of the same kind, with the same
+values: every element of the algebra lies in <span
+class="math inline">L</span>, and every clause of the semantics takes
+the meet or join of a family that lies in <span
+class="math inline">L</span> (by induction on formulas), whose meet or
+join in <span class="math inline">L</span> is its meet or join outright,
+since every candidate bound is itself an element of the algebra, hence
+in <span class="math inline">L</span>. Its domains are full in the sense
+of <span class="math inline">L</span>, and every argument for the
+member, being a proof in ZFC about the model’s values, holds of it. In
+particular <span class="math inline">L\models\mathrm{CH}</span>, so an
+algebra chosen by cases on CH is the one for CH.</p>
+<p><em>A member of the group Full Boolean-valued models, which supplies
+this definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
 <h3 id="holds-bf.">Holds BF.</h3>
-<p>As in full-boolean-valued-atom-and-atomless: <span class="math inline">\Box p</span> is <span class="math inline">p=\top</span>, identity is crisp, and the full function domains with complete meets and joins validate C, □BF and □ND.</p>
-<p><em>By Andrew Bacon (underlying Boolean-valued construction and analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026 (the Cohen algebra over L, with the additional premises), 2026-10-28.</em></p>
+<p>As in full-boolean-valued-atom-and-atomless: <span
+class="math inline">\Box p</span> is <span
+class="math inline">p=\top</span>, identity is crisp, and the full
+function domains with complete meets and joins validate C, □BF and
+□ND.</p>
+<p><em>By Andrew Bacon (underlying Boolean-valued construction and
+analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi,
+25 October 2026 (the Cohen algebra over L, with the additional
+premises), 2026-10-28.</em></p>
 <h3 id="holds-functional-choice.">Holds Functional Choice.</h3>
-<p>At the atom, metatheoretic choice selects an output in each nonempty fibre of a serial relation’s first-coordinate extension, and the full function domains contain the resulting function.</p>
-<p><em>By Andrew Bacon (underlying Boolean-valued construction and analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026 (the Cohen algebra over L, with the additional premises), 2026-10-28.</em></p>
+<p>At the atom, metatheoretic choice selects an output in each nonempty
+fibre of a serial relation’s first-coordinate extension, and the full
+function domains contain the resulting function.</p>
+<p><em>By Andrew Bacon (underlying Boolean-valued construction and
+analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi,
+25 October 2026 (the Cohen algebra over L, with the additional
+premises), 2026-10-28.</em></p>
 <h3 id="fails-atomicity-type-t.">Fails Atomicity (type t).</h3>
-<p><span class="math inline">(0,1_A)</span> is nonzero with no atom below it, <span class="math inline">A</span> being atomless.</p>
-<p><em>By Andrew Bacon (underlying Boolean-valued construction and analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026 (the Cohen algebra over L, with the additional premises), 2026-10-28.</em></p>
-<h3 id="holds-intensional-choice-transversal-choice.">Holds □Intensional Choice, □Transversal Choice.</h3>
-<p>As in full-boolean-valued-atom-and-atomless, whose arguments use only fullness, crisp identity and a well-ordering of each domain: disjointify a necessarily instantiated property along a well-order, and take least elements of classes.</p>
-<p><em>By Andrew Bacon (underlying Boolean-valued construction and analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026 (the Cohen algebra over L, with the additional premises), 2026-10-28.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t-arithmetic-necessitism.">Holds Axiom of Infinity (type e), Axiom of Infinity (type t), Arithmetic Necessitism.</h3>
-<p><span class="math inline">D_e=\omega</span> and <span class="math inline">D_t=B</span> are infinite with crisp identity. The crisp characteristic function of the standard numerals at a type is inductive, so the numerals are crisply the standard ones, rigid with necessarily distinct instances, and the <span class="math inline">n</span>th holds of a universal property with the value of “the domain has exactly <span class="math inline">n</span> elements”, <span class="math inline">0_B</span>.</p>
-<p><em>By Andrew Bacon (underlying Boolean-valued construction and analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026 (the Cohen algebra over L, with the additional premises), 2026-10-28.</em></p>
-<h3 id="fails-boolean-completeness-type-t-countable-boolean-completeness-analytic-necessitism.">Fails □Boolean Completeness (type t), □Countable Boolean Completeness, Analytic Necessitism.</h3>
-<p>The arguments of full-boolean-valued-atom-and-atomless for these verdicts use only that forcing with <span class="math inline">A</span> adds a Cohen real and that <span class="math inline">B</span> has at least continuum many elements, both true here.</p>
-<p><em>By Andrew Bacon (underlying Boolean-valued construction and analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026 (the Cohen algebra over L, with the additional premises), 2026-10-28.</em></p>
-<h3 id="fails-mathematical-possibilism.">Fails Mathematical Possibilism.</h3>
-<p>As in full-boolean-valued-atom-and-atomless: no proposition has exactly four propositions entailing it, <span class="math inline">A</span> being atomless.</p>
-<p><em>By Andrew Bacon (underlying Boolean-valued construction and analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026 (the Cohen algebra over L, with the additional premises), 2026-10-28.</em></p>
-<h3 id="holds-non-contingency-of-the-continuum-hypothesis.">Holds Non-contingency of the Continuum Hypothesis.</h3>
-<p>At every type. Write <span class="math inline">\pi,\rho</span> for the projections of <span class="math inline">B</span> onto its coordinates. As in the argument ch-contingent of full-boolean-valued-atom-and-atomless, the <span class="math inline">\pi</span>-coordinate of a box-free sentence about real number structures is its truth in <span class="math inline">V</span> and its <span class="math inline">\rho</span>-coordinate its value in <span class="math inline">V^A</span>, real number structures being unique up to isomorphism in each. Adding one Cohen real preserves cardinals and the value of <span class="math inline">2^{\aleph_0}</span>, there being <span class="math inline">(2^{\aleph_0})^{\aleph_0}=2^{\aleph_0}</span> nice names for reals; so CH has the same truth value in <span class="math inline">V</span> and <span class="math inline">V^A</span>. Hence whichever of <span class="math inline">\forall\mathfrak R\, .\,\operatorname{Real}_\sigma(\mathfrak R)\to\operatorname{CH}(\mathfrak R)</span> and its counterpart with <span class="math inline">\neg\operatorname{CH}</span> is true in <span class="math inline">V</span> has value <span class="math inline">\top</span>, and its box is true.</p>
-<p><em>Write-up: <a href="full-boolean-valued-atom-and-cohen-real.html">full-boolean-valued-atom-and-cohen-real</a>. Address: <code>full-boolean-valued-atom-and-cohen-real-universe-constructible#ch-non-contingent</code>. By Andrew Bacon (underlying Boolean-valued construction and analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October 2026 (the Cohen algebra over L, with the additional premises), 2026-10-28.</em></p>
-<h3 id="holds-axiom-of-infinity-type-t.">Holds □Axiom of Infinity (type t).</h3>
-<p>As <span class="math inline">\Box p</span> is <span class="math inline">p=\top</span>, it suffices that the Axiom of Infinity at type <span class="math inline">t</span> has value <span class="math inline">\top</span>. Let <span class="math inline">\Phi\in D_{(tt)t}</span> send <span class="math inline">X\in B^{B}</span> to <span class="math inline">\bigvee_F\bigwedge_{b\notin F}\neg X(b)</span>, the join over the finite sets <span class="math inline">F\subseteq B</span>: the value of the claim that <span class="math inline">X</span> holds of only finitely many propositions. It is in the domain, which holds every function, and so is <span class="math inline">W:=\lambda Y\, .\,\forall X\, .\,YX\to\Phi X</span>, whose value at <span class="math inline">Y</span> is <span class="math inline">\bigwedge_X(Y(X)\to\Phi(X))</span>. <span class="math inline">W\mathbf 0_t</span> has value <span class="math inline">\top</span>, since <span class="math inline">\mathbf 0_t(X)=\bigwedge_b\neg X(b)\le\Phi(X)</span>, taking <span class="math inline">F=\varnothing</span>. And <span class="math inline">WY\le W(\operatorname{Suc}_tY)</span>: <span class="math inline">\operatorname{Suc}_tY(X)=\bigvee_y X(y)\land Y(X_y)</span>, where <span class="math inline">X_y</span>, the value of <span class="math inline">\lambda u\, .\,Xu\land u\ne y</span>, agrees with <span class="math inline">X</span> except that <span class="math inline">X_y(y)=0</span>, equality being crisp; so <span class="math inline">\Phi(X_y)\le\Phi(X)</span>, each <span class="math inline">F</span> for <span class="math inline">X_y</span> giving <span class="math inline">F\cup\{y\}</span> for <span class="math inline">X</span>. Hence the value of <span class="math inline">\operatorname{FiniteCardinality}_t(Z)</span> is at most that of <span class="math inline">WZ</span>, and that of <span class="math inline">\operatorname{FiniteCardinality}_t(Z)\land Z(\lambda u\, .\,\top)</span> is at most <span class="math inline">\Phi(\lambda u\, .\,\top)=\bigvee_F\bigwedge_{b\notin F}\bot=\bot</span>, <span class="math inline">B</span> being infinite, as <span class="math inline">A</span> is in every member. So the existential has value <span class="math inline">\bot</span> and the Axiom value <span class="math inline">\top</span>.</p>
-<p><em>From the group </em>Full Boolean-valued models<em>, shared argument <code>full-boolean-valued#necessary-axiom-of-infinity-t</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e.">Holds □Axiom of Infinity (type e).</h3>
-<p>As for necessary-axiom-of-infinity-t, at type <span class="math inline">e</span>: with <span class="math inline">\Phi(X):=\bigvee_F\bigwedge_{n\notin F}\neg X(n)</span> for <span class="math inline">X\in B^{D_e}</span>, the Axiom of Infinity at <span class="math inline">e</span> has value <span class="math inline">\top</span>, since <span class="math inline">\Phi(\lambda u\, .\,\top)=\bot</span> when <span class="math inline">D_e</span> is infinite.</p>
-<p><em>From the group </em>Full Boolean-valued models<em>, shared argument <code>full-boolean-valued#necessary-axiom-of-infinity-e</code>. It requires that There are infinitely many individuals at the evaluation world. Here: <span class="math inline">D_e=\omega</span>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
+<p><span class="math inline">(0,1_A)</span> is nonzero with no atom
+below it, <span class="math inline">A</span> being atomless.</p>
+<p><em>By Andrew Bacon (underlying Boolean-valued construction and
+analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi,
+25 October 2026 (the Cohen algebra over L, with the additional
+premises), 2026-10-28.</em></p>
+<h3 id="holds-intensional-choice-transversal-choice.">Holds □Intensional
+Choice, □Transversal Choice.</h3>
+<p>As in full-boolean-valued-atom-and-atomless, whose arguments use only
+fullness, crisp identity and a well-ordering of each domain: disjointify
+a necessarily instantiated property along a well-order, and take least
+elements of classes.</p>
+<p><em>By Andrew Bacon (underlying Boolean-valued construction and
+analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi,
+25 October 2026 (the Cohen algebra over L, with the additional
+premises), 2026-10-28.</em></p>
+<h3
+id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t-arithmetic-necessitism.">Holds
+Axiom of Infinity (type e), Axiom of Infinity (type t), Arithmetic
+Necessitism.</h3>
+<p><span class="math inline">D_e=\omega</span> and <span
+class="math inline">D_t=B</span> are infinite with crisp identity. The
+crisp characteristic function of the standard numerals at a type is
+inductive, so the numerals are crisply the standard ones, rigid with
+necessarily distinct instances, and the <span
+class="math inline">n</span>th holds of a universal property with the
+value of “the domain has exactly <span class="math inline">n</span>
+elements”, <span class="math inline">0_B</span>.</p>
+<p><em>By Andrew Bacon (underlying Boolean-valued construction and
+analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi,
+25 October 2026 (the Cohen algebra over L, with the additional
+premises), 2026-10-28.</em></p>
+<h3
+id="fails-boolean-completeness-type-t-countable-boolean-completeness-analytic-necessitism.">Fails
+□Boolean Completeness (type t), □Countable Boolean Completeness,
+Analytic Necessitism.</h3>
+<p>The arguments of full-boolean-valued-atom-and-atomless for these
+verdicts use only that forcing with <span class="math inline">A</span>
+adds a Cohen real and that <span class="math inline">B</span> has at
+least continuum many elements, both true here.</p>
+<p><em>By Andrew Bacon (underlying Boolean-valued construction and
+analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi,
+25 October 2026 (the Cohen algebra over L, with the additional
+premises), 2026-10-28.</em></p>
+<h3 id="fails-mathematical-possibilism.">Fails Mathematical
+Possibilism.</h3>
+<p>As in full-boolean-valued-atom-and-atomless: no proposition has
+exactly four propositions entailing it, <span
+class="math inline">A</span> being atomless.</p>
+<p><em>By Andrew Bacon (underlying Boolean-valued construction and
+analytical contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi,
+25 October 2026 (the Cohen algebra over L, with the additional
+premises), 2026-10-28.</em></p>
+<h3 id="holds-non-contingency-of-the-continuum-hypothesis.">Holds
+Non-contingency of the Continuum Hypothesis.</h3>
+<p>At every type. Write <span class="math inline">\pi,\rho</span> for
+the projections of <span class="math inline">B</span> onto its
+coordinates. As in the argument ch-contingent of
+full-boolean-valued-atom-and-atomless, the <span
+class="math inline">\pi</span>-coordinate of a box-free sentence about
+real number structures is its truth in <span
+class="math inline">V</span> and its <span
+class="math inline">\rho</span>-coordinate its value in <span
+class="math inline">V^A</span>, real number structures being unique up
+to isomorphism in each. Adding one Cohen real preserves cardinals and
+the value of <span class="math inline">2^{\aleph_0}</span>, there being
+<span class="math inline">(2^{\aleph_0})^{\aleph_0}=2^{\aleph_0}</span>
+nice names for reals; so CH has the same truth value in <span
+class="math inline">V</span> and <span class="math inline">V^A</span>.
+Hence whichever of <span class="math inline">\forall\mathfrak R\,
+.\,\operatorname{Real}_\sigma(\mathfrak R)\to\operatorname{CH}(\mathfrak
+R)</span> and its counterpart with <span
+class="math inline">\neg\operatorname{CH}</span> is true in <span
+class="math inline">V</span> has value <span
+class="math inline">\top</span>, and its box is true.</p>
+<p><em>Write-up: <a
+href="full-boolean-valued-atom-and-cohen-real.html">full-boolean-valued-atom-and-cohen-real</a>.
+Address:
+<code>full-boolean-valued-atom-and-cohen-real-universe-constructible#ch-non-contingent</code>.
+By Andrew Bacon (underlying Boolean-valued construction and analytical
+contingency); GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 25 October
+2026 (the Cohen algebra over L, with the additional premises),
+2026-10-28.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t.">Holds □Axiom of Infinity (type
+t).</h3>
+<p>As <span class="math inline">\Box p</span> is <span
+class="math inline">p=\top</span>, it suffices that the Axiom of
+Infinity at type <span class="math inline">t</span> has value <span
+class="math inline">\top</span>. Let <span class="math inline">\Phi\in
+D_{(tt)t}</span> send <span class="math inline">X\in B^{B}</span> to
+<span class="math inline">\bigvee_F\bigwedge_{b\notin F}\neg
+X(b)</span>, the join over the finite sets <span
+class="math inline">F\subseteq B</span>: the value of the claim that
+<span class="math inline">X</span> holds of only finitely many
+propositions. It is in the domain, which holds every function, and so is
+<span class="math inline">W:=\lambda Y\, .\,\forall X\, .\,YX\to\Phi
+X</span>, whose value at <span class="math inline">Y</span> is <span
+class="math inline">\bigwedge_X(Y(X)\to\Phi(X))</span>. <span
+class="math inline">W\mathbf 0_t</span> has value <span
+class="math inline">\top</span>, since <span class="math inline">\mathbf
+0_t(X)=\bigwedge_b\neg X(b)\le\Phi(X)</span>, taking <span
+class="math inline">F=\varnothing</span>. And <span
+class="math inline">WY\le W(\operatorname{Suc}_tY)</span>: <span
+class="math inline">\operatorname{Suc}_tY(X)=\bigvee_y X(y)\land
+Y(X_y)</span>, where <span class="math inline">X_y</span>, the value of
+<span class="math inline">\lambda u\, .\,Xu\land u\ne y</span>, agrees
+with <span class="math inline">X</span> except that <span
+class="math inline">X_y(y)=0</span>, equality being crisp; so <span
+class="math inline">\Phi(X_y)\le\Phi(X)</span>, each <span
+class="math inline">F</span> for <span class="math inline">X_y</span>
+giving <span class="math inline">F\cup\{y\}</span> for <span
+class="math inline">X</span>. Hence the value of <span
+class="math inline">\operatorname{FiniteCardinality}_t(Z)</span> is at
+most that of <span class="math inline">WZ</span>, and that of <span
+class="math inline">\operatorname{FiniteCardinality}_t(Z)\land Z(\lambda
+u\, .\,\top)</span> is at most <span class="math inline">\Phi(\lambda
+u\, .\,\top)=\bigvee_F\bigwedge_{b\notin F}\bot=\bot</span>, <span
+class="math inline">B</span> being infinite, as <span
+class="math inline">A</span> is in every member. So the existential has
+value <span class="math inline">\bot</span> and the Axiom value <span
+class="math inline">\top</span>.</p>
+<p><em>From the group </em>Full Boolean-valued models<em>, shared
+argument <code>full-boolean-valued#necessary-axiom-of-infinity-t</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-31.</em></p>
+<h3 id="holds-axiom-of-infinity-type-e.">Holds □Axiom of Infinity (type
+e).</h3>
+<p>As for necessary-axiom-of-infinity-t, at type <span
+class="math inline">e</span>: with <span
+class="math inline">\Phi(X):=\bigvee_F\bigwedge_{n\notin F}\neg
+X(n)</span> for <span class="math inline">X\in B^{D_e}</span>, the Axiom
+of Infinity at <span class="math inline">e</span> has value <span
+class="math inline">\top</span>, since <span
+class="math inline">\Phi(\lambda u\, .\,\top)=\bot</span> when <span
+class="math inline">D_e</span> is infinite.</p>
+<p><em>From the group </em>Full Boolean-valued models<em>, shared
+argument <code>full-boolean-valued#necessary-axiom-of-infinity-e</code>.
+It requires that There are infinitely many individuals at the evaluation
+world. Here: <span class="math inline">D_e=\omega</span>. By Claude Opus
+5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
 <h3 id="fails-necessity-of-analysis.">Fails Necessity of Analysis.</h3>
-<p>At type <span class="math inline">t</span>, for the analytical sentence <span class="math inline">\Phi</span> saying that every real is constructible: membership of a real in <span class="math inline">L</span> is <span class="math inline">\Sigma^1_2</span> (Shoenfield), so <span class="math inline">\Phi</span> is <span class="math inline">\Pi^1_3</span>, a first-order analytical sentence, the reals of a real number structure standing for the sets of its numbers. Write <span class="math inline">\pi,\rho</span> for the projections of <span class="math inline">B=\mathbf 2\times A</span> onto the atom’s coordinate and <span class="math inline">A</span>. As in the argument for the contingency of CH, the <span class="math inline">\pi</span>-coordinate of a box-free sentence of the kind used there, whose relation variables are only applied to carrier elements, with identity only between those, is its truth in the full model over <span class="math inline">L</span> and the <span class="math inline">\rho</span>-coordinate its value in <span class="math inline">L^A</span>, and both have real number structures on subsets of <span class="math inline">D_t=B</span>. <span class="math inline">L\models\Phi</span>, while forcing with <span class="math inline">A</span> adds a Cohen real over <span class="math inline">L</span>, not constructible, and Shoenfield absoluteness makes the <span class="math inline">\Sigma^1_2</span> definition of constructibility mean the same in <span class="math inline">L^A</span>; so <span class="math inline">\Phi</span> has value <span class="math inline">0_A</span> there. Real number structures being isomorphic within each coordinate, <span class="math inline">\forall\mathfrak R\, .\,\operatorname{Real}_t(\mathfrak R)\to\Phi(\mathfrak R)</span> has value <span class="math inline">(1,0_A)</span> and <span class="math inline">\forall\mathfrak R\, .\,\operatorname{Real}_t(\mathfrak R)\to\neg\Phi(\mathfrak R)</span> has value <span class="math inline">(0,1_A)</span>. As <span class="math inline">\Box p</span> is <span class="math inline">p=\top</span>, both disjuncts of the instance are <span class="math inline">\bot</span>.</p>
-<p><em>From the group </em>Full Boolean-valued models<em>, shared argument <code>full-boolean-valued#necessity-of-analysis-constructible</code>. It requires that Forcing with <span class="math inline">A</span> adds a real: some subset of <span class="math inline">\omega</span> in <span class="math inline">V^A</span> is not in the universe of the construction. Here: Forcing with <span class="math inline">A</span> adds a Cohen real. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-25.</em></p>
-<p><em>Revised 2026-10-29 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, from a correction by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, in Daniel Kodsi’s pull request:</em> The transfer is stated for the fragment the argument uses, as in the corrected argument ch-contingent of full-boolean-valued-atom-and-atomless; it does not hold for every box-free sentence. The verdict is unchanged.</p>
-<p><em>Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:</em> Reworded for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The verdict is unchanged.</p>
-<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:</em> Now requires adds-a-real: the argument uses a Cohen real over <span class="math inline">L</span>, and the group’s countably closed members add no reals.</p>
-<h3 id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>Let <span class="math inline">c\in\Sigma</span> have relational type <span class="math inline">\tau</span>, so <span class="math inline">c=\top_\tau</span> necessarily. Witnessed Possibility fails for the pure formula <span class="math inline">x\ne\top_\tau</span>, witnessed by <span class="math inline">\bot_\tau</span> but impossible of <span class="math inline">c</span>; Separated Structure fails since <span class="math inline">\lambda x\, .\,x</span> and <span class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span class="math inline">c</span> and differ; Independence (signature Σ) fails since <span class="math inline">c</span> denotes what the closed pure term <span class="math inline">\top_\tau</span> denotes; Distinctness Maximalism (signature Σ) fails since <span class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does not prove.</p>
-<p><em>General argument <code>arguments/sigma-top</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: This is the interpretation the definition fixes. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic; it uses nothing about the model.</p>
+<p>At type <span class="math inline">t</span>, for the analytical
+sentence <span class="math inline">\Phi</span> saying that every real is
+constructible: membership of a real in <span
+class="math inline">L</span> is <span
+class="math inline">\Sigma^1_2</span> (Shoenfield), so <span
+class="math inline">\Phi</span> is <span
+class="math inline">\Pi^1_3</span>, a first-order analytical sentence,
+the reals of a real number structure standing for the sets of its
+numbers. Write <span class="math inline">\pi,\rho</span> for the
+projections of <span class="math inline">B=\mathbf 2\times A</span> onto
+the atom’s coordinate and <span class="math inline">A</span>. As in the
+argument for the contingency of CH, the <span
+class="math inline">\pi</span>-coordinate of a box-free sentence of the
+kind used there, whose relation variables are only applied to carrier
+elements, with identity only between those, is its truth in the full
+model over <span class="math inline">L</span> and the <span
+class="math inline">\rho</span>-coordinate its value in <span
+class="math inline">L^A</span>, and both have real number structures on
+subsets of <span class="math inline">D_t=B</span>. <span
+class="math inline">L\models\Phi</span>, while forcing with <span
+class="math inline">A</span> adds a Cohen real over <span
+class="math inline">L</span>, not constructible, and Shoenfield
+absoluteness makes the <span class="math inline">\Sigma^1_2</span>
+definition of constructibility mean the same in <span
+class="math inline">L^A</span>; so <span class="math inline">\Phi</span>
+has value <span class="math inline">0_A</span> there. Real number
+structures being isomorphic within each coordinate, <span
+class="math inline">\forall\mathfrak R\,
+.\,\operatorname{Real}_t(\mathfrak R)\to\Phi(\mathfrak R)</span> has
+value <span class="math inline">(1,0_A)</span> and <span
+class="math inline">\forall\mathfrak R\,
+.\,\operatorname{Real}_t(\mathfrak R)\to\neg\Phi(\mathfrak R)</span> has
+value <span class="math inline">(0,1_A)</span>. As <span
+class="math inline">\Box p</span> is <span
+class="math inline">p=\top</span>, both disjuncts of the instance are
+<span class="math inline">\bot</span>.</p>
+<p><em>From the group </em>Full Boolean-valued models<em>, shared
+argument
+<code>full-boolean-valued#necessity-of-analysis-constructible</code>. It
+requires that Forcing with <span class="math inline">A</span> adds a
+real: some subset of <span class="math inline">\omega</span> in <span
+class="math inline">V^A</span> is not in the universe of the
+construction. Here: Forcing with <span class="math inline">A</span> adds
+a Cohen real. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-25.</em></p>
+<p><em>Revised 2026-10-29 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr, from a correction by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi, in Daniel Kodsi’s pull request:</em> The transfer is stated for
+the fragment the argument uses, as in the corrected argument
+ch-contingent of full-boolean-valued-atom-and-atomless; it does not hold
+for every box-free sentence. The verdict is unchanged.</p>
+<p><em>Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by
+Zachary Goodsell:</em> Reworded for real number structures as numbers
+and reals with a membership relation (Background, Analysis), in place of
+complete ordered fields. The verdict is unchanged.</p>
+<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> Now requires adds-a-real: the argument uses a Cohen real
+over <span class="math inline">L</span>, and the group’s countably
+closed members add no reals.</p>
+<h3 id="fails-countable-boolean-completeness-type-t.">Fails □Countable
+Boolean Completeness (type t).</h3>
+<p>Write <span class="math inline">\pi,\rho</span> for the projections
+of <span class="math inline">B=\mathbf 2\times A</span>. As <span
+class="math inline">A</span> adds a real there are <span
+class="math inline">c_n\in A</span> and a nonzero <span
+class="math inline">d_0\in A</span> such that no nonzero <span
+class="math inline">d\le d_0</span> lies below <span
+class="math inline">c_n</span> or <span class="math inline">\neg
+c_n</span> for every <span class="math inline">n</span>. Take pairwise
+disjoint nonzero <span class="math inline">a_n\in A</span>, put <span
+class="math inline">w_n:=(0,a_n)</span>, and let <span
+class="math inline">X\in D_{tt}</span> send <span
+class="math inline">w_n</span> to <span
+class="math inline">(0,c_n)</span> and everything else to <span
+class="math inline">\bot</span>. The crisp relation pairing <span
+class="math inline">w_n</span> with the <span
+class="math inline">n</span>-th numeral at <span
+class="math inline">t</span> (the numerals at <span
+class="math inline">t</span> are crisply the standard ones, pairwise
+distinct) makes <span
+class="math inline">\operatorname{Ctbl}_{t,t}(X)</span> have value <span
+class="math inline">\top</span>. With <span
+class="math inline">S_q:=\{n:w_n\le q\}</span>, <span
+class="math inline">q</span> is an upper bound of <span
+class="math inline">X</span> with value <span
+class="math inline">u(q)=(1,\bigwedge_{n\notin S_q}\neg c_n)</span>, and
+<span class="math inline">\operatorname{LUB}_t(p,X)</span> has value
+<span class="math inline">u(p)\land\bigwedge_{q\not\ge p}\neg
+u(q)</span>, <span class="math inline">\le</span> being crisp. If its
+<span class="math inline">\rho</span>-value met <span
+class="math inline">d_0</span> in a nonzero <span
+class="math inline">d</span>, then <span class="math inline">d\le\neg
+c_n</span> for <span class="math inline">n\notin S_p</span>, and for
+<span class="math inline">m\in S_p</span>, taking <span
+class="math inline">q:=p\land\neg w_m</span>, so that <span
+class="math inline">S_q=S_p\setminus\{m\}</span>, <span
+class="math inline">d\le c_m</span>: <span class="math inline">d</span>
+would decide every <span class="math inline">c_n</span>. So <span
+class="math inline">\rho[\![\exists
+p\,.\,\operatorname{LUB}_t(p,X)]\!]\land d_0=0_A</span>, the closed
+instance at <span class="math inline">\sigma=t</span> is not <span
+class="math inline">\top</span>, and as <span class="math inline">\Box
+p</span> is <span class="math inline">p=\top</span> its box fails. In
+<span class="math inline">V[G]</span>: for a new real <span
+class="math inline">r</span>, <span class="math inline">\{a_n:n\in
+r\}</span> has no supremum in <span class="math inline">\check A</span>,
+which would make <span class="math inline">\{n:a_n\le p\}</span> the
+least ground set containing <span class="math inline">r</span>.</p>
+<p><em>Write-up: <a
+href="countable-completeness-in-full-boolean-valued-models.html">countable-completeness-in-full-boolean-valued-models</a>.
+From the group </em>Full Boolean-valued models<em>, shared argument
+<code>full-boolean-valued#necessary-countable-boolean-completeness-t-new-real</code>.
+It requires that Forcing with <span class="math inline">A</span> adds a
+real: some subset of <span class="math inline">\omega</span> in <span
+class="math inline">V^A</span> is not in the universe of the
+construction. Here: Forcing with <span class="math inline">A</span> adds
+a Cohen real. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-12.</em></p>
+<h3
+id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+Witnessed Possibility, Separated Structure, Independence (signature Σ),
+Maximalism (signature Σ).</h3>
+<p>Let <span class="math inline">c\in\Sigma</span> have relational type
+<span class="math inline">\tau</span>, so <span
+class="math inline">c=\top_\tau</span> necessarily. Witnessed
+Possibility fails for the pure formula <span
+class="math inline">x\ne\top_\tau</span>, witnessed by <span
+class="math inline">\bot_\tau</span> but impossible of <span
+class="math inline">c</span>; Separated Structure fails since <span
+class="math inline">\lambda x\, .\,x</span> and <span
+class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span
+class="math inline">c</span> and differ; Independence (signature Σ)
+fails since <span class="math inline">c</span> denotes what the closed
+pure term <span class="math inline">\top_\tau</span> denotes;
+Distinctness Maximalism (signature Σ) fails since <span
+class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does
+not prove.</p>
+<p><em>General argument <code>arguments/sigma-top</code>. It requires
+that Every constant of Σ is relational, and each denotes the top element
+of its type. Here: This is the interpretation the definition fixes. By
+Claude Fable 5.1 (Anthropic), at Cian Dorr’s request,
+2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic; it uses nothing about the model.</p>
 <h2 id="notes">Notes</h2>
-<p>Recorded for the variant built in <span class="math inline">L</span>, generated by the group: there the group’s argument necessity-of-analysis-constructible refutes Necessity of Analysis, since one Cohen real over <span class="math inline">L</span> is not constructible, while CH holds, and so is non-contingent, in both coordinates. So C5, Functional Choice, Intensional and Transversal Choice, both Axioms of Infinity and Non-contingency of CH do not give Necessity of Analysis. Unlike full-boolean-valued-atom-and-atomless, whose algebra is chosen by cases on CH so as to make CH contingent, the algebra here is fixed, and it leaves CH unchanged. Bacon already reports that C5 alone does not give Necessity of Analysis (pp. 22–23, note 55); the contribution of Astra’s note is the stronger package, with CH non-contingent. In ZFC alone, whether Necessity of Analysis holds here depends on whether one Cohen real preserves the analytical truths of the ground.</p>
+<p>Recorded for the variant built in <span class="math inline">L</span>,
+generated by the group: there the group’s argument
+necessity-of-analysis-constructible refutes Necessity of Analysis, since
+one Cohen real over <span class="math inline">L</span> is not
+constructible, while CH holds, and so is non-contingent, in both
+coordinates. So C5, Functional Choice, Intensional and Transversal
+Choice, both Axioms of Infinity and Non-contingency of CH do not give
+Necessity of Analysis. Unlike full-boolean-valued-atom-and-atomless,
+whose algebra is chosen by cases on CH so as to make CH contingent, the
+algebra here is fixed, and it leaves CH unchanged. Bacon already reports
+that C5 alone does not give Necessity of Analysis (pp. 22–23, note 55);
+the contribution of Astra’s note is the stronger package, with CH
+non-contingent. In ZFC alone, whether Necessity of Analysis holds here
+depends on whether one Cohen real preserves the analytical truths of the
+ground.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Mathematical Contingency</strong> — Andrew Bacon, Could the truths of mathematics have been different?, draft of 9 October 2025, pp. 22–23 and note 55; online appendix §B.2, pp. 7–9 (PDF pp. 41–43).</li>
-<li><strong>Astra via Kodsi 25 Oct</strong> — GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, C5 and Functional Choice do not entail Necessity of Analysis, research note of 25 October 2026, §§2–7 (unpaginated), item 03 of the next-update batch in Daniel Kodsi’s pull request #18 of 26 October 2026 (branch classicism-integration-2026-10-26 of github.com/dkodsi/Logical-Maps).</li>
+<li><strong>Mathematical Contingency</strong> — Andrew Bacon, Could the
+truths of mathematics have been different?, draft of 9 October 2025,
+pp. 22–23 and note 55; online appendix §B.2, pp. 7–9 (PDF
+pp. 41–43).</li>
+<li><strong>Astra via Kodsi 25 Oct</strong> — GPT-6 Astra (OpenAI),
+prompted by Daniel Kodsi, C5 and Functional Choice do not entail
+Necessity of Analysis, research note of 25 October 2026, §§2–7
+(unpaginated), item 03 of the next-update batch in Daniel Kodsi’s pull
+request #18 of 26 October 2026 (branch classicism-integration-2026-10-26
+of github.com/dkodsi/Logical-Maps).</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/full-boolean-valued-atom-and-cohen-real.yaml</code>
+Record:
+<code>topics/classicism/models/full-boolean-valued-atom-and-cohen-real.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Proof: <a href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Could the truths of mathematics have been different?</a>.</strong> Bacon, Andrew (2025). Could the truths of mathematics have been different? Draft dated 9 October 2025, with online appendix; published in Philosophical Review 135(3), 2026, pp. 221–285, as cited by Barton and Goodsell. Locators refer to the draft. The full Boolean-valued construction is in appendix §B.2, pp. 7–9 of the separately paginated appendix (PDF pp. 41–43); Theorem 4.4 and its proof (Appendix C.1) and Lemma C.6 (Appendix C.2) were read directly on 19 October 2026. — pp. 22–23, note 55; online appendix §B.2, pp. 7–9 (PDF pp. 41–43). The full Boolean-valued construction, and the observation that a nonconstructible real makes an analytical truth contingent.</li>
+<li><strong>Proof: <a
+href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Could
+the truths of mathematics have been different?</a>.</strong> Bacon,
+Andrew (2025). Could the truths of mathematics have been different?
+Draft dated 9 October 2025, with online appendix; published in
+Philosophical Review 135(3), 2026, pp. 221–285, as cited by Barton and
+Goodsell. Locators refer to the draft. The full Boolean-valued
+construction is in appendix §B.2, pp. 7–9 of the separately paginated
+appendix (PDF pp. 41–43); Theorem 4.4 and its proof (Appendix C.1) and
+Lemma C.6 (Appendix C.2) were read directly on 19 October 2026. —
+pp. 22–23, note 55; online appendix §B.2, pp. 7–9 (PDF pp. 41–43). The
+full Boolean-valued construction, and the observation that a
+nonconstructible real makes an analytical truth contingent.</li>
 </ul>
 </body></html>

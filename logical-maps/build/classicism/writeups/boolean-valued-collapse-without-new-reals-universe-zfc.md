@@ -63,6 +63,12 @@ As $\Box p$ is $p=\top$, it suffices that the Axiom of Infinity at type $t$ has 
 
 *From the group *Full Boolean-valued models*, shared argument `full-boolean-valued#necessary-axiom-of-infinity-t`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.*
 
+### Holds □Countable Boolean Completeness.
+
+$B=\mathbf 2\times A$ inherits the distributivity of $A$ (below the atom take the atom). Fix $\tau\ne e$, $\sigma$, $X\in D_{\tau t}$ and $R\in D_{\tau\nu_\sigma t}$, and let $e$ be the value that $R$ injects $X$ into $\mathbb N_\sigma$, which is crisply the set of numerals $\bar k$. Below $e$, for each $k$ the elements $X(y)\land R(y,\bar k)$ are pairwise disjoint in $y$, and $X(y)\le\bigvee_k R(y,\bar k)$. Given nonzero $d\le e$, these give countably many partitions $W_k$ of $d$; take a nonzero $d'\le d$ below one member of each, let $Y_0$ be the set of the $y_k$ with $d'\le X(y_k)\land R(y_k,\bar k)$, a countable ground set, and $p$ its pointwise supremum in $D_\tau$. Then $d'\le\neg X(r)$ for every $r\not\le p$, and for $q\not\ge p$ some $y_k\not\le q$ has $X(y_k)\ge d'$; as $\le_\tau$ is crisp, $d'$ is below the value of $\operatorname{LUB}_\tau(p,X)$. By density every instance has value $\top$, and so does its box.
+
+*Write-up: [countable-completeness-in-full-boolean-valued-models](countable-completeness-in-full-boolean-valued-models.html). From the group *Full Boolean-valued models*, shared argument `full-boolean-valued#necessary-countable-boolean-completeness-no-new-sequences`. It requires that Forcing with $A$ adds no countable sequence of ground elements ($A$ is $(\omega,\infty)$-distributive): for every nonzero $d\in A$ and countably many partitions of $d$ there is a nonzero $d'\le d$ below one member of each. Here: $\operatorname{Col}(\omega_1,2^{\aleph_0})$ is countably closed. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-12.*
+
 ### Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).
 
 No two individuals are distinct, and the numeral $\operatorname{Suc}_e\mathbf{0}_e$ holds of the universal property at type $e$ at every world.

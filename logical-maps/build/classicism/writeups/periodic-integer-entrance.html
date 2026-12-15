@@ -326,31 +326,265 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Strong atoms at every type without higher-type Atomicity</h1></header><p>All propositional atoms are strong and propositions are necessarily strongly atomic. At each point every atom of every relational type is strong. Nevertheless a specific property of individuals at the root has no self-atom below it. The difference is visible in the action of the integers on the sink individuals.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Strong atoms at every type without higher-type Atomicity</h1></header><p>All propositional atoms are strong and propositions are necessarily
+strongly atomic. At each point every atom of every relational type is
+strong. Nevertheless a specific property of individuals at the root has
+no self-atom below it. The difference is visible in the action of the
+integers on the sink individuals.</p>
 <h2 id="periodic-extensions">Periodic extensions</h2>
-<p>There are two objects <span class="math inline">r,s</span>, with an entrance <span class="math inline">h:r\to s</span>, no returns, and an additive copy of <span class="math inline">\mathbb Z</span> acting at each. Let <span class="math inline">hn=nh</span> and include all translates of the entrance. At <span class="math inline">s</span> take the functionally full type hierarchy on <span class="math inline">A=\mathbb Z\sqcup\{*\}</span>, with integers acting by translation on <span class="math inline">\mathbb Z</span> and fixing <span class="math inline">*</span>. They act on sets and relations by direct image. These invertible actions preserve application and truth in this hierarchy, including the truth of formulas on transported parameters.</p>
-<p>At <span class="math inline">r</span> there is one individual, sent to <span class="math inline">*</span>. A relation of type <span class="math inline">\tau=\bar\sigma t</span> is a pair <span class="math display">(R,Y),\qquad R\subseteq D_{\bar\sigma}(r),\quad Y\subseteq D_{\bar\sigma}(s).</span> Each coordinate is fixed by all multiples of some positive integer. Finite intersections of such subgroups again have finite index, so one period works for both. Integers translate both extensions and <span class="math inline">h</span> projects to <span class="math inline">Y</span>. These definitions use only the already constructed actions on the lower argument types. Every source entity and tuple has finite orbit. A scalar is a pair of bits. Use the fixed individual and top relations to interpret names.</p>
-<p>For a lambda abstract at <span class="math inline">r</span>, evaluate its body on all current tuples for its first coordinate; for the second evaluate its abstraction in the hierarchy at <span class="math inline">s</span> on the transported parameters. Every common period of the parameters preserves both resulting sets. Indeed translating by an integer preserves application and bijects each domain and the arrows with a given endpoint, so by induction it preserves satisfaction on transported assignments. Term evaluation therefore commutes with all the arrows. Any difference between two relations is detected at an actual tuple or a sink tuple. These give the action-model clauses, with entailment exactly inclusion in both coordinates. At <span class="math inline">s</span> entailment is ordinary inclusion.</p>
+<p>There are two objects <span class="math inline">r,s</span>, with an
+entrance <span class="math inline">h:r\to s</span>, no returns, and an
+additive copy of <span class="math inline">\mathbb Z</span> acting at
+each. Let <span class="math inline">hn=nh</span> and include all
+translates of the entrance. At <span class="math inline">s</span> take
+the functionally full type hierarchy on <span
+class="math inline">A=\mathbb Z\sqcup\{*\}</span>, with integers acting
+by translation on <span class="math inline">\mathbb Z</span> and fixing
+<span class="math inline">*</span>. They act on sets and relations by
+direct image. These invertible actions preserve application and truth in
+this hierarchy, including the truth of formulas on transported
+parameters.</p>
+<p>At <span class="math inline">r</span> there is one individual, sent
+to <span class="math inline">*</span>. A relation of type <span
+class="math inline">\tau=\bar\sigma t</span> is a pair <span
+class="math display">(R,Y),\qquad R\subseteq D_{\bar\sigma}(r),\quad
+Y\subseteq D_{\bar\sigma}(s).</span> Each coordinate is fixed by all
+multiples of some positive integer. Finite intersections of such
+subgroups again have finite index, so one period works for both.
+Integers translate both extensions and <span
+class="math inline">h</span> projects to <span
+class="math inline">Y</span>. These definitions use only the already
+constructed actions on the lower argument types. Every source entity and
+tuple has finite orbit. A scalar is a pair of bits. Use the fixed
+individual and top relations to interpret names.</p>
+<p>For a lambda abstract at <span class="math inline">r</span>, evaluate
+its body on all current tuples for its first coordinate; for the second
+evaluate its abstraction in the hierarchy at <span
+class="math inline">s</span> on the transported parameters. Every common
+period of the parameters preserves both resulting sets. Indeed
+translating by an integer preserves application and bijects each domain
+and the arrows with a given endpoint, so by induction it preserves
+satisfaction on transported assignments. Term evaluation therefore
+commutes with all the arrows. Any difference between two relations is
+detected at an actual tuple or a sink tuple. These give the action-model
+clauses, with entailment exactly inclusion in both coordinates. At <span
+class="math inline">s</span> entailment is ordinary inclusion.</p>
 <h2 id="why-the-atoms-stay-strong">Why the atoms stay strong</h2>
-<p>A nonzero root atom is confined to one coordinate. Every current tuple has finite orbit, so its singleton with empty extension at the sink is admitted. Thus a purely current atom consists of one tuple. Suppose a purely sink atom has nonempty extension <span class="math inline">Y</span> fixed by <span class="math inline">n\mathbb Z</span>. For <span class="math inline">y\in Y</span>, its orbit under <span class="math inline">n\mathbb Z</span> is an admitted subrow. A nonsingleton orbit itself has an admitted proper nonempty subrow. Indeed the stabilizer of <span class="math inline">y</span> in the infinite cyclic group <span class="math inline">n\mathbb Z</span> is either zero or <span class="math inline">dn\mathbb Z</span> for an integer <span class="math inline">d\ge1</span>. In the first case use the orbit under <span class="math inline">2n\mathbb Z</span>, and in the case <span class="math inline">d&gt;1</span> use the singleton orbit under <span class="math inline">dn\mathbb Z</span>. The case <span class="math inline">d=1</span> was already a singleton. Hence every sink atom is one finite-orbit tuple in that coordinate. After every arrow each of the two kinds of atom is still a singleton in one coordinate or has become bottom. The sink hierarchy is full, so singletons are atoms there too. This proves necessary Atoms are strong atoms at every type. At <span class="math inline">t</span> both root bits are atoms in a four-element algebra, and <span class="math inline">s</span> has two propositions. This gives necessary Strong Atomicity at <span class="math inline">t</span>.</p>
-<p>Take the property <span class="math inline">(\varnothing,\mathbb Z)</span> of individuals. A nonzero admitted property below it has extension at the sink a nonempty periodic subset of <span class="math inline">\mathbb Z</span>. This extension is infinite, and at <span class="math inline">s</span> any one of its members supplies a proper nonempty singleton subproperty. The extension is therefore inhabited at a point where it is not an atom. The source property contains no self-atom, in particular no atom or strong atom. Conversely any self-atom with a nonempty actual extension must already be an atom by the definition, and any self-atom with empty actual extension has a sink singleton. This also gives necessary Self-atoms are strong atoms.</p>
-<p>The scalar <span class="math inline">(1,0)</span> is a true strong atom, impossible at the sink. Every root truth is invariant under the root loops, so this guard witnesses its ND-necessity. At the sink all truths are necessary.</p>
-<p>Lean checks the periodic-extension splitting lemma, the classification of atoms in the two-sector Boolean algebra, and closure under unions of families with a common period. <a href="../lean/Classicism/Models/PeriodicIntegerRows.lean">Periodic integer extensions in Lean</a></p>
-<h2 id="completeness-comprehension-and-powers">Completeness, comprehension and powers</h2>
-<p>For the actual extension <span class="math inline">E</span> of an admitted family of relations, take the union of the first extensions of its members and the union of their extensions at the sinks. If <span class="math inline">n\mathbb Z</span> fixes <span class="math inline">E</span> setwise, it fixes both unions because both projections commute with translations. The resulting pair is the least upper bound by coordinatewise order. Complements give meets. The sink is full, so Boolean Completeness holds necessarily at all relational types.</p>
-<p>For any current tuple set <span class="math inline">E</span> occurring as an extension define <span class="math inline">H_E=(E,h[E])</span>. Both extensions are periodic and at every arrow its extension is the exact direct image of its actual extension. The same holds after every transport. Exact images give weak persistence, and every tester necessarily satisfied by each current member contains their images at every arrow. Thus <span class="math inline">H_E</span> is rigid. Conversely if <span class="math inline">F</span> with actual extension <span class="math inline">E</span> is weakly rigid, test with <span class="math inline">H_E</span>. It necessarily contains each current member, so weak inextensibility gives <span class="math inline">F\le H_E</span> and persistence gives the reverse inclusion. Hence Rigid Comprehension and Tame Rigidity hold necessarily.</p>
-<p>Let <span class="math inline">E</span> consist of root individual properties with empty actual extension and extension at the sink a single residue class modulo <span class="math inline">n</span>, for any <span class="math inline">n\ge2</span>. The set is invariant under translation. At <span class="math inline">s</span> take <span class="math inline">W\subseteq h[E]</span> to contain precisely <span class="math inline">0\pmod n</span> for each <span class="math inline">n\ge2</span>. The sets of different moduli are different. No nonzero translation fixes <span class="math inline">W</span>, since its period would have to be divisible by every positive integer. This is a sink rigid subproperty of <span class="math inline">hH_E</span>. The tester full on the actual extension and having as extension at the sink the set of all finite-orbit properties of this type is admitted: its extension at the sink is invariant. Every current property necessarily passes, but <span class="math inline">W</span> fails. Thus the property of rigid subproperties of <span class="math inline">H_E</span> is not weakly inextensible. The same example refutes Weakly Rigid Power and both rigidity predicates. In particular not every sink relation is in the entrance image. Propositions, on the other hand, project surjectively, yielding necessary propositional Barcan.</p>
+<p>A nonzero root atom is confined to one coordinate. Every current
+tuple has finite orbit, so its singleton with empty extension at the
+sink is admitted. Thus a purely current atom consists of one tuple.
+Suppose a purely sink atom has nonempty extension <span
+class="math inline">Y</span> fixed by <span class="math inline">n\mathbb
+Z</span>. For <span class="math inline">y\in Y</span>, its orbit under
+<span class="math inline">n\mathbb Z</span> is an admitted subrow. A
+nonsingleton orbit itself has an admitted proper nonempty subrow. Indeed
+the stabilizer of <span class="math inline">y</span> in the infinite
+cyclic group <span class="math inline">n\mathbb Z</span> is either zero
+or <span class="math inline">dn\mathbb Z</span> for an integer <span
+class="math inline">d\ge1</span>. In the first case use the orbit under
+<span class="math inline">2n\mathbb Z</span>, and in the case <span
+class="math inline">d&gt;1</span> use the singleton orbit under <span
+class="math inline">dn\mathbb Z</span>. The case <span
+class="math inline">d=1</span> was already a singleton. Hence every sink
+atom is one finite-orbit tuple in that coordinate. After every arrow
+each of the two kinds of atom is still a singleton in one coordinate or
+has become bottom. The sink hierarchy is full, so singletons are atoms
+there too. This proves necessary Atoms are strong atoms at every type.
+At <span class="math inline">t</span> both root bits are atoms in a
+four-element algebra, and <span class="math inline">s</span> has two
+propositions. This gives necessary Strong Atomicity at <span
+class="math inline">t</span>.</p>
+<p>Take the property <span class="math inline">(\varnothing,\mathbb
+Z)</span> of individuals. A nonzero admitted property below it has
+extension at the sink a nonempty periodic subset of <span
+class="math inline">\mathbb Z</span>. This extension is infinite, and at
+<span class="math inline">s</span> any one of its members supplies a
+proper nonempty singleton subproperty. The extension is therefore
+inhabited at a point where it is not an atom. The source property
+contains no self-atom, in particular no atom or strong atom. Conversely
+any self-atom with a nonempty actual extension must already be an atom
+by the definition, and any self-atom with empty actual extension has a
+sink singleton. This also gives necessary Self-atoms are strong
+atoms.</p>
+<p>The scalar <span class="math inline">(1,0)</span> is a true strong
+atom, impossible at the sink. Every root truth is invariant under the
+root loops, so this guard witnesses its ND-necessity. At the sink all
+truths are necessary.</p>
+<p>Lean checks the periodic-extension splitting lemma, the
+classification of atoms in the two-sector Boolean algebra, and closure
+under unions of families with a common period. <a
+href="../lean/Classicism/Models/PeriodicIntegerRows.lean">Periodic
+integer extensions in Lean</a></p>
+<h2 id="completeness-comprehension-and-powers">Completeness,
+comprehension and powers</h2>
+<p>For the actual extension <span class="math inline">E</span> of an
+admitted family of relations, take the union of the first extensions of
+its members and the union of their extensions at the sinks. If <span
+class="math inline">n\mathbb Z</span> fixes <span
+class="math inline">E</span> setwise, it fixes both unions because both
+projections commute with translations. The resulting pair is the least
+upper bound by coordinatewise order. Complements give meets. The sink is
+full, so Boolean Completeness holds necessarily at all relational
+types.</p>
+<p>For any current tuple set <span class="math inline">E</span>
+occurring as an extension define <span
+class="math inline">H_E=(E,h[E])</span>. Both extensions are periodic
+and at every arrow its extension is the exact direct image of its actual
+extension. The same holds after every transport. Exact images give weak
+persistence, and every tester necessarily satisfied by each current
+member contains their images at every arrow. Thus <span
+class="math inline">H_E</span> is rigid. Conversely if <span
+class="math inline">F</span> with actual extension <span
+class="math inline">E</span> is weakly rigid, test with <span
+class="math inline">H_E</span>. It necessarily contains each current
+member, so weak inextensibility gives <span class="math inline">F\le
+H_E</span> and persistence gives the reverse inclusion. Hence Rigid
+Comprehension and Tame Rigidity hold necessarily.</p>
+<p>Let <span class="math inline">E</span> consist of root individual
+properties with empty actual extension and extension at the sink a
+single residue class modulo <span class="math inline">n</span>, for any
+<span class="math inline">n\ge2</span>. The set is invariant under
+translation. At <span class="math inline">s</span> take <span
+class="math inline">W\subseteq h[E]</span> to contain precisely <span
+class="math inline">0\pmod n</span> for each <span
+class="math inline">n\ge2</span>. The sets of different moduli are
+different. No nonzero translation fixes <span
+class="math inline">W</span>, since its period would have to be
+divisible by every positive integer. This is a sink rigid subproperty of
+<span class="math inline">hH_E</span>. The tester full on the actual
+extension and having as extension at the sink the set of all
+finite-orbit properties of this type is admitted: its extension at the
+sink is invariant. Every current property necessarily passes, but <span
+class="math inline">W</span> fails. Thus the property of rigid
+subproperties of <span class="math inline">H_E</span> is not weakly
+inextensible. The same example refutes Weakly Rigid Power and both
+rigidity predicates. In particular not every sink relation is in the
+entrance image. Propositions, on the other hand, project surjectively,
+yielding necessary propositional Barcan.</p>
 <h2 id="choice-and-arithmetic">Choice and arithmetic</h2>
-<p>Coextension at the root has the unique canonical representatives <span class="math inline">(R,\varnothing)</span>. Their set is invariant. At the sink coextension is identity, so Transversal holds necessarily. At the root form the equivalence classes of codes for individual residue classes, one orbit of codes for each modulus <span class="math inline">m\ge2</span>, with singleton classes for the remaining inputs. This relation is invariant. A transversal fixed by <span class="math inline">n\mathbb Z</span> cannot choose one of the <span class="math inline">m</span> cyclically permuted codes for <span class="math inline">m</span> not dividing <span class="math inline">n</span>. Relational Choice fails as well. The current property consisting of one such complete orbit, with empty extension at the sink, is fixed by every translation. A selector for membership on nonempty properties, with period <span class="math inline">n</span>, must choose an <span class="math inline">n\mathbb Z</span>-fixed code from this orbit, an impossibility. Intensional Choice fails for the property with full actual individual extension and extension at the sink <span class="math inline">\mathbb Z</span>. It is necessarily inhabited but admits no necessarily singleton subproperty: no singleton integer is periodic.</p>
-<p>Every Peano system at the root is standard externally. A common period of its structure fixes its zero and every successive numeral. Their external set is an admissible inductive actual extension, with empty sink coordinate, and therefore exhausts its numbers. If it is the number system of a real structure, every subset of these numbers is likewise admitted. Extensionality fixes each real under the same period, and every relation on the numbers and reals is therefore also admitted. Every real structure at the root interprets full standard second-order analysis, as does every real structure at the sink <span class="math inline">s</span>. This gives Necessity of Second-Order Analysis. At any counting type the denotations of all standard Frege numeral terms form an admitted inductive actual extension at both objects. They give all current numbers. When the Peano guard holds they are pairwise distinct, giving standard arithmetic. If the guard holds necessarily, their sets have exact direct-image extensions and their distinctions persist. Thus Necessity of Arithmetic and Arithmetic Necessitism hold.</p>
-<p>A real structure at the root requires at least continuum many elements of its carrier by the same subset argument. The root individual properties form a countable set: their extensions at the sinks are periodic subsets of the integers, optionally with <span class="math inline">*</span>, and the actual extension has one bit. In contrast the sink has continuum many individual properties and supports a real structure of that type. This refutes Analytic Necessitism. Lastly the finite Boolean algebra with three atoms can be coded in a higher root type, for example using eight distinct translation-fixed labels among the sixteen current predicates on the four root scalars. The sink infinite individual domain supports finite well-orders of every standard size, so the finite successive inexact ordinal terms are pairwise distinct there and hence at the root. Their benchmark cannot embed into any subset of this finite algebra. The finite algebra is therefore revised-small. No interval in the four-element root proposition algebra realizes eight elements. Thus revised Mathematical Possibilism fails.</p>
-<h2 id="a-shared-individual-domain-of-finite-cycles">A shared individual domain of finite cycles</h2>
-<p>Use <span class="math inline">T=\{*\}\sqcup\bigsqcup_{n\ge2}\mathbb Z/n\mathbb Z</span> for <strong>both</strong> individual domains. The integers rotate each cycle and fix <span class="math inline">*</span>; the entrance is identity on individuals. Every individual now has finite orbit, as do all source entities by the same type recursion. The atom splitting, unions, rigid comprehension, Tame Rigidity and coextension transversal arguments apply without change. Barcan at <span class="math inline">e</span> holds necessarily by bijectivity on individuals. At each point the external standard numeral cut is admitted and represented finite subsets of arbitrary finite sizes exist. No current Frege number counts the whole infinite individual domain, giving necessary individual Infinity.</p>
-<p>At the sink let <span class="math inline">W\subseteq T</span> select the zero element from each cycle. Its stabilizer in <span class="math inline">\mathbb Z</span> is trivial. Thus its orbit in the sink individual-property domain is an infinite regular orbit. A source property of properties with empty actual extension and precisely this orbit at the sink is nonzero. Every nonzero periodic subrow contains infinitely many members there and fails self-atomhood. This gives the higher-type failure despite the bijection on individuals. The universal individual property is now rigid with exact extensions, while its rigid sink subproperty <span class="math inline">W</span> cannot be the image of any source property. The finite-orbit tester again proves failure of both powers and both rigidity predicates. The cycles themselves form an equivalence relation whose transversals cannot have a period. For Relational Choice, give the <span class="math inline">n</span>th orbit as input to the membership selector using its invariant property with empty sink coordinate; a selector with period <span class="math inline">k</span> has no <span class="math inline">k\mathbb Z</span>-fixed output on that property when <span class="math inline">n</span> does not divide <span class="math inline">k</span>.</p>
-<p>There is a change on analysis. At each relational type whose arguments contain <span class="math inline">e</span> at any depth there are continuum many translation-fixed sink labels. At a direct individual argument, use arbitrary unions of the cycles, ignoring any other arguments. If the occurrence is deeper, use arbitrary sets of the previously obtained fixed argument labels as the next predicate extension. All other argument domains are nonempty, so the labels thus obtained remain distinct. Lift each to a fixed root entity with empty actual extension and that sink coordinate. These labels remain distinct across the entrance. For every set of their tuples, its root extension and its corresponding sink extension form an exact rigid relation. Likewise the canonical relations on these labels are fixed as entities, and every subcollection of them forms an exact rigid property. On the continuum of labels install the usual numbers, reals and membership, together with every relation of the required finite arities. This is a necessarily real structure with represented powers both at the root and at the sink. At <span class="math inline">e</span> neither countable domain can support a real structure by the common-period subset argument. A type built without <span class="math inline">e</span> has finite domains at both points by type recursion and cannot support a Peano system. Hence Second-Order Analytic Necessitism holds. The original proof also gives Arithmetic Necessitism.</p>
-<p>The infinite sinks distinguish the standard finite inexact ordinals in this version as well. The root scalar algebra is still four-element, so the finite algebra with three atoms again refutes revised Mathematical Possibilism.</p>
+<p>Coextension at the root has the unique canonical representatives
+<span class="math inline">(R,\varnothing)</span>. Their set is
+invariant. At the sink coextension is identity, so Transversal holds
+necessarily. At the root form the equivalence classes of codes for
+individual residue classes, one orbit of codes for each modulus <span
+class="math inline">m\ge2</span>, with singleton classes for the
+remaining inputs. This relation is invariant. A transversal fixed by
+<span class="math inline">n\mathbb Z</span> cannot choose one of the
+<span class="math inline">m</span> cyclically permuted codes for <span
+class="math inline">m</span> not dividing <span
+class="math inline">n</span>. Relational Choice fails as well. The
+current property consisting of one such complete orbit, with empty
+extension at the sink, is fixed by every translation. A selector for
+membership on nonempty properties, with period <span
+class="math inline">n</span>, must choose an <span
+class="math inline">n\mathbb Z</span>-fixed code from this orbit, an
+impossibility. Intensional Choice fails for the property with full
+actual individual extension and extension at the sink <span
+class="math inline">\mathbb Z</span>. It is necessarily inhabited but
+admits no necessarily singleton subproperty: no singleton integer is
+periodic.</p>
+<p>Every Peano system at the root is standard externally. A common
+period of its structure fixes its zero and every successive numeral.
+Their external set is an admissible inductive actual extension, with
+empty sink coordinate, and therefore exhausts its numbers. If it is the
+number system of a real structure, every subset of these numbers is
+likewise admitted. Extensionality fixes each real under the same period,
+and every relation on the numbers and reals is therefore also admitted.
+Every real structure at the root interprets full standard second-order
+analysis, as does every real structure at the sink <span
+class="math inline">s</span>. This gives Necessity of Second-Order
+Analysis. At any counting type the denotations of all standard Frege
+numeral terms form an admitted inductive actual extension at both
+objects. They give all current numbers. When the Peano guard holds they
+are pairwise distinct, giving standard arithmetic. If the guard holds
+necessarily, their sets have exact direct-image extensions and their
+distinctions persist. Thus Necessity of Arithmetic and Arithmetic
+Necessitism hold.</p>
+<p>A real structure at the root requires at least continuum many
+elements of its carrier by the same subset argument. The root individual
+properties form a countable set: their extensions at the sinks are
+periodic subsets of the integers, optionally with <span
+class="math inline">*</span>, and the actual extension has one bit. In
+contrast the sink has continuum many individual properties and supports
+a real structure of that type. This refutes Analytic Necessitism. Lastly
+the finite Boolean algebra with three atoms can be coded in a higher
+root type, for example using eight distinct translation-fixed labels
+among the sixteen current predicates on the four root scalars. The sink
+infinite individual domain supports finite well-orders of every standard
+size, so the finite successive inexact ordinal terms are pairwise
+distinct there and hence at the root. Their benchmark cannot embed into
+any subset of this finite algebra. The finite algebra is therefore
+revised-small. No interval in the four-element root proposition algebra
+realizes eight elements. Thus revised Mathematical Possibilism
+fails.</p>
+<h2 id="a-shared-individual-domain-of-finite-cycles">A shared individual
+domain of finite cycles</h2>
+<p>Use <span class="math inline">T=\{*\}\sqcup\bigsqcup_{n\ge2}\mathbb
+Z/n\mathbb Z</span> for <strong>both</strong> individual domains. The
+integers rotate each cycle and fix <span class="math inline">*</span>;
+the entrance is identity on individuals. Every individual now has finite
+orbit, as do all source entities by the same type recursion. The atom
+splitting, unions, rigid comprehension, Tame Rigidity and coextension
+transversal arguments apply without change. Barcan at <span
+class="math inline">e</span> holds necessarily by bijectivity on
+individuals. At each point the external standard numeral cut is admitted
+and represented finite subsets of arbitrary finite sizes exist. No
+current Frege number counts the whole infinite individual domain, giving
+necessary individual Infinity.</p>
+<p>At the sink let <span class="math inline">W\subseteq T</span> select
+the zero element from each cycle. Its stabilizer in <span
+class="math inline">\mathbb Z</span> is trivial. Thus its orbit in the
+sink individual-property domain is an infinite regular orbit. A source
+property of properties with empty actual extension and precisely this
+orbit at the sink is nonzero. Every nonzero periodic subrow contains
+infinitely many members there and fails self-atomhood. This gives the
+higher-type failure despite the bijection on individuals. The universal
+individual property is now rigid with exact extensions, while its rigid
+sink subproperty <span class="math inline">W</span> cannot be the image
+of any source property. The finite-orbit tester again proves failure of
+both powers and both rigidity predicates. The cycles themselves form an
+equivalence relation whose transversals cannot have a period. For
+Relational Choice, give the <span class="math inline">n</span>th orbit
+as input to the membership selector using its invariant property with
+empty sink coordinate; a selector with period <span
+class="math inline">k</span> has no <span class="math inline">k\mathbb
+Z</span>-fixed output on that property when <span
+class="math inline">n</span> does not divide <span
+class="math inline">k</span>.</p>
+<p>There is a change on analysis. At each relational type whose
+arguments contain <span class="math inline">e</span> at any depth there
+are continuum many translation-fixed sink labels. At a direct individual
+argument, use arbitrary unions of the cycles, ignoring any other
+arguments. If the occurrence is deeper, use arbitrary sets of the
+previously obtained fixed argument labels as the next predicate
+extension. All other argument domains are nonempty, so the labels thus
+obtained remain distinct. Lift each to a fixed root entity with empty
+actual extension and that sink coordinate. These labels remain distinct
+across the entrance. For every set of their tuples, its root extension
+and its corresponding sink extension form an exact rigid relation.
+Likewise the canonical relations on these labels are fixed as entities,
+and every subcollection of them forms an exact rigid property. On the
+continuum of labels install the usual numbers, reals and membership,
+together with every relation of the required finite arities. This is a
+necessarily real structure with represented powers both at the root and
+at the sink. At <span class="math inline">e</span> neither countable
+domain can support a real structure by the common-period subset
+argument. A type built without <span class="math inline">e</span> has
+finite domains at both points by type recursion and cannot support a
+Peano system. Hence Second-Order Analytic Necessitism holds. The
+original proof also gives Arithmetic Necessitism.</p>
+<p>The infinite sinks distinguish the standard finite inexact ordinals
+in this version as well. The root scalar algebra is still four-element,
+so the finite algebra with three atoms again refutes revised
+Mathematical Possibilism.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, intensional action models.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, intensional action models.</li>
 </ul>
 </body></html>

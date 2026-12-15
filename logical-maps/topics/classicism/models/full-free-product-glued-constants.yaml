@@ -9,7 +9,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 14 October 2026
   checked_by: []
   date: '2026-10-14'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr and Claude Fable 5.1 (Anthropic), conversation of 14 October 2026 (transcript in the private
   notes); writeups/full-free-product-glued-constants.md.
@@ -50,6 +50,18 @@ purpose: >-
   the free product with the sites of [[full-free-monoid-glued-constants]] contributes one failure (BF;
   ND-necessity against two-hat necessity; 5-necessity of every truth).
 meets:
+  undirected-arrows: >-
+    $f_1$ and $f_2$: left multiplication never changes the final $F_\infty$ letter of a reduced word ending in a free generator, so $m\circ f_1\ne m^{\prime}\circ f_2$.
+  undirected-arrows-somewhere: >-
+    At the sole object, as in undirected-arrows.
+  incomparable-arrows: >-
+    $f_1$ and $f_2$, as in undirected-arrows.
+  incomparable-arrows-somewhere: >-
+    At the sole object, as in incomparable-arrows.
+  split-proposition: >-
+    The set of arrows whose reduced word begins with $f_1$, a proposition since the model is full: after any arrow $x$ come $f_1\circ x$, in it, and $f_2\circ x$, not.
+  split-proposition-somewhere: >-
+    At the sole object, as in split-proposition.
   pure-reduct-top-recorded: >-
     Recorded as full-free-product-glued-constants-top by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
   fixed-arrow: >-
@@ -86,6 +98,13 @@ meets:
     that intension over its extension there, that being the smallest intension whose transports contain
     the extension, and with persistence a weakly rigid relation equals it; so the rigid relations, the
     necessarily weakly rigid ones, are exactly these, as in the group of full action models.
+  recurrent-arrow-colouring: >-
+    Colour an element of $M$ by $n$ if the letter of its reduced word applied last is the free generator
+    $f_{n+1}$, and by $0$ otherwise. After $h$ comes $f_{n+1}\circ h$, in whose reduced word $f_{n+1}$
+    is applied last: the factor $F_\infty$ is free, so it does not cancel. The model is full, so the
+    entities carried by the colouring are in the domain. The pure reduct has the same domains.
+  individuals-settled-for-analysis: >-
+    (a): there is one individual at every object.
 arguments:
 - id: logical-necessity
   when: {sigma: glued}
@@ -127,6 +146,10 @@ lean:
     unretracted-arrow: Classicism.Meta.Intensional.FreeProductSites.unretracted
     returning-arrow: Classicism.Meta.Intensional.FreeProductSites.returning
     identity-singletons: Classicism.Meta.Intensional.FreeProductSites.identity_singletons
+    # cloud/l6-topic-arguments (12 December 2026)
+    rigid-haecceity-disjunctions: Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.GluedData.full (Classicism.Meta.Intensional.freeProductSites))
+    # integration round 3 (12 December 2026)
+    fixed-arrow: Classicism.Meta.Intensional.IntegrationR3.freeProduct_fixedArrow
   verdicts:
   - holds: logical-necessity-r
     ref: Classicism.Map.Models.full_free_product_glued_constants.logical_necessity_r

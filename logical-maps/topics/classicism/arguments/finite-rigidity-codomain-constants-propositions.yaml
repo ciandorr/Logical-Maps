@@ -1,0 +1,12 @@
+id: finite-rigidity-codomain-constants-propositions
+requires: [codomain-intensions, infinitely-many-propositions]
+fails: [finite-rigidity-r]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-07'
+text: >-
+  As in [[finite-rigidity-codomain-constants-individuals]], with propositions in place of
+  individuals: the codomain-constant entity $C$ of type $(tt)t$ whose value at each arrow is the set
+  of codomain-constant properties of propositions at the arrow's codomain is rigid, its actual
+  extension is infinite since each set of the infinitely many propositions is the value at the
+  identity of such a property, and it is not [[finite-relations|finite]] in the model. So Finite
+  Rigidity fails at type $(tt)t$.

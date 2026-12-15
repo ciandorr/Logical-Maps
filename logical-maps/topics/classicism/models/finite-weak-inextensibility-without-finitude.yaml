@@ -1,0 +1,40 @@
+id: finite-weak-inextensibility-without-finitude
+name: A model of Finite Weak Inextensibility without Finitude
+certificate:
+  source_id: misc
+  produced_by: Cian Dorr (the conjecture, 10 December 2026); analysis by Claude Fable 5.2 (Anthropic), prompted
+    by Cian Dorr, 10 December 2026
+  recorded_by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 10 December 2026
+  checked_by: []
+  date: '2026-12-10'
+sources:
+- Cian Dorr, question of 9 December 2026 whether Finite Weak Inextensibility is equivalent to Finitude,
+  and conjecture of 10 December 2026 that it does not imply it.
+source_names:
+- Dorr 10 Dec
+references: []
+definition: >-
+  Any model of C in which Finite Weak Inextensibility holds at every tuple of types and Finitude fails.
+  No construction is known: the record states the conjecture that such a model exists.
+construction:
+  standing: conjectured
+  text: Conjectured by Cian Dorr, 10 December 2026, without a construction.
+arguments:
+- holds: [finite-weak-inextensibility-r]
+  fails: [finitude-r]
+  text: The conjectured verdicts, by definition.
+notes: >-
+  Does Finite Weak Inextensibility imply Finitude? Finitude implies it
+  ([[finitude-implies-necessary-finite-weak-inextensibility]]), and on the map it holds in no model where
+  Finitude fails. Since Finitude implies Actuality, and Actuality with Finite Weak Inextensibility implies
+  Finitude, the question is exactly whether Finite Weak Inextensibility implies Actuality. A search for a
+  model on 10 December 2026 found none and suggested no proof. The write-up records what a model must be
+  like and the constructions that cannot work. In brief: Actuality fails, so truth at the evaluation point
+  is a limit of truth at its other arrows, and the conjectured verdicts hold again inside every truth; for
+  an infinite type $\sigma$ the numbers $\mathbb N_\sigma$ are not weakly inextensible, even on condition
+  of any given truth, so the standard numerals cannot be a property throughout any truth's worlds, which
+  excludes ideally full, symmetric and supported domains near the point; and the reduced-power retractions,
+  where the weaker finite principles hold with infinite domains, have Actuality at every stage. What would
+  settle it: a model, or a proof that Finite Weak Inextensibility implies Actuality. A sharper test case
+  is whether $\lambda n\, .\,(\mathbb N_t n\land r)$ can fail weak inextensibility for every truth $r$ at
+  once while $t$ is infinite.

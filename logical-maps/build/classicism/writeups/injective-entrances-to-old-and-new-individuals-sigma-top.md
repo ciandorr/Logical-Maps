@@ -17,9 +17,11 @@
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **□Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
 - **Axiom of Infinity (type e).** There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.
+- **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **¬ □Inextensible Comprehension.** Necessarily, every relation, including a proposition, is coextensive with an inextensible one.
 - **¬ □BF (type t).** Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.
-- **¬ Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
+- **¬ Countable Boolean Completeness (type t).** Every countable property of propositions has a least upper bound, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Boolean Completeness (type t).** Every property of propositions has a greatest lower bound.
 - **¬ Modalized Relational Choice.** Every necessarily serial relation is entailed by a necessarily functional relation.
 - **¬ □Relational Choice.** Necessarily, every serial binary relation has a functional subrelation.
@@ -28,6 +30,9 @@
 - **¬ B for pure sentences.** The B instance for every closed sentence in the pure language.
 - **¬ Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **¬ Self-atoms are atoms (type t).** Every self-atom is an atom.
+- **¬ .3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **¬ □.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **¬ Finite Rigidity.** Every rigid relation, including a proposition, is finite.
 - **¬ Witnessed Possibility.** For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.
 - **¬ Separated Structure.** For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.
 - **¬ Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
@@ -65,7 +70,7 @@ A bijective entrance agreeing on the tester's pin lifts any target value by exte
 
 *Write-up: [injective-entrances-to-old-and-new-individuals](injective-entrances-to-old-and-new-individuals.html). Address: `injective-entrances-to-old-and-new-individuals-sigma-top#barcan`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.*
 
-### Fails Countable Boolean Completeness, Boolean Completeness (type t).
+### Fails Countable Boolean Completeness (type t), Boolean Completeness (type t).
 
 For each old root individual the proposition that its image is the new point is admitted. The even-indexed family is countable. A join would separate fresh even and odd marked preimages, which no finite pin can do.
 
@@ -114,6 +119,36 @@ There are infinitely many individuals, and identity at the identity arrow is lit
 As the argument arithmetic-necessitism-extensionally-full, with the property of being a numeral supplied by pinning. The intension $Z$ whose value at each arrow $k$ out of the evaluation object is the set of numerals $\mathbf 0_\sigma,\operatorname{Suc}_\sigma\mathbf 0_\sigma,\ldots$ at the target of $k$ is pinned down by the empty set, its value depending on the arrow only through its target, and is symmetric, transport along a permutation of the points carrying numerals to numerals, as transport along any arrow does, numerals being closed terms; so it is in the domain, and so is its transport $k\cdot Z$ to any reachable object, whose extension there is exactly the numerals. Hence at every reachable object the numbers at $\sigma$, the instances of the least inductive property, are exactly the numerals, which transport to numerals; persistence and, given $\Box I^*_\sigma$, necessary distinctness are theorems of C, and inextensibility follows as in that argument. So Arithmetic Necessitism holds at every type. No choice is used.
 
 *General argument `arguments/arithmetic-necessitism-finitely-pinned`. It requires that Write an entity of relational type at the evaluation object as its intension $k\mapsto Y_k$ over the arrows $k$ out of it, so that $Y\bar a$ holds at $k$ iff $k\cdot\bar a\in Y_k$; $Y$ is pinned down by a finite set $N$ of the points the arrows act on when $Y_k=Y_{k^{\prime}}$ for any arrows $k,k^{\prime}$ agreeing on $N$. Every entity in a domain is pinned down by a finite set, in the sense that $k\cdot x=k^{\prime}\cdot x$ for arrows agreeing on it, and the domain of each relational type at the evaluation object holds every intension pinned down by a finite set (in a symmetric model, every symmetric one). Here: Every object carries the ideal of finite sets: the domains hold every symmetric intension pinned down by a finite set, and every entity in them is one. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.*
+
+### Fails .3.
+
+Let $h\in p\setminus q$ and $h^{\prime}\in q\setminus p$. Since $p$ is persistent, every world after $h$ is in $p$, so $\Box p\land\neg q$ holds at $h$; symmetrically $\Box q\land\neg p$ holds at $h^{\prime}$. So $\Diamond(\Box p\land\neg q)\land\Diamond(\Box q\land\neg p)$ holds at the evaluation point, against .3. This is incomparable-dot-three without fullness: in a full model the sets of worlds after two incomparable arrows are such propositions, and in a restricted model it is enough that some persistent propositions cross, such as the sets of arrows identifying two given points.
+
+*General argument `arguments/crossing-persistent-dot-three`. It requires that Two propositions $p,q$ at the evaluation object are persistent, $h\in p$ implying $m\circ h\in p$ for every arrow $m$ out of the target of $h$ (and likewise for $q$), and neither includes the other. Here: $p=\{k:\operatorname{cod}k\ne R,\ k(y)\ne*\}$ and $q=\{k:\operatorname{cod}k\ne R,\ k(x)\ne*\}$ for distinct individuals $x,y$ of $R$: symmetric, pinned down by $\{y\}$ and $\{x\}$, and persistent, since no arrow out of $E$ or $O$ sends a point other than $*$ to $*$ (the root's identity is left out, since some injection into $O$ after it sends $y$ to $*$); an injection into $O$ sending $x$ to $*$ is in $p\setminus q$, one sending $y$ to $*$ in $q\setminus p$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Fails □.3.
+
+The argument crossing-persistent-dot-three at the identity of that object refutes .3 there; an arrow into it is a world at which .3 fails.
+
+*General argument `arguments/crossing-persistent-necessary-dot-three`. It requires that At some object reachable from the evaluation point, two persistent propositions neither of which includes the other, as in crossing-persistent-propositions. Here: At $R$, as in crossing-persistent-propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds .2.
+
+Suppose $\Box p$ holds at an arrow $h$, so $p$ holds at every $m\circ h$. Every arrow $h^{\prime}$ has a later world $m^{\prime}\circ h^{\prime}=m\circ h$ in common with $h$, at which $p$ holds; so $\Box\Diamond p$ holds at the evaluation point. This is .2, and no fullness is needed.
+
+*General argument `arguments/directed-dot-two`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object have a common later world: $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Every arrow leads to an injection into $E$, and two injections into $E$ have a common later world, as in [[symmetric-old-new-individuals]]. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □.2.
+
+The argument directed-dot-two at the identity of every reachable object gives .2 there, so .2 is necessary.
+
+*General argument `arguments/directed-necessary-dot-two`. It requires that At every object reachable from the evaluation point, any two arrows $h,h^{\prime}$ out of it have a common later world, $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: At each of $R$, $E$ and $O$, every arrow leads to an injection into $E$, and two such have a common later world. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Fails Finite Rigidity.
+
+Call an intension *codomain-constant* if its value at an arrow depends only on the arrow's codomain, that is, if it is pinned down by $\varnothing$; transport keeps an entity codomain-constant. For a set $A$ of natural numbers let $S_A$ be the set of properties of individuals at the evaluation object $V$ whose actual extension has a size in $A$. A symmetry $g$ of $V$ carries a symmetric property's actual extension to its extension at $g$, which is its image under $g$, so $S_A$ is closed under the symmetries. Hence the codomain-constant entity $Y_A$ of type $(et)t$ with value $S_A$ at the arrows into $V$ and $\varnothing$ elsewhere is symmetric, and it is in the domain at $V$. The $Y_A$ are pairwise distinct, since the disjunctions of $n$ haecceities have actual extensions of every finite size $n$. Let $C$ be the codomain-constant entity of type $((et)t)t$ whose value at each arrow is the set of codomain-constant entities of type $(et)t$ in the domain at its codomain; it is symmetric (each such entity is fixed by transport) and so in the domain. $C$ is persistent, since transport keeps entities codomain-constant. It is inextensible: at a world $k$, every member $B$ of $C$ at a later world $m$ is $(mk)\cdot Y$ for the codomain-constant $Y$ at $V$ with $B$'s values at the codomains reachable from there and $\varnothing$ elsewhere (symmetric, as $B$ is), and $k\cdot Y$ is a member of $C$ at $k$; so a tester necessarily true at $k$ of the members of $C$ there is true at $mk$ of $B$. So $C$ is rigid, with infinitely many members $Y_A$ at $V$. It is not [[finite-relations|finite]] in the model: the codomain-constant entity true at each arrow of the cardinalities that hold, at the identity of its codomain, only of relations with finite extension there is symmetric (the symmetries preserve the sizes of extensions) and so in the domain; it holds of $\mathbf 0$ and is closed under successor, so a finite cardinality holding of $C$ would give $C$ a finite extension. So Finite Rigidity fails at type $((et)t)t$. Without symmetry the same argument works with any sets of properties in place of the $S_A$.
+
+*General argument `arguments/finite-rigidity-pinned-size-classes`. It requires that Write an entity of relational type at the evaluation object as its intension $k\mapsto Y_k$ over the arrows $k$ out of it, so that $Y\bar a$ holds at $k$ iff $k\cdot\bar a\in Y_k$; $Y$ is pinned down by a finite set $N$ of the points the arrows act on when $Y_k=Y_{k^{\prime}}$ for any arrows $k,k^{\prime}$ agreeing on $N$. Every entity in a domain is pinned down by a finite set, in the sense that $k\cdot x=k^{\prime}\cdot x$ for arrows agreeing on it, and the domain of each relational type at the evaluation object holds every intension pinned down by a finite set (in a symmetric model, every symmetric one). Here: Every object carries the ideal of finite sets: the domains hold every symmetric intension pinned down by a finite set, and every entity in them is one. It requires that There are infinitely many individuals at the evaluation world. Here: The base is infinite. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.*
 
 ### Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).
 

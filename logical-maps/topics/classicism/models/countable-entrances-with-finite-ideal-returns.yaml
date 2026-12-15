@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex researchers checked the typed construction, the generic and elementary arrows, Functional Choice and the failure of Tame Rigidity. A separate review checked the finite bound for rigid relations.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
 source_names:
@@ -17,7 +17,7 @@ references:
   role: background
   locator: Appendix D, intensional action models.
 group: reduced-power-retractions
-settings: {ground: elementary, bound: countable, entrances: generic, return: finite-ideal, excursion: none, terminals: none, individuals: internal-naturals, names: zero-top}
+settings: {ground: elementary, bound: countable, loops: none, entrances: generic, return: finite-ideal, excursion: none, terminals: none, individuals: internal-naturals, names: zero-top}
 purpose: >-
   Uses two different ideals in [[countable-ideal-retraction]], returning by a generic ultrapower over
   the finite ideal, so that the universal individual property is weakly rigid at a Functional Choice
@@ -26,6 +26,15 @@ purpose: >-
 # Revised 2 December 2026 (Claude Opus 5.5, prompted by Cian Dorr): settings rewritten for the merged
 # group reduced-power-retractions; same construction.
 arguments:
+- holds: [finite-inextensibility-r]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  writeup: countable-entrances-with-finite-ideal-returns
+  text: >-
+    Every inextensible root relation has finite actual extension (write-up, "Rigid bounds at the
+    root"). The root is an elementary substructure with standard $\omega$, so such an extension is
+    internally finite, of some size $n$, and the relation is counted by $\operatorname{Suc}^n\mathbf 0$:
+    it is [[finite-relations|finite]].
 - id: alternating-ideals
   holds: [functional-choice-r, rigid-power-r]
   fails: [tame-rigidity-r]

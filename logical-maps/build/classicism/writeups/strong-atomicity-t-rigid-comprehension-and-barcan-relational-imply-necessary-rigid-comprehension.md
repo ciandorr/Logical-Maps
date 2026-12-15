@@ -1,6 +1,6 @@
 # Strong Atomicity (type t) ∧ Rigid Comprehension ∧ BF (relational types) ⇒ □Rigid Comprehension
 
-<p class='cert'>Result — Source: Misc.; produced by GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026.</p>
+<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.strong_atomicity_t_rigid_comprehension_and_barcan_relational_imply_necessary_rigid_comprehension`; produced by GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, 22 October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026.</p>
 
 ## Premises
 

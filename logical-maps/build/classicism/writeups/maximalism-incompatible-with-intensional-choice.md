@@ -1,6 +1,6 @@
 # Maximalism (pure) ∧ Intensional Choice ⇒ ⊥
 
-<p class='cert'>Result — Source: Misc.; produced by Cian Dorr, 16 October 2026; the consistency premise verified by Claude Opus 5.5 (Anthropic) in symmetry-constrained-full-point-and-three; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 16 October 2026.</p>
+<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.maximalism_incompatible_with_intensional_choice`; produced by Cian Dorr, 16 October 2026; the consistency premise verified by Claude Opus 5.5 (Anthropic) in symmetry-constrained-full-point-and-three; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 16 October 2026.</p>
 
 ## Premises
 

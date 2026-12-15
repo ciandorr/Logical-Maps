@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5 (Anthropic), prompted by Cian Dorr, 19 September 2026
   checked_by: []
   date: '2026-09-19'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, draft of 30 July 2026, §7.1, p.
   21; Proposition 43 and Proposition 44, p. 22; Lemma 21, p. 10; Remark 38, p. 19.
@@ -37,6 +37,20 @@ settings:
   individuals: base
   sigma: top
 meets:
+  bounded-rank-on-finite-sets: >-
+    With $0$ the distinguished individual, $r_N(h)$ is the number of pairs from $N$ that $h$ identifies, plus one if $h$ omits $0$ from its range: every arrow after one omitting $0$ omits it, and if the rank is unchanged the two arrows are of the same kind and identify the same pairs, so a permutation fixing $0$ carries the one to the other on $N$.
+  bounded-rank-on-finite-sets-everywhere: >-
+    There is one object, as in bounded-rank-on-finite-sets.
+  crossing-persistent-propositions: >-
+    With $0$ the distinguished individual, $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a function omitting $0$ from its range that collapses $1,2$ and nothing else is in $p\setminus q$, one collapsing $2,3$ and nothing else in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    Every constant map with value other than the distinguished individual omits it from its range,
+    and $c_v\circ h=c_v$.
+  symmetric-dead-end: >-
+    A constant $c_v$, $v$ not distinguished: every later arrow is a constant $c_{m(v)}$ with $m(v)$
+    not distinguished, the image of $c_v$ under a symmetry.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -110,6 +124,32 @@ meets:
     $M_0$ does not separate omits $0$ from its range, as does any arrow agreeing with it at $0$, so
     a prescription taken from the two of them extends by nonzero values to an arrow of that kind.
 
+  few-fixed-entities: >-
+    Identity is literal, and every entity is symmetric and pinned down by a finite set of points, so it
+    is fixed by the symmetries fixing that set pointwise, and a relation pinned down by the set has the
+    same extension at such a symmetry as at the identity. Take $F_0:=\{d\}$, $d$ the distinguished
+    individual$, let $F\supseteq F_0$ be finite, and write $G_F$ for the permutations fixing $d$ fixing
+    $F$ pointwise. Let a proposition $p$, pinned down by a finite set $N$, be fixed by $G_F$. For $g\in
+    G_F$, $i\in p$ iff $i\circ g\in p$, so $p$ is pinned down by $g(N)$ too. Arrows $k,k^{\prime}$
+    agreeing on $F$, which contains the distinguished individual $d$, both fix $d$, and are
+    permutations, or both omit $d$ from their range. Take $g\in G_F$ with $g(N)\cap N\subseteq F$ and,
+    in the first case, with $k^{\prime}(g(N\setminus F))$ disjoint from $k(N)$. In the first case the
+    two restrictions are jointly injective and extend to a permutation fixing $d$; in the second any
+    function agreeing with $k$ on $N$ and with $k^{\prime}$ on $g(N)$ and omitting $d$ elsewhere is an
+    arrow. Either way $k\in p$ iff $k^{\prime}\in p$. So $p$ is pinned down by $F$; being symmetric, it
+    is a union of classes of restrictions to $F$ of arrows under composition with symmetries, and these
+    classes are finitely many (which values coincide and which are $d$). In the same way an entity $Y$
+    of type $e^mt$ fixed by $G_F$ is pinned down by $F$, and by symmetry its extension at an arrow $k$
+    is invariant under the symmetries fixing $k(F)$ pointwise, which have finitely many orbits on
+    $m$-tuples of individuals (with one individual, one tuple); so such $Y$ are finitely many. The
+    individuals fixed by $G_F$ are the members of $F$ (or the one individual).
+  orbit-sequence-of-propositions: >-
+    The propositions $E_n$ ($n\ge1$) that the arrow is constant on $\{0,\dots,n\}$ are symmetric and
+    pinned down by that set. Transport along a symmetry $g$ carries the proposition of being constant on
+    $N$ to that of being constant on $g(N)$, and for sets $N\ne N^{\prime}$ of this kind these
+    propositions differ: an arrow constant on $N$, injective off $N$ and with other values there is
+    constant on no set not included in $N$ (such arrows exist for every finite $N$, among the functions
+    omitting the distinguished individual). So $E_n$ and $E_m$ are in different orbits for $n\ne m$.
 arguments:
 - holds:
   - necessary-atoms-are-self-atoms-r
@@ -283,6 +323,10 @@ history:
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap
   meets:
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.rangeGap_crossing
+    symmetric-dead-end: Classicism.Meta.Intensional.SymIdeal.rangeGap_symmetricDeadEnd
+    directed-arrows: Classicism.Meta.Intensional.SymIdeal.rangeGap_directed
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.rangeGap_hullConditions
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.rangeGap
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.rangeGap_separable
@@ -291,3 +335,14 @@ lean:
     transposable: Classicism.Meta.Intensional.SymIdeal.rangeGap_transposable
     symmetry-group-pinned: Classicism.Meta.Intensional.SymIdeal.rangeGap_symmetryGroupPinned
     fixes-or-omits: Classicism.Meta.Intensional.SymIdeal.rangeGap_fixesOrOmits
+    # cloud/l6-topic-arguments (12 December 2026)
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.rangeGap)
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.rangeGap)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.rangeGap_independentPair'
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.rangeGap_actualityContingent'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.rangeGap_irreversibleArrow'
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.R5SymMeets.rangeGap_infinitelyManyPropositionsEverywhere

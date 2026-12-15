@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent review of the local Boolean Completeness and failure of Arithmetic Necessitism arguments, 26 November 2026
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the three-object action model and verification of local Boolean Completeness with failure of Arithmetic Necessitism, 26 November 2026, in the accompanying write-up.
 source_names:

@@ -326,70 +326,502 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Witnessed Possibility and No Pure Contingency imply the necessary Axiom of Infinity at type $t$</h1></header><p>Necessarily, for every internal finite number <span class="math inline">n</span> and either truth value, some proposition with that truth value can change its truth value exactly <span class="math inline">n</span> times in succession. This implies the necessary Axiom of Infinity at type <span class="math inline">t</span>: necessarily, no finite cardinality counts all propositions. It also answers the question whether Converse Witnessed Possibility and Possibly Witnessed Possibility entail necessary Potential Infinity at type <span class="math inline">t</span>. Work in C, with the map’s standing assumption of at least one relational signature constant. The proof is by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.</p>
-<p>The proof internalizes <a href="witnessed-possibility-implies-infinity-schema-t.html">the proof of the Infinity Schema from Witnessed Possibility</a>, which inducts in the metalanguage on the number <span class="math inline">j</span> of changes, using a separate formula <span class="math inline">E_j</span> for each <span class="math inline">j</span>. Here a single higher-order formula iterates the two modal tests for every internal number <span class="math inline">n</span>, possibly nonstandard (§2), and the induction is internal. Its step needs a counterexample <span class="math inline">h</span> that necessarily fits every counterexample; No Pure Contingency supplies one, using the weak inextensibility of bounded initial segments of the realized numbers (§1). All inductions below are along the impredicative definition of finite cardinality.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Witnessed Possibility and No Pure Contingency imply the necessary Axiom of Infinity at type $t$</h1></header><p>Necessarily, for every internal finite number <span
+class="math inline">n</span> and either truth value, some proposition
+with that truth value can change its truth value exactly <span
+class="math inline">n</span> times in succession. This implies the
+necessary Axiom of Infinity at type <span class="math inline">t</span>:
+necessarily, no finite cardinality counts all propositions. It also
+answers the question whether Converse Witnessed Possibility and Possibly
+Witnessed Possibility entail necessary Potential Infinity at type <span
+class="math inline">t</span>. Work in C, with the map’s standing
+assumption of at least one relational signature constant. The proof is
+by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.</p>
+<p>The proof internalizes <a
+href="witnessed-possibility-implies-infinity-schema-t.html">the proof of
+the Infinity Schema from Witnessed Possibility</a>, which inducts in the
+metalanguage on the number <span class="math inline">j</span> of
+changes, using a separate formula <span class="math inline">E_j</span>
+for each <span class="math inline">j</span>. Here a single higher-order
+formula iterates the two modal tests for every internal number <span
+class="math inline">n</span>, possibly nonstandard (§2), and the
+induction is internal. Its step needs a counterexample <span
+class="math inline">h</span> that necessarily fits every counterexample;
+No Pure Contingency supplies one, using the weak inextensibility of
+bounded initial segments of the realized numbers (§1). All inductions
+below are along the impredicative definition of finite cardinality.</p>
 <h2 id="bounded-initial-segments">1. Bounded initial segments</h2>
-<p>Write <span class="math inline">N(n)</span> for <span class="math inline">n\in\mathbb N_t</span>, <span class="math inline">S</span> for the Frege successor, and <span class="math inline">R(n)</span>, <em><span class="math inline">n</span> is realized</em>, for <span class="math inline">\exists X.\,nX</span>. Say <span class="math inline">a</span> <em>fits</em> <span class="math inline">b</span>, written <span class="math inline">a\preceq b</span>, when <span class="math inline">\exists X,Y.\,bX\land aY\land Y\subseteq X</span>, where <span class="math inline">Y\subseteq X</span> is <span class="math inline">\forall u.\,Yu\to Xu</span>. We use the arithmetic facts in Background <a href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/background/arithmetic.md#L229">Cardinality, arithmetic and analysis</a>: finite cardinalities respect coextension; numbers are necessarily numbers; a member can be added to or removed from a finite property according to the successor equations; no proper subproperty of a finite property has its count; and two finite numbers that could count the same property are identical.</p>
-<p>For <span class="math inline">N(n)</span> put <span class="math inline">C_n(k):=N(k)\land R(k)\land\neg(n\preceq k)</span>, the realized numbers that <span class="math inline">n</span> does not fit. Then</p>
-<p><span class="math display">C_0(k)\leftrightarrow\bot,\qquad C_{Sn}(k)\leftrightarrow C_n(k)\lor(k=n\land R(n)).</span></p>
+<p>Write <span class="math inline">N(n)</span> for <span
+class="math inline">n\in\mathbb N_t</span>, <span
+class="math inline">S</span> for the Frege successor, and <span
+class="math inline">R(n)</span>, <em><span class="math inline">n</span>
+is realized</em>, for <span class="math inline">\exists X.\,nX</span>.
+Say <span class="math inline">a</span> <em>fits</em> <span
+class="math inline">b</span>, written <span class="math inline">a\preceq
+b</span>, when <span class="math inline">\exists X,Y.\,bX\land aY\land
+Y\subseteq X</span>, where <span class="math inline">Y\subseteq X</span>
+is <span class="math inline">\forall u.\,Yu\to Xu</span>. We use the
+arithmetic facts in Background <a
+href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/background/arithmetic.md#L229">Cardinality,
+arithmetic and analysis</a>: finite cardinalities respect coextension;
+numbers are necessarily numbers; a member can be added to or removed
+from a finite property according to the successor equations; no proper
+subproperty of a finite property has its count; and two finite numbers
+that could count the same property are identical.</p>
+<p>For <span class="math inline">N(n)</span> put <span
+class="math inline">C_n(k):=N(k)\land R(k)\land\neg(n\preceq k)</span>,
+the realized numbers that <span class="math inline">n</span> does not
+fit. Then</p>
+<p><span class="math display">C_0(k)\leftrightarrow\bot,\qquad
+C_{Sn}(k)\leftrightarrow C_n(k)\lor(k=n\land R(n)).</span></p>
 <ul>
-<li><span class="math inline">0</span> fits every realized <span class="math inline">k</span>: take <span class="math inline">Y</span> empty.</li>
-<li>If <span class="math inline">Sn</span> fits <span class="math inline">k</span>, so does <span class="math inline">n</span>: remove a member from the smaller property.</li>
-<li>If <span class="math inline">n</span> fits <span class="math inline">k</span> but <span class="math inline">Sn</span> does not, then <span class="math inline">k=n</span>. For let <span class="math inline">nY</span>, <span class="math inline">kX</span> and <span class="math inline">Y\subseteq X</span>. A member of <span class="math inline">X</span> outside <span class="math inline">Y</span> would make <span class="math inline">Sn</span> fit <span class="math inline">k</span>, by addition. So <span class="math inline">X</span> and <span class="math inline">Y</span> are coextensive, and <span class="math inline">n</span> and <span class="math inline">k</span> count the same property.</li>
-<li><span class="math inline">Sn</span> does not fit <span class="math inline">n</span>: removing a member from the smaller property would give a proper subproperty of an <span class="math inline">n</span>-counted property, itself counted by <span class="math inline">n</span>.</li>
+<li><span class="math inline">0</span> fits every realized <span
+class="math inline">k</span>: take <span class="math inline">Y</span>
+empty.</li>
+<li>If <span class="math inline">Sn</span> fits <span
+class="math inline">k</span>, so does <span
+class="math inline">n</span>: remove a member from the smaller
+property.</li>
+<li>If <span class="math inline">n</span> fits <span
+class="math inline">k</span> but <span class="math inline">Sn</span>
+does not, then <span class="math inline">k=n</span>. For let <span
+class="math inline">nY</span>, <span class="math inline">kX</span> and
+<span class="math inline">Y\subseteq X</span>. A member of <span
+class="math inline">X</span> outside <span class="math inline">Y</span>
+would make <span class="math inline">Sn</span> fit <span
+class="math inline">k</span>, by addition. So <span
+class="math inline">X</span> and <span class="math inline">Y</span> are
+coextensive, and <span class="math inline">n</span> and <span
+class="math inline">k</span> count the same property.</li>
+<li><span class="math inline">Sn</span> does not fit <span
+class="math inline">n</span>: removing a member from the smaller
+property would give a proper subproperty of an <span
+class="math inline">n</span>-counted property, itself counted by <span
+class="math inline">n</span>.</li>
 </ul>
-<p>Since numbers are necessarily numbers, these recursions hold necessarily.</p>
-<p><strong>Lemma 1.</strong> If <span class="math inline">N(n)</span> and <span class="math inline">R(n)</span>, then <span class="math inline">C_n</span> is weakly inextensible: if every member of <span class="math inline">C_n</span> necessarily has a property <span class="math inline">Y</span>, then necessarily every member of <span class="math inline">C_n</span> has <span class="math inline">Y</span>.</p>
-<p><em>Proof.</em> Induct on <span class="math inline">n</span>, with <span class="math inline">R(n)</span> as an antecedent in the induction predicate. <span class="math inline">C_0</span> is necessarily empty. For the step, <span class="math inline">R(Sn)</span> gives <span class="math inline">R(n)</span>, so the induction hypothesis applies to <span class="math inline">C_n</span>, and <span class="math inline">C_{Sn}</span> is necessarily the union of <span class="math inline">C_n</span> and the predicate <span class="math inline">k=n\land R(n)</span>. The latter is weakly inextensible: its present member is <span class="math inline">n</span>, and it can have no other member, even if <span class="math inline">n</span> ceases to be realized. A union of two weakly inextensible predicates is weakly inextensible: apply both to the same <span class="math inline">Y</span>. <span class="math inline">\square</span></p>
-<p>Now let <span class="math inline">H</span> be a predicate of realized finite numbers, defined by a formula, and put</p>
-<p><span class="math display">M_H:=\exists h.\,H(h)\land\Box\forall m.\,\bigl(H(m)\to h\preceq m\bigr).</span></p>
-<p>If some number satisfies <span class="math inline">H</span>, then <span class="math inline">\Diamond M_H</span>. When <span class="math inline">H</span> is pure and has no parameters, <span class="math inline">M_H</span> is a pure sentence.</p>
-<p>First, a least-element principle: if <span class="math inline">R(n)</span> and a predicate holds of <span class="math inline">n</span> or of some member of <span class="math inline">C_n</span>, then it holds of some such <span class="math inline">m</span> with <span class="math inline">R(m)</span> and no member of <span class="math inline">C_m</span> satisfying it. Induct on <span class="math inline">n</span>. At zero take <span class="math inline">m=0</span>. At a realized <span class="math inline">Sn</span>, use the induction hypothesis if the predicate meets <span class="math inline">C_{Sn}=C_n\cup\{n\}</span>, and otherwise take <span class="math inline">m=Sn</span>.</p>
-<p>Now suppose <span class="math inline">H(n)</span>, and apply this to <span class="math inline">P(k):=\Diamond H(k)</span>. It gives a realized <span class="math inline">m</span> with <span class="math inline">\Diamond H(m)</span> such that every member of <span class="math inline">C_m</span> necessarily fails <span class="math inline">H</span>. Lemma 1 gives <span class="math inline">\Box\forall k.\,\bigl(C_m(k)\to\neg H(k)\bigr)</span>, which by 4 is still necessary given <span class="math inline">H(m)</span>. Necessarily, every number satisfying <span class="math inline">H</span> is finite and realized, so it is fitted by <span class="math inline">m</span> unless it is in <span class="math inline">C_m</span>. Hence possibly <span class="math inline">H(m)</span> and necessarily <span class="math inline">m</span> fits every number satisfying <span class="math inline">H</span>; that is, <span class="math inline">\Diamond M_H</span>.</p>
+<p>Since numbers are necessarily numbers, these recursions hold
+necessarily.</p>
+<p><strong>Lemma 1.</strong> If <span class="math inline">N(n)</span>
+and <span class="math inline">R(n)</span>, then <span
+class="math inline">C_n</span> is weakly inextensible: if every member
+of <span class="math inline">C_n</span> necessarily has a property <span
+class="math inline">Y</span>, then necessarily every member of <span
+class="math inline">C_n</span> has <span
+class="math inline">Y</span>.</p>
+<p><em>Proof.</em> Induct on <span class="math inline">n</span>, with
+<span class="math inline">R(n)</span> as an antecedent in the induction
+predicate. <span class="math inline">C_0</span> is necessarily empty.
+For the step, <span class="math inline">R(Sn)</span> gives <span
+class="math inline">R(n)</span>, so the induction hypothesis applies to
+<span class="math inline">C_n</span>, and <span
+class="math inline">C_{Sn}</span> is necessarily the union of <span
+class="math inline">C_n</span> and the predicate <span
+class="math inline">k=n\land R(n)</span>. The latter is weakly
+inextensible: its present member is <span class="math inline">n</span>,
+and it can have no other member, even if <span
+class="math inline">n</span> ceases to be realized. A union of two
+weakly inextensible predicates is weakly inextensible: apply both to the
+same <span class="math inline">Y</span>. <span
+class="math inline">\square</span></p>
+<p>Now let <span class="math inline">H</span> be a predicate of realized
+finite numbers, defined by a formula, and put</p>
+<p><span class="math display">M_H:=\exists h.\,H(h)\land\Box\forall
+m.\,\bigl(H(m)\to h\preceq m\bigr).</span></p>
+<p>If some number satisfies <span class="math inline">H</span>, then
+<span class="math inline">\Diamond M_H</span>. When <span
+class="math inline">H</span> is pure and has no parameters, <span
+class="math inline">M_H</span> is a pure sentence.</p>
+<p>First, a least-element principle: if <span
+class="math inline">R(n)</span> and a predicate holds of <span
+class="math inline">n</span> or of some member of <span
+class="math inline">C_n</span>, then it holds of some such <span
+class="math inline">m</span> with <span class="math inline">R(m)</span>
+and no member of <span class="math inline">C_m</span> satisfying it.
+Induct on <span class="math inline">n</span>. At zero take <span
+class="math inline">m=0</span>. At a realized <span
+class="math inline">Sn</span>, use the induction hypothesis if the
+predicate meets <span class="math inline">C_{Sn}=C_n\cup\{n\}</span>,
+and otherwise take <span class="math inline">m=Sn</span>.</p>
+<p>Now suppose <span class="math inline">H(n)</span>, and apply this to
+<span class="math inline">P(k):=\Diamond H(k)</span>. It gives a
+realized <span class="math inline">m</span> with <span
+class="math inline">\Diamond H(m)</span> such that every member of <span
+class="math inline">C_m</span> necessarily fails <span
+class="math inline">H</span>. Lemma 1 gives <span
+class="math inline">\Box\forall k.\,\bigl(C_m(k)\to\neg
+H(k)\bigr)</span>, which by 4 is still necessary given <span
+class="math inline">H(m)</span>. Necessarily, every number satisfying
+<span class="math inline">H</span> is finite and realized, so it is
+fitted by <span class="math inline">m</span> unless it is in <span
+class="math inline">C_m</span>. Hence possibly <span
+class="math inline">H(m)</span> and necessarily <span
+class="math inline">m</span> fits every number satisfying <span
+class="math inline">H</span>; that is, <span
+class="math inline">\Diamond M_H</span>.</p>
 <h2 id="iterating-the-modal-tests">2. Iterating the modal tests</h2>
-<p>Write <span class="math inline">p_1:=p</span> and <span class="math inline">p_0:=\neg p</span>, so that <span class="math inline">p</span> has truth value <span class="math inline">b</span> when <span class="math inline">p_b</span>. Code a pair of propositions <span class="math inline">(z_0,z_1)</span> as the entity <span class="math inline">\lambda x^t.\,(x=\bot\land z_0)\lor(x=\top\land z_1)</span> of type <span class="math inline">tt</span>, which takes the value <span class="math inline">z_0</span> at <span class="math inline">\bot</span> and <span class="math inline">z_1</span> at <span class="math inline">\top</span>, as these are necessarily distinct. Set</p>
-<p><span class="math display">z^0(p)=(p_0,p_1),\qquad f_p(z)_b=p_b\land\Diamond z_{1-b},</span></p>
-<p>so that <span class="math inline">j</span> applications of <span class="math inline">f_p</span> to <span class="math inline">z^0(p)</span> give <span class="math inline">(A_j^0(p),A_j^1(p))</span> in the notation of the schema write-up.</p>
-<p>Let <span class="math inline">O_p(n,z)</span> say that every relation between cardinalities and entities of type <span class="math inline">tt</span> which holds of <span class="math inline">(0,z^0(p))</span> and is closed under <span class="math inline">(k,y)\mapsto(Sk,f_p(y))</span> holds of <span class="math inline">(n,z)</span>. This is one impredicative formula at a fixed type. It satisfies the base and step laws, and <span class="math inline">O_p(n,z)</span> implies <span class="math inline">N(n)</span>. It also satisfies inversion: every pair in <span class="math inline">O_p</span> is the base or the image of a pair in <span class="math inline">O_p</span>, since the relation holding of just these pairs contains the base and is closed under the step, so it contains <span class="math inline">O_p</span>.</p>
-<p><strong>Lemma 2.</strong> For each finite <span class="math inline">n</span> there is <span class="math inline">z</span> with <span class="math inline">\Box O_p(n,z)</span>. If <span class="math inline">R(n)</span>, then only one <span class="math inline">z</span> satisfies <span class="math inline">O_p(n,z)</span>.</p>
-<p><em>Proof.</em> Existence, by induction on <span class="math inline">n</span>: take the base pair, and the image of the pair for <span class="math inline">n</span>, using the necessitated base and step laws, which are necessitations of theorems of C with <span class="math inline">p</span> universally closed. Uniqueness, by induction on <span class="math inline">n</span> with <span class="math inline">R(n)</span> as an antecedent. By inversion a pair at <span class="math inline">0</span> is the base, since <span class="math inline">0</span> is not a successor. A pair at a realized <span class="math inline">Sn</span> is the image of a pair in <span class="math inline">O_p</span> at some <span class="math inline">k</span> with <span class="math inline">Sk=Sn</span>. Removing a member from a property counted by <span class="math inline">Sn</span> gives a property counted by both <span class="math inline">k</span> and <span class="math inline">n</span>, so <span class="math inline">k=n</span>; and <span class="math inline">n</span> is realized. By the induction hypothesis the pair at <span class="math inline">n</span> is unique, so its image is too. <span class="math inline">\square</span></p>
-<p>For realized <span class="math inline">n</span>, write <span class="math inline">(A_n^0(p),A_n^1(p))</span> for this pair and put <span class="math inline">L_n:=A_n^0\lor A_n^1</span>. Define <span class="math inline">A_{n+1}</span> and <span class="math inline">A_{n+2}</span> by one and two applications of <span class="math inline">f_p</span> to it, without assuming that the successors are realized; when they are, these agree with their pairs by Lemma 2. Set <span class="math inline">E_n^b:=A_n^b\land\neg A_{n+1}^b</span> and <span class="math inline">E_n:=E_n^0\lor E_n^1</span>, and say that <span class="math inline">p</span> has <em>rank</em> <span class="math inline">n</span> when <span class="math inline">E_n(p)</span>. (By part 1 of §3, <span class="math inline">E_n^b=A_n^b\land\neg L_{n+1}</span>, as in the schema write-up.)</p>
-<p>In a formula, <span class="math inline">E_n(p)</span> abbreviates the claim that some <span class="math inline">z</span> with <span class="math inline">O_p(n,z)</span> satisfies the corresponding Boolean expression in its entries, and similarly for <span class="math inline">A_n^b(p)</span> and <span class="math inline">L_n(p)</span>. Choose <span class="math inline">z</span> as in Lemma 2, with <span class="math inline">\Box O_p(n,z)</span>. Then wherever <span class="math inline">n</span> is still realized, <span class="math inline">z</span> is still the unique pair at <span class="math inline">n</span>; so these are the same propositions there as here.</p>
+<p>Write <span class="math inline">p_1:=p</span> and <span
+class="math inline">p_0:=\neg p</span>, so that <span
+class="math inline">p</span> has truth value <span
+class="math inline">b</span> when <span class="math inline">p_b</span>.
+Code a pair of propositions <span class="math inline">(z_0,z_1)</span>
+as the entity <span class="math inline">\lambda x^t.\,(x=\bot\land
+z_0)\lor(x=\top\land z_1)</span> of type <span
+class="math inline">tt</span>, which takes the value <span
+class="math inline">z_0</span> at <span class="math inline">\bot</span>
+and <span class="math inline">z_1</span> at <span
+class="math inline">\top</span>, as these are necessarily distinct.
+Set</p>
+<p><span class="math display">z^0(p)=(p_0,p_1),\qquad
+f_p(z)_b=p_b\land\Diamond z_{1-b},</span></p>
+<p>so that <span class="math inline">j</span> applications of <span
+class="math inline">f_p</span> to <span
+class="math inline">z^0(p)</span> give <span
+class="math inline">(A_j^0(p),A_j^1(p))</span> in the notation of the
+schema write-up.</p>
+<p>Let <span class="math inline">O_p(n,z)</span> say that every relation
+between cardinalities and entities of type <span
+class="math inline">tt</span> which holds of <span
+class="math inline">(0,z^0(p))</span> and is closed under <span
+class="math inline">(k,y)\mapsto(Sk,f_p(y))</span> holds of <span
+class="math inline">(n,z)</span>. This is one impredicative formula at a
+fixed type. It satisfies the base and step laws, and <span
+class="math inline">O_p(n,z)</span> implies <span
+class="math inline">N(n)</span>. It also satisfies inversion: every pair
+in <span class="math inline">O_p</span> is the base or the image of a
+pair in <span class="math inline">O_p</span>, since the relation holding
+of just these pairs contains the base and is closed under the step, so
+it contains <span class="math inline">O_p</span>.</p>
+<p><strong>Lemma 2.</strong> For each finite <span
+class="math inline">n</span> there is <span class="math inline">z</span>
+with <span class="math inline">\Box O_p(n,z)</span>. If <span
+class="math inline">R(n)</span>, then only one <span
+class="math inline">z</span> satisfies <span
+class="math inline">O_p(n,z)</span>.</p>
+<p><em>Proof.</em> Existence, by induction on <span
+class="math inline">n</span>: take the base pair, and the image of the
+pair for <span class="math inline">n</span>, using the necessitated base
+and step laws, which are necessitations of theorems of C with <span
+class="math inline">p</span> universally closed. Uniqueness, by
+induction on <span class="math inline">n</span> with <span
+class="math inline">R(n)</span> as an antecedent. By inversion a pair at
+<span class="math inline">0</span> is the base, since <span
+class="math inline">0</span> is not a successor. A pair at a realized
+<span class="math inline">Sn</span> is the image of a pair in <span
+class="math inline">O_p</span> at some <span
+class="math inline">k</span> with <span
+class="math inline">Sk=Sn</span>. Removing a member from a property
+counted by <span class="math inline">Sn</span> gives a property counted
+by both <span class="math inline">k</span> and <span
+class="math inline">n</span>, so <span class="math inline">k=n</span>;
+and <span class="math inline">n</span> is realized. By the induction
+hypothesis the pair at <span class="math inline">n</span> is unique, so
+its image is too. <span class="math inline">\square</span></p>
+<p>For realized <span class="math inline">n</span>, write <span
+class="math inline">(A_n^0(p),A_n^1(p))</span> for this pair and put
+<span class="math inline">L_n:=A_n^0\lor A_n^1</span>. Define <span
+class="math inline">A_{n+1}</span> and <span
+class="math inline">A_{n+2}</span> by one and two applications of <span
+class="math inline">f_p</span> to it, without assuming that the
+successors are realized; when they are, these agree with their pairs by
+Lemma 2. Set <span class="math inline">E_n^b:=A_n^b\land\neg
+A_{n+1}^b</span> and <span class="math inline">E_n:=E_n^0\lor
+E_n^1</span>, and say that <span class="math inline">p</span> has
+<em>rank</em> <span class="math inline">n</span> when <span
+class="math inline">E_n(p)</span>. (By part 1 of §3, <span
+class="math inline">E_n^b=A_n^b\land\neg L_{n+1}</span>, as in the
+schema write-up.)</p>
+<p>In a formula, <span class="math inline">E_n(p)</span> abbreviates the
+claim that some <span class="math inline">z</span> with <span
+class="math inline">O_p(n,z)</span> satisfies the corresponding Boolean
+expression in its entries, and similarly for <span
+class="math inline">A_n^b(p)</span> and <span
+class="math inline">L_n(p)</span>. Choose <span
+class="math inline">z</span> as in Lemma 2, with <span
+class="math inline">\Box O_p(n,z)</span>. Then wherever <span
+class="math inline">n</span> is still realized, <span
+class="math inline">z</span> is still the unique pair at <span
+class="math inline">n</span>; so these are the same propositions there
+as here.</p>
 <h2 id="the-alternation-layers">3. The alternation layers</h2>
-<p>Fix <span class="math inline">p</span> and omit it. For realized <span class="math inline">n</span> the following hold. Parts 1–3 are internal versions of facts 1–3 of the schema write-up.</p>
+<p>Fix <span class="math inline">p</span> and omit it. For realized
+<span class="math inline">n</span> the following hold. Parts 1–3 are
+internal versions of facts 1–3 of the schema write-up.</p>
 <ol type="1">
-<li><span class="math inline">A_n^b\le p_b</span> and <span class="math inline">A_{n+1}^b\le A_n^b</span>: at zero by the conjunct <span class="math inline">p_b</span> of <span class="math inline">f_p(z^0)_b</span>, and at the step since <span class="math inline">f_p</span> is monotone. Hence <span class="math inline">E_n=L_n\land\neg L_{n+1}</span>.</li>
-<li><span class="math inline">\Diamond L_n=L_n</span>, and likewise <span class="math inline">\Diamond L_{n+1}=L_{n+1}</span>. Trivially <span class="math inline">L_0=\top</span>. If <span class="math inline">\Diamond A_{n+1}^b</span>, then <span class="math inline">\Diamond A_n^{1-b}</span> by 4 and <span class="math inline">\Diamond A_n^b</span> by part 1; so whichever truth value <span class="math inline">p</span> has, the corresponding disjunct of <span class="math inline">L_{n+1}</span> holds. The reverse inclusion is T.</li>
-<li><span class="math inline">E_{n+1}^b\le\Diamond E_n^{1-b}</span>. The conjunct <span class="math inline">A_{n+1}^b</span> gives <span class="math inline">\Diamond A_n^{1-b}</span>. The conjunct <span class="math inline">\neg A_{n+2}^b</span> and the truth value <span class="math inline">b</span> give <span class="math inline">\neg\Diamond A_{n+1}^{1-b}</span>. So <span class="math inline">A_n^{1-b}</span> necessarily implies <span class="math inline">E_n^{1-b}</span>, and <span class="math inline">\Diamond E_n^{1-b}</span> follows. (This is where <span class="math inline">A_{n+2}</span> is needed.)</li>
-<li>If <span class="math inline">h\preceq m</span>, then <span class="math inline">L_m\le L_h</span> and <span class="math inline">E_m\le\Diamond E_h</span>. Induct on <span class="math inline">m</span>, for all <span class="math inline">h</span>. A finite number fitting <span class="math inline">0</span> counts the empty property, so is <span class="math inline">0</span>. If <span class="math inline">m=h</span>, use T. If <span class="math inline">m=Sk\ne h</span>, let <span class="math inline">hY</span>, <span class="math inline">SkX</span> and <span class="math inline">Y\subseteq X</span>; then <span class="math inline">Y</span> is a proper subproperty of <span class="math inline">X</span>, and removing a member of <span class="math inline">X</span> outside <span class="math inline">Y</span> gives <span class="math inline">h\preceq k</span>. The induction hypothesis with parts 1 and 3 and axiom 4 gives <span class="math inline">L_{Sk}\le L_k\le L_h</span> and <span class="math inline">E_{Sk}\le\Diamond E_k\le\Diamond E_h</span>. Moreover, if <span class="math inline">h\preceq m</span> and <span class="math inline">h\ne m</span>, let <span class="math inline">hY</span>, <span class="math inline">mX</span> and <span class="math inline">Y\subseteq X</span>; adding to <span class="math inline">Y</span> a member of <span class="math inline">X</span> outside it (there is one, as <span class="math inline">h\ne m</span>) gives <span class="math inline">Sh\preceq m</span>, so <span class="math inline">L_m\le L_{h+1}</span>.</li>
-<li>If <span class="math inline">E_n\ne\bot</span>, then <span class="math inline">R(Sn)</span>: indeed some property counted by <span class="math inline">Sn</span> holds only of propositions above <span class="math inline">L_n</span>. At zero take <span class="math inline">\{L_0\}</span>. For the step, <span class="math inline">E_{n+1}\ne\bot</span> gives <span class="math inline">E_n\ne\bot</span> by part 3, and so <span class="math inline">L_{n+1}&lt;L_n</span> by part 1. So the property given by the induction hypothesis omits <span class="math inline">L_{n+1}</span>; adding it gives a property counted by <span class="math inline">SSn</span> all of whose members are above <span class="math inline">L_{n+1}</span>.</li>
+<li><span class="math inline">A_n^b\le p_b</span> and <span
+class="math inline">A_{n+1}^b\le A_n^b</span>: at zero by the conjunct
+<span class="math inline">p_b</span> of <span
+class="math inline">f_p(z^0)_b</span>, and at the step since <span
+class="math inline">f_p</span> is monotone. Hence <span
+class="math inline">E_n=L_n\land\neg L_{n+1}</span>.</li>
+<li><span class="math inline">\Diamond L_n=L_n</span>, and likewise
+<span class="math inline">\Diamond L_{n+1}=L_{n+1}</span>. Trivially
+<span class="math inline">L_0=\top</span>. If <span
+class="math inline">\Diamond A_{n+1}^b</span>, then <span
+class="math inline">\Diamond A_n^{1-b}</span> by 4 and <span
+class="math inline">\Diamond A_n^b</span> by part 1; so whichever truth
+value <span class="math inline">p</span> has, the corresponding disjunct
+of <span class="math inline">L_{n+1}</span> holds. The reverse inclusion
+is T.</li>
+<li><span class="math inline">E_{n+1}^b\le\Diamond E_n^{1-b}</span>. The
+conjunct <span class="math inline">A_{n+1}^b</span> gives <span
+class="math inline">\Diamond A_n^{1-b}</span>. The conjunct <span
+class="math inline">\neg A_{n+2}^b</span> and the truth value <span
+class="math inline">b</span> give <span class="math inline">\neg\Diamond
+A_{n+1}^{1-b}</span>. So <span class="math inline">A_n^{1-b}</span>
+necessarily implies <span class="math inline">E_n^{1-b}</span>, and
+<span class="math inline">\Diamond E_n^{1-b}</span> follows. (This is
+where <span class="math inline">A_{n+2}</span> is needed.)</li>
+<li>If <span class="math inline">h\preceq m</span>, then <span
+class="math inline">L_m\le L_h</span> and <span
+class="math inline">E_m\le\Diamond E_h</span>. Induct on <span
+class="math inline">m</span>, for all <span
+class="math inline">h</span>. A finite number fitting <span
+class="math inline">0</span> counts the empty property, so is <span
+class="math inline">0</span>. If <span class="math inline">m=h</span>,
+use T. If <span class="math inline">m=Sk\ne h</span>, let <span
+class="math inline">hY</span>, <span class="math inline">SkX</span> and
+<span class="math inline">Y\subseteq X</span>; then <span
+class="math inline">Y</span> is a proper subproperty of <span
+class="math inline">X</span>, and removing a member of <span
+class="math inline">X</span> outside <span class="math inline">Y</span>
+gives <span class="math inline">h\preceq k</span>. The induction
+hypothesis with parts 1 and 3 and axiom 4 gives <span
+class="math inline">L_{Sk}\le L_k\le L_h</span> and <span
+class="math inline">E_{Sk}\le\Diamond E_k\le\Diamond E_h</span>.
+Moreover, if <span class="math inline">h\preceq m</span> and <span
+class="math inline">h\ne m</span>, let <span
+class="math inline">hY</span>, <span class="math inline">mX</span> and
+<span class="math inline">Y\subseteq X</span>; adding to <span
+class="math inline">Y</span> a member of <span
+class="math inline">X</span> outside it (there is one, as <span
+class="math inline">h\ne m</span>) gives <span
+class="math inline">Sh\preceq m</span>, so <span
+class="math inline">L_m\le L_{h+1}</span>.</li>
+<li>If <span class="math inline">E_n\ne\bot</span>, then <span
+class="math inline">R(Sn)</span>: indeed some property counted by <span
+class="math inline">Sn</span> holds only of propositions above <span
+class="math inline">L_n</span>. At zero take <span
+class="math inline">\{L_0\}</span>. For the step, <span
+class="math inline">E_{n+1}\ne\bot</span> gives <span
+class="math inline">E_n\ne\bot</span> by part 3, and so <span
+class="math inline">L_{n+1}&lt;L_n</span> by part 1. So the property
+given by the induction hypothesis omits <span
+class="math inline">L_{n+1}</span>; adding it gives a property counted
+by <span class="math inline">SSn</span> all of whose members are above
+<span class="math inline">L_{n+1}</span>.</li>
 </ol>
-<h2 id="a-recoloring-that-adds-one-alternation">4. A recoloring that adds one alternation</h2>
-<p>Fix a proposition <span class="math inline">c</span> and a realized <span class="math inline">h</span>, and put <span class="math inline">q:=L_{h+1}(c)</span>. Suppose that <span class="math inline">q</span> is true and that <span class="math inline">\Diamond E_h^d(c)</span> for a truth value <span class="math inline">d</span>. Let <span class="math inline">p&#39;</span> be <span class="math inline">c</span> altered to have truth value <span class="math inline">1-d</span> wherever <span class="math inline">q</span> holds: <span class="math inline">p&#39;:=\neg q\land c</span> if <span class="math inline">d=1</span> and <span class="math inline">p&#39;:=q\lor c</span> if <span class="math inline">d=0</span>. Then <span class="math inline">p&#39;</span> has rank <span class="math inline">Sh</span>, and <span class="math inline">Sh</span> is realized.</p>
-<p>This is the induction step of the schema write-up, with <span class="math inline">p&#39;</span> for <span class="math inline">r</span>, but <span class="math inline">p&#39;</span> and <span class="math inline">c</span> are now compared in the Boolean algebra. By part 2, <span class="math inline">\neg q\le\Box\neg q</span>. So if <span class="math inline">x\land\neg q=y\land\neg q</span>, then <span class="math inline">\Diamond x\land\neg q=\Diamond y\land\neg q</span>. The base pairs of <span class="math inline">p&#39;</span> and <span class="math inline">c</span> agree on <span class="math inline">\neg q</span>, and so, by induction on realized <span class="math inline">n</span> with <span class="math inline">q</span> fixed, do their pairs at every realized <span class="math inline">n</span>, in particular at <span class="math inline">h</span>, and then at <span class="math inline">h+1</span> and <span class="math inline">h+2</span> by one and two more applications of <span class="math inline">f</span>.</p>
+<h2 id="a-recoloring-that-adds-one-alternation">4. A recoloring that
+adds one alternation</h2>
+<p>Fix a proposition <span class="math inline">c</span> and a realized
+<span class="math inline">h</span>, and put <span
+class="math inline">q:=L_{h+1}(c)</span>. Suppose that <span
+class="math inline">q</span> is true and that <span
+class="math inline">\Diamond E_h^d(c)</span> for a truth value <span
+class="math inline">d</span>. Let <span
+class="math inline">p&#39;</span> be <span class="math inline">c</span>
+altered to have truth value <span class="math inline">1-d</span>
+wherever <span class="math inline">q</span> holds: <span
+class="math inline">p&#39;:=\neg q\land c</span> if <span
+class="math inline">d=1</span> and <span
+class="math inline">p&#39;:=q\lor c</span> if <span
+class="math inline">d=0</span>. Then <span
+class="math inline">p&#39;</span> has rank <span
+class="math inline">Sh</span>, and <span class="math inline">Sh</span>
+is realized.</p>
+<p>This is the induction step of the schema write-up, with <span
+class="math inline">p&#39;</span> for <span
+class="math inline">r</span>, but <span
+class="math inline">p&#39;</span> and <span class="math inline">c</span>
+are now compared in the Boolean algebra. By part 2, <span
+class="math inline">\neg q\le\Box\neg q</span>. So if <span
+class="math inline">x\land\neg q=y\land\neg q</span>, then <span
+class="math inline">\Diamond x\land\neg q=\Diamond y\land\neg q</span>.
+The base pairs of <span class="math inline">p&#39;</span> and <span
+class="math inline">c</span> agree on <span class="math inline">\neg
+q</span>, and so, by induction on realized <span
+class="math inline">n</span> with <span class="math inline">q</span>
+fixed, do their pairs at every realized <span
+class="math inline">n</span>, in particular at <span
+class="math inline">h</span>, and then at <span
+class="math inline">h+1</span> and <span class="math inline">h+2</span>
+by one and two more applications of <span
+class="math inline">f</span>.</p>
 <ul>
-<li><span class="math inline">A_{h+1}^d(p&#39;)=\bot</span>. On <span class="math inline">q</span>, <span class="math inline">p&#39;</span> has truth value <span class="math inline">1-d</span>, and <span class="math inline">A_{h+1}^d(p&#39;)\le p&#39;_d</span>. On <span class="math inline">\neg q</span>, <span class="math inline">A_{h+1}^d(p&#39;)</span> agrees with <span class="math inline">A_{h+1}^d(c)</span>, which implies <span class="math inline">L_{h+1}(c)=q</span>. Hence also <span class="math inline">A_{h+2}^{1-d}(p&#39;)=\bot</span>.</li>
-<li><span class="math inline">A_{h+1}^{1-d}(p&#39;)</span> is true. By part 1, <span class="math inline">E_h^d(c)\le\neg q</span>, so <span class="math inline">E_h^d(c)\le A_h^d(p&#39;)</span>, and <span class="math inline">\Diamond E_h^d(c)</span> gives <span class="math inline">\Diamond A_h^d(p&#39;)</span>. Since <span class="math inline">q</span> is true, <span class="math inline">p&#39;</span> has truth value <span class="math inline">1-d</span>.</li>
+<li><span class="math inline">A_{h+1}^d(p&#39;)=\bot</span>. On <span
+class="math inline">q</span>, <span class="math inline">p&#39;</span>
+has truth value <span class="math inline">1-d</span>, and <span
+class="math inline">A_{h+1}^d(p&#39;)\le p&#39;_d</span>. On <span
+class="math inline">\neg q</span>, <span
+class="math inline">A_{h+1}^d(p&#39;)</span> agrees with <span
+class="math inline">A_{h+1}^d(c)</span>, which implies <span
+class="math inline">L_{h+1}(c)=q</span>. Hence also <span
+class="math inline">A_{h+2}^{1-d}(p&#39;)=\bot</span>.</li>
+<li><span class="math inline">A_{h+1}^{1-d}(p&#39;)</span> is true. By
+part 1, <span class="math inline">E_h^d(c)\le\neg q</span>, so <span
+class="math inline">E_h^d(c)\le A_h^d(p&#39;)</span>, and <span
+class="math inline">\Diamond E_h^d(c)</span> gives <span
+class="math inline">\Diamond A_h^d(p&#39;)</span>. Since <span
+class="math inline">q</span> is true, <span
+class="math inline">p&#39;</span> has truth value <span
+class="math inline">1-d</span>.</li>
 </ul>
-<p>So <span class="math inline">E_{h+1}^{1-d}(p&#39;)</span> is true. In particular <span class="math inline">E_{h+1}(p&#39;)\ne\bot</span>, so <span class="math inline">E_h(p&#39;)\ne\bot</span> by part 3, and part 5 gives <span class="math inline">R(Sh)</span>. By Lemma 2 the pair computed for <span class="math inline">h+1</span> is then the unique pair at <span class="math inline">Sh</span>, so <span class="math inline">p&#39;</span> has rank <span class="math inline">Sh</span>.</p>
+<p>So <span class="math inline">E_{h+1}^{1-d}(p&#39;)</span> is true. In
+particular <span class="math inline">E_{h+1}(p&#39;)\ne\bot</span>, so
+<span class="math inline">E_h(p&#39;)\ne\bot</span> by part 3, and part
+5 gives <span class="math inline">R(Sh)</span>. By Lemma 2 the pair
+computed for <span class="math inline">h+1</span> is then the unique
+pair at <span class="math inline">Sh</span>, so <span
+class="math inline">p&#39;</span> has rank <span
+class="math inline">Sh</span>.</p>
 <h2 id="every-number-is-a-rank">5. Every number is a rank</h2>
-<p>Let <span class="math inline">P(n)</span> be <span class="math inline">N(n)\land R(n)\land\exists p.\,E_n(p)</span>: some proposition has rank <span class="math inline">n</span>. Put <span class="math inline">H(n):=P(n)\land\neg P(Sn)</span>, and suppose for a contradiction that some number satisfies <span class="math inline">H</span>.</p>
-<p><em>Choosing <span class="math inline">h</span>.</em> By §1, <span class="math inline">\Diamond M_H</span>. This is a fixed pure sentence, so No Pure Contingency, applied to its negation, gives <span class="math inline">M_H</span>. Fix a witness <span class="math inline">h</span>: then <span class="math inline">H(h)</span>, and necessarily <span class="math inline">h</span> fits every number satisfying <span class="math inline">H</span>.</p>
-<p><em>One constant with both truth values.</em> For each <span class="math inline">b</span> let <span class="math inline">F_b(p)</span> say <span class="math inline">\exists m.\,H(m)\land E_m^b(p)</span>. Since <span class="math inline">P(h)</span>, some proposition has rank <span class="math inline">h</span>. Its negation also has rank <span class="math inline">h</span>, with the opposite truth value, as is seen by interchanging the entries of the base pair throughout the iteration. So both <span class="math inline">F_b</span> have witnesses. As in the schema write-up, take a relational signature constant <span class="math inline">C</span> and put <span class="math inline">c=\forall\bar u.\,C(\bar u)</span>, or <span class="math inline">c=C</span> if <span class="math inline">C</span> has type <span class="math inline">t</span>; each proposition <span class="math inline">p</span> is the universal closure of <span class="math inline">\lambda\bar u.\,p</span>, the argument types being nonempty. Witnessed Possibility, applied to the two pure formulas <span class="math inline">F_b(\forall\bar u.\,x(\bar u))</span> with just <span class="math inline">x</span> free, gives <span class="math inline">\Diamond F_0(c)</span> and <span class="math inline">\Diamond F_1(c)</span> for the <strong>same</strong> <span class="math inline">c</span>.</p>
-<p><em>Finding <span class="math inline">d</span>.</em> Put <span class="math inline">q:=L_{h+1}(c)</span>. Take a point where <span class="math inline">F_b(c)</span>, with <span class="math inline">m</span> such that <span class="math inline">H(m)</span> and <span class="math inline">E_m^b(c)</span>. There <span class="math inline">h\preceq m</span>, so <span class="math inline">h</span> is realized, and by §2 <span class="math inline">L_{h+1}(c)</span> and <span class="math inline">E_h^d(c)</span> are the same propositions there as here.</p>
+<p>Let <span class="math inline">P(n)</span> be <span
+class="math inline">N(n)\land R(n)\land\exists p.\,E_n(p)</span>: some
+proposition has rank <span class="math inline">n</span>. Put <span
+class="math inline">H(n):=P(n)\land\neg P(Sn)</span>, and suppose for a
+contradiction that some number satisfies <span
+class="math inline">H</span>.</p>
+<p><em>Choosing <span class="math inline">h</span>.</em> By §1, <span
+class="math inline">\Diamond M_H</span>. This is a fixed pure sentence,
+so No Pure Contingency, applied to its negation, gives <span
+class="math inline">M_H</span>. Fix a witness <span
+class="math inline">h</span>: then <span
+class="math inline">H(h)</span>, and necessarily <span
+class="math inline">h</span> fits every number satisfying <span
+class="math inline">H</span>.</p>
+<p><em>One constant with both truth values.</em> For each <span
+class="math inline">b</span> let <span class="math inline">F_b(p)</span>
+say <span class="math inline">\exists m.\,H(m)\land E_m^b(p)</span>.
+Since <span class="math inline">P(h)</span>, some proposition has rank
+<span class="math inline">h</span>. Its negation also has rank <span
+class="math inline">h</span>, with the opposite truth value, as is seen
+by interchanging the entries of the base pair throughout the iteration.
+So both <span class="math inline">F_b</span> have witnesses. As in the
+schema write-up, take a relational signature constant <span
+class="math inline">C</span> and put <span
+class="math inline">c=\forall\bar u.\,C(\bar u)</span>, or <span
+class="math inline">c=C</span> if <span class="math inline">C</span> has
+type <span class="math inline">t</span>; each proposition <span
+class="math inline">p</span> is the universal closure of <span
+class="math inline">\lambda\bar u.\,p</span>, the argument types being
+nonempty. Witnessed Possibility, applied to the two pure formulas <span
+class="math inline">F_b(\forall\bar u.\,x(\bar u))</span> with just
+<span class="math inline">x</span> free, gives <span
+class="math inline">\Diamond F_0(c)</span> and <span
+class="math inline">\Diamond F_1(c)</span> for the <strong>same</strong>
+<span class="math inline">c</span>.</p>
+<p><em>Finding <span class="math inline">d</span>.</em> Put <span
+class="math inline">q:=L_{h+1}(c)</span>. Take a point where <span
+class="math inline">F_b(c)</span>, with <span
+class="math inline">m</span> such that <span
+class="math inline">H(m)</span> and <span
+class="math inline">E_m^b(c)</span>. There <span
+class="math inline">h\preceq m</span>, so <span
+class="math inline">h</span> is realized, and by §2 <span
+class="math inline">L_{h+1}(c)</span> and <span
+class="math inline">E_h^d(c)</span> are the same propositions there as
+here.</p>
 <ul>
-<li>If <span class="math inline">m\ne h</span> at either of the two points, part 4 there gives <span class="math inline">L_m\le L_{h+1}</span> and <span class="math inline">E_m\le\Diamond E_h</span>, so <span class="math inline">q</span> and <span class="math inline">\Diamond E_h(c)</span> hold there. So here <span class="math inline">\Diamond q</span>, hence <span class="math inline">q</span> by part 2, and <span class="math inline">\Diamond E_h(c)</span> by 4, hence <span class="math inline">\Diamond E_h^d(c)</span> for some <span class="math inline">d</span>.</li>
-<li>If <span class="math inline">m=h</span> at both points, then here <span class="math inline">\Diamond E_h^0(c)</span> and <span class="math inline">\Diamond E_h^1(c)</span>. Let <span class="math inline">d</span> be the truth value <span class="math inline">c</span> lacks. Then <span class="math inline">\Diamond A_h^d(c)</span> and <span class="math inline">c</span>’s truth value <span class="math inline">1-d</span> give <span class="math inline">A_{h+1}^{1-d}(c)</span>, so <span class="math inline">q</span>, and <span class="math inline">\Diamond E_h^d(c)</span>.</li>
+<li>If <span class="math inline">m\ne h</span> at either of the two
+points, part 4 there gives <span class="math inline">L_m\le
+L_{h+1}</span> and <span class="math inline">E_m\le\Diamond E_h</span>,
+so <span class="math inline">q</span> and <span
+class="math inline">\Diamond E_h(c)</span> hold there. So here <span
+class="math inline">\Diamond q</span>, hence <span
+class="math inline">q</span> by part 2, and <span
+class="math inline">\Diamond E_h(c)</span> by 4, hence <span
+class="math inline">\Diamond E_h^d(c)</span> for some <span
+class="math inline">d</span>.</li>
+<li>If <span class="math inline">m=h</span> at both points, then here
+<span class="math inline">\Diamond E_h^0(c)</span> and <span
+class="math inline">\Diamond E_h^1(c)</span>. Let <span
+class="math inline">d</span> be the truth value <span
+class="math inline">c</span> lacks. Then <span
+class="math inline">\Diamond A_h^d(c)</span> and <span
+class="math inline">c</span>’s truth value <span
+class="math inline">1-d</span> give <span
+class="math inline">A_{h+1}^{1-d}(c)</span>, so <span
+class="math inline">q</span>, and <span class="math inline">\Diamond
+E_h^d(c)</span>.</li>
 </ul>
-<p>Either way §4 gives a proposition of rank <span class="math inline">Sh</span>, so <span class="math inline">P(Sh)</span>, contrary to <span class="math inline">H(h)</span>.</p>
-<p>So no number satisfies <span class="math inline">H</span>, and <span class="math inline">P</span> is closed under successor. <span class="math inline">\top</span> has rank <span class="math inline">0</span>, so <span class="math inline">P(0)</span>, and induction gives <span class="math inline">P(n)</span> for every finite <span class="math inline">n</span>; by complementation, with either truth value. This universal claim is a pure sentence, so No Pure Contingency makes it necessary.</p>
-<p>The ranks also give one injection <span class="math inline">n\mapsto\lambda p.\,E_n(p)</span>, expressed by a single relation, from the internal numbers into type <span class="math inline">tt</span>. Since all numbers are realized, the Peano conditions and induction give the usual comparison by addition. If <span class="math inline">m=n+Sk</span>, induction on <span class="math inline">k</span> gives <span class="math inline">L_m(p)\le L_{n+1}(p)</span>, so no proposition has both ranks <span class="math inline">m</span> and <span class="math inline">n</span>, while each rank has an instance.</p>
-<p>Finally, wherever every number is the rank of a proposition, no finite cardinality <span class="math inline">a</span> counts the universal property of propositions. By <span class="math inline">P(Sa)</span> some property is counted by <span class="math inline">Sa</span>; removing one member would leave a proper subproperty of the universal property, also counted by <span class="math inline">a</span>. Since the rank claim is necessary, this proves the necessary Axiom of Infinity at type <span class="math inline">t</span>. The argument uses two fixed instances of Witnessed Possibility and two instances of No Pure Contingency, at pure sentences.</p>
-<h2 id="relational-types-and-the-individual-type">Relational types and the individual type</h2>
-<p>The infinity conclusion also holds necessarily at every relational type <span class="math inline">\tau=\bar\sigma t</span>. Fix a tuple <span class="math inline">\bar a</span> of arguments. Evaluation <span class="math inline">Y\mapsto Y(\bar a)</span> maps the entities of type <span class="math inline">\tau</span> onto the propositions, since <span class="math inline">\lambda\bar x.\,p</span> maps to <span class="math inline">p</span>. A property of <span class="math inline">\tau</span>-entities with a finite count has an image under evaluation with a finite count at <span class="math inline">t</span>. To prove this, induct on the count. At a successor, remove one member; the image of the remainder has a finite count by induction. If the removed member’s value is already in that image the count is unchanged, and otherwise the addition lemma gives its successor. The image of the universal property at <span class="math inline">\tau</span> is the universal property of propositions, so a finite count at <span class="math inline">\tau</span> would give a finite count of all propositions, which the theorem necessarily excludes. At type <span class="math inline">e</span> there is a recorded counterexample: the <a href="full-free-monoid-glued-constants-singleton.html">full free-monoid model with one individual</a> satisfies Logical Necessity, hence both premises, and has a single individual.</p>
+<p>Either way §4 gives a proposition of rank <span
+class="math inline">Sh</span>, so <span
+class="math inline">P(Sh)</span>, contrary to <span
+class="math inline">H(h)</span>.</p>
+<p>So no number satisfies <span class="math inline">H</span>, and <span
+class="math inline">P</span> is closed under successor. <span
+class="math inline">\top</span> has rank <span
+class="math inline">0</span>, so <span class="math inline">P(0)</span>,
+and induction gives <span class="math inline">P(n)</span> for every
+finite <span class="math inline">n</span>; by complementation, with
+either truth value. This universal claim is a pure sentence, so No Pure
+Contingency makes it necessary.</p>
+<p>The ranks also give one injection <span
+class="math inline">n\mapsto\lambda p.\,E_n(p)</span>, expressed by a
+single relation, from the internal numbers into type <span
+class="math inline">tt</span>. Since all numbers are realized, the Peano
+conditions and induction give the usual comparison by addition. If <span
+class="math inline">m=n+Sk</span>, induction on <span
+class="math inline">k</span> gives <span class="math inline">L_m(p)\le
+L_{n+1}(p)</span>, so no proposition has both ranks <span
+class="math inline">m</span> and <span class="math inline">n</span>,
+while each rank has an instance.</p>
+<p>Finally, wherever every number is the rank of a proposition, no
+finite cardinality <span class="math inline">a</span> counts the
+universal property of propositions. By <span
+class="math inline">P(Sa)</span> some property is counted by <span
+class="math inline">Sa</span>; removing one member would leave a proper
+subproperty of the universal property, also counted by <span
+class="math inline">a</span>. Since the rank claim is necessary, this
+proves the necessary Axiom of Infinity at type <span
+class="math inline">t</span>. The argument uses two fixed instances of
+Witnessed Possibility and two instances of No Pure Contingency, at pure
+sentences.</p>
+<h2 id="relational-types-and-the-individual-type">Relational types and
+the individual type</h2>
+<p>The infinity conclusion also holds necessarily at every relational
+type <span class="math inline">\tau=\bar\sigma t</span>. Fix a tuple
+<span class="math inline">\bar a</span> of arguments. Evaluation <span
+class="math inline">Y\mapsto Y(\bar a)</span> maps the entities of type
+<span class="math inline">\tau</span> onto the propositions, since <span
+class="math inline">\lambda\bar x.\,p</span> maps to <span
+class="math inline">p</span>. A property of <span
+class="math inline">\tau</span>-entities with a finite count has an
+image under evaluation with a finite count at <span
+class="math inline">t</span>. To prove this, induct on the count. At a
+successor, remove one member; the image of the remainder has a finite
+count by induction. If the removed member’s value is already in that
+image the count is unchanged, and otherwise the addition lemma gives its
+successor. The image of the universal property at <span
+class="math inline">\tau</span> is the universal property of
+propositions, so a finite count at <span class="math inline">\tau</span>
+would give a finite count of all propositions, which the theorem
+necessarily excludes. At type <span class="math inline">e</span> there
+is a recorded counterexample: the <a
+href="full-free-monoid-glued-constants-singleton.html">full free-monoid
+model with one individual</a> satisfies Logical Necessity, hence both
+premises, and has a single individual.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: <a href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI 10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024, 28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K plus Countable Boolean Completeness) and shows that Boolean Completeness is inconsistent with the maximalization of any recursively enumerable extension of HK consistent with I, answering the question of Classicism, §2.6. Locators still refer to the draft’s pages and numbering, pending a check against the published version. — §4, Definitions 3–5 and 8, pp. 11–13, 19. Frege cardinalities and the numbers defined by induction.</li>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.5, n. 57, p. 38. Witnessed Possibility and the side conditions at constants of the fixed signature.</li>
+<li><strong>Background: <a
+href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is
+Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is
+Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI
+10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024,
+28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K
+plus Countable Boolean Completeness) and shows that Boolean Completeness
+is inconsistent with the maximalization of any recursively enumerable
+extension of HK consistent with I, answering the question of Classicism,
+§2.6. Locators still refer to the draft’s pages and numbering, pending a
+check against the published version. — §4, Definitions 3–5 and 8,
+pp. 11–13, 19. Frege cardinalities and the numbers defined by
+induction.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §2.5,
+n. 57, p. 38. Witnessed Possibility and the side conditions at constants
+of the fixed signature.</li>
 </ul>
 </body></html>

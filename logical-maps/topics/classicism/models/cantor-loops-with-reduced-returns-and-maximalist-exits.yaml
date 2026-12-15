@@ -12,12 +12,34 @@ sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, the reduced-power retraction, 26 November 2026, and the Cantor-copy Maximalist construction and their combination, 27 November 2026.
 source_names:
 - Codex via Kodsi, 26–27 Nov
+group: reduced-power-retractions
+settings:
+  ground: universe
+  bound:
+    text: >-
+      The entrance indices are the natural numbers and $J$ is the ideal of finite sets. So the
+      ultrafilters that give entrances are the free ones, and no single index gives an arrow: a
+      germ has no value at one index.
+  loops: cantor
+  entrances: all-ultrafilters
+  return: deterministic
+  excursion: none
+  terminals: old-maximalist-model
+  individuals:
+    text: >-
+      The individuals at a root are those of $K$, and the loops fix them. A site has one more
+      individual, which the return sends to a chosen individual of $K$; the entrances into $K$
+      are the identity on individuals. For the recorded verdict on the number of individuals
+      $K$ has a single individual, as [[coalesced-definable-root-signature]] has when Σ is a
+      single propositional constant.
+  names:
+    text: >-
+      The signature has a propositional constant and no individual constants. The constant
+      denotes a root entity whose coordinate in $K$ is the constant function to its
+      interpretation in $K$.
 definition: >-
-  Give [[reduced-power-retraction]] Cantor-group [[loops-and-returns|loops]] at its roots, as in
-  [[cantor-copies-of-a-signature-root]], and a Cantor-parameterized coordinate for an
-  [[roots-and-entrances|entrance]] into an old signature-Maximalist model. All loop tables and old
-  sections are locally constant in whole extensions, whole reduced [[reduced-returns|germs]] or whole
-  old entities. Evaluate at the initial point.
+  This is [[reduced-power-retraction-with-cantor-loops]] with the entrances into the old model
+  added. The loops are those of [[cantor-copies-of-a-signature-root]].
 purpose: >-
   Combines the finite-orbit loops of [[cantor-copies-of-a-signature-root]] with
   [[reduced-power-retraction]] to get signature Possibility+, Atomlessness and Weakly Rigid Power at
@@ -28,6 +50,17 @@ purpose: >-
 # kept. Left standalone rather than joining reduced-power-retractions or stone-terminal-roots: it
 # combines the two methods, and neither group's template describes its locally constant loop tables
 # together with the reduced germs.
+#
+# Revised 10 December 2026 (Claude Fable 5.2, prompted by Cian Dorr): now a member of
+# reduced-power-retractions, whose template gained the parameter `loops` and the value
+# `old-maximalist-model` of `terminals` for it. Its definition is the group's at those settings;
+# the earlier one read "Give reduced-power-retraction Cantor-group loops at its roots, as in
+# cantor-copies-of-a-signature-root, and a Cantor-parameterized coordinate for an entrance into an
+# old signature-Maximalist model. All loop tables and old sections are locally constant in whole
+# extensions, whole reduced germs or whole old entities. Evaluate at the initial point." Same
+# construction. The arguments moving-omission, loops-only-guard and finite-inextensible-relations
+# moved to the group as shared arguments, since the new member
+# reduced-power-retraction-with-cantor-loops uses them too; the verdicts are unchanged.
 sigma_scope: "any Σ with a propositional constant and no individual constants"
 arguments:
 - id: maximalist-and-atomless
@@ -40,16 +73,6 @@ arguments:
     individuals named. The old entrance shares the singleton individual of
     the old signature Possibility+ root. The Cantor extensions and sections split
     each positive patch. All current subsets and graphs exist.
-- id: moving-omission
-  choice: uses
-  holds: [weakly-rigid-power-r]
-  fails: [weakly-inextensible-comprehension-r, barcan-t]
-  writeup: cantor-loops-with-reduced-returns-and-maximalist-exits
-  text: >-
-    Distinct finite Cantor-group orbits supply the tuples omitted by the
-    reduced-power moving tester. Every weakly rigid bound is finite and has
-    both rigid powers. A weakly inextensible coextension of current truth
-    would require its extension to have an open stabilizer.
 - id: modal-operators
   choice: uses
   holds: [five-implies-two-hat-necessity]

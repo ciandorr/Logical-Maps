@@ -326,26 +326,145 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Self-atoms and two distinct returns</h1></header><p>Self-Atomicity at every relational type and necessary Actuality can hold at a point with a successor where a two-hat necessity fails to be ND-necessary. The same successor witnesses the failure of the implication from 5-necessity to ND-necessity. Self-Atomicity is required at the original point.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Self-atoms and two distinct returns</h1></header><p>Self-Atomicity at every relational type and necessary Actuality can
+hold at a point with a successor where a two-hat necessity fails to be
+ND-necessary. The same successor witnesses the failure of the
+implication from 5-necessity to ND-necessity. Self-Atomicity is required
+at the original point.</p>
 <h2 id="a-point-with-two-returns">A point with two returns</h2>
-<p>Use the finite category with objects <span class="math inline">w,v</span>, an arrow <span class="math inline">f:w\to v</span> and distinct arrows <span class="math inline">l_0,l_1:v\to w</span> such that <span class="math inline">l_i f=1_w</span>. The endomorphisms of <span class="math inline">w</span> consist of its identity. The endomorphisms of <span class="math inline">v</span> are <span class="math inline">1_v,fl_0,fl_1</span>. These equations specify composition. Concretely one can take <span class="math inline">f</span> as the inclusion of a two-element set into a three-element set and use the two retractions assigning the third element to different members. These sets specify the arrows only. The actual individual domain is a singleton at both objects. Use the full action model, so a relation has an independent extension for every outgoing arrow.</p>
-<p>At either object, concentrating one tuple at the identity arrow gives an atom instantiated by that tuple. At type <span class="math inline">t</span> this gives a true atom. In particular Actuality holds everywhere. At <span class="math inline">w</span> the unique true atom is the proposition supported at <span class="math inline">1_w</span>. Transport along <span class="math inline">f</span> sends this proposition to one true at both return arrows <span class="math inline">l_0,l_1</span>. The target proposition supported just at <span class="math inline">l_0</span> splits it. Thus the true atom at <span class="math inline">w</span> is not strong. Strong Actuality fails at <span class="math inline">w</span>.</p>
-<p>The map proves that Actuality together with the implication from two-hat necessity to ND-necessity gives Strong Actuality. By contraposition that implication fails at <span class="math inline">w</span>. Any two-hat necessity is 5-necessary, so the implication from 5-necessity to ND-necessity fails there as well. <a href="../#result/actuality-and-two-hat-implies-nd-imply-strong-actuality">Actuality and the two-hat implication</a></p>
+<p>Use the finite category with objects <span
+class="math inline">w,v</span>, an arrow <span
+class="math inline">f:w\to v</span> and distinct arrows <span
+class="math inline">l_0,l_1:v\to w</span> such that <span
+class="math inline">l_i f=1_w</span>. The endomorphisms of <span
+class="math inline">w</span> consist of its identity. The endomorphisms
+of <span class="math inline">v</span> are <span
+class="math inline">1_v,fl_0,fl_1</span>. These equations specify
+composition. Concretely one can take <span class="math inline">f</span>
+as the inclusion of a two-element set into a three-element set and use
+the two retractions assigning the third element to different members.
+These sets specify the arrows only. The actual individual domain is a
+singleton at both objects. Use the full action model, so a relation has
+an independent extension for every outgoing arrow.</p>
+<p>At either object, concentrating one tuple at the identity arrow gives
+an atom instantiated by that tuple. At type <span
+class="math inline">t</span> this gives a true atom. In particular
+Actuality holds everywhere. At <span class="math inline">w</span> the
+unique true atom is the proposition supported at <span
+class="math inline">1_w</span>. Transport along <span
+class="math inline">f</span> sends this proposition to one true at both
+return arrows <span class="math inline">l_0,l_1</span>. The target
+proposition supported just at <span class="math inline">l_0</span>
+splits it. Thus the true atom at <span class="math inline">w</span> is
+not strong. Strong Actuality fails at <span
+class="math inline">w</span>.</p>
+<p>The map proves that Actuality together with the implication from
+two-hat necessity to ND-necessity gives Strong Actuality. By
+contraposition that implication fails at <span
+class="math inline">w</span>. Any two-hat necessity is 5-necessary, so
+the implication from 5-necessity to ND-necessity fails there as well. <a
+href="../#result/actuality-and-two-hat-implies-nd-imply-strong-actuality">Actuality
+and the two-hat implication</a></p>
 <h2 id="adding-the-entrance">Adding the entrance</h2>
-<p>Choose a countable auxiliary language <span class="math inline">\Theta</span> containing infinitely many constants of each relational type, and one marker for the unique individual. For each old object <span class="math inline">b</span> and <strong>every</strong> assignment of these symbols there, take a separate copy of the component rooted at <span class="math inline">b</span>. The assignment at a future history is its transport from the initial point. This can be implemented with objects the arrows from <span class="math inline">b</span> and continuations the old composable arrows, with each object using the original typed domains at its endpoint. Quantification and modal evaluation in each copy agree with those of the original model, including at <span class="math inline">w</span>. The copies form a set.</p>
-<p>Prepend a point <span class="math inline">r</span> with just its identity loop and an independent entrance to each copy. The individual at <span class="math inline">r</span> is the sole individual. A root relation consists of an arbitrary actual extension and the old traces given by <strong>one</strong> closed <span class="math inline">\Theta</span>-term across all copies. Terms that give identical extensions at every arrow specify the same entity. Transport into a copy evaluates the descriptor under its own assignment. The auxiliary symbols define which traces the model admits. The original language may interpret any relational names as top.</p>
-<p>These domains are closed under lambda abstraction. Given finitely many root parameters, choose their descriptors and substitute them into the old body of the lambda. The resulting single term evaluates its correct extension at every old history and every old argument tuple. At <span class="math inline">r</span> the lambda’s actual extension is admitted by the unrestricted actual extension. The same term induction handles quantifiers and modal truth. Equality agrees with agreement at every arrow and argument tuple. <a href="coalesced-definable-root.html">Definable roots and term descriptors</a></p>
-<h2 id="every-nonzero-root-relation-contains-a-self-atom">Every nonzero root relation contains a self-atom</h2>
-<p>Let <span class="math inline">P</span> be nonzero. If its actual extension contains a tuple, keep that tuple just at the identity of <span class="math inline">r</span> and take the bottom old descriptor. This gives a strong atom below <span class="math inline">P</span>. It includes the propositional case, where the tuple is empty.</p>
-<p>Otherwise some old continuation instantiates a descriptor <span class="math inline">T</span> of <span class="math inline">P</span> at a tuple <span class="math inline">\bar a</span>. At the target of that continuation record the transported values of the finitely many symbols in <span class="math inline">T</span>. Among the copies there is a fresh entrance directly to this old object with the same values for those symbols. Choose a symbol <span class="math inline">C</span> of the same type as <span class="math inline">P</span> absent from <span class="math inline">T</span>. In this copy give <span class="math inline">C</span> the actual-extension atom of <span class="math inline">\bar a</span>. These requirements are compatible, so <span class="math inline">T</span> and <span class="math inline">C</span> hold of <span class="math inline">\bar a</span> at the entry to this copy, and <span class="math inline">C</span> is an atom there.</p>
-<p>Give <span class="math inline">Q</span> an empty extension at the root and the following single descriptor across <strong>all</strong> copies:</p>
-<p><span class="math display">Q(\bar x)=T(\bar x)\land C(\bar x)\land\operatorname{Atom}(C).</span></p>
-<p>It satisfies <span class="math inline">Q\le P</span> and is nonzero by the chosen copy. At any future at which <span class="math inline">Q</span> is instantiated, <span class="math inline">C</span> is an atom there and <span class="math inline">Q\le C</span>. The transported <span class="math inline">Q</span> is nonzero there and must equal that atom. Thus <span class="math inline">Q</span> is a self-atom. This argument works independently at every finite relational type, with no persistence assumption on the assertion that <span class="math inline">C</span> is an atom.</p>
-<p>The entrance’s identity-only proposition is a true strong atom. Every old object has a true atom, giving necessary Actuality at <span class="math inline">r</span>. Nevertheless the old <span class="math inline">w</span>-copy still has the two distinct returns and still refutes both modal implications.</p>
-<p>The root proposition supported throughout the old components contains no ordinary root atom. Indeed, any nonzero part of it has an old descriptor true at some old history; at a fresh initial copy of that same targeted object one can vary a fresh propositional symbol while preserving all the descriptor’s parameters. Intersecting with that symbol and with its complement produces two nonzero parts. Thus ordinary Atomicity at <span class="math inline">t</span> fails here.</p>
+<p>Choose a countable auxiliary language <span
+class="math inline">\Theta</span> containing infinitely many constants
+of each relational type, and one marker for the unique individual. For
+each old object <span class="math inline">b</span> and
+<strong>every</strong> assignment of these symbols there, take a
+separate copy of the component rooted at <span
+class="math inline">b</span>. The assignment at a future history is its
+transport from the initial point. This can be implemented with objects
+the arrows from <span class="math inline">b</span> and continuations the
+old composable arrows, with each object using the original typed domains
+at its endpoint. Quantification and modal evaluation in each copy agree
+with those of the original model, including at <span
+class="math inline">w</span>. The copies form a set.</p>
+<p>Prepend a point <span class="math inline">r</span> with just its
+identity loop and an independent entrance to each copy. The individual
+at <span class="math inline">r</span> is the sole individual. A root
+relation consists of an arbitrary actual extension and the old traces
+given by <strong>one</strong> closed <span
+class="math inline">\Theta</span>-term across all copies. Terms that
+give identical extensions at every arrow specify the same entity.
+Transport into a copy evaluates the descriptor under its own assignment.
+The auxiliary symbols define which traces the model admits. The original
+language may interpret any relational names as top.</p>
+<p>These domains are closed under lambda abstraction. Given finitely
+many root parameters, choose their descriptors and substitute them into
+the old body of the lambda. The resulting single term evaluates its
+correct extension at every old history and every old argument tuple. At
+<span class="math inline">r</span> the lambda’s actual extension is
+admitted by the unrestricted actual extension. The same term induction
+handles quantifiers and modal truth. Equality agrees with agreement at
+every arrow and argument tuple. <a
+href="coalesced-definable-root.html">Definable roots and term
+descriptors</a></p>
+<h2 id="every-nonzero-root-relation-contains-a-self-atom">Every nonzero
+root relation contains a self-atom</h2>
+<p>Let <span class="math inline">P</span> be nonzero. If its actual
+extension contains a tuple, keep that tuple just at the identity of
+<span class="math inline">r</span> and take the bottom old descriptor.
+This gives a strong atom below <span class="math inline">P</span>. It
+includes the propositional case, where the tuple is empty.</p>
+<p>Otherwise some old continuation instantiates a descriptor <span
+class="math inline">T</span> of <span class="math inline">P</span> at a
+tuple <span class="math inline">\bar a</span>. At the target of that
+continuation record the transported values of the finitely many symbols
+in <span class="math inline">T</span>. Among the copies there is a fresh
+entrance directly to this old object with the same values for those
+symbols. Choose a symbol <span class="math inline">C</span> of the same
+type as <span class="math inline">P</span> absent from <span
+class="math inline">T</span>. In this copy give <span
+class="math inline">C</span> the actual-extension atom of <span
+class="math inline">\bar a</span>. These requirements are compatible, so
+<span class="math inline">T</span> and <span
+class="math inline">C</span> hold of <span class="math inline">\bar
+a</span> at the entry to this copy, and <span
+class="math inline">C</span> is an atom there.</p>
+<p>Give <span class="math inline">Q</span> an empty extension at the
+root and the following single descriptor across <strong>all</strong>
+copies:</p>
+<p><span class="math display">Q(\bar x)=T(\bar x)\land C(\bar
+x)\land\operatorname{Atom}(C).</span></p>
+<p>It satisfies <span class="math inline">Q\le P</span> and is nonzero
+by the chosen copy. At any future at which <span
+class="math inline">Q</span> is instantiated, <span
+class="math inline">C</span> is an atom there and <span
+class="math inline">Q\le C</span>. The transported <span
+class="math inline">Q</span> is nonzero there and must equal that atom.
+Thus <span class="math inline">Q</span> is a self-atom. This argument
+works independently at every finite relational type, with no persistence
+assumption on the assertion that <span class="math inline">C</span> is
+an atom.</p>
+<p>The entrance’s identity-only proposition is a true strong atom. Every
+old object has a true atom, giving necessary Actuality at <span
+class="math inline">r</span>. Nevertheless the old <span
+class="math inline">w</span>-copy still has the two distinct returns and
+still refutes both modal implications.</p>
+<p>The root proposition supported throughout the old components contains
+no ordinary root atom. Indeed, any nonzero part of it has an old
+descriptor true at some old history; at a fresh initial copy of that
+same targeted object one can vary a fresh propositional symbol while
+preserving all the descriptor’s parameters. Intersecting with that
+symbol and with its complement produces two nonzero parts. Thus ordinary
+Atomicity at <span class="math inline">t</span> fails here.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and coalesced sums.</li>
-<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian, John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of Possibility. Oxford University Press. Appendix D, Narrower Modalities in Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over higher-order logic) is read into C by interpreting the primitive box as <span class="math inline">\lambda p\, .\,p=\top</span>, under which every theorem of HS4 is a theorem of C. — Appendix D, Propositions D1, D14 and D19.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendices D and E, action models and coalesced sums.</li>
+<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian,
+John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of
+Possibility. Oxford University Press. Appendix D, Narrower Modalities in
+Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof
+dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over
+higher-order logic) is read into C by interpreting the primitive box as
+<span class="math inline">\lambda p\, .\,p=\top</span>, under which
+every theorem of HS4 is a theorem of C. — Appendix D, Propositions D1,
+D14 and D19.</li>
 </ul>
 </body></html>

@@ -16,3 +16,7 @@ text: >-
   inductive property, are exactly the numerals, which transport to numerals; persistence and, given
   $\Box I^*_\sigma$, necessary distinctness are theorems of C, and inextensibility follows as in
   that argument. So Arithmetic Necessitism holds at every type. No choice is used.
+# Proved in Lean (Classicism/MapR1Arguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: arithmetic-necessitism
+  ref: Classicism.Map.Arguments.arithmetic_necessitism_finitely_pinned.arithmetic_necessitism

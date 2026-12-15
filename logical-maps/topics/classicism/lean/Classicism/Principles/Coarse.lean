@@ -237,4 +237,151 @@ theorem NecTractarianism.of_dual {σ : Type} [Ty σ] :
     NecTractarianismDual σ → NecTractarianism σ :=
   modal_K _ _ (nec% (Tractarianism.of_dual (σ := σ)))
 
+/-! ## Grz and Irrecoverability
+
+`grz`, the Grzegorczyk axiom with its propositional variable bound, with its standard and
+self-recurrence forms; `irrecoverability`, with its neighbourhood form; and their boxed
+forms. The equivalences of the forms use `T` and `4`. -/
+
+/-- `grz`: `∀p. p → ◇(p ∧ □(¬p → □¬p))`. -/
+def Grz : Prop := ∀ p : Prop, p → ◇ (p ∧ □ (¬ p → □ (¬ p)))
+/-- `grz`, form `standard`: `∀p. □(□(p → □p) → p) → p`. -/
+def GrzStandard : Prop := ∀ p : Prop, □ (□ (p → □ p) → p) → p
+/-- `grz`, form `self-recurrence`: `∀s. □(s → ◇(¬s ∧ ◇s)) → □¬s`. -/
+def GrzSelfRecurrence : Prop := ∀ s : Prop, □ (s → ◇ (¬ s ∧ ◇ s)) → □ (¬ s)
+
+/-- The step of the standard form: `□(□(p → □p) → p)` excludes `¬p ∧ □(p → □p)`. -/
+theorem grz_standard_step (p : Prop) :
+    (□ (p → □ p) → p) → ¬ (¬ p ∧ □ (¬ ¬ p → □ (¬ ¬ p))) := fun f a => by
+  rw [not_not_eq] at a
+  exact a.1 (f a.2)
+
+/-- `grz` to its standard form: Grz at `¬p`, contraposed. -/
+theorem Grz.to_standard : Grz → GrzStandard := fun g p h =>
+  (em p).elim (fun hp => hp) fun hn =>
+    (not_dia_of_box_not _ (modal_K _ _ (nec% (grz_standard_step p)) h) (g (¬ p) hn)).elim
+
+/-- The step back: `¬(□(¬p → □¬p) → ¬p)` gives `p ∧ □(¬p → □¬p)`. -/
+theorem grz_of_standard_step (p : Prop) :
+    ¬ (□ (¬ p → □ (¬ p)) → ¬ p) → p ∧ □ (¬ p → □ (¬ p)) := fun h =>
+  ⟨(em p).elim (fun hp => hp) fun hn => (h fun _ => hn).elim,
+   (em (□ (¬ p → □ (¬ p)))).elim (fun hb => hb) fun hb => (h fun b => (hb b).elim).elim⟩
+
+/-- `grz` from its standard form: the form at `¬p`, contraposed. -/
+theorem Grz.of_standard : GrzStandard → Grz := fun st p hp =>
+  dia_mono _ _ (nec% (grz_of_standard_step p))
+    (dia_not_of_not_box _ fun hb => st (¬ p) hb hp)
+
+/-- A truth `s` necessarily self-recurring cannot be true and necessarily impossible if
+false. -/
+theorem grz_self_recurrence_step₁ (s : Prop) :
+    (s → ◇ (¬ s ∧ ◇ s)) → ¬ (s ∧ □ (¬ s → □ (¬ s))) := fun f a =>
+  not_dia_of_box_not _
+    (modal_K _ _ (nec% (fun (g : ¬ s → □ (¬ s)) (b : ¬ s ∧ ◇ s) =>
+      not_dia_of_box_not s (g b.1) b.2)) a.2) (f a.1)
+
+/-- If `s` necessarily self-recurs, `x := ¬s ∧ ◇s` cannot be true and necessarily
+impossible if false: a world with `s` after it sees `x` again. -/
+theorem grz_self_recurrence_step₂ (s : Prop) :
+    □ (s → ◇ (¬ s ∧ ◇ s)) →
+      ¬ ((¬ s ∧ ◇ s) ∧ □ (¬ (¬ s ∧ ◇ s) → □ (¬ (¬ s ∧ ◇ s)))) := fun h a =>
+  have hb : □ (s → ¬ ◇ (¬ s ∧ ◇ s)) := modal_K _ _
+    (nec% (fun (g : ¬ (¬ s ∧ ◇ s) → □ (¬ (¬ s ∧ ◇ s))) (hs : s) =>
+      not_dia_of_box_not _ (g fun x => x.1 hs))) a.2
+  have hn : □ (¬ s) := modal_K _ _ (modal_K _ _
+    (nec% (fun (f : s → ◇ (¬ s ∧ ◇ s)) (g : s → ¬ ◇ (¬ s ∧ ◇ s)) (hs : s) => g hs (f hs)))
+    h) hb
+  not_dia_of_box_not s hn a.1.2
+
+/-- `grz` to its self-recurrence form: if `s` is true, Grz at `s`; if not, Grz at
+`¬s ∧ ◇s`. -/
+theorem Grz.to_self_recurrence : Grz → GrzSelfRecurrence := fun g s h =>
+  box_not_of_not_dia s fun hs => (em s).elim
+    (fun h₁ => not_dia_of_box_not _ (modal_K _ _ (nec% (grz_self_recurrence_step₁ s)) h)
+      (g s h₁))
+    (fun h₁ => not_dia_of_box_not _
+      (modal_K _ _ (nec% (grz_self_recurrence_step₂ s)) (modal_four _ h)) (g _ ⟨h₁, hs⟩))
+
+/-- `s := p ∧ □¬(p ∧ □(¬p → □¬p))` necessarily self-recurs: where it holds, `p` is
+lost and regained, and `□¬(p ∧ □(¬p → □¬p))` persists by `4`. -/
+theorem grz_recurrent (p : Prop) :
+    (p ∧ □ (¬ (p ∧ □ (¬ p → □ (¬ p))))) →
+      ◇ (¬ (p ∧ □ (¬ (p ∧ □ (¬ p → □ (¬ p))))) ∧ ◇ (p ∧ □ (¬ (p ∧ □ (¬ p → □ (¬ p)))))) :=
+  fun h =>
+  have h₁ : ◇ (¬ (¬ p → □ (¬ p))) :=
+    dia_not_of_not_box _ fun hb => box_elim h.2 ⟨h.1, hb⟩
+  have h₂ := dia_and_of_dia_box _ _ h₁ (modal_four _ (modal_four _ h.2))
+  dia_mono _ _ (nec% (fun (a : ¬ (¬ p → □ (¬ p)) ∧ □ (□ (¬ (p ∧ □ (¬ p → □ (¬ p)))))) =>
+    (⟨fun hs => a.1 fun hn => (hn hs.1).elim,
+      dia_and_of_dia_box _ _ (fun e => a.1 fun _ => (box_not_eq p).mpr e) a.2⟩ :
+      ¬ (p ∧ □ (¬ (p ∧ □ (¬ p → □ (¬ p))))) ∧ ◇ (p ∧ □ (¬ (p ∧ □ (¬ p → □ (¬ p)))))))) h₂
+
+/-- `¬(p ∧ □¬G)` gives `p → ◇G`. -/
+theorem grz_recurrent_step (p : Prop) :
+    ¬ (p ∧ □ (¬ (p ∧ □ (¬ p → □ (¬ p))))) → p → ◇ (p ∧ □ (¬ p → □ (¬ p))) := fun h hp =>
+  (em (◇ (p ∧ □ (¬ p → □ (¬ p))))).elim (fun d => d) fun n =>
+    (h ⟨hp, box_not_of_not_dia _ n⟩).elim
+
+/-- The self-recurrence form gives Grz for `p` necessarily: `□(p → ◇(p ∧ □(¬p → □¬p)))`. -/
+theorem GrzSelfRecurrence.box_instance (sr : GrzSelfRecurrence) (p : Prop) :
+    □ (p → ◇ (p ∧ □ (¬ p → □ (¬ p)))) :=
+  modal_K _ _ (nec% (grz_recurrent_step p)) (sr _ (nec% (grz_recurrent p)))
+
+/-- `grz` from its self-recurrence form, by `T`. -/
+theorem Grz.of_self_recurrence : GrzSelfRecurrence → Grz := fun sr p hp =>
+  box_elim (sr.box_instance p) hp
+
+/-- `necessary-grz`: Grz boxed. -/
+def NecGrz : Prop := □ Grz
+
+/-- `irrecoverability`: `∀p. p → ◇(p ∧ ∀q. q → □(¬p → □(p → ◇q)))`. -/
+def Irrecoverability : Prop :=
+  ∀ p : Prop, p → ◇ (p ∧ ∀ q : Prop, q → □ (¬ p → □ (p → ◇ q)))
+/-- `irrecoverability`, form `neighbourhood`:
+`∀p. p → ◇(p ∧ ∀q. q → □(¬p → □(¬◇q → □¬p)))`. -/
+def IrrecoverabilityNeighbourhood : Prop :=
+  ∀ p : Prop, p → ◇ (p ∧ ∀ q : Prop, q → □ (¬ p → □ (¬ ◇ q → □ (¬ p))))
+
+/-- `¬◇q` persists, by `4`. -/
+theorem box_not_dia_of_not_dia (q : Prop) : ¬ ◇ q → □ (¬ ◇ q) := fun h => by
+  rw [← box_not_eq_not_dia]
+  exact modal_four _ (box_not_of_not_dia q h)
+
+/-- The inner step of the neighbourhood form: `□(p → ◇q)` gives `□(¬◇q → □¬p)`. -/
+theorem irrecoverability_inner_to (p q : Prop) : □ (p → ◇ q) → □ (¬ ◇ q → □ (¬ p)) := fun h =>
+  have h₁ : □ (¬ ◇ q → ¬ p) := modal_K _ _
+    (nec% (fun (f : p → ◇ q) (n : ¬ ◇ q) (hp : p) => n (f hp))) h
+  modal_K _ _ (nec% (fun (g : □ (¬ ◇ q → ¬ p)) (n : ¬ ◇ q) =>
+    modal_K _ _ g (box_not_dia_of_not_dia q n))) (modal_four _ h₁)
+
+/-- The inner step back, by `T`. -/
+theorem irrecoverability_inner_of (p q : Prop) : □ (¬ ◇ q → □ (¬ p)) → □ (p → ◇ q) :=
+  modal_K _ _ (nec% (fun (f : ¬ ◇ q → □ (¬ p)) (hp : p) =>
+    (em (◇ q)).elim (fun d => d) fun n => (box_elim (f n) hp).elim))
+
+/-- The matrix of `irrecoverability` gives that of its neighbourhood form. -/
+theorem irrecoverability_matrix_to (p : Prop) :
+    (p ∧ ∀ q : Prop, q → □ (¬ p → □ (p → ◇ q))) →
+      p ∧ ∀ q : Prop, q → □ (¬ p → □ (¬ ◇ q → □ (¬ p))) := fun h =>
+  ⟨h.1, fun q hq => modal_K _ _ (nec% (fun (g : ¬ p → □ (p → ◇ q)) (n : ¬ p) =>
+    irrecoverability_inner_to p q (g n))) (h.2 q hq)⟩
+
+/-- The matrix of the neighbourhood form gives that of `irrecoverability`. -/
+theorem irrecoverability_matrix_of (p : Prop) :
+    (p ∧ ∀ q : Prop, q → □ (¬ p → □ (¬ ◇ q → □ (¬ p)))) →
+      p ∧ ∀ q : Prop, q → □ (¬ p → □ (p → ◇ q)) := fun h =>
+  ⟨h.1, fun q hq => modal_K _ _ (nec% (fun (g : ¬ p → □ (¬ ◇ q → □ (¬ p))) (n : ¬ p) =>
+    irrecoverability_inner_of p q (g n))) (h.2 q hq)⟩
+
+/-- `irrecoverability` to its neighbourhood form: the matrices are necessarily
+equivalent. -/
+theorem Irrecoverability.to_neighbourhood : Irrecoverability → IrrecoverabilityNeighbourhood :=
+  fun i p hp => dia_mono _ _ (nec% (irrecoverability_matrix_to p)) (i p hp)
+/-- `irrecoverability` from its neighbourhood form. -/
+theorem Irrecoverability.of_neighbourhood : IrrecoverabilityNeighbourhood → Irrecoverability :=
+  fun i p hp => dia_mono _ _ (nec% (irrecoverability_matrix_of p)) (i p hp)
+
+/-- `necessary-irrecoverability`: Irrecoverability boxed. -/
+def NecIrrecoverability : Prop := □ Irrecoverability
+
 end Classicism.P

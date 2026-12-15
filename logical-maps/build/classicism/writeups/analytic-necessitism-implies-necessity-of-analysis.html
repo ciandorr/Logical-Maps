@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -322,23 +326,243 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Analytic Necessitism implies the Necessity of Analysis</h1></header><p>Composed by Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026, after Theorem 7 of Neil Barton and Zachary Goodsell, <em>Continuum Contingency</em> (draft of 14 October 2026), and Lemmas C.1 and C.3 of Andrew Bacon, <em>Could the truths of mathematics have been different?</em> (draft of 9 October 2025). Revised by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 26 November 2026, for real number structures as numbers and reals with a membership relation: Lemmas 1 and 3 are stated for any rigid relations, and Lemma 2, on sum and product, is new. Informal, not Lean-verified.</p>
-<p><strong>Setting.</strong> Work in C at a type <span class="math inline">\sigma</span>, with the definitions of the Background’s paragraph on analysis. Fix an instance of the Necessity of Analysis: a first-order analytical sentence <span class="math inline">A</span>, and the disjunction <span class="math inline">\Box\forall\mathfrak R&#39;(\operatorname{Real}_\sigma\mathfrak R&#39;\to A(\mathfrak R&#39;))\lor \Box\forall\mathfrak R&#39;(\operatorname{Real}_\sigma\mathfrak R&#39;\to\neg A(\mathfrak R&#39;))</span>. If <span class="math inline">\neg\Diamond\exists\mathfrak R&#39;\operatorname{Real}_\sigma\mathfrak R&#39;</span>, both disjuncts hold vacuously. Otherwise Analytic Necessitism supplies <span class="math inline">\mathfrak R=(N,0,S,X,E)</span> with <span class="math inline">N</span>, <span class="math inline">S</span>, <span class="math inline">X</span> and <span class="math inline">E</span> rigid, its numbers and reals necessarily distinct, and <span class="math inline">\Box\operatorname{Real}_\sigma(\mathfrak R)</span>. Recall that <span class="math inline">\operatorname{Rigid}(Y)</span> is <span class="math inline">\operatorname{Persistent}(Y)\land\operatorname{Inextensible}(Y)</span>, where <span class="math inline">\operatorname{Persistent}(Y)</span> is <span class="math inline">\Box\forall\bar y(Y\bar y\to\Box Y\bar y)</span> and <span class="math inline">\operatorname{Inextensible}(Y)</span> is <span class="math inline">\Box\forall Z((\forall\bar y\, .\,Y\bar y\to\Box Z\bar y)\to Y\le Z)</span>, with <span class="math inline">Y\le Z</span> the necessary pointwise implication. Both are used at the actual world by T.</p>
-<p><strong>Lemma 1 (atomic facts of a rigid relation).</strong> Let <span class="math inline">D</span> be a property whose instances are necessarily distinct, <span class="math inline">\forall u\,v(Du\land Dv\land u\ne v\to\Box\,u\ne v)</span>, and let <span class="math inline">Q</span> be a rigid relation that holds only of tuples of instances of <span class="math inline">D</span>. Then for every tuple <span class="math inline">\bar u</span> of instances of <span class="math inline">D</span> of the right length, <span class="math inline">Q\bar u\to\Box Q\bar u</span> and <span class="math inline">\neg Q\bar u\to\Box\neg Q\bar u</span>. Likewise <span class="math inline">u=v\to\Box u=v</span> and <span class="math inline">u\ne v\to\Box u\ne v</span> for instances <span class="math inline">u,v</span> of <span class="math inline">D</span>.</p>
-<p><em>Proof.</em> The first claim is persistence of <span class="math inline">Q</span>. For the second, suppose <span class="math inline">\neg Q\bar u</span>, and let <span class="math inline">Z:=\lambda\bar y\, .\,\bar y\ne\bar u</span>, where <span class="math inline">\bar y\ne\bar u</span> is the disjunction of the coordinatewise distinctnesses. Every <span class="math inline">\bar y</span> with <span class="math inline">Q\bar y</span> is a tuple of instances of <span class="math inline">D</span> differing from <span class="math inline">\bar u</span> in some coordinate, so <span class="math inline">\Box(\bar y\ne\bar u)</span> by the necessary distinctness of the instances of <span class="math inline">D</span>. Hence <span class="math inline">\forall\bar y(Q\bar y\to\Box Z\bar y)</span>, and inextensibility of <span class="math inline">Q</span> gives <span class="math inline">Q\le Z</span>, that is <span class="math inline">\Box\forall\bar y(Q\bar y\to\bar y\ne\bar u)</span>, which is <span class="math inline">\Box\neg Q\bar u</span>. For identity, the first claim is the necessity of identity, a theorem of C, and the second is necessary distinctness. <span class="math inline">\square</span></p>
-<p>With the numbers and reals of <span class="math inline">\mathfrak R</span> for the instances of <span class="math inline">D</span>, the lemma covers the atomic formulas <span class="math inline">Smn</span>, <span class="math inline">Enx</span>, <span class="math inline">m=n</span> and <span class="math inline">x=y</span> at numbers and reals of <span class="math inline">\mathfrak R</span>. The term <span class="math inline">0</span> denotes a fixed number.</p>
-<p><strong>Lemma 2 (sum and product).</strong> For numbers <span class="math inline">m,n,k</span> of <span class="math inline">\mathfrak R</span>, each of <span class="math inline">\operatorname{Sum}(m,n,k)</span> and <span class="math inline">\operatorname{Prod}(m,n,k)</span> is necessary if true and impossible if false.</p>
-<p><em>Proof.</em> By its definition <span class="math inline">\operatorname{Sum}</span> holds of <span class="math inline">m,0,m</span>, and of <span class="math inline">m,n&#39;,k&#39;</span> whenever it holds of <span class="math inline">m,n,k</span> and <span class="math inline">n&#39;</span>, <span class="math inline">k&#39;</span> are the successors of <span class="math inline">n</span>, <span class="math inline">k</span>; these are theorems of C for any <span class="math inline">0</span> and <span class="math inline">S</span>. In a real number structure it is moreover the graph of a function on the numbers, by the recursion theorem, a theorem of the non-modal fragment; so necessarily it is one in <span class="math inline">\mathfrak R</span>. Fix <span class="math inline">m</span>, and let <span class="math inline">W</span> hold of the numbers <span class="math inline">n</span> for which some number <span class="math inline">k</span> has <span class="math inline">\Box\operatorname{Sum}(m,n,k)</span>. <span class="math inline">W</span> holds of <span class="math inline">0</span>, with <span class="math inline">k:=m</span>. If it holds of <span class="math inline">n</span> with <span class="math inline">k</span>, and <span class="math inline">n&#39;</span>, <span class="math inline">k&#39;</span> are the successors of <span class="math inline">n</span>, <span class="math inline">k</span>, then <span class="math inline">\Box Snn&#39;</span> and <span class="math inline">\Box Skk&#39;</span> by the persistence of <span class="math inline">S</span>, so <span class="math inline">\Box\operatorname{Sum}(m,n&#39;,k&#39;)</span>, and <span class="math inline">W</span> holds of <span class="math inline">n&#39;</span>. <span class="math inline">N</span> being least, <span class="math inline">W</span> holds of every number. So a true <span class="math inline">\operatorname{Sum}(m,n,k)</span> is necessary: the <span class="math inline">k_0</span> with <span class="math inline">\Box\operatorname{Sum}(m,n,k_0)</span> is <span class="math inline">k</span>, the sum being a function. And a false one is impossible: <span class="math inline">k_0\ne k</span>, so <span class="math inline">\Box\,k_0\ne k</span>, and necessarily at most one number is the sum. The product is the same, with the sum in place of the successor of <span class="math inline">k</span>. <span class="math inline">\square</span></p>
-<p><strong>Lemma 3 (formulas with parameters).</strong> Let <span class="math inline">D_1,\ldots,D_r</span> be rigid properties, and consider the formulas built by <span class="math inline">\neg</span>, <span class="math inline">\land</span>, <span class="math inline">\lor</span> and quantifiers <span class="math inline">\forall v\in D_i</span> from atomic formulas that are necessary if true and impossible if false at all instances of the <span class="math inline">D_i</span> for their variables. Every such formula <span class="math inline">\varphi(\bar v)</span> is necessary if true and impossible if false at instances <span class="math inline">\bar u</span> of the <span class="math inline">D_i</span>: <span class="math inline">\varphi(\bar u)\to\Box\varphi(\bar u)</span> and <span class="math inline">\neg\varphi(\bar u)\to\Box\neg\varphi(\bar u)</span>.</p>
-<p><em>Proof.</em> By induction on <span class="math inline">\varphi</span>. Negation, conjunction and disjunction: if <span class="math inline">\varphi</span> and <span class="math inline">\psi</span> are each necessary if true and impossible if false, so are <span class="math inline">\neg\varphi</span>, <span class="math inline">\varphi\land\psi</span> and <span class="math inline">\varphi\lor\psi</span>, by K; these are the steps nc_neg, nc_conj and nc_disj of the Lean proof of c5-implies-necessity-of-arithmetic, derived in C. Universal quantifier <span class="math inline">\forall v\in D_i\, .\,\psi(v,\bar u)</span>: if it holds, then by the induction hypothesis <span class="math inline">\forall v(D_iv\to\Box\psi(v,\bar u))</span>, and inextensibility of <span class="math inline">D_i</span> at <span class="math inline">Z:=\lambda v\, .\,\psi(v,\bar u)</span> gives <span class="math inline">D_i\le Z</span>, that is <span class="math inline">\Box\forall v(D_iv\to\psi(v,\bar u))</span>. If it fails, some <span class="math inline">v</span> with <span class="math inline">D_iv</span> has <span class="math inline">\neg\psi(v,\bar u)</span>; the induction hypothesis gives <span class="math inline">\Box\neg\psi(v,\bar u)</span> and persistence of <span class="math inline">D_i</span> gives <span class="math inline">\Box D_iv</span>, so <span class="math inline">\Box\exists v(D_iv\land\neg\psi(v,\bar u))</span> by K, which is <span class="math inline">\Box\neg\forall v\in D_i\, .\,\psi(v,\bar u)</span>. <span class="math inline">\square</span></p>
-<p>With <span class="math inline">N</span> and <span class="math inline">X</span> for the <span class="math inline">D_i</span>, and Lemmas 1 and 2 for the atomic formulas, every first-order analytical formula is necessary if true and impossible if false at numbers and reals of <span class="math inline">\mathfrak R</span>. Lemmas 1 and 3 apply in the same way to a rigid complete ordered field with its natural numbers, whose atomic formulas are those of its rigid relations; that is the case the Background’s lemma on real number structures and complete ordered fields uses.</p>
-<p><strong>Lemma 4 (categoricity).</strong> <span class="math inline">\Box\forall\mathfrak R&#39;(\operatorname{Real}_\sigma\mathfrak R&#39;\to (A(\mathfrak R&#39;)\leftrightarrow A(\mathfrak R)))</span>.</p>
-<p><em>Proof.</em> Any two real number structures at <span class="math inline">\sigma</span> are isomorphic, and isomorphic structures agree on every analytical sentence; both are theorems of the non-modal fragment of C (Background, the lemma that real number structures are isomorphic; Bacon’s Lemma C.3 for complete ordered fields, after Huntington), so their necessitations hold. Combine with <span class="math inline">\Box\operatorname{Real}_\sigma(\mathfrak R)</span> by K. <span class="math inline">\square</span></p>
-<p><strong>Proof of the implication.</strong> By Lemma 3 at the sentence <span class="math inline">A</span>, either <span class="math inline">\Box A(\mathfrak R)</span> or <span class="math inline">\Box\neg A(\mathfrak R)</span>. In the first case Lemma 4 and K give <span class="math inline">\Box\forall\mathfrak R&#39;(\operatorname{Real}_\sigma\mathfrak R&#39;\to A(\mathfrak R&#39;))</span>; in the second, the disjunct with <span class="math inline">\neg A</span>. <span class="math inline">\square</span></p>
-<p><strong>Remarks.</strong> The argument uses K, T and 4 only, the last two through the boxes that persistence and inextensibility carry; neither B, BF, Rigid Comprehension nor any choice principle. The rigidity of successor and membership is needed and not only that of the numbers and the reals: Lemma 1 for <span class="math inline">S</span> and <span class="math inline">E</span> is where it enters, and rigid numbers and reals alone could be differently related at another world. Barton and Goodsell’s Theorem 7 is the case in which the reals are the rigid properties of natural numbers, under Rigid Comprehension and their axiom of Infinity; the quantifier case is the same, with their rigid restrictor in place of the given structure’s. The second-order case, with the represented powers, is the write-up of second-order-analytic-necessitism-implies-necessity-of-second-order-analysis.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Analytic Necessitism implies the Necessity of Analysis</h1></header><p>Composed by Claude Fable 5.1 (Anthropic), prompted by Zachary
+Goodsell, 23 October 2026, after Theorem 7 of Neil Barton and Zachary
+Goodsell, <em>Continuum Contingency</em> (draft of 14 October 2026), and
+Lemmas C.1 and C.3 of Andrew Bacon, <em>Could the truths of mathematics
+have been different?</em> (draft of 9 October 2025). Revised by Claude
+Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 26 November 2026,
+for real number structures as numbers and reals with a membership
+relation: Lemmas 1 and 3 are stated for any rigid relations, and Lemma
+2, on sum and product, is new. Informal, not Lean-verified.</p>
+<p><strong>Setting.</strong> Work in C at a type <span
+class="math inline">\sigma</span>, with the definitions of the
+Background’s paragraph on analysis. Fix an instance of the Necessity of
+Analysis: a first-order analytical sentence <span
+class="math inline">A</span>, and the disjunction <span
+class="math inline">\Box\forall\mathfrak
+R&#39;(\operatorname{Real}_\sigma\mathfrak R&#39;\to A(\mathfrak
+R&#39;))\lor
+\Box\forall\mathfrak R&#39;(\operatorname{Real}_\sigma\mathfrak
+R&#39;\to\neg A(\mathfrak R&#39;))</span>. If <span
+class="math inline">\neg\Diamond\exists\mathfrak
+R&#39;\operatorname{Real}_\sigma\mathfrak R&#39;</span>, both disjuncts
+hold vacuously. Otherwise Analytic Necessitism supplies <span
+class="math inline">\mathfrak R=(N,0,S,X,E)</span> with <span
+class="math inline">N</span>, <span class="math inline">S</span>, <span
+class="math inline">X</span> and <span class="math inline">E</span>
+rigid, its numbers and reals necessarily distinct, and <span
+class="math inline">\Box\operatorname{Real}_\sigma(\mathfrak R)</span>.
+Recall that <span class="math inline">\operatorname{Rigid}(Y)</span> is
+<span
+class="math inline">\operatorname{Persistent}(Y)\land\operatorname{Inextensible}(Y)</span>,
+where <span class="math inline">\operatorname{Persistent}(Y)</span> is
+<span class="math inline">\Box\forall\bar y(Y\bar y\to\Box Y\bar
+y)</span> and <span
+class="math inline">\operatorname{Inextensible}(Y)</span> is <span
+class="math inline">\Box\forall Z((\forall\bar y\, .\,Y\bar y\to\Box
+Z\bar y)\to
+Y\le Z)</span>, with <span class="math inline">Y\le Z</span> the
+necessary pointwise implication. Both are used at the actual world by
+T.</p>
+<p><strong>Lemma 1 (atomic facts of a rigid relation).</strong> Let
+<span class="math inline">D</span> be a property whose instances are
+necessarily distinct, <span class="math inline">\forall u\,v(Du\land
+Dv\land u\ne v\to\Box\,u\ne v)</span>, and let <span
+class="math inline">Q</span> be a rigid relation that holds only of
+tuples of instances of <span class="math inline">D</span>. Then for
+every tuple <span class="math inline">\bar u</span> of instances of
+<span class="math inline">D</span> of the right length, <span
+class="math inline">Q\bar u\to\Box Q\bar u</span> and <span
+class="math inline">\neg Q\bar u\to\Box\neg Q\bar u</span>. Likewise
+<span class="math inline">u=v\to\Box u=v</span> and <span
+class="math inline">u\ne v\to\Box u\ne v</span> for instances <span
+class="math inline">u,v</span> of <span
+class="math inline">D</span>.</p>
+<p><em>Proof.</em> The first claim is persistence of <span
+class="math inline">Q</span>. For the second, suppose <span
+class="math inline">\neg Q\bar u</span>, and let <span
+class="math inline">Z:=\lambda\bar y\, .\,\bar y\ne\bar u</span>, where
+<span class="math inline">\bar y\ne\bar u</span> is the disjunction of
+the coordinatewise distinctnesses. Every <span class="math inline">\bar
+y</span> with <span class="math inline">Q\bar y</span> is a tuple of
+instances of <span class="math inline">D</span> differing from <span
+class="math inline">\bar u</span> in some coordinate, so <span
+class="math inline">\Box(\bar y\ne\bar u)</span> by the necessary
+distinctness of the instances of <span class="math inline">D</span>.
+Hence <span class="math inline">\forall\bar y(Q\bar y\to\Box Z\bar
+y)</span>, and inextensibility of <span class="math inline">Q</span>
+gives <span class="math inline">Q\le Z</span>, that is <span
+class="math inline">\Box\forall\bar y(Q\bar y\to\bar y\ne\bar u)</span>,
+which is <span class="math inline">\Box\neg Q\bar u</span>. For
+identity, the first claim is the necessity of identity, a theorem of C,
+and the second is necessary distinctness. <span
+class="math inline">\square</span></p>
+<p>With the numbers and reals of <span class="math inline">\mathfrak
+R</span> for the instances of <span class="math inline">D</span>, the
+lemma covers the atomic formulas <span class="math inline">Smn</span>,
+<span class="math inline">Enx</span>, <span
+class="math inline">m=n</span> and <span class="math inline">x=y</span>
+at numbers and reals of <span class="math inline">\mathfrak R</span>.
+The term <span class="math inline">0</span> denotes a fixed number.</p>
+<p><strong>Lemma 2 (sum and product).</strong> For numbers <span
+class="math inline">m,n,k</span> of <span class="math inline">\mathfrak
+R</span>, each of <span
+class="math inline">\operatorname{Sum}(m,n,k)</span> and <span
+class="math inline">\operatorname{Prod}(m,n,k)</span> is necessary if
+true and impossible if false.</p>
+<p><em>Proof.</em> By its definition <span
+class="math inline">\operatorname{Sum}</span> holds of <span
+class="math inline">m,0,m</span>, and of <span
+class="math inline">m,n&#39;,k&#39;</span> whenever it holds of <span
+class="math inline">m,n,k</span> and <span
+class="math inline">n&#39;</span>, <span
+class="math inline">k&#39;</span> are the successors of <span
+class="math inline">n</span>, <span class="math inline">k</span>; these
+are theorems of C for any <span class="math inline">0</span> and <span
+class="math inline">S</span>. In a real number structure it is moreover
+the graph of a function on the numbers, by the recursion theorem, a
+theorem of the non-modal fragment; so necessarily it is one in <span
+class="math inline">\mathfrak R</span>. Fix <span
+class="math inline">m</span>, and let <span class="math inline">W</span>
+hold of the numbers <span class="math inline">n</span> for which some
+number <span class="math inline">k</span> has <span
+class="math inline">\Box\operatorname{Sum}(m,n,k)</span>. <span
+class="math inline">W</span> holds of <span
+class="math inline">0</span>, with <span
+class="math inline">k:=m</span>. If it holds of <span
+class="math inline">n</span> with <span class="math inline">k</span>,
+and <span class="math inline">n&#39;</span>, <span
+class="math inline">k&#39;</span> are the successors of <span
+class="math inline">n</span>, <span class="math inline">k</span>, then
+<span class="math inline">\Box Snn&#39;</span> and <span
+class="math inline">\Box Skk&#39;</span> by the persistence of <span
+class="math inline">S</span>, so <span
+class="math inline">\Box\operatorname{Sum}(m,n&#39;,k&#39;)</span>, and
+<span class="math inline">W</span> holds of <span
+class="math inline">n&#39;</span>. <span class="math inline">N</span>
+being least, <span class="math inline">W</span> holds of every number.
+So a true <span class="math inline">\operatorname{Sum}(m,n,k)</span> is
+necessary: the <span class="math inline">k_0</span> with <span
+class="math inline">\Box\operatorname{Sum}(m,n,k_0)</span> is <span
+class="math inline">k</span>, the sum being a function. And a false one
+is impossible: <span class="math inline">k_0\ne k</span>, so <span
+class="math inline">\Box\,k_0\ne k</span>, and necessarily at most one
+number is the sum. The product is the same, with the sum in place of the
+successor of <span class="math inline">k</span>. <span
+class="math inline">\square</span></p>
+<p><strong>Lemma 3 (formulas with parameters).</strong> Let <span
+class="math inline">D_1,\ldots,D_r</span> be rigid properties, and
+consider the formulas built by <span class="math inline">\neg</span>,
+<span class="math inline">\land</span>, <span
+class="math inline">\lor</span> and quantifiers <span
+class="math inline">\forall v\in D_i</span> from atomic formulas that
+are necessary if true and impossible if false at all instances of the
+<span class="math inline">D_i</span> for their variables. Every such
+formula <span class="math inline">\varphi(\bar v)</span> is necessary if
+true and impossible if false at instances <span class="math inline">\bar
+u</span> of the <span class="math inline">D_i</span>: <span
+class="math inline">\varphi(\bar u)\to\Box\varphi(\bar u)</span> and
+<span class="math inline">\neg\varphi(\bar u)\to\Box\neg\varphi(\bar
+u)</span>.</p>
+<p><em>Proof.</em> By induction on <span
+class="math inline">\varphi</span>. Negation, conjunction and
+disjunction: if <span class="math inline">\varphi</span> and <span
+class="math inline">\psi</span> are each necessary if true and
+impossible if false, so are <span
+class="math inline">\neg\varphi</span>, <span
+class="math inline">\varphi\land\psi</span> and <span
+class="math inline">\varphi\lor\psi</span>, by K; these are the steps
+nc_neg, nc_conj and nc_disj of the Lean proof of
+c5-implies-necessity-of-arithmetic, derived in C. Universal quantifier
+<span class="math inline">\forall v\in D_i\, .\,\psi(v,\bar u)</span>:
+if it holds, then by the induction hypothesis <span
+class="math inline">\forall v(D_iv\to\Box\psi(v,\bar u))</span>, and
+inextensibility of <span class="math inline">D_i</span> at <span
+class="math inline">Z:=\lambda v\, .\,\psi(v,\bar u)</span> gives <span
+class="math inline">D_i\le Z</span>, that is <span
+class="math inline">\Box\forall v(D_iv\to\psi(v,\bar u))</span>. If it
+fails, some <span class="math inline">v</span> with <span
+class="math inline">D_iv</span> has <span
+class="math inline">\neg\psi(v,\bar u)</span>; the induction hypothesis
+gives <span class="math inline">\Box\neg\psi(v,\bar u)</span> and
+persistence of <span class="math inline">D_i</span> gives <span
+class="math inline">\Box D_iv</span>, so <span
+class="math inline">\Box\exists v(D_iv\land\neg\psi(v,\bar u))</span> by
+K, which is <span class="math inline">\Box\neg\forall v\in D_i\,
+.\,\psi(v,\bar u)</span>. <span class="math inline">\square</span></p>
+<p>With <span class="math inline">N</span> and <span
+class="math inline">X</span> for the <span
+class="math inline">D_i</span>, and Lemmas 1 and 2 for the atomic
+formulas, every first-order analytical formula is necessary if true and
+impossible if false at numbers and reals of <span
+class="math inline">\mathfrak R</span>. Lemmas 1 and 3 apply in the same
+way to a rigid complete ordered field with its natural numbers, whose
+atomic formulas are those of its rigid relations; that is the case the
+Background’s lemma on real number structures and complete ordered fields
+uses.</p>
+<p><strong>Lemma 4 (categoricity).</strong> <span
+class="math inline">\Box\forall\mathfrak
+R&#39;(\operatorname{Real}_\sigma\mathfrak R&#39;\to
+(A(\mathfrak R&#39;)\leftrightarrow A(\mathfrak R)))</span>.</p>
+<p><em>Proof.</em> Any two real number structures at <span
+class="math inline">\sigma</span> are isomorphic, and isomorphic
+structures agree on every analytical sentence; both are theorems of the
+non-modal fragment of C (Background, the lemma that real number
+structures are isomorphic; Bacon’s Lemma C.3 for complete ordered
+fields, after Huntington), so their necessitations hold. Combine with
+<span class="math inline">\Box\operatorname{Real}_\sigma(\mathfrak
+R)</span> by K. <span class="math inline">\square</span></p>
+<p><strong>Proof of the implication.</strong> By Lemma 3 at the sentence
+<span class="math inline">A</span>, either <span
+class="math inline">\Box A(\mathfrak R)</span> or <span
+class="math inline">\Box\neg A(\mathfrak R)</span>. In the first case
+Lemma 4 and K give <span class="math inline">\Box\forall\mathfrak
+R&#39;(\operatorname{Real}_\sigma\mathfrak R&#39;\to A(\mathfrak
+R&#39;))</span>; in the second, the disjunct with <span
+class="math inline">\neg A</span>. <span
+class="math inline">\square</span></p>
+<p><strong>Remarks.</strong> The argument uses K, T and 4 only, the last
+two through the boxes that persistence and inextensibility carry;
+neither B, BF, Rigid Comprehension nor any choice principle. The
+rigidity of successor and membership is needed and not only that of the
+numbers and the reals: Lemma 1 for <span class="math inline">S</span>
+and <span class="math inline">E</span> is where it enters, and rigid
+numbers and reals alone could be differently related at another world.
+Barton and Goodsell’s Theorem 7 is the case in which the reals are the
+rigid properties of natural numbers, under Rigid Comprehension and their
+axiom of Infinity; the quantifier case is the same, with their rigid
+restrictor in place of the given structure’s. The second-order case,
+with the represented powers, is the write-up of
+second-order-analytic-necessitism-implies-necessity-of-second-order-analysis.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Proof: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §5.9, Theorem 7. The induction on analytical formulas, there for the reals as rigid properties of naturals under Rigid Comprehension; here the quantifier restrictor is the given rigid structure’s domain.</li>
-<li><strong>Proof: <a href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Could the truths of mathematics have been different?</a>.</strong> Bacon, Andrew (2025). Could the truths of mathematics have been different? Draft dated 9 October 2025, with online appendix; published in Philosophical Review 135(3), 2026, pp. 221–285, as cited by Barton and Goodsell. Locators refer to the draft. The full Boolean-valued construction is in appendix §B.2, pp. 7–9 of the separately paginated appendix (PDF pp. 41–43); Theorem 4.4 and its proof (Appendix C.1) and Lemma C.6 (Appendix C.2) were read directly on 19 October 2026. — Appendix C.2, Lemma C.3; Appendix C.1, Lemma C.1. Huntington’s theorem with the invariance of analytical sentences under isomorphism, which turns the non-contingency of the given structure’s truths into the schema over all real number structures.</li>
+<li><strong>Proof: Continuum Contingency.</strong> Barton, Neil, and
+Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47
+pages. Stitches a ground model of set theory to the canonical model of a
+forcing extension to show that Classicism with □Rigid Comprehension,
+□Relational Choice and an axiom of infinity is consistent with first-
+and second-order continuum contingency, together with □Atomicity at type
+t (Theorem 21) or with Recombination (Theorem 22, which refutes
+Atomicity at type t, Corollary 23); formalizes the coin-toss argument
+(Theorem 9). Read directly on 19 October 2026; locators refer to this
+draft. — §5.9, Theorem 7. The induction on analytical formulas, there
+for the reals as rigid properties of naturals under Rigid Comprehension;
+here the quantifier restrictor is the given rigid structure’s
+domain.</li>
+<li><strong>Proof: <a
+href="https://andrew-bacon.github.io/papers/Could%20mathematics%20have%20been%20different.pdf">Could
+the truths of mathematics have been different?</a>.</strong> Bacon,
+Andrew (2025). Could the truths of mathematics have been different?
+Draft dated 9 October 2025, with online appendix; published in
+Philosophical Review 135(3), 2026, pp. 221–285, as cited by Barton and
+Goodsell. Locators refer to the draft. The full Boolean-valued
+construction is in appendix §B.2, pp. 7–9 of the separately paginated
+appendix (PDF pp. 41–43); Theorem 4.4 and its proof (Appendix C.1) and
+Lemma C.6 (Appendix C.2) were read directly on 19 October 2026. —
+Appendix C.2, Lemma C.3; Appendix C.1, Lemma C.1. Huntington’s theorem
+with the invariance of analytical sentences under isomorphism, which
+turns the non-contingency of the given structure’s truths into the
+schema over all real number structures.</li>
 </ul>
 </body></html>

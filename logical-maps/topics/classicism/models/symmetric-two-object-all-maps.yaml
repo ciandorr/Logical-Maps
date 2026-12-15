@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026
   checked_by: []
   date: '2026-10-29'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, construction of 29 October 2026, in conversation with Claude Opus 5.5 (Anthropic).
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix D, p. 79 (the unsymmetric model).
@@ -37,6 +37,15 @@ settings:
     [[finite-support-two-object-all-maps]].
   sigma: top
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a map of $\mathbb N$ collapsing $0,1$ and nothing else is in $p\setminus q$, one collapsing $1,2$ and nothing else in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At $W_0$, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    Every arrow out of $W_0$ leads to $!$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every arrow leads to $!$; out of $W_1$ every arrow leads back to its identity,
+    $!\circ c_n=1_{W_1}$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
   # with it the group derives full-continuum-everywhere, and the general argument
   # second-order-analysis-full-continuum applies.
@@ -81,7 +90,39 @@ meets:
     with $h^{\prime}$ on $P$ and with $h$ on $Q$, which agree on $P\cap Q\subseteq M$, extend to an arrow, and
     there is only one arrow into $W_1$; (B2) a permutation fixing $N$ pointwise moves the finitely many points of
     $P$ outside $N$ off $Q$.'
+  no-real-number-structures-at-small-types: >-
+    At $W_1$ these types have finitely many entities: the arrows out of it are its identity and the
+    $c_n$, a symmetric proposition contains $c_n$ together with every $c_{g(n)}$, $g$ a symmetry of
+    $W_0$, there is one individual, and an entity of type $e^mt$ is determined by whether it contains
+    the one tuple tagged at the identity and by a set of orbits, under the symmetries of $W_0$, of
+    tuples $(\bar x,n)$ tagged at $c_n$, of which there are finitely many. At $W_0$ every entity is
+    symmetric and pinned down by a finite set, and Lemma 6 of the write-up analytic-necessitism-
+    instance-by-instance applies with $F_0=\varnothing$: let $F$ be finite and let a proposition $p$,
+    pinned down by $N$, be fixed by the permutations fixing $F$ pointwise; it is then pinned down by
+    $g(N)$ for each such $g$; taking $g$ with $g(N)\cap N\subseteq F$, any two maps $k,k^{\prime}$ of
+    $\mathbb N$ agreeing on $F$ are joined by a map agreeing with $k$ on $N$ and with $k^{\prime}$ on
+    $g(N)$, so $p$ is pinned down by $F$ and, being symmetric, is one of finitely many: a set of classes
+    of maps $F\to\mathbb N$ under composition with permutations, with or without the arrow into $W_1$.
+    Likewise an entity of type $e^mt$ fixed by them is pinned down by $F$, with its extension at $k$
+    invariant under the permutations fixing $k(F)$ pointwise; and the individuals fixed by them are the
+    members of $F$.
+  orbit-sequences-of-propositions-within-reach: >-
+    At $W_0$, which is reachable from $W_1$: the propositions $E_n$ ($n\ge1$) that the arrow is constant
+    on $\{0,\dots,n\}$, symmetric and pinned down by that set. Transport along a permutation $g$ carries
+    being constant on $N$ to being constant on $g(N)$, and these differ for sets $N\ne N^{\prime}$ with
+    at least two members, a map of $\mathbb N$ constant on $N$ and injective off it with other values
+    there being constant on no set not included in $N$. So $E_n$ and $E_m$ are in different orbits for
+    $n\ne m$.
 arguments:
+- id: point-cluster-mckinsey
+  fails: [mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Every world sees $!$ and a constant $k_n=c_n\circ!$. The set $\{!\}$ is a proposition, symmetric
+    because the symmetry group at $W_1$ is trivial and pinned down by the empty set; every world
+    sees it and its negation, and McKinsey fails.
 - id: barcan-at-root
   holds: [barcan-r]
   choice: free
@@ -129,8 +170,21 @@ notes: >-
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.allMapsBase
   meets:
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.allMaps_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.allMaps_crossing
+    directed-arrows: Classicism.Meta.Intensional.SymIdeal.allMaps_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.SymIdeal.allMaps_directed_everywhere
     finite-pinning: fun _ _ h => h
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.allMaps_infinitelyManyIndividuals
     transposable: Classicism.Meta.Intensional.SymIdeal.allMaps_transposable
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.allMaps_separable
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.allMaps_hullConditions
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.allMapsBase)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.allMapsBase_independentPair'
+    # integration round 3 (12 December 2026)
+    finitely-many-individuals-somewhere: Classicism.Meta.Intensional.IntegrationR3.allMapsBase_finitelyManyIndividualsSomewhere
+    infinitely-many-individuals-eventually-everywhere: Classicism.Meta.Intensional.IntegrationR3.allMaps_individualsEventuallyEverywhere
+    infinitely-many-propositions-eventually-everywhere: Classicism.Meta.Intensional.IntegrationR3.allMaps_propositionsEventuallyEverywhere
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere Classicism.Meta.Intensional.SymIdeal.allMapsBase

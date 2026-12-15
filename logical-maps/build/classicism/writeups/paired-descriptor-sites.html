@@ -327,61 +327,221 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Paired sites with finite-descriptor entrances and Stone terminals</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two independent GPT-6 researchers checked the core factorizations, finite descriptor and terminal lifts, the modal guards, and the atomicity claims..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by Two independent GPT-6 researchers checked the core
+factorizations, finite descriptor and terminal lifts, the modal guards,
+and the atomicity claims..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>Tame Rigidity.</strong> Every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>Rigid Power.</strong> If a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>Weakly Rigid Power.</strong> If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>Atoms are strong atoms.</strong> At each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>Possibility+ (signature Σ).</strong> The Possibility+ schema for the fixed nonlogical signature Sigma: for a formula P of L(Sigma) consistent with C(Sigma) whose free variables are the displayed individual variables, if those individuals are pairwise distinct and distinct from every individual denoted by a constant occurring in P, then P is possible. Include the empty tuple.</li>
-<li><strong>Well-Ordering.</strong> Every type, including e, is well-ordered by some relation.</li>
-<li><strong>¬ 5-necessities are two-hat necessary.</strong> Whatever is 5-necessary is two-hat necessary.</li>
-<li><strong>¬ Two-hat necessities are ND-necessary.</strong> Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.</li>
-<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is an atom.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>Tame Rigidity.</strong> Every weakly rigid relation,
+including a proposition, is rigid.</li>
+<li><strong>Rigid Power.</strong> If a relation is rigid, so is the
+property of being a rigid relation that entails it.</li>
+<li><strong>Weakly Rigid Power.</strong> If a relation is weakly rigid,
+so is the property of being a weakly rigid relation that entails
+it.</li>
+<li><strong>Atoms are strong atoms.</strong> At each relational type,
+every atom is a strong atom: it necessarily entails every entity of the
+type or its negation.</li>
+<li><strong>Possibility+ (signature Σ).</strong> The Possibility+ schema
+for the fixed nonlogical signature Sigma: for a formula P of L(Sigma)
+consistent with C(Sigma) whose free variables are the displayed
+individual variables, if those individuals are pairwise distinct and
+distinct from every individual denoted by a constant occurring in P,
+then P is possible. Include the empty tuple.</li>
+<li><strong>Well-Ordering.</strong> Every type, including e, is
+well-ordered by some relation.</li>
+<li><strong>¬ 5-necessities are two-hat necessary.</strong> Whatever is
+5-necessary is two-hat necessary.</li>
+<li><strong>¬ Two-hat necessities are ND-necessary.</strong> Whatever is
+two-hat necessary is ND-necessary: the distinctness-preserving modality
+agrees with its hat.</li>
+<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>The core is built from paired <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">index points</a>, in the manner of Dorr’s <a class="xref" data-xref="paired-individuals-two-object" data-default="1" href="paired-individuals-two-object.html">Paired-individuals two-object model: block-respecting maps</a>: at W the index points form countably many disjoint pairs and V adds one singleton block. The four core objects are the ordered pairs of members of {W, V}. A core arrow is a pair of functions on the corresponding sets of index points, each sending every block into a block (so a pair may collapse). Compose coordinatewise. Evaluate at (W, V), with a singleton in the second coordinate only. The index points only support relational tables; the individuals are those of the old components, and core arrows act identically on them. From every core object add <a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">absorbing</a> <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrances</a>, with all their old continuations, as follows. An entrance into each designated old point of the complete family of the finite descriptor support model (<a class="xref" data-xref="coalesced-finite-support-rigid-root" data-default="1" href="coalesced-finite-support-rigid-root.html">Coalesced sum: finite descriptor support for weakly rigid bounds</a>), its language enlarged by an auxiliary individual name and infinitely many free propositional names. Core individuals are the individual names, which each old entrance evaluates in its component. A relation has one closed <a class="xref" data-xref="descriptors-and-traces" href="../index.html#background/models/descriptors-and-traces">descriptor</a> for all its old values; the name has its own descriptor. Also add, for each point of the Stone space of the product of the complete Boolean algebras chosen in the proofs, an entrance to the full one-world model with a single individual (a <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">Stone catalogue</a>); a relation has a locally constant section into the finite terminal type. There are no further entrances. A core relational value has an arbitrary table of <a class="xref" data-xref="core-and-stages" href="../index.html#background/models/core-and-stages">extensions at core arrows</a> with a finite <a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">pin</a> of source index points, together with its whole values at the entrances, all parts independent. Core transport precomposes the table and fixes the entrance values. Use one public proposition name, with its old interpretation, constant core extensions and constant values at the other entrances.</p>
-<p>The core and Stone terminals of <a class="xref" data-xref="stone-terminals-paired-sites" data-default="1" href="stone-terminals-paired-sites.html">Two-coordinate paired sites with a signature-definable entrance and Stone terminals</a>, with the single old entrance replaced by the complete family of <a class="xref" data-xref="coalesced-finite-support-rigid-root" data-default="1" href="coalesced-finite-support-rigid-root.html">Coalesced sum: finite descriptor support for weakly rigid bounds</a>.</p>
-<p><em>A member of the group Paired index points with absorbing entrances, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>The core is built from paired
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">index
+points</a>, in the manner of Dorr’s
+<a class="xref" data-xref="paired-individuals-two-object" data-default="1" href="paired-individuals-two-object.html">Paired-individuals
+two-object model: block-respecting maps</a>: at W the index points form
+countably many disjoint pairs and V adds one singleton block. The four
+core objects are the ordered pairs of members of {W, V}. A core arrow is
+a pair of functions on the corresponding sets of index points, each
+sending every block into a block (so a pair may collapse). Compose
+coordinatewise. Evaluate at (W, V), with a singleton in the second
+coordinate only. The index points only support relational tables; the
+individuals are those of the old components, and core arrows act
+identically on them. From every core object add
+<a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">absorbing</a>
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrances</a>,
+with all their old continuations, as follows. An entrance into each
+designated old point of the complete family of the finite descriptor
+support model
+(<a class="xref" data-xref="coalesced-finite-support-rigid-root" data-default="1" href="coalesced-finite-support-rigid-root.html">Coalesced
+sum: finite descriptor support for weakly rigid bounds</a>), its
+language enlarged by an auxiliary individual name and infinitely many
+free propositional names. Core individuals are the individual names,
+which each old entrance evaluates in its component. A relation has one
+closed
+<a class="xref" data-xref="descriptors-and-traces" href="../index.html#background/models/descriptors-and-traces">descriptor</a>
+for all its old values; the name has its own descriptor. Also add, for
+each point of the Stone space of the product of the complete Boolean
+algebras chosen in the proofs, an entrance to the full one-world model
+with a single individual (a
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">Stone
+catalogue</a>); a relation has a locally constant section into the
+finite terminal type. There are no further entrances. A core relational
+value has an arbitrary table of
+<a class="xref" data-xref="core-and-stages" href="../index.html#background/models/core-and-stages">extensions
+at core arrows</a> with a finite
+<a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">pin</a>
+of source index points, together with its whole values at the entrances,
+all parts independent. Core transport precomposes the table and fixes
+the entrance values. Use one public proposition name, with its old
+interpretation, constant core extensions and constant values at the
+other entrances.</p>
+<p>The core and Stone terminals of
+<a class="xref" data-xref="stone-terminals-paired-sites" data-default="1" href="stone-terminals-paired-sites.html">Two-coordinate
+paired sites with a signature-definable entrance and Stone
+terminals</a>, with the single old entrance replaced by the complete
+family of
+<a class="xref" data-xref="coalesced-finite-support-rigid-root" data-default="1" href="coalesced-finite-support-rigid-root.html">Coalesced
+sum: finite descriptor support for weakly rigid bounds</a>.</p>
+<p><em>A member of the group Paired index points with absorbing
+entrances, which supplies this definition with the record’s settings,
+and the arguments marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-mathematical-possibilism.">Holds Mathematical Possibilism.</h3>
-<p>The complete old components witness each eligible individual tuple. Core extensions are unrestricted at the identity. The old descriptor bound precedes the choice of catalogue and the ordinal testers have full old values, so each revised-small algebra occurs as a principal interval.</p>
-<p><em>Write-up: <a href="paired-sites-with-finite-descriptor-support.html">paired-sites-with-finite-descriptor-support</a>. Address: <code>paired-descriptor-sites#possible-mathematics</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-tame-rigidity-rigid-power-weakly-rigid-power.">Holds Tame Rigidity, Rigid Power, Weakly Rigid Power.</h3>
-<p>Weak bounds have finite old descriptor support, extensions at core arrows given by their finite-pin hulls and clopen terminal fibres given by the closure of the realized tuples. Core transports preserve all exit projections. A suitable surjection lifts the core rigid subrelations. Finite unions of haecceities and the finite intersection of dense open tuple fibres cover the old and terminal subrelations.</p>
-<p><em>Write-up: <a href="paired-sites-with-finite-descriptor-support.html">paired-sites-with-finite-descriptor-support</a>. Address: <code>paired-descriptor-sites#lifting-powers</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-atoms-are-strong-atoms.">Holds Atoms are strong atoms.</h3>
-<p>The core and old factors are atomless; every atom is a singleton terminal tuple on an isolated Stone point and is strong.</p>
-<p><em>Write-up: <a href="paired-sites-with-finite-descriptor-support.html">paired-sites-with-finite-descriptor-support</a>. Address: <code>paired-descriptor-sites#atom-transport</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-possibility-signature-σ.">Holds Possibility+ (signature Σ).</h3>
-<p>At the entrance to the signature-definable point the individual carrier and named individual values are preserved. Every eligible tuple retains its old possibility witness by composition, including the empty-tuple instances. With the descriptor family, the complete old components witness each eligible individual tuple; with the Cantor copies, each old entrance preserves the individual tuple and public signature interpretation.</p>
-<p><em>Write-up: <a href="stone-terminals-paired-sites.html">stone-terminals-paired-sites</a>. From the group </em>Paired index points with absorbing entrances<em>, shared argument <code>paired-sites-with-absorbing-exits#inherited-possibilities</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-mathematical-possibilism.">Holds Mathematical
+Possibilism.</h3>
+<p>The complete old components witness each eligible individual tuple.
+Core extensions are unrestricted at the identity. The old descriptor
+bound precedes the choice of catalogue and the ordinal testers have full
+old values, so each revised-small algebra occurs as a principal
+interval.</p>
+<p><em>Write-up: <a
+href="paired-sites-with-finite-descriptor-support.html">paired-sites-with-finite-descriptor-support</a>.
+Address: <code>paired-descriptor-sites#possible-mathematics</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-tame-rigidity-rigid-power-weakly-rigid-power.">Holds Tame
+Rigidity, Rigid Power, Weakly Rigid Power.</h3>
+<p>Weak bounds have finite old descriptor support, extensions at core
+arrows given by their finite-pin hulls and clopen terminal fibres given
+by the closure of the realized tuples. Core transports preserve all exit
+projections. A suitable surjection lifts the core rigid subrelations.
+Finite unions of haecceities and the finite intersection of dense open
+tuple fibres cover the old and terminal subrelations.</p>
+<p><em>Write-up: <a
+href="paired-sites-with-finite-descriptor-support.html">paired-sites-with-finite-descriptor-support</a>.
+Address: <code>paired-descriptor-sites#lifting-powers</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-atoms-are-strong-atoms.">Holds Atoms are strong
+atoms.</h3>
+<p>The core and old factors are atomless; every atom is a singleton
+terminal tuple on an isolated Stone point and is strong.</p>
+<p><em>Write-up: <a
+href="paired-sites-with-finite-descriptor-support.html">paired-sites-with-finite-descriptor-support</a>.
+Address: <code>paired-descriptor-sites#atom-transport</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-possibility-signature-σ.">Holds Possibility+ (signature
+Σ).</h3>
+<p>At the entrance to the signature-definable point the individual
+carrier and named individual values are preserved. Every eligible tuple
+retains its old possibility witness by composition, including the
+empty-tuple instances. With the descriptor family, the complete old
+components witness each eligible individual tuple; with the Cantor
+copies, each old entrance preserves the individual tuple and public
+signature interpretation.</p>
+<p><em>Write-up: <a
+href="stone-terminals-paired-sites.html">stone-terminals-paired-sites</a>.
+From the group </em>Paired index points with absorbing entrances<em>,
+shared argument
+<code>paired-sites-with-absorbing-exits#inherited-possibilities</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h3 id="holds-well-ordering.">Holds Well-Ordering.</h3>
-<p>Every current graph is admitted: choose it as the extension on every core arrow into the current target and empty extensions elsewhere. Apply this to an external well-order of the current domain.</p>
-<p><em>Write-up: <a href="stone-terminals-paired-sites.html">stone-terminals-paired-sites</a>. From the group </em>Paired index points with absorbing entrances<em>, shared argument <code>paired-sites-with-absorbing-exits#current-graphs</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-5-necessities-are-two-hat-necessary.">Fails 5-necessities are two-hat necessary.</h3>
-<p>Use the proposition true on exits and at core targets with no first-coordinate singleton. Inclusion into a target with that singleton defeats every two-hat guard, by returning the singleton to a fresh pair outside the next test’s pin. Every current proposition two-hat necessarily admits a pin omitting that singleton wherever it exists, because a return fixing both partners prevents collapse onto the singleton. The Barcan formula for 5-necessity gives the desired universal. The paired-site tests and their decisive returns use only core arrows, while their guards vanish at every exit.</p>
-<p><em>Write-up: <a href="stone-terminals-paired-sites.html">stone-terminals-paired-sites</a>. From the group </em>Paired index points with absorbing entrances<em>, shared argument <code>paired-sites-with-absorbing-exits#five-and-two-hat</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-two-hat-necessities-are-nd-necessary.">Fails Two-hat necessities are ND-necessary.</h3>
-<p>Use the proposition true on exits and at targets with a second-coordinate singleton. A loop guard fixes that singleton. If it maps into a pair, returning it collapses the pair, so a true test fixing both members defeats distinctness-preserving possibility of the guard. To defeat any ND guard, send the singleton into a fresh pair outside its pin and collapse the pair back. These tests and returns use core arrows only.</p>
-<p><em>Write-up: <a href="stone-terminals-paired-sites.html">stone-terminals-paired-sites</a>. From the group </em>Paired index points with absorbing entrances<em>, shared argument <code>paired-sites-with-absorbing-exits#two-hat-and-nd</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-self-atoms-are-atoms-type-t-atomicity-type-t.">Fails Self-atoms are atoms (type t), Atomicity (type t).</h3>
-<p>The isolated unit of the complete atomless regular-open Cantor algebra factor has no atom below it. Wherever it holds it is top at a full two-valued terminal, so it gives a nonzero self-atom interval without any atom below its unit.</p>
-<p><em>Write-up: <a href="stone-terminals-paired-sites.html">stone-terminals-paired-sites</a>. From the group </em>Paired index points with absorbing entrances<em>, shared argument <code>paired-sites-with-absorbing-exits#terminal-self-atom</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<p>Every current graph is admitted: choose it as the extension on every
+core arrow into the current target and empty extensions elsewhere. Apply
+this to an external well-order of the current domain.</p>
+<p><em>Write-up: <a
+href="stone-terminals-paired-sites.html">stone-terminals-paired-sites</a>.
+From the group </em>Paired index points with absorbing entrances<em>,
+shared argument
+<code>paired-sites-with-absorbing-exits#current-graphs</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-5-necessities-are-two-hat-necessary.">Fails 5-necessities
+are two-hat necessary.</h3>
+<p>Use the proposition true on exits and at core targets with no
+first-coordinate singleton. Inclusion into a target with that singleton
+defeats every two-hat guard, by returning the singleton to a fresh pair
+outside the next test’s pin. Every current proposition two-hat
+necessarily admits a pin omitting that singleton wherever it exists,
+because a return fixing both partners prevents collapse onto the
+singleton. The Barcan formula for 5-necessity gives the desired
+universal. The paired-site tests and their decisive returns use only
+core arrows, while their guards vanish at every exit.</p>
+<p><em>Write-up: <a
+href="stone-terminals-paired-sites.html">stone-terminals-paired-sites</a>.
+From the group </em>Paired index points with absorbing entrances<em>,
+shared argument
+<code>paired-sites-with-absorbing-exits#five-and-two-hat</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-two-hat-necessities-are-nd-necessary.">Fails Two-hat
+necessities are ND-necessary.</h3>
+<p>Use the proposition true on exits and at targets with a
+second-coordinate singleton. A loop guard fixes that singleton. If it
+maps into a pair, returning it collapses the pair, so a true test fixing
+both members defeats distinctness-preserving possibility of the guard.
+To defeat any ND guard, send the singleton into a fresh pair outside its
+pin and collapse the pair back. These tests and returns use core arrows
+only.</p>
+<p><em>Write-up: <a
+href="stone-terminals-paired-sites.html">stone-terminals-paired-sites</a>.
+From the group </em>Paired index points with absorbing entrances<em>,
+shared argument
+<code>paired-sites-with-absorbing-exits#two-hat-and-nd</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-self-atoms-are-atoms-type-t-atomicity-type-t.">Fails
+Self-atoms are atoms (type t), Atomicity (type t).</h3>
+<p>The isolated unit of the complete atomless regular-open Cantor
+algebra factor has no atom below it. Wherever it holds it is top at a
+full two-valued terminal, so it gives a nonzero self-atom interval
+without any atom below its unit.</p>
+<p><em>Write-up: <a
+href="stone-terminals-paired-sites.html">stone-terminals-paired-sites</a>.
+From the group </em>Paired index points with absorbing entrances<em>,
+shared argument
+<code>paired-sites-with-absorbing-exits#terminal-self-atom</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, paired-site lifting with finite descriptor support and a Stone catalogue, 27 November 2026.</li>
-<li><strong>Dorr and Astra, Oct</strong> — Cian Dorr’s paired-individuals model and the lifting proof of GPT-6 Astra, prompted by Cian Dorr, October 2026.</li>
+<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, paired-site lifting with finite descriptor
+support and a Stone catalogue, 27 November 2026.</li>
+<li><strong>Dorr and Astra, Oct</strong> — Cian Dorr’s
+paired-individuals model and the lifting proof of GPT-6 Astra, prompted
+by Cian Dorr, October 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/paired-descriptor-sites.yaml</code>
+Record:
+<code>topics/classicism/models/paired-descriptor-sites.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendices D and E.</li>
 </ul>
 </body></html>

@@ -4,10 +4,13 @@ import Classicism.Principles.Extensionality
 import Classicism.Principles.Lattice
 import Classicism.Principles.Instances
 import Classicism.Principles.Comprehension
+import Classicism.Principles.Rigidity
 import Classicism.Principles.Choice
 import Classicism.Principles.Infinity
 import Classicism.Principles.Schematic
 import Classicism.Principles.Arithmetic
+-- cloud/l1-principles (11 December 2026)
+import Classicism.Principles.AdvancedModal
 
 /-!
 # Principle statements
@@ -24,10 +27,12 @@ One definition per principle of the map with a shallow statement, named as the m
 | `Principles/Lattice.lean` | `lattice`: Atomicity, Boolean Completeness, Actuality, Strong Atomicity |
 | `Principles/Instances.lean` | `instances`: the principles at `t` kept beside their general forms |
 | `Principles/Comprehension.lean` | `comprehension`: the comprehension principles |
+| `Principles/Rigidity.lean` | `rigidity`: Finite Rigidity and its variants (Tame Rigidity, Rigid Power and the rest of the category are in `Comprehension.lean`) |
 | `Principles/Choice.lean` | `choice`: Choice, Plenitude, Transversals |
 | `Principles/Infinity.lean` | `infinity`: the Axioms of Infinity and Possible Infinity |
 | `Principles/Schematic.lean` | `schematic`: Truths are ND-necessary |
 | `Principles/Arithmetic.lean` | `mathematical-contingency`: Arithmetic Necessitism |
+| `Principles/AdvancedModal.lean` | `advanced-modal`: McKinsey, .2, .3 (Grz and Irrecoverability are in `Coarse.lean`) |
 
 The sentence schemas, the map's other `schematic` principles and its `signature` ones, are
 not shallow statements: they are defined in the object language, in `Syntax/`.

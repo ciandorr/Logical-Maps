@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026
   checked_by: []
   date: '2026-09-17'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, §3.5, p. 59, fifth paragraph and n. 81;
   p. 61.
@@ -27,6 +27,15 @@ purpose: >-
   sees a world that sees it back by a retraction, together with an idempotent loop at the second
   object.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and $h=h\circ1$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ the arrows are $1$ and $h$; out of $W_1$, $1$, $j$ and $k=h\circ j$, with $j=j\circ k$.
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: $j\circ h=1$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees the identity; out of $W_1$ every arrow leads to $j$ ($j\circ
+    k=j$).
   boundedly-many-propositions: >-
     $W_0$ has four propositions and $W_1$ eight, and there is no other object.
   fixed-arrow: >-
@@ -56,7 +65,16 @@ meets:
   noninvertible-retracted-arrow: $h$ is retracted by $j$ but $h\circ j=k\ne 1_{W_1}$.
   trivial-isomorphisms-everywhere: Out of $W_0$ only the identity is invertible; out of $W_1$, $j$ has
     no inverse and $k$ is a non-identity idempotent.
-arguments: []
+arguments:
+- id: second-object-irrecoverability
+  fails: [necessary-irrecoverability]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-10'
+  text: >-
+    The world $h$ ends at $W_1$, where Irrecoverability fails ([[full-two-object-retract-at-w1]]); a
+    closed sentence holds at $h$ just when it holds at the identity of $W_1$. So Irrecoverability is
+    not necessary, although it holds here, B holding.
 notes: The cited construction is a model of the map’s relational-type framework. The description identifies
   its evaluation point; construction and verification are given at the PDF locations in References. Only
   the type-t ND assertion is recorded. Everything that implies these fails with them.
@@ -128,6 +146,10 @@ lean:
   model: Classicism.Meta.Intensional.FullActionModels.retract
   is_model: Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _
   meets:
+    comparable-arrows: Classicism.Meta.Intensional.FullActionModels.retract_comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.FullActionModels.retract_comparable_everywhere
+    directed-arrows: Classicism.Meta.Intensional.FullActionModels.retract_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.FullActionModels.retract_directed_everywhere
     nonepic-arrow: Classicism.Meta.Intensional.FullActionModels.retract_nonepic
     returning-arrow: Classicism.Meta.Intensional.FullActionModels.retract_returning
     coherent-retractions: Classicism.Meta.Intensional.FullActionModels.retract_coherent
@@ -143,3 +165,16 @@ lean:
     extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full
       _)
     one-individual: Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere'
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
+    boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.retract_finitelyManyArrowsEverywhere)'
+    fixed-arrow: 'Classicism.Meta.Intensional.R2Meets.retract_fixedArrow'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.FullActionModels.retract) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.retract_nonidentity)'
+    # integration round 3 (12 December 2026)
+    comparable-free-arrows-everywhere: Classicism.Meta.Intensional.IntegrationR3.retract_comparableFreeArrowsEverywhere
+    uniquely-factored-free-arrows-everywhere: Classicism.Meta.Intensional.IntegrationR3.retract_uniquelyFactoredFreeArrowsEverywhere

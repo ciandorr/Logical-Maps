@@ -18,6 +18,7 @@
 - **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **Finite Inextensibility.** Every inextensible relation, including a proposition, is finite.
 - **¬ Tame Rigidity.** Every weakly rigid relation, including a proposition, is rigid.
 - **¬ Inextensible Comprehension.** Every relation, including a proposition, is coextensive with a inextensible one.
 - **¬ □Weak Rigid Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a weakly rigid one.
@@ -36,6 +37,7 @@
 - **¬ Non-contingency of the Continuum Hypothesis.** Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type $\sigma$.
 - **¬ Necessity of Analysis.** Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each first-order analytical sentence.
 - **¬ Atomicity (type t).** Every non-bottom proposition has an atom below it.
+- **¬ □Finite Inextensibility.** Necessarily, every inextensible relation, including a proposition, is finite.
 
 ## Definition
 
@@ -74,6 +76,12 @@ Singleton individuals bound the inexact ordinals by finitely many uniform extens
 The forcing coordinate contains an atomless scalar interval. The ground and forcing site disagree on CH and on the analytical assertion that every real is constructible. Both have real structures at the scalar sort.
 
 *Write-up: [principal-entrances-with-an-ultrafilter-return](principal-entrances-with-an-ultrafilter-return.html). From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#cohen-analysis`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds Finite Inextensibility. Fails □Finite Inextensibility.
+
+Every inextensible root relation has internally finite extension, as the arguments for the root's comprehension verdicts show (write-ups [[principal-entrances-with-generic-returns]], "Local completeness, selection and weak rigidity", and [[principal-entrances-with-an-ultrafilter-return]], "Rigid bounds and Gallin comprehension"); so every inextensible relation is [[finite-relations|finite]] at the root. At a site, by contrast, a relation with any internal actual extension and bottom return is inextensible, its proper transports being bottom. Take an internally infinite actual extension, such as all the site's propositions: the site's domains hold a relation with each internal actual extension, among them a property of cardinalities true of just those that hold only of relations with finite extension, which refutes every finite count of the relation there. A site is an entrance from the root, so Finite Inextensibility is not necessary.
+
+*From the group *Principal entrances with ultrapower returns*, shared argument `principal-entrances#finite-inextensible-root-relations`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.*
 
 
 ## Sources

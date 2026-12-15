@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026
   checked_by: []
   date: '2026-09-17'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix D, Proposition D.5, part 1, pp.
   74–76; p. 79 (No Pure Contingency).
@@ -33,6 +33,8 @@ settings:
   sigma: top
 
 meets:
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}$: after any permutation come one fixing $0$ and one moving it.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -243,7 +245,22 @@ lean:
   model: Classicism.Meta.Intensional.Perms.model
   param: Equiv.Perm ℕ
   meets:
+    split-by-a-point: Classicism.Meta.Intensional.Monoids.perm_split
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Equiv.Perm ℕ)
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Equiv.Perm ℕ)
+    infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Equiv.Perm ℕ)'
+    infinitely-many-individuals: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Equiv.Perm ℕ)'
+    infinitely-many-propositions: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Equiv.Perm ℕ)'
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.perm_noLeastPinnedCover
+    evens-avoidable: Classicism.Meta.Intensional.Monoids.perm_evensAvoidable
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.permFS_independentPair'
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _
   is_model: Classicism.Meta.Intensional.Perms.model_isModel
   verdicts:
   - holds: distinctness-necessary-r

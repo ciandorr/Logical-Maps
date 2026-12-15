@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026
   checked_by: []
   date: '2026-10-29'
-  lean: none
+  lean: stated
 sources:
 - >-
   OpenAI Codex (GPT-6), prompted by Daniel Kodsi, Admissible replacement witnesses for four completeness
@@ -42,6 +42,16 @@ purpose: >-
   algebra at $W_0$ atomic while [[boolean-completeness-t]] still fails: with current ND and □Strong
   Actuality, it separates [[atomicity-t]] from Boolean Completeness at type $t$.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and the $f_j$, with $f_i=e_i\circ f_j$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ as in comparable-arrows; out of $W_1$ the arrows are $1$, $\pi$ and the $e_j=f_j\circ\pi$, with $\pi=\pi\circ e_j$ and $e_i=e_i\circ e_j$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees the identity; out of $W_1$ every arrow leads to $\pi$.
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: $\pi\circ f_j=1$.
+  split-by-a-point: >-
+    $a=0$, $E=\{(0,0)\}$: after any arrow come $f_*$ and $f_0$, which sends $0$ to $(0,1)$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -105,6 +115,17 @@ meets:
   actual-world-pinned: >-
     The identity is the only arrow from $W_0$ to itself, so its singleton is pinned down by
     $\varnothing$: pinning compares only arrows with the same codomain.
+  countably-many-propositions-everywhere: >-
+    At $W_0$ the arrows are the identity and the sections $f_j$, and at $W_1$ the identity, the $e_j$
+    and $\pi$: countably many, and a finite set of points sees only finitely many restrictions of them.
+    A proposition is given by a finite set of points and a set of restrictions of arrows to it, so the
+    propositions at each object are countable, and an enumeration of these finite data gives one of the
+    propositions without repetition. They are infinitely many: the propositions $\{f_n\}$ at $W_0$ and
+    $\{e_n\}$ at $W_1$, that the arrow sends $n$, or $(n,0)$, to $(n,1)$, are pairwise distinct.
+  countably-many-individuals-everywhere:
+    when: {individuals: own}
+    text: >-
+      The individuals are $\mathbb N$ at $W_0$ and $\mathbb N\times\{0,1\}$ at $W_1$.
 arguments:
 - when: {individuals: own}
   id: current-distinctness

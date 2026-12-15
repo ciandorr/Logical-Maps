@@ -1,6 +1,6 @@
 id: rigid-rigidity-r
 name: Rigid Rigidity
-category: comprehension
+category: rigidity
 statement: Being rigid is a rigid property of relations, including propositions.
 formal: $\operatorname{Rigid}(\lambda X^{\bar\sigma t}\, .\,\operatorname{Rigid}(X))$
 date: '2026-10-10'

@@ -16,8 +16,14 @@
 - **□Truths are ND-necessary.** Necessarily, every truth is ND-necessary. In C this is the identity $\Box_{\ne}=\lambda p\, .\,p$.
 - **□Persistent Comprehension.** Necessarily, every relation, including a proposition, is coextensive with a persistent one.
 - **Necessity of Second-Order Analysis.** Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type $\sigma$ and each second-order analytical sentence.
+- **Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
+- **□Grz.** Necessarily, every truth could be true and necessarily impossible if false.
 - **Relational Choice.** Every serial binary relation has a functional subrelation.
 - **Actuality.** There is a true proposition that entails every true proposition.
+- **.3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **□.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **.2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
+- **□.2.** Necessarily, whatever is possibly necessary is necessarily possible.
 - **Truths are ND-necessary.** Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.
 - **□Axiom of Infinity (type e).** Necessarily, there are not finitely many individuals.
 - **¬ Modalized Relational Choice.** Every necessarily serial relation is entailed by a necessarily functional relation.
@@ -113,6 +119,18 @@ At the root real number structures are standard, root extensions being arbitrary
 
 *Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:* Re-argued for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The swaps act trivially on a structure because each fixes its zero and preserves its successor and membership; the argument had been that each is an automorphism of a complete ordered field. The verdict is unchanged.
 
+### Holds Grz.
+
+Let $p$ be true at the root. If no $\neg p$-world after the root is followed by a $p$-world, the root itself witnesses Grz. Otherwise some $p$-world $z$ follows a $\neg p$-world, and $z$ lies in a component $C$, the root being after no other world. Grz holds at the point of $C$ and is necessary there *de re* (the first part of barcan-t-and-grz-imply-necessary-grz uses no BF), so it holds at $z$ for the transport of $p$: some world after $z$ has $p\land\Box(\neg p\to\Box\neg p)$, read in $C$, and so read at the root, which sees it. Grz holds at the root whatever the components' frames.
+
+*From the group *Coalesced sums*, shared argument `coalesced-sums#components-grz-root`. It requires that The root's only arrow to itself is its identity; every other arrow out of it is an entrance into a component followed by an arrow of that component; no arrow returns to the root. A root proposition holds at such an arrow just when its transport along the entrance, a proposition of the component, holds at the component arrow. Here: Definition E.2: the root has only its identity loop, every other arrow out of it is a distinguished arrow followed by a component arrow, and the components have no arrows back; a root entity is its actual extension with its transports. It requires that Grz holds at the point of each component that its entrance reaches. Here: The one component is a one-world Henkin model. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □Grz.
+
+By components-grz-root, through T at each component, Grz holds at the root; every other world lies in a component, where □Grz gives it. So Grz is necessary.
+
+*From the group *Coalesced sums*, shared argument `coalesced-sums#components-necessary-grz-root`. It requires that The root's only arrow to itself is its identity; every other arrow out of it is an entrance into a component followed by an arrow of that component; no arrow returns to the root. A root proposition holds at such an arrow just when its transport along the entrance, a proposition of the component, holds at the component arrow. Here: Definition E.2: the root has only its identity loop, every other arrow out of it is a distinguished arrow followed by a component arrow, and the components have no arrows back; a root entity is its actual extension with its transports. It requires that □Grz holds at the point of each component that its entrance reaches. Here: The one component is a one-world Henkin model. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
 ### Holds Relational Choice.
 
 The functionality of a subrelation is evaluated at the root’s identity arrow only, while the subrelation condition is boxed; so for a serial root relation take the subrelation whose root component is a functional choice from the root component, by choice in the metatheory, and whose component parts are empty. Where some component refutes Relational Choice at its root, as when the components are complete for C, its necessitation fails.
@@ -128,6 +146,30 @@ The singleton root proposition witnesses Actuality.
 *Source: Classicism, Appendix E, p. 83. From the group *Coalesced sums*, shared argument `coalesced-sums#actuality-singleton-root`. It requires that The actual-world proposition $a$ is in the domain and entails every truth, and no world outside $a$ sees a world in $a$. Here: The singleton root proposition, true at the root's identity arrow and nowhere in a component, is in the domain and entails every truth; the components have no arrows back to the root (Classicism, Appendix E, p. 83, on the distinctness-preserving collapse). By Andrew Bacon and Cian Dorr, 2026-09-17.*
 
 *Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr's direction:* The three members' versions stated once.
+
+### Holds .3.
+
+Suppose $\Box p\land\neg q$ holds at an arrow $h$ and $\Box q\land\neg p$ at $h^{\prime}$. They are comparable; if $h^{\prime}=m\circ h$, then $\Box p$ at $h$ gives $p$ at $h^{\prime}$, and if $h=m\circ h^{\prime}$, then $\Box q$ at $h^{\prime}$ gives $q$ at $h$. Either way a contradiction, so the no-branching form of .3 holds. No fullness is needed.
+
+*General argument `arguments/comparable-dot-three`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object are comparable: $h^{\prime}=m\circ h$ or $h=m\circ h^{\prime}$ for some arrow $m$. Here: The arrows out of the root are its identity and the distinguished arrow into $H$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds □.3.
+
+The argument comparable-dot-three at the identity of every reachable object gives .3 there, so .3 is necessary.
+
+*General argument `arguments/comparable-necessary-dot-three`. It requires that At every object reachable from the evaluation point, any two arrows out of it are comparable, one a left multiple of the other. Here: Out of the root, its identity and the arrow into $H$; out of $H$ only its identity. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds .2.
+
+Suppose $\Box p$ holds at an arrow $h$, so $p$ holds at every $m\circ h$. Every arrow $h^{\prime}$ has a later world $m^{\prime}\circ h^{\prime}=m\circ h$ in common with $h$, at which $p$ holds; so $\Box\Diamond p$ holds at the evaluation point. This is .2, and no fullness is needed.
+
+*General argument `arguments/directed-dot-two`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object have a common later world: $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Every arrow out of the root leads to the arrow into $H$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
+
+### Holds □.2.
+
+The argument directed-dot-two at the identity of every reachable object gives .2 there, so .2 is necessary.
+
+*General argument `arguments/directed-necessary-dot-two`. It requires that At every object reachable from the evaluation point, any two arrows $h,h^{\prime}$ out of it have a common later world, $m\circ h=m^{\prime}\circ h^{\prime}$ for some arrows $m,m^{\prime}$. Here: Out of the root every arrow leads to the arrow into $H$; $H$ has one arrow. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Holds Truths are ND-necessary.
 

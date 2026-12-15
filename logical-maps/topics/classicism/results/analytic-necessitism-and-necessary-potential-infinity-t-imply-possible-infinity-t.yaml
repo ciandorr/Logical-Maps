@@ -11,7 +11,7 @@ certificate:
   checked_by:
   - A second OpenAI Codex (GPT-6) researcher independently checked the finite-family induction and the modal scopes, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, applying finite conjunctions at an accessible point to the possible-Actuality criterion for Arithmetic Necessitism.
 - Zachary Goodsell's implication from Potential Infinity with weakly inextensible numbers to Possible Infinity at propositional type.

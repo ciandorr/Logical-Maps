@@ -327,60 +327,218 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Free witness words over diagonal ultrapowers [nonstandard arithmetic and changed CH]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two independent OpenAI Codex (GPT-6) researchers checked the named witnesses, terminal finiteness, rigid-power lift and arithmetic settings..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by Two independent OpenAI Codex (GPT-6) researchers
+checked the named witnesses, terminal finiteness, rigid-power lift and
+arithmetic settings..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Possibly Witnessed Possibility.</strong> For pure formulas P with free variables among a finite tuple x and distinct matching constants c, a possible witness to P entails that P at those constants is possible. Equivalently, P necessary at the constants is necessary universally.</li>
-<li><strong>□Strong Atomicity.</strong> Necessarily, at each relational type, every possible entity (one distinct from bottom) is entailed by a strong atom: a possible entity that necessarily entails every entity of the type or its negation.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth is ND-necessary. In C this is the identity <span class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
-<li><strong>□Boolean Completeness (type t).</strong> Necessarily, every property of propositions has a greatest lower bound.</li>
-<li><strong>□BF (type t).</strong> Necessarily, if every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a relation that is necessarily a well-order of it.</li>
-<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>□Inextensible Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with an inextensible one.</li>
-<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ BF (relational types).</strong> The Barcan Formula at every relational type, that is, at every type other than e.</li>
-<li><strong>¬ Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Tame Rigidity.</strong> Every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>¬ Countable Boolean Completeness.</strong> Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type <span class="math inline">\sigma</span> when it injects into the finite cardinalities of properties of type <span class="math inline">\sigma</span>; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Weak Rigid Comprehension.</strong> Every relation, including a proposition, is coextensive with a weakly rigid one, that is, with one that is weakly persistent and weakly inextensible.</li>
-<li><strong>¬ Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Necessity of Analysis.</strong> Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each first-order analytical sentence.</li>
-<li><strong>¬ Non-contingency of the Continuum Hypothesis.</strong> Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Possibly Witnessed Possibility.</strong> For pure formulas P
+with free variables among a finite tuple x and distinct matching
+constants c, a possible witness to P entails that P at those constants
+is possible. Equivalently, P necessary at the constants is necessary
+universally.</li>
+<li><strong>□Strong Atomicity.</strong> Necessarily, at each relational
+type, every possible entity (one distinct from bottom) is entailed by a
+strong atom: a possible entity that necessarily entails every entity of
+the type or its negation.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth
+is ND-necessary. In C this is the identity <span
+class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
+<li><strong>□Boolean Completeness (type t).</strong> Necessarily, every
+property of propositions has a greatest lower bound.</li>
+<li><strong>□BF (type t).</strong> Necessarily, if every proposition
+necessarily has a property, then necessarily every proposition has
+it.</li>
+<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a
+relation that is necessarily a well-order of it.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>□Inextensible Comprehension.</strong> Necessarily, every
+relation, including a proposition, is coextensive with an inextensible
+one.</li>
+<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid,
+so is the property of being a rigid relation that entails it.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ BF (relational types).</strong> The Barcan Formula at
+every relational type, that is, at every type other than e.</li>
+<li><strong>¬ Arithmetic Necessitism.</strong> Given that necessarily
+zero is not a successor and successor is injective on numbers, the
+numbers at <span class="math inline">\sigma</span> form a rigid
+property. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Tame Rigidity.</strong> Every weakly rigid relation,
+including a proposition, is rigid.</li>
+<li><strong>¬ Countable Boolean Completeness.</strong> Every countable
+property of entities of a relational type has a least upper bound in
+that type, where a property is countable relative to a type <span
+class="math inline">\sigma</span> when it injects into the finite
+cardinalities of properties of type <span
+class="math inline">\sigma</span>; one instance for each <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Weak Rigid Comprehension.</strong> Every relation,
+including a proposition, is coextensive with a weakly rigid one, that
+is, with one that is weakly persistent and weakly inextensible.</li>
+<li><strong>¬ Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Necessity of Analysis.</strong> Every first-order
+analytical sentence is either true in every real number structure in
+every possible world or false in every real number structure in every
+possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each first-order analytical
+sentence.</li>
+<li><strong>¬ Non-contingency of the Continuum Hypothesis.</strong>
+Either necessarily every real number structure satisfies the continuum
+hypothesis, or necessarily every real number structure falsifies it:
+that every subproperty of the continuum either injects into the natural
+numbers or is in bijection with the continuum. One sentence for each
+type <span class="math inline">\sigma</span>.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Form the external ultrapower <span class="math inline">{}^*H</span> of the ground classical hierarchy <span class="math inline">H</span> over a free ultrafilter on the naturals, and make it a one-world <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminal</a>; its <em>diagonal</em> entities are the images of entities of <span class="math inline">H</span> under the diagonal embedding. Each object of the base (a <em>position</em>) has an attached <em>middle point</em>, an object between it and the terminal, at which a relational entity has an unrestricted actual extension and an unrestricted whole value at the terminal (any entity of <span class="math inline">{}^*H</span>). At a position, give a relational entity independent unrestricted current and middle-point extensions and a diagonal whole value at the terminal. Individuals at positions and middle points agree and transport diagonally to the terminal. Use the one-proposition signature. Use countably many free word generators at a single base point. <a class="xref" data-xref="gluing" href="../index.html#background/models/gluing">Glue</a> whole base witnesses below fresh final letters and assign old scalar witnesses on separate fresh entrances. Use the internal hierarchy on the naturals of a countable model of Zermelo set theory with Choice, the opposite CH sign and an internal proof of contradiction in that theory.</p>
-<p><em>A member of the group Diagonal ultrapowers after a base and its middle points, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Form the external ultrapower <span class="math inline">{}^*H</span>
+of the ground classical hierarchy <span class="math inline">H</span>
+over a free ultrafilter on the naturals, and make it a one-world
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminal</a>;
+its <em>diagonal</em> entities are the images of entities of <span
+class="math inline">H</span> under the diagonal embedding. Each object
+of the base (a <em>position</em>) has an attached <em>middle point</em>,
+an object between it and the terminal, at which a relational entity has
+an unrestricted actual extension and an unrestricted whole value at the
+terminal (any entity of <span class="math inline">{}^*H</span>). At a
+position, give a relational entity independent unrestricted current and
+middle-point extensions and a diagonal whole value at the terminal.
+Individuals at positions and middle points agree and transport
+diagonally to the terminal. Use the one-proposition signature. Use
+countably many free word generators at a single base point.
+<a class="xref" data-xref="gluing" href="../index.html#background/models/gluing">Glue</a>
+whole base witnesses below fresh final letters and assign old scalar
+witnesses on separate fresh entrances. Use the internal hierarchy on the
+naturals of a countable model of Zermelo set theory with Choice, the
+opposite CH sign and an internal proof of contradiction in that
+theory.</p>
+<p><em>A member of the group Diagonal ultrapowers after a base and its
+middle points, which supplies this definition with the record’s
+settings, and the arguments marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-possibly-witnessed-possibility-strong-atomicity-strong-actuality-truths-are-nd-necessary-boolean-completeness-type-t-bf-type-t-modal-well-ordering-axiom-of-infinity-type-e-inextensible-comprehension.-fails-bf-relational-types-arithmetic-necessitism-analytic-necessitism.">Holds Possibly Witnessed Possibility, □Strong Atomicity, □Strong Actuality, □Truths are ND-necessary, □Boolean Completeness (type t), □BF (type t), Modal Well-Ordering, □Axiom of Infinity (type e), □Inextensible Comprehension. Fails BF (relational types), Arithmetic Necessitism, Analytic Necessitism.</h3>
-<p>The independent positions realize the scalar matrices. A singleton at a position is strong, including a diagonal singleton in any occupied terminal extension at the root. Whole scalar transports are onto. Use external current orders and diagonal terminal orders. Identity-only extensions give inextensible coextensions. The middle numeral tester misses a new terminal number, while all points satisfy individual Infinity. A root property tester detects a nondiagonal terminal singleton in a middle property. An actual real structure at individual-property type cannot have a rigid number predicate that remains a Peano domain at the terminal.</p>
-<p><em>Write-up: <a href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>. From the group </em>Diagonal ultrapowers after a base and its middle points<em>, shared argument <code>witnessed-diagonal-ultrapowers#witnesses-and-extensions</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-rigid-power.-fails-tame-rigidity.">Holds □Rigid Power. Fails Tame Rigidity.</h3>
-<p>Single-tuple holes at each tree or word and middle position, followed by unrestricted internal holes from that middle point, make every extension of a rigid base bound an exact direct image. Each diagonal extension at the terminal of the bound consequently contains only diagonal tuples and must be externally finite. Every subset of the base extension has an admitted rigid exact-image profile because each of its terminal images is a finite set of diagonal tuples. Pulling back the actual extension of a future rigid subrelation gives the required rigid lift. Middle and terminal powers use the single-exit and classical arguments. The universal individual predicate is weakly rigid at the base but loses weak inextensibility at the middle point.</p>
-<p><em>Write-up: <a href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>. From the group </em>Diagonal ultrapowers after a base and its middle points<em>, shared argument <code>witnessed-diagonal-ultrapowers#powers</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-countable-boolean-completeness-weak-rigid-comprehension-necessity-of-arithmetic-necessity-of-analysis.">Fails Countable Boolean Completeness, Weak Rigid Comprehension, Necessity of Arithmetic, Necessity of Analysis.</h3>
-<p>The base and middle actual extensions give standard arithmetic. The terminal has the arithmetical theory of the countable ground model. Distinct standard singleton entries have no join since its extension at the terminal would be the standard cut. Omission of each unwanted ground singleton also precludes a weakly rigid coextension of that cut at the base.</p>
-<p><em>Write-up: <a href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>. From the group </em>Diagonal ultrapowers after a base and its middle points<em>, shared argument <code>witnessed-diagonal-ultrapowers#nonstandard-ground</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-non-contingency-of-the-continuum-hypothesis.">Fails Non-contingency of the Continuum Hypothesis.</h3>
-<p>At individual-property type real structures exist at the base and terminal, where they have the opposite prescribed CH signs.</p>
-<p><em>Write-up: <a href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>. From the group </em>Diagonal ultrapowers after a base and its middle points<em>, shared argument <code>witnessed-diagonal-ultrapowers#changed-ch</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-axiom-of-infinity-type-t.">Holds Axiom of Infinity (type t).</h3>
-<p>The base has unrestricted actual extensions and distinct scalar word markers, so its standard numeral cut contains no numeral counting the propositions.</p>
-<p><em>Write-up: <a href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>. From the group </em>Diagonal ultrapowers after a base and its middle points<em>, shared argument <code>witnessed-diagonal-ultrapowers#scalar-infinitude</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-possibly-witnessed-possibility-strong-atomicity-strong-actuality-truths-are-nd-necessary-boolean-completeness-type-t-bf-type-t-modal-well-ordering-axiom-of-infinity-type-e-inextensible-comprehension.-fails-bf-relational-types-arithmetic-necessitism-analytic-necessitism.">Holds
+Possibly Witnessed Possibility, □Strong Atomicity, □Strong Actuality,
+□Truths are ND-necessary, □Boolean Completeness (type t), □BF (type t),
+Modal Well-Ordering, □Axiom of Infinity (type e), □Inextensible
+Comprehension. Fails BF (relational types), Arithmetic Necessitism,
+Analytic Necessitism.</h3>
+<p>The independent positions realize the scalar matrices. A singleton at
+a position is strong, including a diagonal singleton in any occupied
+terminal extension at the root. Whole scalar transports are onto. Use
+external current orders and diagonal terminal orders. Identity-only
+extensions give inextensible coextensions. The middle numeral tester
+misses a new terminal number, while all points satisfy individual
+Infinity. A root property tester detects a nondiagonal terminal
+singleton in a middle property. An actual real structure at
+individual-property type cannot have a rigid number predicate that
+remains a Peano domain at the terminal.</p>
+<p><em>Write-up: <a
+href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>.
+From the group </em>Diagonal ultrapowers after a base and its middle
+points<em>, shared argument
+<code>witnessed-diagonal-ultrapowers#witnesses-and-extensions</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-rigid-power.-fails-tame-rigidity.">Holds □Rigid Power.
+Fails Tame Rigidity.</h3>
+<p>Single-tuple holes at each tree or word and middle position, followed
+by unrestricted internal holes from that middle point, make every
+extension of a rigid base bound an exact direct image. Each diagonal
+extension at the terminal of the bound consequently contains only
+diagonal tuples and must be externally finite. Every subset of the base
+extension has an admitted rigid exact-image profile because each of its
+terminal images is a finite set of diagonal tuples. Pulling back the
+actual extension of a future rigid subrelation gives the required rigid
+lift. Middle and terminal powers use the single-exit and classical
+arguments. The universal individual predicate is weakly rigid at the
+base but loses weak inextensibility at the middle point.</p>
+<p><em>Write-up: <a
+href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>.
+From the group </em>Diagonal ultrapowers after a base and its middle
+points<em>, shared argument
+<code>witnessed-diagonal-ultrapowers#powers</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="fails-countable-boolean-completeness-weak-rigid-comprehension-necessity-of-arithmetic-necessity-of-analysis.">Fails
+Countable Boolean Completeness, Weak Rigid Comprehension, Necessity of
+Arithmetic, Necessity of Analysis.</h3>
+<p>The base and middle actual extensions give standard arithmetic. The
+terminal has the arithmetical theory of the countable ground model.
+Distinct standard singleton entries have no join since its extension at
+the terminal would be the standard cut. Omission of each unwanted ground
+singleton also precludes a weakly rigid coextension of that cut at the
+base.</p>
+<p><em>Write-up: <a
+href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>.
+From the group </em>Diagonal ultrapowers after a base and its middle
+points<em>, shared argument
+<code>witnessed-diagonal-ultrapowers#nonstandard-ground</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-non-contingency-of-the-continuum-hypothesis.">Fails
+Non-contingency of the Continuum Hypothesis.</h3>
+<p>At individual-property type real structures exist at the base and
+terminal, where they have the opposite prescribed CH signs.</p>
+<p><em>Write-up: <a
+href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>.
+From the group </em>Diagonal ultrapowers after a base and its middle
+points<em>, shared argument
+<code>witnessed-diagonal-ultrapowers#changed-ch</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t.">Holds Axiom of Infinity (type
+t).</h3>
+<p>The base has unrestricted actual extensions and distinct scalar word
+markers, so its standard numeral cut contains no numeral counting the
+propositions.</p>
+<p><em>Write-up: <a
+href="witnessed-possibility-before-diagonal-ultrapowers.html">witnessed-possibility-before-diagonal-ultrapowers</a>.
+From the group </em>Diagonal ultrapowers after a base and its middle
+points<em>, shared argument
+<code>witnessed-diagonal-ultrapowers#scalar-infinitude</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Diagonal ultrapowers and finite-tree witnesses</strong> — The map’s three-object diagonal ultrapower, one-nonstandard-classical entrance, and finite-tree compactness construction of Possibly Witnessed Possibility.</li>
-<li><strong>Codex via Kodsi 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combination and finite terminal projection argument, 27 November 2026.</li>
+<li><strong>Diagonal ultrapowers and finite-tree witnesses</strong> —
+The map’s three-object diagonal ultrapower, one-nonstandard-classical
+entrance, and finite-tree compactness construction of Possibly Witnessed
+Possibility.</li>
+<li><strong>Codex via Kodsi 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, combination and finite terminal projection
+argument, 27 November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/free-witness-words-over-diagonal-ultrapowers.yaml</code>
+Record:
+<code>topics/classicism/models/free-witness-words-over-diagonal-ultrapowers.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.5 and Appendix D, witnessed possibility and typed action models.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §2.5
+and Appendix D, witnessed possibility and typed action models.</li>
 </ul>
 </body></html>

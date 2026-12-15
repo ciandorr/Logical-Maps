@@ -1,6 +1,6 @@
 # Maximalism (pure) ∧ Modalized Relational Choice ⇒ ⊥
 
-<p class='cert'>Result — Source: Misc.; produced by Cian Dorr, 16 October 2026; the consistency premise verified by Claude Opus 5.5 (Anthropic) in symmetric-class-reflecting-surjections; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 16 October 2026.</p>
+<p class='cert'>Result — Source: Misc., Lean `Classicism.Map.maximalism_incompatible_with_modalized_relational_choice`; produced by Cian Dorr, 16 October 2026; the consistency premise verified by Claude Opus 5.5 (Anthropic) in symmetric-class-reflecting-surjections; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 16 October 2026.</p>
 
 ## Premises
 

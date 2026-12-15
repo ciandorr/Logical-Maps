@@ -326,14 +326,78 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Full retraction with independently movable constants</h1></header><p>For every admitted set-sized signature, Independence and Functional Choice hold at a point where the Barcan Formula fails at individual type. At the same point distinctness at every type is necessary.</p>
-<p>Start with <a href="full-two-object-retract.html">the full two-object retraction</a>. Its arrows are the identities, <span class="math inline">h:r\to s</span>, <span class="math inline">j:s\to r</span> and the idempotent <span class="math inline">hj</span>, with <span class="math inline">jh=1_r</span>. Take its product with the one-object group <span class="math inline">G=\bigoplus_{c\in\Sigma}C_2</span>. Arrows carry a group element and composition adds the labels. The individuals at <span class="math inline">r</span> are a fixed base element and two partners for each individual name. At <span class="math inline">s</span> add one new individual <span class="math inline">*</span>, let <span class="math inline">h</span> include the old ones and let <span class="math inline">j</span> send <span class="math inline">*</span> to the base element. A generator for an individual name exchanges the two partners of that name and fixes everything else. All generators fix the base and <span class="math inline">*</span>. These permutations commute with the entrance and retraction.</p>
-<p>Use full typed action domains. At a relational type an entity has an arbitrary extension extension at each outgoing arrow, on the tuples at that arrow’s target. Transport takes sections by composition. Interpret an individual name by its first partner at <span class="math inline">r</span>. For a relational name <span class="math inline">c</span>, take the profile with full extension exactly at arrows whose label has <span class="math inline">c</span>-bit one, and empty extension elsewhere. For a proposition the tuple is empty. Evaluate named formulas from this root assignment, transporting names along the evaluation arrow. Equivalently, unfold at the root, taking an object for each arrow from <span class="math inline">r</span> and morphisms given by its continuations.</p>
-<p>The <span class="math inline">c</span>-generator fixes the values of all other names. It moves the value of <span class="math inline">c</span> by exchanging partners or complementing its extensions. Closed pure operations commute with transport. Thus every pure term applied to other names is fixed by this loop, and cannot equal <span class="math inline">c</span>. This proves Independence for the signature.</p>
-<p>Every arrow <span class="math inline">u</span> out of <span class="math inline">r</span> has a left inverse. Functoriality gives a left inverse to its transport at every type, so it preserves distinctions. For Functional Choice, take any serial current relation and select an output <span class="math inline">Y_a</span> of its relational output type for each current input <span class="math inline">a</span>. At each <span class="math inline">u</span>, define the extension of an operation at the tuple <span class="math inline">(u a,\bar z)</span> to be true exactly when <span class="math inline">\bar z</span> is in the actual extension of <span class="math inline">uY_a</span>. Injectivity makes this prescription single-valued. Fill the extension with false on other inputs. Fullness admits the resulting operation. At every continuation its value on <span class="math inline">a</span> has exactly the extension of <span class="math inline">Y_a</span> there, so its value is <span class="math inline">Y_a</span> as an entity. This proves Functional Choice at <span class="math inline">r</span>.</p>
-<p>Finally take the property with extension <span class="math inline">u[D_e(r)]</span> at every arrow <span class="math inline">u</span> from <span class="math inline">r</span>. It necessarily contains each individual at <span class="math inline">r</span>. Its extension at the entrance <span class="math inline">(h,0)</span> omits the new individual <span class="math inline">*</span>. This refutes the ordinary Barcan Formula and gives the stated separation.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Full retraction with independently movable constants</h1></header><p>For every admitted set-sized signature, Independence and Functional
+Choice hold at a point where the Barcan Formula fails at individual
+type. At the same point distinctness at every type is necessary.</p>
+<p>Start with <a href="full-two-object-retract.html">the full two-object
+retraction</a>. Its arrows are the identities, <span
+class="math inline">h:r\to s</span>, <span class="math inline">j:s\to
+r</span> and the idempotent <span class="math inline">hj</span>, with
+<span class="math inline">jh=1_r</span>. Take its product with the
+one-object group <span
+class="math inline">G=\bigoplus_{c\in\Sigma}C_2</span>. Arrows carry a
+group element and composition adds the labels. The individuals at <span
+class="math inline">r</span> are a fixed base element and two partners
+for each individual name. At <span class="math inline">s</span> add one
+new individual <span class="math inline">*</span>, let <span
+class="math inline">h</span> include the old ones and let <span
+class="math inline">j</span> send <span class="math inline">*</span> to
+the base element. A generator for an individual name exchanges the two
+partners of that name and fixes everything else. All generators fix the
+base and <span class="math inline">*</span>. These permutations commute
+with the entrance and retraction.</p>
+<p>Use full typed action domains. At a relational type an entity has an
+arbitrary extension extension at each outgoing arrow, on the tuples at
+that arrow’s target. Transport takes sections by composition. Interpret
+an individual name by its first partner at <span
+class="math inline">r</span>. For a relational name <span
+class="math inline">c</span>, take the profile with full extension
+exactly at arrows whose label has <span class="math inline">c</span>-bit
+one, and empty extension elsewhere. For a proposition the tuple is
+empty. Evaluate named formulas from this root assignment, transporting
+names along the evaluation arrow. Equivalently, unfold at the root,
+taking an object for each arrow from <span class="math inline">r</span>
+and morphisms given by its continuations.</p>
+<p>The <span class="math inline">c</span>-generator fixes the values of
+all other names. It moves the value of <span
+class="math inline">c</span> by exchanging partners or complementing its
+extensions. Closed pure operations commute with transport. Thus every
+pure term applied to other names is fixed by this loop, and cannot equal
+<span class="math inline">c</span>. This proves Independence for the
+signature.</p>
+<p>Every arrow <span class="math inline">u</span> out of <span
+class="math inline">r</span> has a left inverse. Functoriality gives a
+left inverse to its transport at every type, so it preserves
+distinctions. For Functional Choice, take any serial current relation
+and select an output <span class="math inline">Y_a</span> of its
+relational output type for each current input <span
+class="math inline">a</span>. At each <span
+class="math inline">u</span>, define the extension of an operation at
+the tuple <span class="math inline">(u a,\bar z)</span> to be true
+exactly when <span class="math inline">\bar z</span> is in the actual
+extension of <span class="math inline">uY_a</span>. Injectivity makes
+this prescription single-valued. Fill the extension with false on other
+inputs. Fullness admits the resulting operation. At every continuation
+its value on <span class="math inline">a</span> has exactly the
+extension of <span class="math inline">Y_a</span> there, so its value is
+<span class="math inline">Y_a</span> as an entity. This proves
+Functional Choice at <span class="math inline">r</span>.</p>
+<p>Finally take the property with extension <span
+class="math inline">u[D_e(r)]</span> at every arrow <span
+class="math inline">u</span> from <span class="math inline">r</span>. It
+necessarily contains each individual at <span
+class="math inline">r</span>. Its extension at the entrance <span
+class="math inline">(h,0)</span> omits the new individual <span
+class="math inline">*</span>. This refutes the ordinary Barcan Formula
+and gives the stated separation.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §3.5, pp. 59–61</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §3.5,
+pp. 59–61</li>
 </ul>
 </body></html>

@@ -327,90 +327,525 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Graded maps collapsing a large part into a pair [one individual]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by An independent GPT-6 researcher checked signature gluing, the Barcan lifts, the small-or-full extension test and the interval obstruction., For the single-individual version (formerly the model partitioned-graded-maps-with-a-single-individual): An independent GPT-6 researcher checked scalar site codes, the Barcan lifts, both power failures, the finite benchmark and the represented powers of the reals..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026; checked by An independent
+GPT-6 researcher checked signature gluing, the Barcan lifts, the
+small-or-full extension test and the interval obstruction., For the
+single-individual version (formerly the model
+partitioned-graded-maps-with-a-single-individual): An independent GPT-6
+researcher checked scalar site codes, the Barcan lifts, both power
+failures, the finite benchmark and the represented powers of the reals..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Logical Necessity.</strong> The Logical Necessity schema: necessity at distinct matching constants is equivalent to universal truth of the pure-formula. Preserve the side conditions of Witnessed Possibility.</li>
-<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
-<li><strong>□Self-Atomicity.</strong> Necessarily, at each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>□Inextensible Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with an inextensible one.</li>
-<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth is ND-necessary. In C this is the identity <span class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
-<li><strong>□Countable Boolean Completeness.</strong> Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type <span class="math inline">\sigma</span> as in Countable Boolean Completeness; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a relation that is necessarily a well-order of it.</li>
-<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>Second-Order Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to <span class="math inline">n</span>: rigid properties of rigid relations among the structure’s numbers and reals that necessarily represent every relation on them. One sentence for each type <span class="math inline">\sigma</span> and each <span class="math inline">n\ge1</span>.</li>
-<li><strong>No Pure Contingency.</strong> Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.</li>
-<li><strong>¬ Tame Rigidity.</strong> Every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ Boolean Completeness (type t).</strong> Every property of propositions has a greatest lower bound.</li>
-<li><strong>¬ Potential Infinity (type e).</strong> For every natural number, there could be at least that many individuals: each number counted at type <span class="math inline">e</span> possibly holds of some property of individuals.</li>
-<li><strong>¬ Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.</li>
+<li><strong>Logical Necessity.</strong> The Logical Necessity schema:
+necessity at distinct matching constants is equivalent to universal
+truth of the pure-formula. Preserve the side conditions of Witnessed
+Possibility.</li>
+<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every
+type. The predicate formulation closes the formula schema using lambda
+abstraction.</li>
+<li><strong>□Self-Atomicity.</strong> Necessarily, at each relational
+type, every possible entity (one distinct from bottom) is entailed by a
+self-atom: a possible entity that necessarily, if instantiated, is an
+atom.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each
+relational type, every atom is a strong atom: it necessarily entails
+every entity of the type or its negation.</li>
+<li><strong>□Inextensible Comprehension.</strong> Necessarily, every
+relation, including a proposition, is coextensive with an inextensible
+one.</li>
+<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth
+is ND-necessary. In C this is the identity <span
+class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
+<li><strong>□Countable Boolean Completeness.</strong> Necessarily, every
+countable property of entities of a relational type has a least upper
+bound in that type, with countability relative to a type <span
+class="math inline">\sigma</span> as in Countable Boolean Completeness;
+one instance for each <span class="math inline">\sigma</span>.</li>
+<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a
+relation that is necessarily a well-order of it.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>Second-Order Analytic Necessitism.</strong> If there could
+be a real number structure, there is a rigid one, necessarily a real
+number structure, together with represented powers of every arity up to
+<span class="math inline">n</span>: rigid properties of rigid relations
+among the structure’s numbers and reals that necessarily represent every
+relation on them. One sentence for each type <span
+class="math inline">\sigma</span> and each <span
+class="math inline">n\ge1</span>.</li>
+<li><strong>No Pure Contingency.</strong> Each closed sentence of the
+pure language, if true, is necessary. This is a sentence schema, not a
+quantifier over propositions.</li>
+<li><strong>¬ Tame Rigidity.</strong> Every weakly rigid relation,
+including a proposition, is rigid.</li>
+<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the
+property of being a rigid relation that entails it.</li>
+<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly
+rigid, so is the property of being a weakly rigid relation that entails
+it.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ Boolean Completeness (type t).</strong> Every property of
+propositions has a greatest lower bound.</li>
+<li><strong>¬ Potential Infinity (type e).</strong> For every natural
+number, there could be at least that many individuals: each number
+counted at type <span class="math inline">e</span> possibly holds of
+some property of individuals.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ .2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>¬ □.2.</strong> Necessarily, whatever is possibly necessary
+is necessarily possible.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are
+not finitely many individuals: the Axiom of Infinity at this type, under
+a diamond.</li>
+<li><strong>¬ McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
+<li><strong>¬ □McKinsey.</strong> Necessarily, whatever is necessarily
+possible is possibly necessary.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Fix a signature Σ and an infinite cardinal <span class="math inline">\kappa</span>: <span class="math inline">\kappa\ge\max(2^{\aleph_0},|\Sigma|)</span>. Let <span class="math inline">W</span> be the <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">free monoid</a> of finite words on an alphabet of <span class="math inline">\kappa</span> letters, with empty word <span class="math inline">\varepsilon</span>, and let <span class="math inline">C</span> be a monoid of <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">coefficients</a>, each a function on an index set <span class="math inline">I</span>: <span class="math inline">C</span> consists of the pairs <span class="math inline">(f,n)</span> of a grade and a map <span class="math inline">f:I\to I</span>, where <span class="math inline">I=L\sqcup C_0</span> with <span class="math inline">|L|=|C_0|=\kappa^+</span> and <span class="math inline">B\subseteq L</span> a pair: at grade zero only the identity, at positive grades the maps sending <span class="math inline">L</span> into <span class="math inline">B</span> and arbitrary on <span class="math inline">C_0</span>. The observation is the grade. There is one object. Its arrows are the pairs <span class="math inline">(c,w)</span> with <span class="math inline">c\in C</span> and <span class="math inline">w\in W</span>, composed componentwise, <span class="math inline">(c&#39;,w&#39;)(c,w):=(c&#39;c,w&#39;w)</span>, the later word prepended; the identity is <span class="math inline">(1,\varepsilon)</span>. There is a single individual, fixed by every arrow; the index set only carries the pins. At a relational type an entity is a profile <span class="math inline">X</span> assigning to each arrow an extension of argument tuples, admitted when one <a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">pin</a> <span class="math inline">N\subseteq I</span> of <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">index points</a>, of size at most <span class="math inline">\kappa</span> unless the coefficients say otherwise, makes the extensions equal at any two arrows with the same word and the same <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">observations</a> whose coefficients agree on <span class="math inline">N</span>; at the propositional type the extensions are truth values. Transport is precomposition, <span class="math inline">(h\cdot X)_j:=X_{jh}</span>. Σ is interpreted by <a class="xref" data-xref="gluing" href="../index.html#background/models/gluing">gluing</a>: each relational constant takes, on the words ending in a letter (<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">final-letter sector</a>) reserved for one realizable assignment, that assignment’s chosen value (lifted along the coefficient that places the individual names, when the individuals move), and the empty extension elsewhere. Evaluation point: the identity.</p>
-<p>A variant of <a class="xref" data-xref="graded-maps-free-words-glued-constants" data-default="1" href="graded-maps-free-words-glued-constants.html">Graded maps with free words and glued constants</a> that combines the pair collapse of <a class="xref" data-xref="graded-maps-with-a-preserved-pair" data-default="1" href="graded-maps-with-a-preserved-pair.html">Graded maps preserving an individual pair</a> with a second, unrestricted part of the index set.</p>
-<p><em>A member of the group Pinned coefficients with free words, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Fix a signature Σ and an infinite cardinal <span
+class="math inline">\kappa</span>: <span
+class="math inline">\kappa\ge\max(2^{\aleph_0},|\Sigma|)</span>. Let
+<span class="math inline">W</span> be the
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">free
+monoid</a> of finite words on an alphabet of <span
+class="math inline">\kappa</span> letters, with empty word <span
+class="math inline">\varepsilon</span>, and let <span
+class="math inline">C</span> be a monoid of
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">coefficients</a>,
+each a function on an index set <span class="math inline">I</span>:
+<span class="math inline">C</span> consists of the pairs <span
+class="math inline">(f,n)</span> of a grade and a map <span
+class="math inline">f:I\to I</span>, where <span
+class="math inline">I=L\sqcup C_0</span> with <span
+class="math inline">|L|=|C_0|=\kappa^+</span> and <span
+class="math inline">B\subseteq L</span> a pair: at grade zero only the
+identity, at positive grades the maps sending <span
+class="math inline">L</span> into <span class="math inline">B</span> and
+arbitrary on <span class="math inline">C_0</span>. The observation is
+the grade. There is one object. Its arrows are the pairs <span
+class="math inline">(c,w)</span> with <span class="math inline">c\in
+C</span> and <span class="math inline">w\in W</span>, composed
+componentwise, <span
+class="math inline">(c&#39;,w&#39;)(c,w):=(c&#39;c,w&#39;w)</span>, the
+later word prepended; the identity is <span
+class="math inline">(1,\varepsilon)</span>. There is a single
+individual, fixed by every arrow; the index set only carries the pins.
+At a relational type an entity is a profile <span
+class="math inline">X</span> assigning to each arrow an extension of
+argument tuples, admitted when one
+<a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">pin</a>
+<span class="math inline">N\subseteq I</span> of
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">index
+points</a>, of size at most <span class="math inline">\kappa</span>
+unless the coefficients say otherwise, makes the extensions equal at any
+two arrows with the same word and the same
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">observations</a>
+whose coefficients agree on <span class="math inline">N</span>; at the
+propositional type the extensions are truth values. Transport is
+precomposition, <span class="math inline">(h\cdot X)_j:=X_{jh}</span>. Σ
+is interpreted by
+<a class="xref" data-xref="gluing" href="../index.html#background/models/gluing">gluing</a>:
+each relational constant takes, on the words ending in a letter
+(<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">final-letter
+sector</a>) reserved for one realizable assignment, that assignment’s
+chosen value (lifted along the coefficient that places the individual
+names, when the individuals move), and the empty extension elsewhere.
+Evaluation point: the identity.</p>
+<p>A variant of
+<a class="xref" data-xref="graded-maps-free-words-glued-constants" data-default="1" href="graded-maps-free-words-glued-constants.html">Graded
+maps with free words and glued constants</a> that combines the pair
+collapse of
+<a class="xref" data-xref="graded-maps-with-a-preserved-pair" data-default="1" href="graded-maps-with-a-preserved-pair.html">Graded
+maps preserving an individual pair</a> with a second, unrestricted part
+of the index set.</p>
+<p><em>A member of the group Pinned coefficients with free words, which
+supplies this definition with the record’s settings, and the arguments
+marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
 <h3 id="holds-logical-necessity-bf.">Holds Logical Necessity, □BF.</h3>
-<p>Every positive-grade function agrees on the tested pin with a surjection, using the unrestricted part C. All typed entities lift through this surjection by choosing preimages of the pin. Simultaneous suffix gluing and the unique individual assignment implement every realizable assignment on the symbols of a sentence.</p>
-<p><em>Write-up: <a href="partitioned-graded-maps-with-free-words.html">partitioned-graded-maps-with-free-words</a>. Address: <code>partitioned-graded-maps-with-free-words-individuals-singleton#necessity-and-barcan-one-individual</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="fails-tame-rigidity-rigid-power-weakly-rigid-power.">Fails Tame Rigidity, Rigid Power, Weakly Rigid Power.</h3>
-<p>A site x is coded by the proposition testing whether the coefficient sends x to a fixed member of B. These distinct codes transport by the coefficient function. The property whose extensions consist of L-codes at grade zero and B-codes at positive grades is weakly rigid and loses weak inextensibility after a positive arrow. The set of all site codes gives a rigid bound. Every weakly rigid subrelation has small or full-code positive extensions, whereas a rigid subrelation at the positive target can have a large proper current code set.</p>
-<p><em>Write-up: <a href="partitioned-graded-maps-with-free-words.html">partitioned-graded-maps-with-free-words</a>. Address: <code>partitioned-graded-maps-with-free-words-individuals-singleton#power-and-tameness-one-individual</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-self-atomicity-strong-actuality-atoms-are-strong-atoms-inextensible-comprehension-truths-are-nd-necessary.-fails-atomicity-type-t.">Holds □Self-Atomicity, □Strong Actuality, □Atoms are strong atoms, □Inextensible Comprehension, □Truths are ND-necessary. Fails Atomicity (type t).</h3>
-<p>A single occupied tuple, grade and word defines a self-atom. A positive-grade occurrence splits by changing a fresh C-input, so genuine atoms are singletons of one grade-zero address. These transport to atoms or bottom, and the identity-only truth is a true strong atom which witnesses ND-necessity of every truth. A current-only extension gives an inextensible coextension.</p>
-<p><em>Write-up: <a href="partitioned-graded-maps-with-free-words.html">partitioned-graded-maps-with-free-words</a>. Address: <code>partitioned-graded-maps-with-free-words-individuals-singleton#grading-and-atoms-one-individual</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-countable-boolean-completeness-modal-well-ordering-axiom-of-infinity-type-t.-fails-boolean-completeness-type-t-potential-infinity-type-e.">Holds □Countable Boolean Completeness, Modal Well-Ordering, □Axiom of Infinity (type t). Fails Boolean Completeness (type t), Potential Infinity (type e).</h3>
-<p>The countable union of pins is a pin. A large family distinguished on the unrestricted C sites lacks a scalar join. Constant extensions provide necessary well-orders. There are infinitely many propositions and the standard numeral cut is admitted. The unique individual remains the only individual at every point.</p>
-<p><em>Write-up: <a href="partitioned-graded-maps-with-free-words.html">partitioned-graded-maps-with-free-words</a>. Address: <code>partitioned-graded-maps-with-free-words-individuals-singleton#countability-and-orders-one-individual</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-mathematical-possibilism-second-order-analytic-necessitism.">Holds Mathematical Possibilism, Second-Order Analytic Necessitism.</h3>
-<p>Singleton individuals give a finite ordinal benchmark. Every infinite current carrier contains a countably infinite power-closed set larger than the benchmark, while the grade-zero word atoms realize every finite Boolean interval. At each relational type leftmost-letter labels encode continuum many objects that stay distinct. Their exact subsets of tuples, and the family of all such exact relations at each finite arity, depend only on the word, so they form rigid real structures and their represented powers.</p>
-<p><em>Write-up: <a href="partitioned-graded-maps-with-free-words.html">partitioned-graded-maps-with-free-words</a>. Address: <code>partitioned-graded-maps-with-free-words-individuals-singleton#small-algebras-and-real-labels-one-individual</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
+<p>Every positive-grade function agrees on the tested pin with a
+surjection, using the unrestricted part C. All typed entities lift
+through this surjection by choosing preimages of the pin. Simultaneous
+suffix gluing and the unique individual assignment implement every
+realizable assignment on the symbols of a sentence.</p>
+<p><em>Write-up: <a
+href="partitioned-graded-maps-with-free-words.html">partitioned-graded-maps-with-free-words</a>.
+Address:
+<code>partitioned-graded-maps-with-free-words-individuals-singleton#necessity-and-barcan-one-individual</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3 id="fails-tame-rigidity-rigid-power-weakly-rigid-power.">Fails Tame
+Rigidity, Rigid Power, Weakly Rigid Power.</h3>
+<p>A site x is coded by the proposition testing whether the coefficient
+sends x to a fixed member of B. These distinct codes transport by the
+coefficient function. The property whose extensions consist of L-codes
+at grade zero and B-codes at positive grades is weakly rigid and loses
+weak inextensibility after a positive arrow. The set of all site codes
+gives a rigid bound. Every weakly rigid subrelation has small or
+full-code positive extensions, whereas a rigid subrelation at the
+positive target can have a large proper current code set.</p>
+<p><em>Write-up: <a
+href="partitioned-graded-maps-with-free-words.html">partitioned-graded-maps-with-free-words</a>.
+Address:
+<code>partitioned-graded-maps-with-free-words-individuals-singleton#power-and-tameness-one-individual</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="holds-self-atomicity-strong-actuality-atoms-are-strong-atoms-inextensible-comprehension-truths-are-nd-necessary.-fails-atomicity-type-t.">Holds
+□Self-Atomicity, □Strong Actuality, □Atoms are strong atoms,
+□Inextensible Comprehension, □Truths are ND-necessary. Fails Atomicity
+(type t).</h3>
+<p>A single occupied tuple, grade and word defines a self-atom. A
+positive-grade occurrence splits by changing a fresh C-input, so genuine
+atoms are singletons of one grade-zero address. These transport to atoms
+or bottom, and the identity-only truth is a true strong atom which
+witnesses ND-necessity of every truth. A current-only extension gives an
+inextensible coextension.</p>
+<p><em>Write-up: <a
+href="partitioned-graded-maps-with-free-words.html">partitioned-graded-maps-with-free-words</a>.
+Address:
+<code>partitioned-graded-maps-with-free-words-individuals-singleton#grading-and-atoms-one-individual</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="holds-countable-boolean-completeness-modal-well-ordering-axiom-of-infinity-type-t.-fails-boolean-completeness-type-t-potential-infinity-type-e.">Holds
+□Countable Boolean Completeness, Modal Well-Ordering, □Axiom of Infinity
+(type t). Fails Boolean Completeness (type t), Potential Infinity (type
+e).</h3>
+<p>The countable union of pins is a pin. A large family distinguished on
+the unrestricted C sites lacks a scalar join. Constant extensions
+provide necessary well-orders. There are infinitely many propositions
+and the standard numeral cut is admitted. The unique individual remains
+the only individual at every point.</p>
+<p><em>Write-up: <a
+href="partitioned-graded-maps-with-free-words.html">partitioned-graded-maps-with-free-words</a>.
+Address:
+<code>partitioned-graded-maps-with-free-words-individuals-singleton#countability-and-orders-one-individual</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="holds-mathematical-possibilism-second-order-analytic-necessitism.">Holds
+Mathematical Possibilism, Second-Order Analytic Necessitism.</h3>
+<p>Singleton individuals give a finite ordinal benchmark. Every infinite
+current carrier contains a countably infinite power-closed set larger
+than the benchmark, while the grade-zero word atoms realize every finite
+Boolean interval. At each relational type leftmost-letter labels encode
+continuum many objects that stay distinct. Their exact subsets of
+tuples, and the family of all such exact relations at each finite arity,
+depend only on the word, so they form rigid real structures and their
+represented powers.</p>
+<p><em>Write-up: <a
+href="partitioned-graded-maps-with-free-words.html">partitioned-graded-maps-with-free-words</a>.
+Address:
+<code>partitioned-graded-maps-with-free-words-individuals-singleton#small-algebras-and-real-labels-one-individual</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
 <h3 id="holds-logical-necessity.">Holds Logical Necessity.</h3>
-<p>Give each realizable sentence over Σ (with each realizable assignment to its constants) its own last letter and choose a realizing assignment at the sole object. With one individual there is nothing to choose for the individual names. With moving individuals choose a coefficient whose map is surjective (on the relevant pin) and sends the initially distinct names to the assignment’s values: a positive-grade surjection for graded maps; a grade-zero surjection fixing <span class="math inline">B</span> when the pair is preserved, with the relational witnesses lifted by a right inverse fixing <span class="math inline">B</span>; for partitioned maps a positive-grade map, surjective on the unrestricted part <span class="math inline">C_0</span> in which the names start. Lift the relational witnesses along it by choosing preimages of their pins. On the words ending in the letter put the lifted profiles, after stripping off the letter, and the empty extension elsewhere; the letters are not the distinguished letter of the two-colour model, so its colour observation is preserved, and the bit of the involution model is kept. Each constant unites at most <span class="math inline">\kappa</span> pins, of size at most <span class="math inline">\kappa</span> (for truncations, of size below <span class="math inline">\lambda</span>, by the regularity of <span class="math inline">\lambda</span>; in the two-colour model, whose pins are countable, a witness tuple is chosen once for each pure matrix, type tuple and pattern of repeated names, of which there are countably many, so each constant’s pins have countable union). Transport along the letter, with the chosen coefficient, realizes the whole assignment at once; with one object, a Σ-sentence is possible iff it is true under some interpretation, which gives Logical Necessity.</p>
-<p><em>From the group </em>Pinned coefficients with free words<em>, shared argument <code>pinned-coefficients-with-free-words#logical-necessity</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-countable-boolean-completeness.">Holds □Countable Boolean Completeness.</h3>
-<p>The external set of standard numeral values at any base type is an admitted current inductive extension, with constant extensions and the empty pin. All current internal numbers therefore belong to this at most countable set. A countable family’s nonempty, pairwise disjoint numerical fibers then show that it is externally at most countable. Its rowwise union is admitted by taking the union of a countable choice of pins (still of size at most <span class="math inline">\kappa</span>, countable in the two-colour model, or below <span class="math inline">\lambda</span> for truncations), and it is the least upper bound, entailment being inclusion at each arrow. The argument holds at the sole object, so necessarily.</p>
-<p><em>From the group </em>Pinned coefficients with free words<em>, shared argument <code>pinned-coefficients-with-free-words#countable-joins</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<p>Give each realizable sentence over Σ (with each realizable assignment
+to its constants) its own last letter and choose a realizing assignment
+at the sole object. With one individual there is nothing to choose for
+the individual names. With moving individuals choose a coefficient whose
+map is surjective (on the relevant pin) and sends the initially distinct
+names to the assignment’s values: a positive-grade surjection for graded
+maps; a grade-zero surjection fixing <span class="math inline">B</span>
+when the pair is preserved, with the relational witnesses lifted by a
+right inverse fixing <span class="math inline">B</span>; for partitioned
+maps a positive-grade map, surjective on the unrestricted part <span
+class="math inline">C_0</span> in which the names start. Lift the
+relational witnesses along it by choosing preimages of their pins. On
+the words ending in the letter put the lifted profiles, after stripping
+off the letter, and the empty extension elsewhere; the letters are not
+the distinguished letter of the two-colour model, so its colour
+observation is preserved, and the bit of the involution model is kept.
+Each constant unites at most <span class="math inline">\kappa</span>
+pins, of size at most <span class="math inline">\kappa</span> (for
+truncations, of size below <span class="math inline">\lambda</span>, by
+the regularity of <span class="math inline">\lambda</span>; in the
+two-colour model, whose pins are countable, a witness tuple is chosen
+once for each pure matrix, type tuple and pattern of repeated names, of
+which there are countably many, so each constant’s pins have countable
+union). Transport along the letter, with the chosen coefficient,
+realizes the whole assignment at once; with one object, a Σ-sentence is
+possible iff it is true under some interpretation, which gives Logical
+Necessity.</p>
+<p><em>From the group </em>Pinned coefficients with free words<em>,
+shared argument
+<code>pinned-coefficients-with-free-words#logical-necessity</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-countable-boolean-completeness.">Holds □Countable Boolean
+Completeness.</h3>
+<p>The external set of standard numeral values at any base type is an
+admitted current inductive extension, with constant extensions and the
+empty pin. All current internal numbers therefore belong to this at most
+countable set. A countable family’s nonempty, pairwise disjoint
+numerical fibers then show that it is externally at most countable. Its
+rowwise union is admitted by taking the union of a countable choice of
+pins (still of size at most <span class="math inline">\kappa</span>,
+countable in the two-colour model, or below <span
+class="math inline">\lambda</span> for truncations), and it is the least
+upper bound, entailment being inclusion at each arrow. The argument
+holds at the sole object, so necessarily.</p>
+<p><em>From the group </em>Pinned coefficients with free words<em>,
+shared argument
+<code>pinned-coefficients-with-free-words#countable-joins</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h3 id="holds-strong-actuality.">Holds □Strong Actuality.</h3>
-<p>The proposition true at the identity alone is admitted and true. Its transport along an arrow <span class="math inline">h</span> is true exactly at the arrows <span class="math inline">j</span> with <span class="math inline">jh=1</span>: at most one arrow, since <span class="math inline">jh=1</span> needs the empty word and the identity’s observation on both sides (with grade-zero coefficients only the identity, with multisets only the empty one) and leaves at most the inverse of a unit, such as the involution’s bit. So the transport is a singleton or bottom, and at every arrow it entails each proposition or its complement. So it is a true strong atom, at the sole object, and Strong Actuality holds necessarily.</p>
-<p><em>From the group </em>Pinned coefficients with free words<em>, shared argument <code>pinned-coefficients-with-free-words#identity-only-atom</code>. It requires that The identity is the only arrow with its word, its observation and its coefficient’s values on some pin, so the proposition true at the identity alone is admitted. Here: Only the identity map occurs at grade zero, so the empty pin isolates the identity among the arrows of grade zero and empty word. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-truths-are-nd-necessary.">Holds □Truths are ND-necessary.</h3>
-<p>Let <span class="math inline">q</span> be true only at the identity. At every proper arrow its transport is bottom, since no proper arrow has a left inverse, so for every currently true <span class="math inline">p</span> the identity witnesses <span class="math inline">q</span> and every arrow satisfies <span class="math inline">\Diamond q\to p</span>. Thus <span class="math inline">p</span> is ND-necessary. The universally quantified pure sentence holds throughout the model.</p>
-<p><em>From the group </em>Pinned coefficients with free words<em>, shared argument <code>pinned-coefficients-with-free-words#identity-only-guard</code>. It requires that The identity is the only arrow with its word, its observation and its coefficient’s values on some pin, so the proposition true at the identity alone is admitted. Here: Only the identity map occurs at grade zero, so the empty pin isolates the identity among the arrows of grade zero and empty word. It requires that No arrow other than the identity has a left inverse: <span class="math inline">jh=1</span> only if <span class="math inline">h=1</span>. Here: Grades add and words concatenate, so <span class="math inline">jh=1</span> forces grade zero and the empty word on both sides, where the only coefficient is the identity. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<p>The proposition true at the identity alone is admitted and true. Its
+transport along an arrow <span class="math inline">h</span> is true
+exactly at the arrows <span class="math inline">j</span> with <span
+class="math inline">jh=1</span>: at most one arrow, since <span
+class="math inline">jh=1</span> needs the empty word and the identity’s
+observation on both sides (with grade-zero coefficients only the
+identity, with multisets only the empty one) and leaves at most the
+inverse of a unit, such as the involution’s bit. So the transport is a
+singleton or bottom, and at every arrow it entails each proposition or
+its complement. So it is a true strong atom, at the sole object, and
+Strong Actuality holds necessarily.</p>
+<p><em>From the group </em>Pinned coefficients with free words<em>,
+shared argument
+<code>pinned-coefficients-with-free-words#identity-only-atom</code>. It
+requires that The identity is the only arrow with its word, its
+observation and its coefficient’s values on some pin, so the proposition
+true at the identity alone is admitted. Here: Only the identity map
+occurs at grade zero, so the empty pin isolates the identity among the
+arrows of grade zero and empty word. By OpenAI Codex (GPT-6), prompted
+by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-truths-are-nd-necessary.">Holds □Truths are
+ND-necessary.</h3>
+<p>Let <span class="math inline">q</span> be true only at the identity.
+At every proper arrow its transport is bottom, since no proper arrow has
+a left inverse, so for every currently true <span
+class="math inline">p</span> the identity witnesses <span
+class="math inline">q</span> and every arrow satisfies <span
+class="math inline">\Diamond q\to p</span>. Thus <span
+class="math inline">p</span> is ND-necessary. The universally quantified
+pure sentence holds throughout the model.</p>
+<p><em>From the group </em>Pinned coefficients with free words<em>,
+shared argument
+<code>pinned-coefficients-with-free-words#identity-only-guard</code>. It
+requires that The identity is the only arrow with its word, its
+observation and its coefficient’s values on some pin, so the proposition
+true at the identity alone is admitted. Here: Only the identity map
+occurs at grade zero, so the empty pin isolates the identity among the
+arrows of grade zero and empty word. It requires that No arrow other
+than the identity has a left inverse: <span
+class="math inline">jh=1</span> only if <span
+class="math inline">h=1</span>. Here: Grades add and words concatenate,
+so <span class="math inline">jh=1</span> forces grade zero and the empty
+word on both sides, where the only coefficient is the identity. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h3 id="holds-modal-well-ordering.">Holds Modal Well-Ordering.</h3>
-<p>Constant extensions of an external well-order of a type, with the empty pin, form a single relation that well-orders the type at every arrow.</p>
-<p><em>From the group </em>Pinned coefficients with free words<em>, shared argument <code>pinned-coefficients-with-free-words#constant-extension-well-orders</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<p>Constant extensions of an external well-order of a type, with the
+empty pin, form a single relation that well-orders the type at every
+arrow.</p>
+<p><em>From the group </em>Pinned coefficients with free words<em>,
+shared argument
+<code>pinned-coefficients-with-free-words#constant-extension-well-orders</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-.3.">Fails .3.</h3>
+<p>Let <span class="math inline">h\in p\setminus q</span> and <span
+class="math inline">h^{\prime}\in q\setminus p</span>. Since <span
+class="math inline">p</span> is persistent, every world after <span
+class="math inline">h</span> is in <span class="math inline">p</span>,
+so <span class="math inline">\Box p\land\neg q</span> holds at <span
+class="math inline">h</span>; symmetrically <span
+class="math inline">\Box q\land\neg p</span> holds at <span
+class="math inline">h^{\prime}</span>. So <span
+class="math inline">\Diamond(\Box p\land\neg q)\land\Diamond(\Box
+q\land\neg p)</span> holds at the evaluation point, against .3. This is
+incomparable-dot-three without fullness: in a full model the sets of
+worlds after two incomparable arrows are such propositions, and in a
+restricted model it is enough that some persistent propositions cross,
+such as the sets of arrows identifying two given points.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-dot-three</code>. It requires that
+Two propositions <span class="math inline">p,q</span> at the evaluation
+object are persistent, <span class="math inline">h\in p</span> implying
+<span class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span> (and likewise for <span
+class="math inline">q</span>), and neither includes the other. Here: The
+two propositions of disjoint-persistent-propositions. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.3.-1">Fails □.3.</h3>
+<p>The argument crossing-persistent-dot-three at the identity of that
+object refutes .3 there; an arrow into it is a world at which .3
+fails.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-necessary-dot-three</code>. It
+requires that At some object reachable from the evaluation point, two
+persistent propositions neither of which includes the other, as in
+crossing-persistent-propositions. Here: At the sole object, as in
+crossing-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.">Fails .2.</h3>
+<p>At a world <span class="math inline">h</span> in <span
+class="math inline">p</span> every later world is in <span
+class="math inline">p</span>, so <span class="math inline">\Box p</span>
+holds there; at a world <span class="math inline">h^{\prime}</span> in
+<span class="math inline">q</span> every later world is in <span
+class="math inline">q</span> and so outside <span
+class="math inline">p</span>, so <span class="math inline">\Box\neg
+p</span> holds there. So <span class="math inline">\Diamond\Box
+p\land\Diamond\Box\neg p</span> holds at the evaluation point, against
+.2. This is undirected-dot-two without fullness: in a full model the
+sets of worlds after two arrows with no common later world are such
+propositions.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-dot-two</code>. It requires that Two
+nonempty propositions <span class="math inline">p,q</span> at the
+evaluation object are disjoint and persistent: <span
+class="math inline">h\in p</span> implies <span
+class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span>, and likewise for <span
+class="math inline">q</span>. Here: For distinct letters <span
+class="math inline">a,b</span>, the profiles true at the arrows whose
+word ends in <span class="math inline">a</span>, and in <span
+class="math inline">b</span>, admitted with the empty pin; a later word
+keeps the last letter. By Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.-1">Fails □.2.</h3>
+<p>The argument disjoint-persistent-dot-two at the identity of that
+object refutes .2 there; an arrow into it is a world at which .2
+fails.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-necessary-dot-two</code>. It
+requires that At some object reachable from the evaluation point, two
+nonempty disjoint persistent propositions, as in
+disjoint-persistent-propositions. Here: At the sole object, as in
+disjoint-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
 <h3 id="holds-no-pure-contingency.">Holds No Pure Contingency.</h3>
-<p>Closed pure terms denote entities fixed by every arrow (§3.5, p. 58). With a single object, a proposition fixed by every arrow contains every arrow if it contains the identity and no arrow otherwise, so a true closed pure sentence is necessary: the source’s one-object No Pure Contingency observation (p. 79), applied to each closed instance.</p>
-<p><em>Source: Classicism, §3.5, p. 58; p. 79. General argument <code>arguments/no-pure-contingency-one-object</code>. It requires that The model is an action model (Classicism, Appendix D), or an intensional action model in the sense of Dorr’s draft (Boolean Completeness does not imply Rigid Comprehension), with a single object. Here: There is one object, and the semantics is that of Dorr’s intensional action models: a formula holds at an arrow iff it holds at the identity with its parameters transported. By Andrew Bacon and Cian Dorr, 2026-09-17.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic, for every one-object action model; the reason the source’s observation holds is spelled out in place of “Boxed positive flags use the source’s explicit one-object No Pure Contingency observation, applied separately to each closed instance.”</p>
-<h3 id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).</h3>
-<p>No two individuals are distinct, and the numeral <span class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the universal property at type <span class="math inline">e</span> at every world.</p>
-<p><em>General argument <code>arguments/one-individual</code>. It requires that There is exactly one individual, at every world. Here: There is a single individual at every world. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic.</p>
-<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type e).</h3>
-<p>The numeral <span class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type <span class="math inline">e</span>) fails, at that number. This is the strongest of the failures of infinity at type <span class="math inline">e</span> in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.</p>
-<p><em>General argument <code>arguments/potential-infinity-one-individual</code>. It requires that There is exactly one individual, at every world. Here: There is a single individual at every world. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<p>Closed pure terms denote entities fixed by every arrow (§3.5, p. 58).
+With a single object, a proposition fixed by every arrow contains every
+arrow if it contains the identity and no arrow otherwise, so a true
+closed pure sentence is necessary: the source’s one-object No Pure
+Contingency observation (p. 79), applied to each closed instance.</p>
+<p><em>Source: Classicism, §3.5, p. 58; p. 79. General argument
+<code>arguments/no-pure-contingency-one-object</code>. It requires that
+The model is an action model (Classicism, Appendix D), or an intensional
+action model in the sense of Dorr’s draft (Boolean Completeness does not
+imply Rigid Comprehension), with a single object. Here: There is one
+object, and the semantics is that of Dorr’s intensional action models: a
+formula holds at an arrow iff it holds at the identity with its
+parameters transported. By Andrew Bacon and Cian Dorr,
+2026-09-17.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic, for every one-object action model; the reason the source’s
+observation holds is spelled out in place of “Boxed positive flags use
+the source’s explicit one-object No Pure Contingency observation,
+applied separately to each closed instance.”</p>
+<h3
+id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails
+Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity
+(type e).</h3>
+<p>No two individuals are distinct, and the numeral <span
+class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the
+universal property at type <span class="math inline">e</span> at every
+world.</p>
+<p><em>General argument <code>arguments/one-individual</code>. It
+requires that There is exactly one individual, at every world. Here:
+There is a single individual at every world. By Claude Opus 5.5
+(Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic.</p>
+<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type
+e).</h3>
+<p>The numeral <span
+class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>,
+a finite cardinality, holds of no property at any world: a property it
+holds of has two distinct instances, and no two individuals are
+distinct. So Potential Infinity (type <span
+class="math inline">e</span>) fails, at that number. This is the
+strongest of the failures of infinity at type <span
+class="math inline">e</span> in such a model, the Axiom of Infinity and
+Possible Infinity each implying Potential Infinity.</p>
+<p><em>General argument
+<code>arguments/potential-infinity-one-individual</code>. It requires
+that There is exactly one individual, at every world. Here: There is a
+single individual at every world. By Claude Fable 5.2 (Anthropic),
+prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="fails-mckinsey.">Fails McKinsey.</h3>
+<p>Every world sees a <span class="math inline">p</span>-world and a
+<span class="math inline">\neg p</span>-world, so <span
+class="math inline">\Box\Diamond p\land\Box\Diamond\neg p</span> holds,
+against McKinsey. This is split-by-a-point-mckinsey for a split
+proposition of any kind.</p>
+<p><em>General argument
+<code>arguments/split-proposition-mckinsey</code>. It requires that Some
+proposition <span class="math inline">p</span> at the evaluation object
+is split: after every arrow out of the evaluation object there are a
+later arrow in <span class="math inline">p</span> and a later arrow
+outside it. Here: The profile true at the arrows whose word has even
+length, admitted with the empty pin: a later arrow can add one letter or
+two. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-11.</em></p>
+<h3 id="fails-mckinsey.-1">Fails □McKinsey.</h3>
+<p>The argument split-proposition-mckinsey at the identity of that
+object refutes McKinsey there; an arrow into it is a world at which
+McKinsey fails.</p>
+<p><em>General argument
+<code>arguments/split-proposition-necessary-mckinsey</code>. It requires
+that At some object reachable from the evaluation point, some
+proposition is split, as in split-proposition. Here: At the sole object,
+as in split-proposition. By Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr, 2026-12-11.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Graded maps</strong> — The graded maps construction and simultaneous signature gluing in <a class="xref" data-xref="graded-maps-free-words-glued-constants" data-default="1" href="graded-maps-free-words-glued-constants.html">Graded maps with free words and glued constants</a>.</li>
-<li><strong>Pair-preserving graded maps</strong> — The pair-image witness to failure of Tame Rigidity in <a class="xref" data-xref="graded-maps-with-a-preserved-pair" data-default="1" href="graded-maps-with-a-preserved-pair.html">Graded maps preserving an individual pair</a>.</li>
-<li><strong>Codex via Kodsi 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, combined a collapsible large part with a second unrestricted large part, and verified the resulting verdicts.</li>
+<li><strong>Graded maps</strong> — The graded maps construction and
+simultaneous signature gluing in
+<a class="xref" data-xref="graded-maps-free-words-glued-constants" data-default="1" href="graded-maps-free-words-glued-constants.html">Graded
+maps with free words and glued constants</a>.</li>
+<li><strong>Pair-preserving graded maps</strong> — The pair-image
+witness to failure of Tame Rigidity in
+<a class="xref" data-xref="graded-maps-with-a-preserved-pair" data-default="1" href="graded-maps-with-a-preserved-pair.html">Graded
+maps preserving an individual pair</a>.</li>
+<li><strong>Codex via Kodsi 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, combined a collapsible large part with a
+second unrestricted large part, and verified the resulting
+verdicts.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/partitioned-graded-maps-with-free-words.yaml</code>
+Record:
+<code>topics/classicism/models/partitioned-graded-maps-with-free-words.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Section 3.5 and Appendix D, intensional action models</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — Section
+3.5 and Appendix D, intensional action models</li>
 </ul>
 </body></html>

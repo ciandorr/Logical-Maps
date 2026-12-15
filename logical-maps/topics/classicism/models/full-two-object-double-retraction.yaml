@@ -32,6 +32,11 @@ purpose: >-
   has [[necessary-actuality]], while the two retractions of $h$ keep every true proposition from
   being a strong atom.
 meets:
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: $j_1\circ h=1$.
+  undirected-arrows-somewhere: >-
+    At $W_1$, the worlds after $j_1$ are $j_1,e_1$ and those after $j_2$ are $j_2,e_2$: no common
+    later world.
   boundedly-many-propositions: >-
     $W_0$ has four propositions and $W_1$ thirty-two, and there is no other object.
   fixed-arrow: >-
@@ -77,6 +82,8 @@ lean:
   model: Classicism.Meta.Intensional.FullActionModels.doubleRetraction
   is_model: Classicism.Meta.Intensional.FullActionModels.unitModel_isModel _
   meets:
+    directed-arrows: Classicism.Meta.Intensional.FullActionModels.doubleRetraction_directed
+    undirected-arrows-somewhere: Classicism.Meta.Intensional.FullActionModels.doubleRetraction_undirected_somewhere
     nonepic-arrow: Classicism.Meta.Intensional.FullActionModels.doubleRetraction_nonepic
     returning-arrow: Classicism.Meta.Intensional.FullActionModels.doubleRetraction_returning
     finitely-many-propositions: Classicism.Meta.Intensional.FullActionModels.doubleRetraction_finitely_many_propositions
@@ -91,3 +98,15 @@ lean:
     extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.FullActionModels.unitModel_full
       _)
     one-individual: Classicism.Meta.Intensional.FullActionModels.unitModel_one_individual _
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.FullActionModels.unitModel_full _)'
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere'
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.unitModel_finitelyManyIndividualsEverywhere _'
+    boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.doubleRetraction_finitelyManyArrowsEverywhere)'
+    fixed-arrow: 'Classicism.Meta.Intensional.R2Meets.doubleRetraction_fixedArrow'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.FullActionModels.doubleRetraction) (Classicism.Meta.Intensional.FullActionModels.unitModel_full _) (Classicism.Meta.Intensional.FullActionModels.doubleRetraction_nonidentity)'
+    # integration round 3 (12 December 2026)
+    comparable-free-arrows: Classicism.Meta.Intensional.IntegrationR3.doubleRetraction_comparableFreeArrows

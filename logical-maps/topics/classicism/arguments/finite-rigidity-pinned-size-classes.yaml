@@ -1,0 +1,29 @@
+id: finite-rigidity-pinned-size-classes
+requires: [finitely-pinned-domains, infinitely-many-individuals]
+fails: [finite-rigidity-r]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-07'
+text: >-
+  Call an intension *codomain-constant* if its value at an arrow depends only on the arrow's
+  codomain, that is, if it is pinned down by $\varnothing$; transport keeps an entity
+  codomain-constant. For a set $A$ of natural numbers let $S_A$ be the set of properties of
+  individuals at the evaluation object $V$ whose actual extension has a size in $A$. A symmetry $g$
+  of $V$ carries a symmetric property's actual extension to its extension at $g$, which is its image
+  under $g$, so $S_A$ is closed under the symmetries. Hence the codomain-constant entity $Y_A$ of type
+  $(et)t$ with value $S_A$ at the arrows into $V$ and $\varnothing$ elsewhere is symmetric, and it is
+  in the domain at $V$. The $Y_A$ are pairwise distinct, since the disjunctions of $n$ haecceities
+  have actual extensions of every finite size $n$. Let $C$ be the codomain-constant entity of type
+  $((et)t)t$ whose value at each arrow is the set of codomain-constant entities of type $(et)t$ in the
+  domain at its codomain; it is symmetric (each such entity is fixed by transport) and so in the
+  domain. $C$ is persistent, since transport keeps entities codomain-constant. It is inextensible:
+  at a world $k$, every member $B$ of $C$ at a later world $m$ is $(mk)\cdot Y$ for the
+  codomain-constant $Y$ at $V$ with $B$'s values at the codomains reachable from there and
+  $\varnothing$ elsewhere (symmetric, as $B$ is), and $k\cdot Y$ is a member of $C$ at $k$; so a
+  tester necessarily true at $k$ of the members of $C$ there is true at $mk$ of $B$. So $C$ is
+  rigid, with infinitely many members $Y_A$ at $V$. It is not [[finite-relations|finite]] in the
+  model: the codomain-constant entity true at each arrow of the cardinalities that hold, at the
+  identity of its codomain, only of relations with finite extension there is symmetric (the
+  symmetries preserve the sizes of extensions) and so in the domain; it holds of $\mathbf 0$ and
+  is closed under successor, so a finite cardinality holding of $C$ would give $C$ a finite
+  extension. So Finite Rigidity fails at type $((et)t)t$. Without symmetry the same argument works
+  with any sets of properties in place of the $S_A$.

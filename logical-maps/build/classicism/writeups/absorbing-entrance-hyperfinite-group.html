@@ -326,46 +326,338 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Four-proposition entrance into a hyperfinite group action</h1></header><p>Potential Infinity at type <span class="math inline">t</span> can hold while Possible Infinity at type <span class="math inline">t</span> fails, even with necessary Boolean Completeness at type <span class="math inline">t</span>. At the evaluation object every internal number is a standard numeral. At its only other reachable object, each of those numerals counts a property of propositions, and one additional, nonstandard finite cardinality counts all the propositions there.</p>
-<p>The notes to <a href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/principles/potential-infinity-t.yaml#L87">Potential Infinity at type <span class="math inline">t</span></a> proposed a four-proposition entrance into a hyperfinite world. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, supplied the following cyclic-group construction and verifications on 26 November 2026. Two related constructions are the <a href="full-two-object-chain-free-loop.html">full entrance with an ordinary infinite future</a> and the <a href="ultraproduct-finite-full-s5.html">Henkin ultraproduct of finite full S5 models</a>.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Four-proposition entrance into a hyperfinite group action</h1></header><p>Potential Infinity at type <span class="math inline">t</span> can
+hold while Possible Infinity at type <span class="math inline">t</span>
+fails, even with necessary Boolean Completeness at type <span
+class="math inline">t</span>. At the evaluation object every internal
+number is a standard numeral. At its only other reachable object, each
+of those numerals counts a property of propositions, and one additional,
+nonstandard finite cardinality counts all the propositions there.</p>
+<p>The notes to <a
+href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/principles/potential-infinity-t.yaml#L87">Potential
+Infinity at type <span class="math inline">t</span></a> proposed a
+four-proposition entrance into a hyperfinite world. OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, supplied the following cyclic-group
+construction and verifications on 26 November 2026. Two related
+constructions are the <a
+href="full-two-object-chain-free-loop.html">full entrance with an
+ordinary infinite future</a> and the <a
+href="ultraproduct-finite-full-s5.html">Henkin ultraproduct of finite
+full S5 models</a>.</p>
 <h2 id="the-future-object">The future object</h2>
-<p>Fix a nonprincipal ultrafilter <span class="math inline">U</span> on the positive integers. For each <span class="math inline">j\ge 1</span> let <span class="math inline">M_j</span> be the one-object full action model on the cyclic group <span class="math inline">G_j=\mathbb Z/j\mathbb Z</span>, with one individual. At a relational type <span class="math inline">\tau=\sigma_1\cdots\sigma_k t</span> the full carrier consists of all subsets of</p>
-<p><span class="math display">G_j\times D_{\sigma_1,j}\times\cdots\times D_{\sigma_k,j}.</span></p>
-<p>The first coordinate is the arrow at which the tuple in the remaining coordinates belongs to the relation. In particular, the proposition carrier is <span class="math inline">\mathcal P(G_j)</span> and has <span class="math inline">2^j</span> elements. Give individual constants their unique value and relational constants their top value.</p>
-<p>Present the factors as many-sorted first-order structures. Include the group sort with multiplication and identity, every type carrier with its group action, and the tagged incidence relation at each relational type. Take their ultraproduct over <span class="math inline">U</span>. The group <span class="math inline">G=\prod_jG_j/U</span> acts at a single object <span class="math inline">s</span>. Its relation of type <span class="math inline">\tau</span> represented by <span class="math inline">(R_j)</span> consists of the tagged tuples whose incidence holds on a <span class="math inline">U</span>-large set. This realizes each ultraproduct relation as an actual set of tuples. Two distinct ultraproduct relations have different incidence at some tuple, by Łoś applied to extensionality. The action laws transfer too.</p>
-<p>For each fixed formula, evaluation with an assignment from the type carriers transfers from the factors. One can see this by induction: application uses tagged incidence and transport, quantification at an object ranges over the indicated type sort, and the modal clause ranges over further arrows by multiplication in the group. For a lambda term the class of the factor denotations has exactly the required incidence, by that same induction for its body. Thus the admitted relations are closed under all parameterized terms. The action semantics of C applies at <span class="math inline">s</span>. The use of a nonprincipal ultrafilter is an assumption of the construction in the metatheory. Once <span class="math inline">U</span> has been chosen, factor witnesses in these transfers may be selected in canonical finite enumerations of the group and type carriers.</p>
+<p>Fix a nonprincipal ultrafilter <span class="math inline">U</span> on
+the positive integers. For each <span class="math inline">j\ge 1</span>
+let <span class="math inline">M_j</span> be the one-object full action
+model on the cyclic group <span class="math inline">G_j=\mathbb
+Z/j\mathbb Z</span>, with one individual. At a relational type <span
+class="math inline">\tau=\sigma_1\cdots\sigma_k t</span> the full
+carrier consists of all subsets of</p>
+<p><span class="math display">G_j\times D_{\sigma_1,j}\times\cdots\times
+D_{\sigma_k,j}.</span></p>
+<p>The first coordinate is the arrow at which the tuple in the remaining
+coordinates belongs to the relation. In particular, the proposition
+carrier is <span class="math inline">\mathcal P(G_j)</span> and has
+<span class="math inline">2^j</span> elements. Give individual constants
+their unique value and relational constants their top value.</p>
+<p>Present the factors as many-sorted first-order structures. Include
+the group sort with multiplication and identity, every type carrier with
+its group action, and the tagged incidence relation at each relational
+type. Take their ultraproduct over <span class="math inline">U</span>.
+The group <span class="math inline">G=\prod_jG_j/U</span> acts at a
+single object <span class="math inline">s</span>. Its relation of type
+<span class="math inline">\tau</span> represented by <span
+class="math inline">(R_j)</span> consists of the tagged tuples whose
+incidence holds on a <span class="math inline">U</span>-large set. This
+realizes each ultraproduct relation as an actual set of tuples. Two
+distinct ultraproduct relations have different incidence at some tuple,
+by Łoś applied to extensionality. The action laws transfer too.</p>
+<p>For each fixed formula, evaluation with an assignment from the type
+carriers transfers from the factors. One can see this by induction:
+application uses tagged incidence and transport, quantification at an
+object ranges over the indicated type sort, and the modal clause ranges
+over further arrows by multiplication in the group. For a lambda term
+the class of the factor denotations has exactly the required incidence,
+by that same induction for its body. Thus the admitted relations are
+closed under all parameterized terms. The action semantics of C applies
+at <span class="math inline">s</span>. The use of a nonprincipal
+ultrafilter is an assumption of the construction in the metatheory. Once
+<span class="math inline">U</span> has been chosen, factor witnesses in
+these transfers may be selected in canonical finite enumerations of the
+group and type carriers.</p>
 <h2 id="the-entrance-and-its-domains">The entrance and its domains</h2>
-<p>Adjoin an object <span class="math inline">r</span>. Its outgoing arrows are <span class="math inline">1_r</span> and <span class="math inline">h:r\to s</span>, with <span class="math inline">g\circ h=h</span> for every <span class="math inline">g\in G</span>. No arrow returns to <span class="math inline">r</span>. Give <span class="math inline">r</span> one individual. Recursively on type, the root entities at <span class="math inline">\tau=\sigma_1\cdots\sigma_k t</span> are pairs <span class="math inline">(A,B)</span>, where</p>
+<p>Adjoin an object <span class="math inline">r</span>. Its outgoing
+arrows are <span class="math inline">1_r</span> and <span
+class="math inline">h:r\to s</span>, with <span
+class="math inline">g\circ h=h</span> for every <span
+class="math inline">g\in G</span>. No arrow returns to <span
+class="math inline">r</span>. Give <span class="math inline">r</span>
+one individual. Recursively on type, the root entities at <span
+class="math inline">\tau=\sigma_1\cdots\sigma_k t</span> are pairs <span
+class="math inline">(A,B)</span>, where</p>
 <ul>
-<li><span class="math inline">A</span> is any subset of <span class="math inline">D_{\sigma_1}(r)\times\cdots\times D_{\sigma_k}(r)</span>, and</li>
-<li><span class="math inline">B\in D_\tau(s)</span> satisfies <span class="math inline">g\cdot B=B</span> for every <span class="math inline">g\in G</span>.</li>
+<li><span class="math inline">A</span> is any subset of <span
+class="math inline">D_{\sigma_1}(r)\times\cdots\times
+D_{\sigma_k}(r)</span>, and</li>
+<li><span class="math inline">B\in D_\tau(s)</span> satisfies <span
+class="math inline">g\cdot B=B</span> for every <span
+class="math inline">g\in G</span>.</li>
 </ul>
-<p>The identity extension is <span class="math inline">A</span> and the extension at <span class="math inline">h</span> is the identity extension of <span class="math inline">B</span>. This determines the transport <span class="math inline">h\cdot(A,B)=B</span> as a whole entity. Indeed, the extension of <span class="math inline">g\cdot B</span> at an arrow <span class="math inline">k</span> is the extension of <span class="math inline">B</span> at <span class="math inline">kg</span>. Thus a fixed <span class="math inline">B</span> has the same extension at every group arrow, and is determined by its identity extension. The condition <span class="math inline">g\cdot B=B</span> is exactly what <span class="math inline">gh=h</span> requires. The two choices at each of <span class="math inline">1_r</span> and <span class="math inline">h</span> give four root propositions. The top interpretations of the relational constants at the two objects agree under transport.</p>
-<p>For term closure at <span class="math inline">r</span>, consider a parameterized relation term. Its actual extension has no restriction. At <span class="math inline">s</span> evaluate the same term using the <span class="math inline">h</span>-images of its free parameters. The result is admitted by term closure at <span class="math inline">s</span>. It is fixed by every group element because evaluation commutes with transport and those free parameters are fixed. In particular, for <span class="math inline">\lambda\bar x.\varphi</span>, the extension at <span class="math inline">h</span> uses every tuple of arguments at <span class="math inline">s</span>. Under further transport the usual reindexing law for the term gives the same tail entity. The fixedness condition applies to the free parameters irrespective of the values assigned to the bound arguments. This covers quantification over entities new at <span class="math inline">s</span>. Pair the root actual extension with this fixed tail entity. The pair belongs to the root carrier and gives precisely the term’s denotation. This verifies the action-model closure criterion of Bacon and Dorr, <em>Classicism</em>, Appendix D, Proposition D.4. The interpretation of C at <span class="math inline">s</span> is preserved because all arrows out of <span class="math inline">s</span> stay there.</p>
+<p>The identity extension is <span class="math inline">A</span> and the
+extension at <span class="math inline">h</span> is the identity
+extension of <span class="math inline">B</span>. This determines the
+transport <span class="math inline">h\cdot(A,B)=B</span> as a whole
+entity. Indeed, the extension of <span class="math inline">g\cdot
+B</span> at an arrow <span class="math inline">k</span> is the extension
+of <span class="math inline">B</span> at <span
+class="math inline">kg</span>. Thus a fixed <span
+class="math inline">B</span> has the same extension at every group
+arrow, and is determined by its identity extension. The condition <span
+class="math inline">g\cdot B=B</span> is exactly what <span
+class="math inline">gh=h</span> requires. The two choices at each of
+<span class="math inline">1_r</span> and <span
+class="math inline">h</span> give four root propositions. The top
+interpretations of the relational constants at the two objects agree
+under transport.</p>
+<p>For term closure at <span class="math inline">r</span>, consider a
+parameterized relation term. Its actual extension has no restriction. At
+<span class="math inline">s</span> evaluate the same term using the
+<span class="math inline">h</span>-images of its free parameters. The
+result is admitted by term closure at <span
+class="math inline">s</span>. It is fixed by every group element because
+evaluation commutes with transport and those free parameters are fixed.
+In particular, for <span class="math inline">\lambda\bar
+x.\varphi</span>, the extension at <span class="math inline">h</span>
+uses every tuple of arguments at <span class="math inline">s</span>.
+Under further transport the usual reindexing law for the term gives the
+same tail entity. The fixedness condition applies to the free parameters
+irrespective of the values assigned to the bound arguments. This covers
+quantification over entities new at <span class="math inline">s</span>.
+Pair the root actual extension with this fixed tail entity. The pair
+belongs to the root carrier and gives precisely the term’s denotation.
+This verifies the action-model closure criterion of Bacon and Dorr,
+<em>Classicism</em>, Appendix D, Proposition D.4. The interpretation of
+C at <span class="math inline">s</span> is preserved because all arrows
+out of <span class="math inline">s</span> stay there.</p>
 <h2 id="counts-at-the-two-objects">Counts at the two objects</h2>
-<p>Let <span class="math inline">\bar k=\operatorname{Suc}_t^k\mathbf0_t</span> for a standard nonnegative integer <span class="math inline">k</span>. By induction on <span class="math inline">k</span>, the numeral <span class="math inline">\bar k</span> holds of a property exactly when its extension at the identity has <span class="math inline">k</span> members. The successor removes one member by actual identity and applies the preceding numeral to the resulting property. Transport sends <span class="math inline">\bar k</span> to the same closed numeral at its target.</p>
-<p>At <span class="math inline">r</span> choose an admitted property <span class="math inline">W</span> of cardinalities. Give it identity extension <span class="math inline">\{\bar k^r:k\in\mathbb N\}</span> and the empty tail value. At the identity of <span class="math inline">r</span>, <span class="math inline">W</span> contains <span class="math inline">\mathbf0_t</span> and is closed under <span class="math inline">\operatorname{Suc}_t</span>. The impredicative definition of <span class="math inline">\operatorname{FiniteCardinality}_t</span> therefore places each root number in <span class="math inline">W</span>. Conversely the standard numeral denotations are numbers by induction. Thus a root number <span class="math inline">n</span> equals <span class="math inline">\bar k^r</span> for some standard <span class="math inline">k</span>, as a whole entity. At <span class="math inline">s</span> the statement <span class="math inline">\exists X\, .\,\bar kX</span> is true for each fixed <span class="math inline">k</span>, by transfer from the factors with <span class="math inline">2^j\ge k</span>. The arrow <span class="math inline">h</span> consequently witnesses <span class="math inline">\Diamond\exists X\, .\,nX</span>. This proves Potential Infinity at <span class="math inline">r</span>.</p>
-<p>At <span class="math inline">r</span>, <span class="math inline">\bar4</span> counts the universal property of propositions. In factor <span class="math inline">j</span>, the numeral for <span class="math inline">2^j</span> counts that factor’s universal property. Łoś applied to the single sentence</p>
-<p><span class="math display">\exists n\, .\,\operatorname{FiniteCardinality}_t(n)\land n(\lambda p.\top)</span></p>
-<p>makes it true at <span class="math inline">s</span>. In particular the tail number counting the whole domain is the class of the factor numerals for <span class="math inline">2^j</span>. It differs from each standard numeral since <span class="math inline">2^j</span> eventually exceeds every fixed <span class="math inline">k</span>. The displayed sentence thus holds at both targets of the root arrows. Its negation is impossible at <span class="math inline">r</span>, so Possible Infinity fails there.</p>
-<p>Two further verdicts locate the separation. First, in factor <span class="math inline">j</span> the numeral for <span class="math inline">2^j+1</span> is a finite cardinality, and no property at the unique object has that count. Consequently <span class="math inline">\neg\operatorname{PotInf}_t</span> holds in every factor and transfers to <span class="math inline">s</span>. Necessary Potential Infinity therefore fails at <span class="math inline">r</span>. Second, entailment in the root proposition algebra is inclusion of subsets of <span class="math inline">\{1_r,h\}</span>. The intersection of the actual extensions of the propositions picked out by any property is an admitted root proposition and is their greatest lower bound, including the empty intersection. At <span class="math inline">s</span> the same type-<span class="math inline">t</span> GLB sentence transfers from the finite powersets. Thus necessary Boolean Completeness at type <span class="math inline">t</span> holds at <span class="math inline">r</span>. The <a href="countable-boolean-completeness-and-potential-infinity-t-imply-possible-infinity-t.html">positive implication using Countable Boolean Completeness</a> invokes completeness at a higher type to control the numbers that can enter the domain.</p>
+<p>Let <span class="math inline">\bar
+k=\operatorname{Suc}_t^k\mathbf0_t</span> for a standard nonnegative
+integer <span class="math inline">k</span>. By induction on <span
+class="math inline">k</span>, the numeral <span class="math inline">\bar
+k</span> holds of a property exactly when its extension at the identity
+has <span class="math inline">k</span> members. The successor removes
+one member by actual identity and applies the preceding numeral to the
+resulting property. Transport sends <span class="math inline">\bar
+k</span> to the same closed numeral at its target.</p>
+<p>At <span class="math inline">r</span> choose an admitted property
+<span class="math inline">W</span> of cardinalities. Give it identity
+extension <span class="math inline">\{\bar k^r:k\in\mathbb N\}</span>
+and the empty tail value. At the identity of <span
+class="math inline">r</span>, <span class="math inline">W</span>
+contains <span class="math inline">\mathbf0_t</span> and is closed under
+<span class="math inline">\operatorname{Suc}_t</span>. The impredicative
+definition of <span
+class="math inline">\operatorname{FiniteCardinality}_t</span> therefore
+places each root number in <span class="math inline">W</span>.
+Conversely the standard numeral denotations are numbers by induction.
+Thus a root number <span class="math inline">n</span> equals <span
+class="math inline">\bar k^r</span> for some standard <span
+class="math inline">k</span>, as a whole entity. At <span
+class="math inline">s</span> the statement <span
+class="math inline">\exists X\, .\,\bar kX</span> is true for each fixed
+<span class="math inline">k</span>, by transfer from the factors with
+<span class="math inline">2^j\ge k</span>. The arrow <span
+class="math inline">h</span> consequently witnesses <span
+class="math inline">\Diamond\exists X\, .\,nX</span>. This proves
+Potential Infinity at <span class="math inline">r</span>.</p>
+<p>At <span class="math inline">r</span>, <span
+class="math inline">\bar4</span> counts the universal property of
+propositions. In factor <span class="math inline">j</span>, the numeral
+for <span class="math inline">2^j</span> counts that factor’s universal
+property. Łoś applied to the single sentence</p>
+<p><span class="math display">\exists n\,
+.\,\operatorname{FiniteCardinality}_t(n)\land n(\lambda
+p.\top)</span></p>
+<p>makes it true at <span class="math inline">s</span>. In particular
+the tail number counting the whole domain is the class of the factor
+numerals for <span class="math inline">2^j</span>. It differs from each
+standard numeral since <span class="math inline">2^j</span> eventually
+exceeds every fixed <span class="math inline">k</span>. The displayed
+sentence thus holds at both targets of the root arrows. Its negation is
+impossible at <span class="math inline">r</span>, so Possible Infinity
+fails there.</p>
+<p>Two further verdicts locate the separation. First, in factor <span
+class="math inline">j</span> the numeral for <span
+class="math inline">2^j+1</span> is a finite cardinality, and no
+property at the unique object has that count. Consequently <span
+class="math inline">\neg\operatorname{PotInf}_t</span> holds in every
+factor and transfers to <span class="math inline">s</span>. Necessary
+Potential Infinity therefore fails at <span
+class="math inline">r</span>. Second, entailment in the root proposition
+algebra is inclusion of subsets of <span
+class="math inline">\{1_r,h\}</span>. The intersection of the actual
+extensions of the propositions picked out by any property is an admitted
+root proposition and is their greatest lower bound, including the empty
+intersection. At <span class="math inline">s</span> the same type-<span
+class="math inline">t</span> GLB sentence transfers from the finite
+powersets. Thus necessary Boolean Completeness at type <span
+class="math inline">t</span> holds at <span
+class="math inline">r</span>. The <a
+href="countable-boolean-completeness-and-potential-infinity-t-imply-possible-infinity-t.html">positive
+implication using Countable Boolean Completeness</a> invokes
+completeness at a higher type to control the numbers that can enter the
+domain.</p>
 <h2 id="arithmetic-and-analysis">Arithmetic and analysis</h2>
-<p>At each fixed type every factor of the group ultraproduct has a finite carrier. An injective successor on an inhabited set omitting zero is impossible there, both for a proposed Peano structure and for the Frege-number property. Thus at the group object <span class="math inline">s</span> the Peano condition <span class="math inline">I^*_\sigma</span> fails for each type, and no real structure exists at any type, by Łoś’s theorem. All arrows from <span class="math inline">s</span> have target <span class="math inline">s</span>.</p>
-<p>The new root does have a real structure at type <span class="math inline">tt</span>. To see how many labels it has, take any external <span class="math inline">J\subseteq\mathbb N</span>. In the factor on <span class="math inline">G_j</span> take the property of propositions whose extension at every arrow consists of the subsets <span class="math inline">q\subseteq G_j</span> with <span class="math inline">|q|\in J</span>. A profile constant in the arrow is fixed under reindexing by the whole group. Distinct <span class="math inline">J,J&#39;</span> disagree at some <span class="math inline">k</span> and give distinct extensions for every <span class="math inline">j\ge k</span>. Their ultraproducts therefore supply continuum many fixed <span class="math inline">tt</span>-entities, each of which can be the old coordinate of a root entity. Arbitrary extensions at the root on these labels represent the standard numbers, the real codes for all their subsets, successor, and membership. No such structure at <span class="math inline">tt</span> can remain a real structure on entering <span class="math inline">s</span>. This disproves Analytic Necessitism already at one type.</p>
-<p>Conversely, every real structure at the root has the standard natural numbers and their full power set. The external finite successor iterates form an admitted current induction predicate. All subsets of the number carrier, and all higher relations on its numbers and reals, are admitted by the same unrestricted-extension construction. Thus these structures all give the same full second-order analysis. There are no other accessible real structures. This proves Necessity of Second-Order Analysis nonvacuously. Arithmetic Necessitism has a false boxed Peano premise at each type. Necessity of Arithmetic also holds, since the root is the only possible point satisfying the Peano guard at any given type, and its arithmetic there is standard.</p>
-<h2 id="atoms-orders-and-modal-guards">Atoms, orders and modal guards</h2>
-<p>The algebra of relations at the root is the product of its unrestricted actual-extension algebra and the algebra of group-fixed old entities. Fixedness of an old entity is a first-order condition in the action language and means that its tables are constant in the arrow. Every nonzero fixed table contains a fixed singleton-extension table, by transfer from the factors. In the unrestricted old algebra, however, a nonzero fixed table can be split by restricting its occupied extension to one group arrow and to the remaining arrows. The factors have at least two arrows eventually. Every atom at the old object is strong, since in the factors the singleton of an arrow and its argument tuple stays a singleton under group translation. These arguments prove necessary Atomicity at every relational type.</p>
-<p>If a root relation has a nonzero old coordinate then it is instantiated at the old identity, where that coordinate is not an atom. Consequently every root self-atom has old value bottom and a singleton actual extension. These are strong. This proves that self-atoms are necessarily strong everywhere. The scalar atom with empty current bit and true old trace witnesses the failure of both Self-Atomicity at <span class="math inline">t</span> and Atoms Are Self-Atoms at <span class="math inline">t</span>. A true strong atom at the root is the identity-only proposition. At <span class="math inline">s</span> the old identity singleton is a true strong atom as well.</p>
-<p>For a modal well-order at each type, take an external well-order as the current root table. At the exit use a constant-in-arrow table, obtained by choosing a linear order on the finite carrier in each factor. This gives an admitted old internal well-order, fixed as an entity, which remains a well-order at every group arrow. The root identity-only proposition also witnesses distinctness necessity of every current truth: it becomes impossible upon taking the entrance. At <span class="math inline">s</span> ordinary necessity is itself an S5 operator, since the arrows form a group. A true singleton of a group arrow is contingent there. Hence it is not 5-necessary, refuting the necessary version of Truths Are 5-Necessary at the root.</p>
-<h2 id="rigid-subrelations-and-their-powers">Rigid subrelations and their powers</h2>
-<p>Let <span class="math inline">F</span> be weakly rigid at the root, with actual extension <span class="math inline">A</span>. Its old table has extension exactly <span class="math inline">h[A]</span>. Weak persistence gives one inclusion. To exclude an old tuple <span class="math inline">b\notin h[A]</span>, use a tester with full extension at the root and a constant old table deleting just <span class="math inline">b</span>. Each old tuple has an admitted internal singleton table. The deletion is constant <em>in the arrow</em>, so it is an eligible exit coordinate even when <span class="math inline">b</span> itself moves. The tester holds necessarily of every current <span class="math inline">F</span>-member. Weak inextensibility therefore excludes <span class="math inline">b</span>. All members of <span class="math inline">h[A]</span> are individually fixed under the old group.</p>
-<p>In each finite factor a weakly rigid relation has at every arrow the direct image of its actual extension. Persistence gives the forward inclusion, and testing against a profile with one tuple deleted at one arrow gives the converse. Conversely such a relation is rigid, since its images compose. This characterization is first order with the action and the extensions named, hence transfers to <span class="math inline">s</span>. The old table of <span class="math inline">F</span> above has these exact extensions, so <span class="math inline">F</span> is rigid. Tame Rigidity holds at both objects.</p>
-<p>At <span class="math inline">s</span>, every weakly rigid subrelation of the transported <span class="math inline">F</span> has an admitted actual extension <span class="math inline">V\subseteq h[A]</span>. Its elements are pointwise fixed, so exact images make this subrelation the constant table <span class="math inline">V</span>. Lift it to the root relation with actual extension <span class="math inline">A\cap h^{-1}[V]</span> and old coordinate that same table. This has exact images and is rigid. Thus at the exit every eligible subrelation is the image of a current rigid subrelation. Conversely, current rigid subrelations remain rigid and below the bound after transport. The power predicate consequently has exact extensions and is rigid at the root. At the old object each group transport has an inverse, which transports back every eligible subrelation and preserves its eligibility. This proves both necessary power principles.</p>
-<p>Any current source extension paired with old value bottom is inextensible at the source and remains so at the exit. At the old object the rigid direct-image extensions from the finite full factors give Inextensible Comprehension. Nevertheless neither predicate of being rigid or weakly rigid is weakly inextensible at the root. Take a nonfixed old proposition <span class="math inline">q</span>, for instance the identity singleton. Its haecceity is rigid but is itself nonfixed, since a group element moving <span class="math inline">q</span> moves its haecceity. A tester with full actual extension and constant old table deleting that one haecceity accepts every transported root entity (all are fixed), yet rejects this old rigid entity.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained these additional verdicts on 27 November 2026. Two other GPT-6 research agents independently checked the transfer arguments, the distinction between fixed and unrestricted atoms, and the lifts of old subrelations.</p>
+<p>At each fixed type every factor of the group ultraproduct has a
+finite carrier. An injective successor on an inhabited set omitting zero
+is impossible there, both for a proposed Peano structure and for the
+Frege-number property. Thus at the group object <span
+class="math inline">s</span> the Peano condition <span
+class="math inline">I^*_\sigma</span> fails for each type, and no real
+structure exists at any type, by Łoś’s theorem. All arrows from <span
+class="math inline">s</span> have target <span
+class="math inline">s</span>.</p>
+<p>The new root does have a real structure at type <span
+class="math inline">tt</span>. To see how many labels it has, take any
+external <span class="math inline">J\subseteq\mathbb N</span>. In the
+factor on <span class="math inline">G_j</span> take the property of
+propositions whose extension at every arrow consists of the subsets
+<span class="math inline">q\subseteq G_j</span> with <span
+class="math inline">|q|\in J</span>. A profile constant in the arrow is
+fixed under reindexing by the whole group. Distinct <span
+class="math inline">J,J&#39;</span> disagree at some <span
+class="math inline">k</span> and give distinct extensions for every
+<span class="math inline">j\ge k</span>. Their ultraproducts therefore
+supply continuum many fixed <span
+class="math inline">tt</span>-entities, each of which can be the old
+coordinate of a root entity. Arbitrary extensions at the root on these
+labels represent the standard numbers, the real codes for all their
+subsets, successor, and membership. No such structure at <span
+class="math inline">tt</span> can remain a real structure on entering
+<span class="math inline">s</span>. This disproves Analytic Necessitism
+already at one type.</p>
+<p>Conversely, every real structure at the root has the standard natural
+numbers and their full power set. The external finite successor iterates
+form an admitted current induction predicate. All subsets of the number
+carrier, and all higher relations on its numbers and reals, are admitted
+by the same unrestricted-extension construction. Thus these structures
+all give the same full second-order analysis. There are no other
+accessible real structures. This proves Necessity of Second-Order
+Analysis nonvacuously. Arithmetic Necessitism has a false boxed Peano
+premise at each type. Necessity of Arithmetic also holds, since the root
+is the only possible point satisfying the Peano guard at any given type,
+and its arithmetic there is standard.</p>
+<h2 id="atoms-orders-and-modal-guards">Atoms, orders and modal
+guards</h2>
+<p>The algebra of relations at the root is the product of its
+unrestricted actual-extension algebra and the algebra of group-fixed old
+entities. Fixedness of an old entity is a first-order condition in the
+action language and means that its tables are constant in the arrow.
+Every nonzero fixed table contains a fixed singleton-extension table, by
+transfer from the factors. In the unrestricted old algebra, however, a
+nonzero fixed table can be split by restricting its occupied extension
+to one group arrow and to the remaining arrows. The factors have at
+least two arrows eventually. Every atom at the old object is strong,
+since in the factors the singleton of an arrow and its argument tuple
+stays a singleton under group translation. These arguments prove
+necessary Atomicity at every relational type.</p>
+<p>If a root relation has a nonzero old coordinate then it is
+instantiated at the old identity, where that coordinate is not an atom.
+Consequently every root self-atom has old value bottom and a singleton
+actual extension. These are strong. This proves that self-atoms are
+necessarily strong everywhere. The scalar atom with empty current bit
+and true old trace witnesses the failure of both Self-Atomicity at <span
+class="math inline">t</span> and Atoms Are Self-Atoms at <span
+class="math inline">t</span>. A true strong atom at the root is the
+identity-only proposition. At <span class="math inline">s</span> the old
+identity singleton is a true strong atom as well.</p>
+<p>For a modal well-order at each type, take an external well-order as
+the current root table. At the exit use a constant-in-arrow table,
+obtained by choosing a linear order on the finite carrier in each
+factor. This gives an admitted old internal well-order, fixed as an
+entity, which remains a well-order at every group arrow. The root
+identity-only proposition also witnesses distinctness necessity of every
+current truth: it becomes impossible upon taking the entrance. At <span
+class="math inline">s</span> ordinary necessity is itself an S5
+operator, since the arrows form a group. A true singleton of a group
+arrow is contingent there. Hence it is not 5-necessary, refuting the
+necessary version of Truths Are 5-Necessary at the root.</p>
+<h2 id="rigid-subrelations-and-their-powers">Rigid subrelations and
+their powers</h2>
+<p>Let <span class="math inline">F</span> be weakly rigid at the root,
+with actual extension <span class="math inline">A</span>. Its old table
+has extension exactly <span class="math inline">h[A]</span>. Weak
+persistence gives one inclusion. To exclude an old tuple <span
+class="math inline">b\notin h[A]</span>, use a tester with full
+extension at the root and a constant old table deleting just <span
+class="math inline">b</span>. Each old tuple has an admitted internal
+singleton table. The deletion is constant <em>in the arrow</em>, so it
+is an eligible exit coordinate even when <span
+class="math inline">b</span> itself moves. The tester holds necessarily
+of every current <span class="math inline">F</span>-member. Weak
+inextensibility therefore excludes <span class="math inline">b</span>.
+All members of <span class="math inline">h[A]</span> are individually
+fixed under the old group.</p>
+<p>In each finite factor a weakly rigid relation has at every arrow the
+direct image of its actual extension. Persistence gives the forward
+inclusion, and testing against a profile with one tuple deleted at one
+arrow gives the converse. Conversely such a relation is rigid, since its
+images compose. This characterization is first order with the action and
+the extensions named, hence transfers to <span
+class="math inline">s</span>. The old table of <span
+class="math inline">F</span> above has these exact extensions, so <span
+class="math inline">F</span> is rigid. Tame Rigidity holds at both
+objects.</p>
+<p>At <span class="math inline">s</span>, every weakly rigid subrelation
+of the transported <span class="math inline">F</span> has an admitted
+actual extension <span class="math inline">V\subseteq h[A]</span>. Its
+elements are pointwise fixed, so exact images make this subrelation the
+constant table <span class="math inline">V</span>. Lift it to the root
+relation with actual extension <span class="math inline">A\cap
+h^{-1}[V]</span> and old coordinate that same table. This has exact
+images and is rigid. Thus at the exit every eligible subrelation is the
+image of a current rigid subrelation. Conversely, current rigid
+subrelations remain rigid and below the bound after transport. The power
+predicate consequently has exact extensions and is rigid at the root. At
+the old object each group transport has an inverse, which transports
+back every eligible subrelation and preserves its eligibility. This
+proves both necessary power principles.</p>
+<p>Any current source extension paired with old value bottom is
+inextensible at the source and remains so at the exit. At the old object
+the rigid direct-image extensions from the finite full factors give
+Inextensible Comprehension. Nevertheless neither predicate of being
+rigid or weakly rigid is weakly inextensible at the root. Take a
+nonfixed old proposition <span class="math inline">q</span>, for
+instance the identity singleton. Its haecceity is rigid but is itself
+nonfixed, since a group element moving <span
+class="math inline">q</span> moves its haecceity. A tester with full
+actual extension and constant old table deleting that one haecceity
+accepts every transported root entity (all are fixed), yet rejects this
+old rigid entity.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained these
+additional verdicts on 27 November 2026. Two other GPT-6 research agents
+independently checked the transfer arguments, the distinction between
+fixed and unrestricted atoms, and the lifts of old subrelations.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §3.5, pp. 58–61; Appendix D, Definitions D.1–D.3 and Proposition D.4, pp. 73–74. Action-model intensions, transport and term closure.</li>
-<li><strong>Background: <a href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI 10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024, 28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K plus Countable Boolean Completeness) and shows that Boolean Completeness is inconsistent with the maximalization of any recursively enumerable extension of HK consistent with I, answering the question of Classicism, §2.6. Locators still refer to the draft’s pages and numbering, pending a check against the published version. — §4, Definitions 3–5 and 8, pp. 11–13, 19. The Frege cardinalities and the internal numbers.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §3.5,
+pp. 58–61; Appendix D, Definitions D.1–D.3 and Proposition D.4,
+pp. 73–74. Action-model intensions, transport and term closure.</li>
+<li><strong>Background: <a
+href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is
+Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is
+Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI
+10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024,
+28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K
+plus Countable Boolean Completeness) and shows that Boolean Completeness
+is inconsistent with the maximalization of any recursively enumerable
+extension of HK consistent with I, answering the question of Classicism,
+§2.6. Locators still refer to the draft’s pages and numbering, pending a
+check against the published version. — §4, Definitions 3–5 and 8,
+pp. 11–13, 19. The Frege cardinalities and the internal numbers.</li>
 </ul>
 </body></html>

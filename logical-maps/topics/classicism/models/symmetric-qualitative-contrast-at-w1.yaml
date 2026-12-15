@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026
   checked_by: []
   date: '2026-10-28'
-  lean: none
+  lean: stated
 sources:
 - >-
   GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Logical observers and Choice, research note of 25
@@ -69,7 +69,7 @@ meets:
 arguments:
 - id: trivial-target-extensions
   holds: [well-ordering-r, necessary-intensional-choice-r]
-  fails: [actuality, atomicity-t, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [actuality, atomicity-t, boolean-completeness-t, countable-boolean-completeness-t]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses
@@ -108,7 +108,7 @@ arguments:
     extension of a functional subrelation in the domain.
 - id: transfer-from-w0
   when: {individuals: base}
-  fails: [necessary-relational-choice-r, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [necessary-relational-choice-r, boolean-completeness-t, countable-boolean-completeness-t]
   holds: [necessary-intensional-choice-r]
   by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
   date: '2026-10-28'
@@ -172,3 +172,11 @@ lean:
   param: Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁
   meets:
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.contrastW₁_infinitelyManyIndividuals
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.contrastBaseW₁)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.contrastW1_independentPair'
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.R5SymMeets.Contrast.infinitelyManyIndividualsEverywhere_W₁
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.R5SymMeets.Contrast.infinitelyManyPropositionsEverywhere_W₁
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5SymMeets.Contrast.finiteExtensionPropertiesEverywhere_W₁

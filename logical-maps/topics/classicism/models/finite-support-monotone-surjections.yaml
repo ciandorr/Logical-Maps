@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026
   checked_by: []
   date: '2026-09-17'
-  lean: none
+  lean: stated
   # migration: the `trawl` block moves to
   # provenance/admission-c0a37bbe6b6c45cc985428b174812564.yaml, which holds the blocks of the eight
   # records admitted together: this record's discovery and evidence in its entry, and the
@@ -41,6 +41,16 @@ settings:
   sigma: top
 
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, pinned down by finite sets, persistent since a later arrow keeps identified points identified; the monotone surjection merging $\{0,1,2\}$ is in $p\setminus q$, and the one merging $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  non-increasing-arrows: >-
+    A monotone surjection of $\mathbb N$ sends $0$ to $0$ and raises no value by more than one step,
+    so $m(x)\le x$; composites are again monotone surjections.
+  eventually-fixed-on-finite-sets: >-
+    Every monotone surjection sends $0$ to $0$; after any arrow, a monotone surjection merging
+    $\{0,\dots,\max h[N]\}$ to $0$ sends $N$ to $0$, and so does every arrow after that.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -82,6 +92,17 @@ meets:
     $2m$. The least superset of $\bigcup F$ pinned down by $\{0,\ldots,N\}$ consists of the arrows
     whose first step is at an even position or beyond $N$, and it strictly shrinks as $N$ grows.
 
+  countably-many-propositions-everywhere: >-
+    Every arrow $h$ has $hm\le m$, so the arrows have finitely many restrictions to each finite set of
+    points. A proposition is given by a finite set of points and a set of restrictions of arrows to it,
+    so the propositions are countable, and an enumeration of these finite data gives one of the
+    propositions without repetition. They are infinitely many: the propositions that the arrow sends $m$
+    to $0$ are pairwise distinct, the monotone surjection $x\mapsto\max(0,x-m)$ sending $m$ to $0$ and
+    $m+1$ to $1$.
+  countably-many-individuals-everywhere:
+    when: {individuals: naturals}
+    text: >-
+      The individuals at the sole object are the natural numbers.
 arguments:
 
 # Rewritten at Cian Dorr's direction on 2 October 2026 (Claude Opus 5.5): every argument this
@@ -220,8 +241,26 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.monoSurj
   meets:
+    eventually-fixed-on-finite-sets: Classicism.Meta.Intensional.Monoids.monoSurj_eventuallyFixed
+    non-increasing-arrows: Classicism.Meta.Intensional.Monoids.monoSurj_nonIncreasing
+    crossing-persistent-propositions: Classicism.Meta.Intensional.Monoids.monoSurj_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.monoSurj_crossing
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.monoSurj)
     d6-surjective: Classicism.Meta.Intensional.MonoidModel.d6Surjective_of_surjective _ fun k => k.2.2
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj)
+    infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.monoSurj)'
+    infinitely-many-individuals: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.monoSurj)'
+    infinitely-many-propositions: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.monoSurj)'
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.monoSurj_noLeastPinnedCover
+    evens-avoidable: Classicism.Meta.Intensional.Monoids.monoSurj_evensAvoidable
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.monoSurj_independentPair'
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _
   verdicts:
   - holds: atomlessness
     ref: Classicism.Map.Models.finite_support_monotone_surjections.atomlessness

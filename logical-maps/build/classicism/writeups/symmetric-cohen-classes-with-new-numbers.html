@@ -326,47 +326,605 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Generic labelled classes and a successor with new Frege numbers</h1></header><p><strong>Theorem.</strong> A model of C satisfies Second-Order Analytic Necessitism and necessary Axiom of Infinity at <span class="math inline">t</span>, and refutes Arithmetic Necessitism. No world has a real number structure at any type. All Frege numbers at the source are standard. A proper successor has a new one.</p>
-<p>We give the construction for the pure language. To obtain a named model interpret all individual names by the unique individual and relation names by bottom at their types.</p>
-<h2 id="a-boolean-algebra-and-its-generic-evaluation">A Boolean algebra and its generic evaluation</h2>
-<p>Choose a countable transitive ground structure <span class="math inline">M</span> by collapsing a countable elementary substructure of <span class="math inline">H_\kappa</span>, with <span class="math inline">\kappa</span> regular above <span class="math inline">\beth_{\omega+\omega}</span>. Work with the collapse of the following objects and constructions in it. Only finite type recursions, a regular-open completion, ground countable sequences, a nonprincipal ultrafilter on the ordinary natural numbers, and the elementary forcing calculus for these sets are needed. All these fit in <span class="math inline">H_\kappa</span>. In particular the natural numbers of <span class="math inline">M</span> are standard. Let <span class="math inline">A</span> be a countably infinite set of labels. Its group <span class="math inline">G</span> of finite permutations acts on <span class="math inline">A</span>; the separate index set of natural numbers has trivial action. An object is supported by a finite <span class="math inline">F\subset A</span> if every permutation fixing <span class="math inline">F</span> pointwise fixes it.</p>
-<p>A condition in <span class="math inline">P</span> gives a partition of a finite subset of <span class="math inline">A</span> and assigns a finite partial binary sequence on <span class="math inline">\mathbb N</span> to each block. Extension preserves the old equivalence and inequivalence assertions, and extends each old block’s sequence. An <span class="math inline">M</span>-generic filter yields a total equivalence relation and one binary real per class. Each class is infinite, there are infinitely many classes, and finitely many distinct classes have mutually Cohen-generic labels. For completeness, on a prescribed finite set <span class="math inline">D</span> one can first choose its partition. Below that decision the forcing restricted to <span class="math inline">D</span> is just the finite product of the Cohen forcings on its blocks. Restrictions keep the assigned bits on each block meeting <span class="math inline">D</span>; any stronger restriction can be lifted to an extension of any full condition having the given restriction. In particular, if the class of <span class="math inline">a</span> misses <span class="math inline">F</span>, its real <span class="math inline">r_a</span> is outside the subextension obtained from the restriction to <span class="math inline">F</span>. This last assertion follows by restricting to <span class="math inline">F\cup\{a\}</span> below its actual partition and applying the fresh Cohen factor. Infinitude of every class and of the collection of classes, and realization of every finite labelled pattern, follow by extending on fresh labels. The entire generic filter is determined by its partition and labelled reals.</p>
-<p>Fix such a generic and write <span class="math inline">H</span> for the associated ultrafilter on the ground regular-open completion. Put <span class="math inline">B=\{b\in\operatorname{RO}(P)^M:b\text{ has finite support}\}</span>. The join in the full completion of any ground family supported as a set has finite support. For every ground family of Boolean values whose join is in <span class="math inline">H</span>, one of the values is in <span class="math inline">H</span>. Indeed the conditions below some member are dense below the join, and <span class="math inline">H</span> is ground-generic. For every nonzero <span class="math inline">b\in B</span> there is a <span class="math inline">g\in G</span> with <span class="math inline">gb\in H</span>. Choose a condition below <span class="math inline">b</span>; every finite labelled pattern occurs in the generic, and its finite carrier can be moved to its occurrence by a finite permutation.</p>
-<p><strong>Locality.</strong> Each <span class="math inline">b\in B</span> supported by <span class="math inline">F</span> belongs to the complete subalgebra for the forcing restricted to <span class="math inline">F</span>. Use the dense conditions whose carriers contain <span class="math inline">F</span>. If <span class="math inline">p\le b</span> and <span class="math inline">q\le\neg b</span> had compatible restrictions to <span class="math inline">F</span>, a permutation fixing <span class="math inline">F</span> could move the private labels of <span class="math inline">p</span> off those of <span class="math inline">q</span>. The two resulting diagrams can be amalgamated, identifying private blocks only when required through <span class="math inline">F</span>; their common block bits are compatible by the hypothesis on the restrictions. This contradicts the invariance of <span class="math inline">b</span>. The join of the restrictions of all <span class="math inline">p\le b</span>, lifted to the full completion, is consequently <span class="math inline">b</span>. This shows in particular that a ground sequence of values all supported by <span class="math inline">F</span>, read at <span class="math inline">H</span>, gives a real in the subextension <span class="math inline">M[H|F]</span>.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Generic labelled classes and a successor with new Frege numbers</h1></header><p><strong>Theorem.</strong> A model of C satisfies Second-Order
+Analytic Necessitism and necessary Axiom of Infinity at <span
+class="math inline">t</span>, and refutes Arithmetic Necessitism. No
+world has a real number structure at any type. All Frege numbers at the
+source are standard. A proper successor has a new one.</p>
+<p>We give the construction for the pure language. To obtain a named
+model interpret all individual names by the unique individual and
+relation names by bottom at their types.</p>
+<h2 id="a-boolean-algebra-and-its-generic-evaluation">A Boolean algebra
+and its generic evaluation</h2>
+<p>Choose a countable transitive ground structure <span
+class="math inline">M</span> by collapsing a countable elementary
+substructure of <span class="math inline">H_\kappa</span>, with <span
+class="math inline">\kappa</span> regular above <span
+class="math inline">\beth_{\omega+\omega}</span>. Work with the collapse
+of the following objects and constructions in it. Only finite type
+recursions, a regular-open completion, ground countable sequences, a
+nonprincipal ultrafilter on the ordinary natural numbers, and the
+elementary forcing calculus for these sets are needed. All these fit in
+<span class="math inline">H_\kappa</span>. In particular the natural
+numbers of <span class="math inline">M</span> are standard. Let <span
+class="math inline">A</span> be a countably infinite set of labels. Its
+group <span class="math inline">G</span> of finite permutations acts on
+<span class="math inline">A</span>; the separate index set of natural
+numbers has trivial action. An object is supported by a finite <span
+class="math inline">F\subset A</span> if every permutation fixing <span
+class="math inline">F</span> pointwise fixes it.</p>
+<p>A condition in <span class="math inline">P</span> gives a partition
+of a finite subset of <span class="math inline">A</span> and assigns a
+finite partial binary sequence on <span class="math inline">\mathbb
+N</span> to each block. Extension preserves the old equivalence and
+inequivalence assertions, and extends each old block’s sequence. An
+<span class="math inline">M</span>-generic filter yields a total
+equivalence relation and one binary real per class. Each class is
+infinite, there are infinitely many classes, and finitely many distinct
+classes have mutually Cohen-generic labels. For completeness, on a
+prescribed finite set <span class="math inline">D</span> one can first
+choose its partition. Below that decision the forcing restricted to
+<span class="math inline">D</span> is just the finite product of the
+Cohen forcings on its blocks. Restrictions keep the assigned bits on
+each block meeting <span class="math inline">D</span>; any stronger
+restriction can be lifted to an extension of any full condition having
+the given restriction. In particular, if the class of <span
+class="math inline">a</span> misses <span class="math inline">F</span>,
+its real <span class="math inline">r_a</span> is outside the
+subextension obtained from the restriction to <span
+class="math inline">F</span>. This last assertion follows by restricting
+to <span class="math inline">F\cup\{a\}</span> below its actual
+partition and applying the fresh Cohen factor. Infinitude of every class
+and of the collection of classes, and realization of every finite
+labelled pattern, follow by extending on fresh labels. The entire
+generic filter is determined by its partition and labelled reals.</p>
+<p>Fix such a generic and write <span class="math inline">H</span> for
+the associated ultrafilter on the ground regular-open completion. Put
+<span class="math inline">B=\{b\in\operatorname{RO}(P)^M:b\text{ has
+finite support}\}</span>. The join in the full completion of any ground
+family supported as a set has finite support. For every ground family of
+Boolean values whose join is in <span class="math inline">H</span>, one
+of the values is in <span class="math inline">H</span>. Indeed the
+conditions below some member are dense below the join, and <span
+class="math inline">H</span> is ground-generic. For every nonzero <span
+class="math inline">b\in B</span> there is a <span
+class="math inline">g\in G</span> with <span class="math inline">gb\in
+H</span>. Choose a condition below <span class="math inline">b</span>;
+every finite labelled pattern occurs in the generic, and its finite
+carrier can be moved to its occurrence by a finite permutation.</p>
+<p><strong>Locality.</strong> Each <span class="math inline">b\in
+B</span> supported by <span class="math inline">F</span> belongs to the
+complete subalgebra for the forcing restricted to <span
+class="math inline">F</span>. Use the dense conditions whose carriers
+contain <span class="math inline">F</span>. If <span
+class="math inline">p\le b</span> and <span class="math inline">q\le\neg
+b</span> had compatible restrictions to <span
+class="math inline">F</span>, a permutation fixing <span
+class="math inline">F</span> could move the private labels of <span
+class="math inline">p</span> off those of <span
+class="math inline">q</span>. The two resulting diagrams can be
+amalgamated, identifying private blocks only when required through <span
+class="math inline">F</span>; their common block bits are compatible by
+the hypothesis on the restrictions. This contradicts the invariance of
+<span class="math inline">b</span>. The join of the restrictions of all
+<span class="math inline">p\le b</span>, lifted to the full completion,
+is consequently <span class="math inline">b</span>. This shows in
+particular that a ground sequence of values all supported by <span
+class="math inline">F</span>, read at <span
+class="math inline">H</span>, gives a real in the subextension <span
+class="math inline">M[H|F]</span>.</p>
 <h2 id="permutation-loops">Permutation loops</h2>
-<p>First construct a one-object auxiliary model <span class="math inline">E</span>, with arrows <span class="math inline">G</span>. All its domains are ground sets. Put <span class="math inline">E_e=\{*\}</span>. At a type <span class="math inline">\tau=\alpha_1\ldots\alpha_k t</span>, let <span class="math inline">E_\tau</span> consist of the ground finitely supported functions from <span class="math inline">\prod_i E_{\alpha_i}</span> to <span class="math inline">B</span>, with the ordinary action on functions. At <span class="math inline">t</span> this gives <span class="math inline">B</span>. Application to a full tuple reads the resulting Boolean value at <span class="math inline">H</span>. Each arrow acts on entities by its permutation.</p>
-<p>These domains give a C model. In the ground, evaluate current formulas by Boolean operations, crisp identity on each carrier, and joins or meets over an entire quantified carrier. Evaluation is equivariant. Each result has the finite support of its parameters, and each abstraction is a supported function by the same reasoning. Ground-genericity of <span class="math inline">H</span> computes the actual existential and universal quantifiers, even when choices of individual witnesses depend on <span class="math inline">H</span>. To distinguish two different functions, choose a tuple at which their values have nonzero Boolean difference and permute that difference into <span class="math inline">H</span>, transporting the tuple as well. This proves intensionality and identifies the defined box with agreement of the scalar with top; in particular the Boolean-valued operation for box returns the crisp ground value of <span class="math inline">b=1</span>. Partial application and abstraction commute with all arrows by equivariance.</p>
-<h2 id="a-second-point-and-the-arrows-to-it">A second point and the arrows to it</h2>
-<p>Choose a nonprincipal ultrafilter <span class="math inline">U\in M</span> on the natural numbers and an external ultrafilter <span class="math inline">V</span> extending it on all subsets of the actual natural numbers. Take as the sink point the ordinary <strong>external ultrapower</strong> of the auxiliary one-point model by <span class="math inline">V</span>, including its group, its action, all current-application predicates and its term operations. Its arrows are its permutation loops <span class="math inline">G^\omega/V</span>. Ordinary Łoś for this many-sorted presentation, including the first-order separation and group-action laws and the operations for each fixed term, makes this a C action model with the same pure theory as <span class="math inline">E</span>.</p>
-<p>Write <span class="math inline">D</span> for the new source sorts. Put <span class="math inline">D_e=\{*\}</span>. For a relational type <span class="math inline">\tau</span>, a source entity consists of</p>
+<p>First construct a one-object auxiliary model <span
+class="math inline">E</span>, with arrows <span
+class="math inline">G</span>. All its domains are ground sets. Put <span
+class="math inline">E_e=\{*\}</span>. At a type <span
+class="math inline">\tau=\alpha_1\ldots\alpha_k t</span>, let <span
+class="math inline">E_\tau</span> consist of the ground finitely
+supported functions from <span class="math inline">\prod_i
+E_{\alpha_i}</span> to <span class="math inline">B</span>, with the
+ordinary action on functions. At <span class="math inline">t</span> this
+gives <span class="math inline">B</span>. Application to a full tuple
+reads the resulting Boolean value at <span class="math inline">H</span>.
+Each arrow acts on entities by its permutation.</p>
+<p>These domains give a C model. In the ground, evaluate current
+formulas by Boolean operations, crisp identity on each carrier, and
+joins or meets over an entire quantified carrier. Evaluation is
+equivariant. Each result has the finite support of its parameters, and
+each abstraction is a supported function by the same reasoning.
+Ground-genericity of <span class="math inline">H</span> computes the
+actual existential and universal quantifiers, even when choices of
+individual witnesses depend on <span class="math inline">H</span>. To
+distinguish two different functions, choose a tuple at which their
+values have nonzero Boolean difference and permute that difference into
+<span class="math inline">H</span>, transporting the tuple as well. This
+proves intensionality and identifies the defined box with agreement of
+the scalar with top; in particular the Boolean-valued operation for box
+returns the crisp ground value of <span class="math inline">b=1</span>.
+Partial application and abstraction commute with all arrows by
+equivariance.</p>
+<h2 id="a-second-point-and-the-arrows-to-it">A second point and the
+arrows to it</h2>
+<p>Choose a nonprincipal ultrafilter <span class="math inline">U\in
+M</span> on the natural numbers and an external ultrafilter <span
+class="math inline">V</span> extending it on all subsets of the actual
+natural numbers. Take as the sink point the ordinary <strong>external
+ultrapower</strong> of the auxiliary one-point model by <span
+class="math inline">V</span>, including its group, its action, all
+current-application predicates and its term operations. Its arrows are
+its permutation loops <span class="math inline">G^\omega/V</span>.
+Ordinary Łoś for this many-sorted presentation, including the
+first-order separation and group-action laws and the operations for each
+fixed term, makes this a C action model with the same pure theory as
+<span class="math inline">E</span>.</p>
+<p>Write <span class="math inline">D</span> for the new source sorts.
+Put <span class="math inline">D_e=\{*\}</span>. For a relational type
+<span class="math inline">\tau</span>, a source entity consists of</p>
 <ol type="1">
-<li>a ground finitely supported actual extension <span class="math inline">d:\prod_iD_{\alpha_i}\longrightarrow B</span>, and</li>
-<li>the germ modulo <span class="math inline">U</span> of a ground finitely supported sequence <span class="math inline">f:\omega\longrightarrow E_\tau</span>.</li>
+<li>a ground finitely supported actual extension <span
+class="math inline">d:\prod_iD_{\alpha_i}\longrightarrow B</span>,
+and</li>
+<li>the germ modulo <span class="math inline">U</span> of a ground
+finitely supported sequence <span
+class="math inline">f:\omega\longrightarrow E_\tau</span>.</li>
 </ol>
-<p>Here a sequence is supported as a function, with the index fixed. At <span class="math inline">t</span> the first coordinate is a single Boolean value. Source loops <span class="math inline">g\in G</span> act on both coordinates; evaluate the first coordinate at <span class="math inline">H</span>. Let <span class="math inline">\pi(d,[f]_U)=[f]_V</span> in the sink ultrapower and send the unique individual to itself. Ground equality sets belong to <span class="math inline">M</span>, so <span class="math inline">V</span> agrees with <span class="math inline">U</span> on them. In particular different germs have distinct <span class="math inline">\pi</span>-images. With <span class="math inline">j</span> the diagonal group embedding, <span class="math inline">\pi g=j(g)\pi</span>. The arrows to the sink are <span class="math inline">h\pi</span> for all its loops <span class="math inline">h</span>; compose using this identity. Equivalently, one may index these arrows by <span class="math inline">h</span>, taking the left regular action of the sink group and the right action of the source group through <span class="math inline">j</span>.</p>
-<p>Source terms have the following ground operations. Compute their current Boolean value or actual extension by the same quantifier and abstraction rules as above, now over the source sorts; equality reads literal source equality as a crisp value. Compute the germ of any compound term on parameter germs by pointwise application of its <strong>auxiliary</strong> <span class="math inline">E</span>-operation to representatives. A closed term therefore has the constant germ of its auxiliary value. These rules are well founded by induction on the term and finitely many free parameters. Pointwise application gives an admitted sequence and is independent of representatives modulo <span class="math inline">U</span>. At the source, equality of full applications throughout the cone implies equality of entities: a difference in actual extensions is detected by a source permutation, and differing germs are distinguished by a sink permutation and a sink tuple after <span class="math inline">\pi</span>. Conversely equal pairs agree throughout. This also verifies the defined box at the source; if written as a primitive in the calculation its current value is the crisp test for equality of the full scalar pair with top. The sink part of each abstract agrees with its transported parameters by the ultrapower term computation. Quantifier truth at the source uses the ground-genericity of <span class="math inline">H</span>, and equivariance verifies transport on its loops. Together these facts establish the required term closure and intensionality.</p>
-<h2 id="no-real-number-structure-at-either-point">No real number structure at either point</h2>
-<p>The same proof applies to the current sorts of both <span class="math inline">E</span> and the new source. They are nominal ground sets and arbitrary ground finitely supported <span class="math inline">B</span>-valued actual extensions are admitted. At the new source one can give the extension the constant bottom germ.</p>
-<p>Suppose <span class="math inline">(N,0,S,X,J)</span> is a real number structure in the map’s membership presentation. Choose a finite <span class="math inline">F</span> supporting all five entities. For each ordinary <span class="math inline">i</span>, form the ground Boolean extension <span class="math inline">T_i(z)</span> for being reached from zero by <span class="math inline">i</span> successor steps. It uses crisp equality for zero steps and the Boolean existential join for a further step. The extensions form a ground sequence. The actual extension <span class="math inline">\bigvee_{i&lt;\omega}T_i(z)</span> is admitted with support <span class="math inline">F</span>. At the generic point its extension is exactly the ordinary finite successor orbit, by ground-genericity. This is an inductive property of the proposed Peano structure, and induction makes its numbers precisely this orbit. Each number is fixed by every permutation fixing <span class="math inline">F</span> and preserving the actual labelled partition, since such permutations preserve actual truth and the structure, and the finite iterates are unique. Each <span class="math inline">x\in X</span> is fixed by those permutations as well: all numbers are fixed, so <span class="math inline">gx</span> has the same members as <span class="math inline">x</span>, and extensionality gives <span class="math inline">gx=x</span>.</p>
-<p>Each number and each real representative is therefore supported by <span class="math inline">F</span> for the full nominal group. To see this directly, take the least finite support <span class="math inline">K</span> of the entity. Finite supports for the finite-permutation group on an infinite set have least elements: the intersection of two finite supports supports the entity, since the pointwise stabilizer of their intersection is generated by the two pointwise stabilizers (use fresh labels to factor transpositions). Least supports are equivariant. If <span class="math inline">a\in K\setminus F</span>, choose <span class="math inline">b\notin K\cup F</span> in the same infinite generic class. The transposition of <span class="math inline">a,b</span> fixes <span class="math inline">F</span> and the actual labelled partition, hence fixes the entity, but it moves <span class="math inline">K</span>, a contradiction.</p>
-<p>For each <span class="math inline">x\in X</span>, the ground sequence of Boolean values <span class="math display">c_i(x)=\bigvee_z(T_i(z)\land J(z,x))</span> is supported by <span class="math inline">F</span> in every coordinate. By locality, the membership trace <span class="math inline">\{i:c_i(x)\in H\}</span> belongs to <span class="math inline">M[H|F]</span>. This uniform ground computation avoids any assumption that the externally selected sequence of number entities belongs to the ground. Now choose <span class="math inline">a</span> whose class misses <span class="math inline">F</span>, and let <span class="math inline">b_{a,i}</span> be the Boolean value that its class label has bit <span class="math inline">i</span>. The current property with extension <span class="math display">z\longmapsto\bigvee_{i&lt;\omega}(T_i(z)\land b_{a,i})</span> is supported by <span class="math inline">F\cup\{a\}</span>. Its actual trace on the numbers is <span class="math inline">r_a</span>: distinct standard iterates are distinct by the Peano conditions. Fullness would give an <span class="math inline">x\in X</span> with exactly this trace. The fresh Cohen factor gives <span class="math inline">r_a\notin M[H|F]</span>, a contradiction. This excludes a real number structure at every type. For the sink point apply Łoś to the pure sentence excluding such a structure at each fixed type in <span class="math inline">E</span>. There is thus no possible real number structure at the source, so Analytic Necessitism and its second-order strengthening both hold there.</p>
-<p>Every countermodel to Analytic Necessitism implying Arithmetic Necessitism must exclude possible real number structures at <em>every</em> type. A single possible real structure, even at a carrier different from the counting type in a failed instance, would suffice by the <a href="analytic-necessitism-and-transversal-imply-arithmetic-necessitism.html#matching-numbers">cross-type Peano matching lemma</a>.</p>
+<p>Here a sequence is supported as a function, with the index fixed. At
+<span class="math inline">t</span> the first coordinate is a single
+Boolean value. Source loops <span class="math inline">g\in G</span> act
+on both coordinates; evaluate the first coordinate at <span
+class="math inline">H</span>. Let <span
+class="math inline">\pi(d,[f]_U)=[f]_V</span> in the sink ultrapower and
+send the unique individual to itself. Ground equality sets belong to
+<span class="math inline">M</span>, so <span
+class="math inline">V</span> agrees with <span
+class="math inline">U</span> on them. In particular different germs have
+distinct <span class="math inline">\pi</span>-images. With <span
+class="math inline">j</span> the diagonal group embedding, <span
+class="math inline">\pi g=j(g)\pi</span>. The arrows to the sink are
+<span class="math inline">h\pi</span> for all its loops <span
+class="math inline">h</span>; compose using this identity. Equivalently,
+one may index these arrows by <span class="math inline">h</span>, taking
+the left regular action of the sink group and the right action of the
+source group through <span class="math inline">j</span>.</p>
+<p>Source terms have the following ground operations. Compute their
+current Boolean value or actual extension by the same quantifier and
+abstraction rules as above, now over the source sorts; equality reads
+literal source equality as a crisp value. Compute the germ of any
+compound term on parameter germs by pointwise application of its
+<strong>auxiliary</strong> <span class="math inline">E</span>-operation
+to representatives. A closed term therefore has the constant germ of its
+auxiliary value. These rules are well founded by induction on the term
+and finitely many free parameters. Pointwise application gives an
+admitted sequence and is independent of representatives modulo <span
+class="math inline">U</span>. At the source, equality of full
+applications throughout the cone implies equality of entities: a
+difference in actual extensions is detected by a source permutation, and
+differing germs are distinguished by a sink permutation and a sink tuple
+after <span class="math inline">\pi</span>. Conversely equal pairs agree
+throughout. This also verifies the defined box at the source; if written
+as a primitive in the calculation its current value is the crisp test
+for equality of the full scalar pair with top. The sink part of each
+abstract agrees with its transported parameters by the ultrapower term
+computation. Quantifier truth at the source uses the ground-genericity
+of <span class="math inline">H</span>, and equivariance verifies
+transport on its loops. Together these facts establish the required term
+closure and intensionality.</p>
+<h2 id="no-real-number-structure-at-either-point">No real number
+structure at either point</h2>
+<p>The same proof applies to the current sorts of both <span
+class="math inline">E</span> and the new source. They are nominal ground
+sets and arbitrary ground finitely supported <span
+class="math inline">B</span>-valued actual extensions are admitted. At
+the new source one can give the extension the constant bottom germ.</p>
+<p>Suppose <span class="math inline">(N,0,S,X,J)</span> is a real number
+structure in the map’s membership presentation. Choose a finite <span
+class="math inline">F</span> supporting all five entities. For each
+ordinary <span class="math inline">i</span>, form the ground Boolean
+extension <span class="math inline">T_i(z)</span> for being reached from
+zero by <span class="math inline">i</span> successor steps. It uses
+crisp equality for zero steps and the Boolean existential join for a
+further step. The extensions form a ground sequence. The actual
+extension <span class="math inline">\bigvee_{i&lt;\omega}T_i(z)</span>
+is admitted with support <span class="math inline">F</span>. At the
+generic point its extension is exactly the ordinary finite successor
+orbit, by ground-genericity. This is an inductive property of the
+proposed Peano structure, and induction makes its numbers precisely this
+orbit. Each number is fixed by every permutation fixing <span
+class="math inline">F</span> and preserving the actual labelled
+partition, since such permutations preserve actual truth and the
+structure, and the finite iterates are unique. Each <span
+class="math inline">x\in X</span> is fixed by those permutations as
+well: all numbers are fixed, so <span class="math inline">gx</span> has
+the same members as <span class="math inline">x</span>, and
+extensionality gives <span class="math inline">gx=x</span>.</p>
+<p>Each number and each real representative is therefore supported by
+<span class="math inline">F</span> for the full nominal group. To see
+this directly, take the least finite support <span
+class="math inline">K</span> of the entity. Finite supports for the
+finite-permutation group on an infinite set have least elements: the
+intersection of two finite supports supports the entity, since the
+pointwise stabilizer of their intersection is generated by the two
+pointwise stabilizers (use fresh labels to factor transpositions). Least
+supports are equivariant. If <span class="math inline">a\in K\setminus
+F</span>, choose <span class="math inline">b\notin K\cup F</span> in the
+same infinite generic class. The transposition of <span
+class="math inline">a,b</span> fixes <span class="math inline">F</span>
+and the actual labelled partition, hence fixes the entity, but it moves
+<span class="math inline">K</span>, a contradiction.</p>
+<p>For each <span class="math inline">x\in X</span>, the ground sequence
+of Boolean values <span
+class="math display">c_i(x)=\bigvee_z(T_i(z)\land J(z,x))</span> is
+supported by <span class="math inline">F</span> in every coordinate. By
+locality, the membership trace <span class="math inline">\{i:c_i(x)\in
+H\}</span> belongs to <span class="math inline">M[H|F]</span>. This
+uniform ground computation avoids any assumption that the externally
+selected sequence of number entities belongs to the ground. Now choose
+<span class="math inline">a</span> whose class misses <span
+class="math inline">F</span>, and let <span
+class="math inline">b_{a,i}</span> be the Boolean value that its class
+label has bit <span class="math inline">i</span>. The current property
+with extension <span
+class="math display">z\longmapsto\bigvee_{i&lt;\omega}(T_i(z)\land
+b_{a,i})</span> is supported by <span
+class="math inline">F\cup\{a\}</span>. Its actual trace on the numbers
+is <span class="math inline">r_a</span>: distinct standard iterates are
+distinct by the Peano conditions. Fullness would give an <span
+class="math inline">x\in X</span> with exactly this trace. The fresh
+Cohen factor gives <span class="math inline">r_a\notin M[H|F]</span>, a
+contradiction. This excludes a real number structure at every type. For
+the sink point apply Łoś to the pure sentence excluding such a structure
+at each fixed type in <span class="math inline">E</span>. There is thus
+no possible real number structure at the source, so Analytic Necessitism
+and its second-order strengthening both hold there.</p>
+<p>Every countermodel to Analytic Necessitism implying Arithmetic
+Necessitism must exclude possible real number structures at
+<em>every</em> type. A single possible real structure, even at a carrier
+different from the counting type in a failed instance, would suffice by
+the <a
+href="analytic-necessitism-and-transversal-imply-arithmetic-necessitism.html#matching-numbers">cross-type
+Peano matching lemma</a>.</p>
 <h2 id="new-frege-numbers">New Frege numbers</h2>
-<p>The standard Frege numerals at <span class="math inline">t</span> form a ground sequence in each of <span class="math inline">E</span> and the source; its members are fixed by <span class="math inline">G</span>. Admit their set as a current Boolean extension, with values zero and one. Induction gives exactly the standard numerals as the numbers. The scalar carrier is infinite, since the class-bit Boolean values include arbitrarily large finite sets of distinct elements. Each ordinary <span class="math inline">k</span>-element collection of scalars is the actual extension of an admitted property (use the finite union of singleton haecceities). The ordinary finite successor/removal calculation shows that the <span class="math inline">k</span>th numeral counts exactly the properties with <span class="math inline">k</span> current instances. Consequently the numerals are distinct, successor is injective on them, and no numeral counts the entire carrier. This gives <span class="math inline">I^*_t</span> and the Axiom of Infinity at <span class="math inline">t</span> in both models; Łoś gives both at the sink point. In particular their necessitations hold at the source.</p>
-<p>Give a source tester <span class="math inline">W^{\nu_t t}</span> the full actual extension. Its germ at <span class="math inline">i</span> is the auxiliary property <span class="math inline">\lambda z.\,z\ne\mathbf i_t</span>. The sequence is ground and equivariant. Every current number is a standard numeral <span class="math inline">\mathbf m_t</span>. Every source loop retains the full actual extension. At the successor the transported tester holds of <span class="math inline">\mathbf m_t</span>, because <span class="math inline">\{i:i\ne m\}\in V</span>; these testers and numerals are fixed under all sink loops. Hence <span class="math inline">W</span> holds necessarily of every current number. But <span class="math inline">n^*=[i\mapsto\mathbf i_t]_V</span> is a number at the successor by Łoś, and the transported <span class="math inline">W</span> fails of it there. This violates weak inextensibility of <span class="math inline">\mathbb N_t</span> at the source despite <span class="math inline">\Box I_t^*</span>, and therefore refutes Arithmetic Necessitism.</p>
-<h2 id="further-properties-and-infinite-individuals">Further properties and infinite individuals</h2>
-<p>The scalar algebra is atomless at both points. In the auxiliary algebra, if <span class="math inline">b\ne0</span> is supported by <span class="math inline">F</span>, choose <span class="math inline">a\notin F</span>. Both signs of the class bit <span class="math inline">b_{a,0}</span> meet <span class="math inline">b</span>, by locality and by extending any condition on <span class="math inline">F</span> so that <span class="math inline">a</span> occupies a fresh class. In the germ factor the representative sequence has a uniform finite support <span class="math inline">F</span>. Intersect each coordinate with the same fresh class bit. Wherever the old coordinate was nonzero, both cuts are nonzero; hence a nonzero germ splits. The source product of these two atomless algebras is atomless, and atomlessness transfers from the auxiliary algebra to the sink by Łoś.</p>
-<p>The same argument proves atomlessness at <strong>every relational type</strong>, necessarily. For a nonzero supported <span class="math inline">B</span>-valued extension <span class="math inline">R</span>, choose a tuple <span class="math inline">\bar x</span> at which its value is nonzero. Fix a label <span class="math inline">a</span> outside a support <span class="math inline">F</span> of <span class="math inline">R</span>. The tuple can be chosen with support missing <span class="math inline">a</span>: move any occurrence of <span class="math inline">a</span> in its support to a fresh label while fixing <span class="math inline">F</span>, preserving nonzeroness by equivariance. The value then has support in <span class="math inline">F\cup\operatorname{supp}(\bar x)</span>, so both signs of <span class="math inline">b_{a,0}</span> meet it by locality. Thus pointwise intersection with this bit splits the extension. For a uniformly <span class="math inline">F</span>-supported sequence of extensions the same <span class="math inline">a</span> splits each nonzero coordinate, even though the witnessing tuple can vary between coordinates. This proves the germ claim; the product and the ultrapower arguments give the result at both points.</p>
-<p>Propositional Boolean Completeness fails at both points. Fix labels <span class="math inline">a,p</span>. Let <span class="math inline">d_n</span> be the regular open saying the first one in the real on <span class="math inline">p</span> is at position <span class="math inline">n</span>. These ground Boolean values are nonzero and pairwise disjoint. In the source use <span class="math inline">(d_n,0)</span>; in the auxiliary model use <span class="math inline">d_n</span>. Admit the current predicate assigning to the <span class="math inline">n</span>th such element the Boolean value of bit <span class="math inline">n</span> on <span class="math inline">a</span>, and zero to all other elements. This ground extension has support <span class="math inline">\{a,p\}</span>; at the source pair it with bottom germ. If the actual family had a least upper bound <span class="math inline">s</span>, its Boolean order would satisfy <span class="math inline">d_n\le s</span> precisely for <span class="math inline">n</span> in the real on <span class="math inline">a</span>, since the complement of an omitted cell is an upper bound. At the source read <span class="math inline">d_n</span> with its zero germ. The sequence of cells, each candidate <span class="math inline">s</span>, and the Boolean orders of both factors are in the ground, so this would recover the fresh Cohen real as a ground real. The auxiliary failure transfers to the sink by Łoś.</p>
-<p>This witnesses failure of <strong>Countable Boolean Completeness at output type <span class="math inline">t</span></strong> as well. Use the counting type <span class="math inline">\sigma=t</span> and its numeral type <span class="math inline">\nu_t</span>. The ground-supported current relation pairing each cell <span class="math inline">d_n</span> with <span class="math inline">\mathbf n_t</span> is one-to-one on the entire sequence. Its restriction to the chosen subfamily witnesses <span class="math inline">\operatorname{Ctbl}_{t,t}</span>, since all its members are cells and distinct cells have distinct numeral codes. The same typed failure holds at the sink by Łoś.</p>
-<p><strong>Plenitude</strong> fails with input type <span class="math inline">\nu_t</span> and output type <span class="math inline">t</span>. Make <span class="math inline">P(z)</span> have current Boolean value <span class="math inline">b_{a,n}</span> at <span class="math inline">\mathbf n_t</span> and zero elsewhere. Take the total functional current graph <span class="math display">(P(z)\land y=\top)\ \lor\ (\neg P(z)\land y=\bot).</span> If an operation <span class="math inline">X^{\nu_t t}</span> represented it, the entire entity <span class="math inline">X(\mathbf n_t)</span> would equal top exactly on the bits of <span class="math inline">r_a</span>, and bottom on the others. Ground application to the ground sequence of standard numerals and the ground literal equality with top would recover <span class="math inline">r_a</span> in <span class="math inline">M</span>. This fails in the auxiliary and source models and, by Łoś, at the sink.</p>
-<p>Even <strong>weakly persistent comprehension</strong> fails for this current property <span class="math inline">P</span> at <span class="math inline">\nu_t t</span>. If <span class="math inline">Q</span> were a weakly persistent coextension, let <span class="math inline">v_n</span> be its ground current Boolean extension at <span class="math inline">\mathbf n_t</span>. Whenever <span class="math inline">P(\mathbf n_t)</span> is true, weak persistence makes <span class="math inline">Q(\mathbf n_t)</span> true on every permutation loop, so <span class="math inline">v_n=1</span>: otherwise some permutation would send its nonzero complement into <span class="math inline">H</span>. The canonical numeral is fixed by these permutations. If <span class="math inline">P(\mathbf n_t)</span> is false, current coextension gives <span class="math inline">v_n\notin H</span> and hence <span class="math inline">v_n\ne1</span>. Thus the ground comparison <span class="math inline">v_n=1</span> again recovers <span class="math inline">r_a</span>. In particular Weak Rigid Comprehension fails in both base presentations and throughout the two-point model by Łoś.</p>
-<p>Ordinary Relational Choice fails even with both inputs and outputs propositions. Write <span class="math inline">u_a=b_{a,0}</span> in the auxiliary algebra and <span class="math inline">u_a=(b_{a,0},0)</span> at the source. These are distinct for distinct labels, since a condition can put them in different classes and assign opposite bits. Give <span class="math inline">(u_a,u_b)</span> for <span class="math inline">b\ne a</span> the Boolean value of their being in the same generic class, and give each input outside the label codes the unique output bottom. This equivariant extension is admitted, with bottom germ at the source, and serial because every generic class is infinite. If an admitted functional subrelation selected one output for every input and its support were <span class="math inline">F</span>, choose <span class="math inline">a</span> from a class missing <span class="math inline">F</span>. Its selected <span class="math inline">u_b</span> can be exchanged with another <span class="math inline">u_c</span> in this class by a transposition fixing <span class="math inline">a,F</span> and the generic. That transposition must preserve the selection, contradicting uniqueness. This argument also applies at the auxiliary point and transfers to the sink.</p>
-<p>Necessity of Arithmetic also holds. At every type the ground set of standard numeral denotations gives an inductive actual extension in the source and the auxiliary model. Wherever the Peano condition holds they are pairwise distinct and exhaust the numbers, giving the usual first-order arithmetic; the recursion relations for sum and product have their usual values by induction on the standard numbers. Each fixed true guarded arithmetical sentence transfers from the auxiliary point to the sink. For the possibility guard, use the equivalence in C of the local and possible Peano conditions.</p>
-<p>In the model above the individual sort is a singleton throughout. The numeral for two never counts any individual property, and the numeral for one counts all individuals everywhere. Alternatively, use <span class="math inline">\{*\}\sqcup A</span> for both the source and auxiliary individual sorts, with the given label permutations fixing <span class="math inline">*</span>. The proper map on individuals is the diagonal into the sink ultrapower. It intertwines the group actions. The constructions of extensions, germs, terms, local traces and their supports apply without change. Now every individual carrier at the two base points is infinite, and the same numeric calculation as at <span class="math inline">t</span>, with Łoś at the sink, proves necessary Axiom of Infinity at <span class="math inline">e</span>. The same germ tester also refutes weak inextensibility of the individual-type numbers in this version.</p>
+<p>The standard Frege numerals at <span class="math inline">t</span>
+form a ground sequence in each of <span class="math inline">E</span> and
+the source; its members are fixed by <span class="math inline">G</span>.
+Admit their set as a current Boolean extension, with values zero and
+one. Induction gives exactly the standard numerals as the numbers. The
+scalar carrier is infinite, since the class-bit Boolean values include
+arbitrarily large finite sets of distinct elements. Each ordinary <span
+class="math inline">k</span>-element collection of scalars is the actual
+extension of an admitted property (use the finite union of singleton
+haecceities). The ordinary finite successor/removal calculation shows
+that the <span class="math inline">k</span>th numeral counts exactly the
+properties with <span class="math inline">k</span> current instances.
+Consequently the numerals are distinct, successor is injective on them,
+and no numeral counts the entire carrier. This gives <span
+class="math inline">I^*_t</span> and the Axiom of Infinity at <span
+class="math inline">t</span> in both models; Łoś gives both at the sink
+point. In particular their necessitations hold at the source.</p>
+<p>Give a source tester <span class="math inline">W^{\nu_t t}</span> the
+full actual extension. Its germ at <span class="math inline">i</span> is
+the auxiliary property <span class="math inline">\lambda z.\,z\ne\mathbf
+i_t</span>. The sequence is ground and equivariant. Every current number
+is a standard numeral <span class="math inline">\mathbf m_t</span>.
+Every source loop retains the full actual extension. At the successor
+the transported tester holds of <span class="math inline">\mathbf
+m_t</span>, because <span class="math inline">\{i:i\ne m\}\in V</span>;
+these testers and numerals are fixed under all sink loops. Hence <span
+class="math inline">W</span> holds necessarily of every current number.
+But <span class="math inline">n^*=[i\mapsto\mathbf i_t]_V</span> is a
+number at the successor by Łoś, and the transported <span
+class="math inline">W</span> fails of it there. This violates weak
+inextensibility of <span class="math inline">\mathbb N_t</span> at the
+source despite <span class="math inline">\Box I_t^*</span>, and
+therefore refutes Arithmetic Necessitism.</p>
+<h2 id="further-properties-and-infinite-individuals">Further properties
+and infinite individuals</h2>
+<p>The scalar algebra is atomless at both points. In the auxiliary
+algebra, if <span class="math inline">b\ne0</span> is supported by <span
+class="math inline">F</span>, choose <span class="math inline">a\notin
+F</span>. Both signs of the class bit <span
+class="math inline">b_{a,0}</span> meet <span
+class="math inline">b</span>, by locality and by extending any condition
+on <span class="math inline">F</span> so that <span
+class="math inline">a</span> occupies a fresh class. In the germ factor
+the representative sequence has a uniform finite support <span
+class="math inline">F</span>. Intersect each coordinate with the same
+fresh class bit. Wherever the old coordinate was nonzero, both cuts are
+nonzero; hence a nonzero germ splits. The source product of these two
+atomless algebras is atomless, and atomlessness transfers from the
+auxiliary algebra to the sink by Łoś.</p>
+<p>The same argument proves atomlessness at <strong>every relational
+type</strong>, necessarily. For a nonzero supported <span
+class="math inline">B</span>-valued extension <span
+class="math inline">R</span>, choose a tuple <span
+class="math inline">\bar x</span> at which its value is nonzero. Fix a
+label <span class="math inline">a</span> outside a support <span
+class="math inline">F</span> of <span class="math inline">R</span>. The
+tuple can be chosen with support missing <span
+class="math inline">a</span>: move any occurrence of <span
+class="math inline">a</span> in its support to a fresh label while
+fixing <span class="math inline">F</span>, preserving nonzeroness by
+equivariance. The value then has support in <span
+class="math inline">F\cup\operatorname{supp}(\bar x)</span>, so both
+signs of <span class="math inline">b_{a,0}</span> meet it by locality.
+Thus pointwise intersection with this bit splits the extension. For a
+uniformly <span class="math inline">F</span>-supported sequence of
+extensions the same <span class="math inline">a</span> splits each
+nonzero coordinate, even though the witnessing tuple can vary between
+coordinates. This proves the germ claim; the product and the ultrapower
+arguments give the result at both points.</p>
+<p>Propositional Boolean Completeness fails at both points. Fix labels
+<span class="math inline">a,p</span>. Let <span
+class="math inline">d_n</span> be the regular open saying the first one
+in the real on <span class="math inline">p</span> is at position <span
+class="math inline">n</span>. These ground Boolean values are nonzero
+and pairwise disjoint. In the source use <span
+class="math inline">(d_n,0)</span>; in the auxiliary model use <span
+class="math inline">d_n</span>. Admit the current predicate assigning to
+the <span class="math inline">n</span>th such element the Boolean value
+of bit <span class="math inline">n</span> on <span
+class="math inline">a</span>, and zero to all other elements. This
+ground extension has support <span class="math inline">\{a,p\}</span>;
+at the source pair it with bottom germ. If the actual family had a least
+upper bound <span class="math inline">s</span>, its Boolean order would
+satisfy <span class="math inline">d_n\le s</span> precisely for <span
+class="math inline">n</span> in the real on <span
+class="math inline">a</span>, since the complement of an omitted cell is
+an upper bound. At the source read <span class="math inline">d_n</span>
+with its zero germ. The sequence of cells, each candidate <span
+class="math inline">s</span>, and the Boolean orders of both factors are
+in the ground, so this would recover the fresh Cohen real as a ground
+real. The auxiliary failure transfers to the sink by Łoś.</p>
+<p>This witnesses failure of <strong>Countable Boolean Completeness at
+output type <span class="math inline">t</span></strong> as well. Use the
+counting type <span class="math inline">\sigma=t</span> and its numeral
+type <span class="math inline">\nu_t</span>. The ground-supported
+current relation pairing each cell <span class="math inline">d_n</span>
+with <span class="math inline">\mathbf n_t</span> is one-to-one on the
+entire sequence. Its restriction to the chosen subfamily witnesses <span
+class="math inline">\operatorname{Ctbl}_{t,t}</span>, since all its
+members are cells and distinct cells have distinct numeral codes. The
+same typed failure holds at the sink by Łoś.</p>
+<p><strong>Plenitude</strong> fails with input type <span
+class="math inline">\nu_t</span> and output type <span
+class="math inline">t</span>. Make <span class="math inline">P(z)</span>
+have current Boolean value <span class="math inline">b_{a,n}</span> at
+<span class="math inline">\mathbf n_t</span> and zero elsewhere. Take
+the total functional current graph <span class="math display">(P(z)\land
+y=\top)\ \lor\ (\neg P(z)\land y=\bot).</span> If an operation <span
+class="math inline">X^{\nu_t t}</span> represented it, the entire entity
+<span class="math inline">X(\mathbf n_t)</span> would equal top exactly
+on the bits of <span class="math inline">r_a</span>, and bottom on the
+others. Ground application to the ground sequence of standard numerals
+and the ground literal equality with top would recover <span
+class="math inline">r_a</span> in <span class="math inline">M</span>.
+This fails in the auxiliary and source models and, by Łoś, at the
+sink.</p>
+<p>Even <strong>weakly persistent comprehension</strong> fails for this
+current property <span class="math inline">P</span> at <span
+class="math inline">\nu_t t</span>. If <span
+class="math inline">Q</span> were a weakly persistent coextension, let
+<span class="math inline">v_n</span> be its ground current Boolean
+extension at <span class="math inline">\mathbf n_t</span>. Whenever
+<span class="math inline">P(\mathbf n_t)</span> is true, weak
+persistence makes <span class="math inline">Q(\mathbf n_t)</span> true
+on every permutation loop, so <span class="math inline">v_n=1</span>:
+otherwise some permutation would send its nonzero complement into <span
+class="math inline">H</span>. The canonical numeral is fixed by these
+permutations. If <span class="math inline">P(\mathbf n_t)</span> is
+false, current coextension gives <span class="math inline">v_n\notin
+H</span> and hence <span class="math inline">v_n\ne1</span>. Thus the
+ground comparison <span class="math inline">v_n=1</span> again recovers
+<span class="math inline">r_a</span>. In particular Weak Rigid
+Comprehension fails in both base presentations and throughout the
+two-point model by Łoś.</p>
+<p>Ordinary Relational Choice fails even with both inputs and outputs
+propositions. Write <span class="math inline">u_a=b_{a,0}</span> in the
+auxiliary algebra and <span class="math inline">u_a=(b_{a,0},0)</span>
+at the source. These are distinct for distinct labels, since a condition
+can put them in different classes and assign opposite bits. Give <span
+class="math inline">(u_a,u_b)</span> for <span class="math inline">b\ne
+a</span> the Boolean value of their being in the same generic class, and
+give each input outside the label codes the unique output bottom. This
+equivariant extension is admitted, with bottom germ at the source, and
+serial because every generic class is infinite. If an admitted
+functional subrelation selected one output for every input and its
+support were <span class="math inline">F</span>, choose <span
+class="math inline">a</span> from a class missing <span
+class="math inline">F</span>. Its selected <span
+class="math inline">u_b</span> can be exchanged with another <span
+class="math inline">u_c</span> in this class by a transposition fixing
+<span class="math inline">a,F</span> and the generic. That transposition
+must preserve the selection, contradicting uniqueness. This argument
+also applies at the auxiliary point and transfers to the sink.</p>
+<p>Necessity of Arithmetic also holds. At every type the ground set of
+standard numeral denotations gives an inductive actual extension in the
+source and the auxiliary model. Wherever the Peano condition holds they
+are pairwise distinct and exhaust the numbers, giving the usual
+first-order arithmetic; the recursion relations for sum and product have
+their usual values by induction on the standard numbers. Each fixed true
+guarded arithmetical sentence transfers from the auxiliary point to the
+sink. For the possibility guard, use the equivalence in C of the local
+and possible Peano conditions.</p>
+<p>In the model above the individual sort is a singleton throughout. The
+numeral for two never counts any individual property, and the numeral
+for one counts all individuals everywhere. Alternatively, use <span
+class="math inline">\{*\}\sqcup A</span> for both the source and
+auxiliary individual sorts, with the given label permutations fixing
+<span class="math inline">*</span>. The proper map on individuals is the
+diagonal into the sink ultrapower. It intertwines the group actions. The
+constructions of extensions, germs, terms, local traces and their
+supports apply without change. Now every individual carrier at the two
+base points is infinite, and the same numeric calculation as at <span
+class="math inline">t</span>, with Łoś at the sink, proves necessary
+Axiom of Infinity at <span class="math inline">e</span>. The same germ
+tester also refutes weak inextensibility of the individual-type numbers
+in this version.</p>
+<h2 id="finite-rigidity-fails-at-the-source">Finite Rigidity fails at
+the source</h2>
+<p>Added by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 12
+December 2026, who asked whether Finite Rigidity holds at the source. It
+does not. The witness is the orbit of a class bit, a property of
+propositions that is rigid and has infinitely many instances.</p>
+<p>For a label <span class="math inline">l</span> let <span
+class="math inline">b_l:=b_{l,0}\in B</span> be the value of “the real
+of the class of <span class="math inline">l</span> has first bit one”.
+Distinct labels have distinct <span class="math inline">b_l</span>, and
+a finite permutation <span class="math inline">g</span> sends <span
+class="math inline">b_l</span> to <span
+class="math inline">b_{gl}</span>. Let <span
+class="math inline">u_l:=(b_l,[n\mapsto b_l]_U)</span>, a source
+proposition supported by <span class="math inline">\{l\}</span>; then
+<span class="math inline">gu_l=u_{gl}</span> and <span
+class="math inline">\pi u_l=[b_l]_V</span>, the class of the constant
+sequence. Let <span class="math inline">O\in E_{tt}</span> be the
+auxiliary property with value <span class="math inline">1</span> at each
+<span class="math inline">b_l</span> and <span
+class="math inline">0</span> elsewhere, and let <span
+class="math inline">F</span> be the source property</p>
+<p><span class="math display">F:=(d,[n\mapsto O]_U),\qquad
+d(u_l)=1,\quad d(p)=0\text{ for every other source proposition
+}p.</span></p>
+<p><span class="math inline">d</span> and <span
+class="math inline">O</span> are fixed by every permutation, so <span
+class="math inline">F</span> is a source entity with empty support.
+Every source loop fixes <span class="math inline">F</span>, <span
+class="math inline">\pi F=[O]_V</span>, and every sink loop <span
+class="math inline">[h_n]_V</span> fixes <span
+class="math inline">[O]_V</span>. The actual instances of <span
+class="math inline">F</span> are the <span
+class="math inline">u_l</span>. There are infinitely many, and a numeral
+counts only properties with finitely many instances, the numbers at the
+source being the standard numerals; so <span
+class="math inline">F</span> is not
+<a class="xref" data-xref="finite-relations" href="../index.html#background/arithmetic/finite-relations">finite</a>.</p>
+<p><strong><span class="math inline">F</span> is persistent.</strong> At
+a source loop the instances of <span class="math inline">F</span> are
+the <span class="math inline">u_l</span>, and each loop and each arrow
+<span class="math inline">h\pi g</span> to the sink sends <span
+class="math inline">u_l</span> to an instance of the image of <span
+class="math inline">F</span>: <span
+class="math inline">gu_l=u_{gl}</span>, and <span
+class="math inline">h\pi gu_l=[h_nb_{gl}]_V=[b_{h_ngl}]_V</span>, at
+which <span class="math inline">[O]_V</span> has value <span
+class="math inline">1</span>. At the sink an instance of <span
+class="math inline">[O]_V</span> is a class <span
+class="math inline">[b_{l(n)}]_V</span> for some sequence of labels
+<span class="math inline">l(n)</span>, since the values of <span
+class="math inline">O</span> are <span class="math inline">0</span> and
+<span class="math inline">1</span>; a sink loop sends it to <span
+class="math inline">[b_{h_nl(n)}]_V</span>.</p>
+<p><strong><span class="math inline">F</span> is weakly inextensible at
+the source.</strong> Let <span class="math inline">Z=(z,[w]_U)</span>
+necessarily hold of every <span class="math inline">u_l</span>, where
+<span class="math inline">w=(w_n)</span> is a ground sequence in <span
+class="math inline">E_{tt}</span> supported, as a sequence, by a finite
+set <span class="math inline">S</span> of labels.</p>
+<ul>
+<li><em>At the loops.</em> <span
+class="math inline">(gZ)(gu_l)=g(z(u_l))</span> is in <span
+class="math inline">H</span> for every <span
+class="math inline">g</span>. If <span
+class="math inline">z(u_l)\ne1</span>, some permutation moves its
+complement into <span class="math inline">H</span>. So <span
+class="math inline">z(u_l)=1</span> for every <span
+class="math inline">l</span>.</li>
+<li><em>At the sink.</em> For every sequence of permutations <span
+class="math inline">(h_n)</span>, <span
+class="math inline">h_n(w_n(b_l))\in H</span> for <span
+class="math inline">V</span>-most <span class="math inline">n</span>.
+Put <span class="math inline">A_l:=\{n:w_n(b_l)=1\}</span>, a set in the
+ground. If <span class="math inline">A_l\notin V</span>, choose for each
+<span class="math inline">n\notin A_l</span> a permutation <span
+class="math inline">h_n</span> moving the complement of <span
+class="math inline">w_n(b_l)</span> into <span
+class="math inline">H</span>; this contradicts the last sentence. So
+<span class="math inline">A_l\in V</span> for every <span
+class="math inline">l</span>.</li>
+<li><em>One set for all labels.</em> A permutation <span
+class="math inline">\rho</span> fixing <span
+class="math inline">S</span> pointwise fixes every <span
+class="math inline">w_n</span>, so <span class="math inline">w_n(b_{\rho
+l})=\rho(w_n(b_l))</span>, and <span class="math inline">A_{\rho
+l}=A_l</span>. Any two labels outside <span class="math inline">S</span>
+are exchanged by such a <span class="math inline">\rho</span>. So <span
+class="math inline">A_l</span> is one set for all <span
+class="math inline">l\notin S</span>, and the intersection <span
+class="math inline">A</span> of it with the finitely many <span
+class="math inline">A_l</span>, <span class="math inline">l\in S</span>,
+is in <span class="math inline">V</span>. For <span
+class="math inline">n\in A</span>, <span
+class="math inline">w_n(b_l)=1</span> for every label <span
+class="math inline">l</span>.</li>
+</ul>
+<p>Now <span class="math inline">F\le Z</span>. At a loop <span
+class="math inline">g</span> the instances of <span
+class="math inline">gF=F</span> are the <span
+class="math inline">u_l</span>, and <span
+class="math inline">(gZ)(u_l)=g(z(u_{g^{-1}l}))=1</span>. After an arrow
+<span class="math inline">h\pi g</span> an instance of the image of
+<span class="math inline">F</span> is a class <span
+class="math inline">[b_{l(n)}]_V</span>, at which the image of <span
+class="math inline">Z</span> has the value <span
+class="math inline">[h_ng(w_n(b_{g^{-1}h_n^{-1}l(n)}))]_V</span>, which
+is <span class="math inline">1</span> for <span class="math inline">n\in
+A</span>.</p>
+<p>The classes <span class="math inline">[b_{l(n)}]_V</span> with <span
+class="math inline">l(n)</span> not constant on a set in <span
+class="math inline">V</span> are new instances at the sink. For the
+numbers, the tester of the section “New Frege numbers” leaves the <span
+class="math inline">i</span>th numeral out at the <span
+class="math inline">i</span>th coordinate, and that sequence is a source
+germ because every permutation fixes the numerals. Here the
+corresponding sequence <span class="math inline">n\mapsto O</span>
+without <span class="math inline">b_{l(n)}</span> has no finite support,
+and a supported sequence treats all labels outside its support
+alike.</p>
+<p><strong><span class="math inline">F</span> is inextensible.</strong>
+The loops fix <span class="math inline">F</span>, so the argument above
+applies at each of them. At a point of the sink the image of <span
+class="math inline">F</span> is <span class="math inline">[O]_V</span>,
+and a tester is a class <span class="math inline">[w_n]_V</span> of
+auxiliary entities, with any supports, that necessarily holds of every
+<span class="math inline">[b_{l(n)}]_V</span>. As above, for each
+sequence <span class="math inline">l(n)</span>, <span
+class="math inline">w_n(b_{l(n)})=1</span> for <span
+class="math inline">V</span>-most <span class="math inline">n</span>. So
+<span class="math inline">\{n:w_n(b_l)=1\text{ for every }l\}\in
+V</span>: otherwise choose <span class="math inline">l(n)</span> with
+<span class="math inline">w_n(b_{l(n)})\ne1</span> on a set in <span
+class="math inline">V</span>. Hence <span
+class="math inline">[O]_V\le[w_n]_V</span>, the sink loops carrying
+instances to instances.</p>
+<p>So <span class="math inline">F</span> is rigid and not finite:
+<strong>Finite Rigidity fails at the source</strong>, and Finite Weak
+Rigidity with it. The individuals play no part, so the same holds with
+the labels as individuals.</p>
+<p>The argument uses only that the loops form a group under which some
+entity has an infinite orbit, and that a source entity’s coordinates at
+the entrance have one finite support. In
+<a class="xref" data-xref="reduced-power-stack-with-cantor-loops" data-default="1" href="reduced-power-stack-with-cantor-loops.html">Reduced-power
+stack with Cantor loops</a>, where Finite Weak Rigidity is necessary and
+the propositions have no atoms either, every entity is a locally
+constant function on a compact group of loops, so every orbit is
+finite.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, Definitions D.1–D.3 and Proposition D.4</li>
-<li><strong>Background: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §5.8, eq. (29)</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, Definitions D.1–D.3 and Proposition D.4</li>
+<li><strong>Background: Continuum Contingency.</strong> Barton, Neil,
+and Zachary Goodsell. Continuum Contingency. Draft dated 14 October
+2026, 47 pages. Stitches a ground model of set theory to the canonical
+model of a forcing extension to show that Classicism with □Rigid
+Comprehension, □Relational Choice and an axiom of infinity is consistent
+with first- and second-order continuum contingency, together with
+□Atomicity at type t (Theorem 21) or with Recombination (Theorem 22,
+which refutes Atomicity at type t, Corollary 23); formalizes the
+coin-toss argument (Theorem 9). Read directly on 19 October 2026;
+locators refer to this draft. — §5.8, eq. (29)</li>
 </ul>
 </body></html>

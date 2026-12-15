@@ -12,6 +12,20 @@ import Classicism.Coalesced.TransferChoice
 import Classicism.Coalesced.TransferSelfAtoms
 import Classicism.Coalesced.PureSentencesPossible
 import Mathlib.SetTheory.Cardinal.NatCard
+-- cloud/l2-frame-arguments (11 December 2026)
+import Classicism.MapFrameArguments
+-- cloud/l6-topic-arguments (12 December 2026)
+import Classicism.MapL6Arguments
+-- cloud/l7-finite-support-group (12 December 2026)
+import Classicism.MapL7Arguments
+-- cloud/r1-arithmetic-models (12 December 2026)
+import Classicism.MapR1Arguments
+-- cloud/r2-finite-counting (12 December 2026)
+import Classicism.MapR2Arguments
+-- cloud/r3-sigma-interpretations (12 December 2026)
+import Classicism.MapR3Arguments
+-- cloud/r4-external-stone (12 December 2026)
+import Classicism.MapR4Arguments
 
 /-!
 # The map's general arguments, certified

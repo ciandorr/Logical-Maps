@@ -327,49 +327,256 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Homogeneous forcing with free words: finite partial functions from ω to 2</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two further GPT-6 researchers independently checked the forced profiles, signature witnesses and rigid direct images..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026; checked by Two further GPT-6
+researchers independently checked the forced profiles, signature
+witnesses and rigid direct images..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Logical Necessity.</strong> The Logical Necessity schema: necessity at distinct matching constants is equivalent to universal truth of the pure-formula. Preserve the side conditions of Witnessed Possibility.</li>
-<li><strong>□Rigid Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with a rigid one.</li>
-<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>□Boolean Completeness.</strong> Necessarily, every property of entities of a relational type has a greatest lower bound in that type.</li>
-<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
-<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a relation that is necessarily a well-order of it.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>¬ Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Logical Necessity.</strong> The Logical Necessity schema:
+necessity at distinct matching constants is equivalent to universal
+truth of the pure-formula. Preserve the side conditions of Witnessed
+Possibility.</li>
+<li><strong>□Rigid Comprehension.</strong> Necessarily, every relation,
+including a proposition, is coextensive with a rigid one.</li>
+<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid
+relation, including a proposition, is rigid.</li>
+<li><strong>□Boolean Completeness.</strong> Necessarily, every property
+of entities of a relational type has a greatest lower bound in that
+type.</li>
+<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every
+type. The predicate formulation closes the formula schema using lambda
+abstraction.</li>
+<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a
+relation that is necessarily a well-order of it.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the
+property of being a rigid relation that entails it.</li>
+<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly
+rigid, so is the property of being a weakly rigid relation that entails
+it.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ .2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>¬ □.2.</strong> Necessarily, whatever is possibly necessary
+is necessarily possible.</li>
+<li><strong>¬ McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
+<li><strong>¬ □McKinsey.</strong> Necessarily, whatever is necessarily
+possible is possibly necessary.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Let <span class="math inline">Q</span> consist of the finite partial functions from omega to two. Each object is a countable set universe; start, at the base object, after one generic extension for <span class="math inline">Q</span>. The arrows are <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">words</a> in three letters: from each object two ordinary letters preserve the current universe and a forcing letter takes it to any further generic extension. A relation has an independent name for its extension at each finite word, using one forcing factor for each forcing letter. Individuals form a singleton.</p>
-<p>The finite-condition version of <a class="xref" data-xref="closed-cohen-forcing-with-free-words" data-default="1" href="closed-cohen-forcing-with-free-words.html">Homogeneous forcing with free words: countable partial functions from ω₁ to 2</a>.</p>
-<p><em>A member of the group Homogeneous forcing with free words, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Let <span class="math inline">Q</span> consist of the finite partial
+functions from omega to two. Each object is a countable set universe;
+start, at the base object, after one generic extension for <span
+class="math inline">Q</span>. The arrows are
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">words</a>
+in three letters: from each object two ordinary letters preserve the
+current universe and a forcing letter takes it to any further generic
+extension. A relation has an independent name for its extension at each
+finite word, using one forcing factor for each forcing letter.
+Individuals form a singleton.</p>
+<p>The finite-condition version of
+<a class="xref" data-xref="closed-cohen-forcing-with-free-words" data-default="1" href="closed-cohen-forcing-with-free-words.html">Homogeneous
+forcing with free words: countable partial functions from ω₁ to
+2</a>.</p>
+<p><em>A member of the group Homogeneous forcing with free words, which
+supplies this definition with the record’s settings, and the arguments
+marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-logical-necessity-rigid-comprehension-tame-rigidity-boolean-completeness-bf-modal-well-ordering-strong-actuality.">Holds Logical Necessity, □Rigid Comprehension, □Tame Rigidity, □Boolean Completeness, □BF, Modal Well-Ordering, □Strong Actuality.</h3>
-<p>Homogeneity and absorption of finite products preserve pure truth. Disjoint word cylinders realize the named witnesses. Direct images of actual extensions give rigid representatives, pointwise unions give joins, and forcing names lift whole profiles through each entrance. Each word admits a name for a well-order. The identity-only scalar is a true strong atom.</p>
-<p><em>Write-up: <a href="homogeneous-forcing-with-free-words.html">homogeneous-forcing-with-free-words</a>. From the group </em>Homogeneous forcing with free words<em>, shared argument <code>homogeneous-forcing-with-free-words#signature-and-rigid-relations</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-rigid-power-weakly-rigid-power-infinity-schema-type-e.">Fails Rigid Power, Weakly Rigid Power, Infinity Schema (type e).</h3>
-<p>A new subset of separated labels also gives a rigid subrelation outside the exact image of the old family of all rigid subrelations. The individual carrier always has one member.</p>
-<p><em>Write-up: <a href="homogeneous-forcing-with-free-words.html">homogeneous-forcing-with-free-words</a>. From the group </em>Homogeneous forcing with free words<em>, shared argument <code>homogeneous-forcing-with-free-words#rigid-power-and-singleton</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:</em> The common last two sentences of the members’ arguments continuum-and-power, with the verdicts they support; the rest of each is closed-continuum or finite-continuum.</p>
-<h3 id="holds-arithmetic-necessitism.-fails-analytic-necessitism.">Holds Arithmetic Necessitism. Fails Analytic Necessitism.</h3>
-<p>The canonical arithmetic instance follows from <a class="xref" data-xref="necessary-rigid-comprehension-implies-arithmetic-necessitism" data-default="1" href="../index.html#result/necessary-rigid-comprehension-implies-arithmetic-necessitism">□Rigid Comprehension ⇒ Arithmetic Necessitism</a>. At the next generic site the new real defines a subset of the transported numbers absent from every old real. All rigid carrier and membership extensions are exact images, so no proposed rigid continuum is necessarily real.</p>
-<p><em>Write-up: <a href="homogeneous-forcing-with-free-words.html">homogeneous-forcing-with-free-words</a>. From the group </em>Homogeneous forcing with free words<em>, shared argument <code>homogeneous-forcing-with-free-words#finite-continuum</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:</em> The first part of finite-cohen-forcing-with-free-words’s argument continuum-and-power.</p>
+<h3
+id="holds-logical-necessity-rigid-comprehension-tame-rigidity-boolean-completeness-bf-modal-well-ordering-strong-actuality.">Holds
+Logical Necessity, □Rigid Comprehension, □Tame Rigidity, □Boolean
+Completeness, □BF, Modal Well-Ordering, □Strong Actuality.</h3>
+<p>Homogeneity and absorption of finite products preserve pure truth.
+Disjoint word cylinders realize the named witnesses. Direct images of
+actual extensions give rigid representatives, pointwise unions give
+joins, and forcing names lift whole profiles through each entrance. Each
+word admits a name for a well-order. The identity-only scalar is a true
+strong atom.</p>
+<p><em>Write-up: <a
+href="homogeneous-forcing-with-free-words.html">homogeneous-forcing-with-free-words</a>.
+From the group </em>Homogeneous forcing with free words<em>, shared
+argument
+<code>homogeneous-forcing-with-free-words#signature-and-rigid-relations</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="fails-rigid-power-weakly-rigid-power-infinity-schema-type-e.">Fails
+Rigid Power, Weakly Rigid Power, Infinity Schema (type e).</h3>
+<p>A new subset of separated labels also gives a rigid subrelation
+outside the exact image of the old family of all rigid subrelations. The
+individual carrier always has one member.</p>
+<p><em>Write-up: <a
+href="homogeneous-forcing-with-free-words.html">homogeneous-forcing-with-free-words</a>.
+From the group </em>Homogeneous forcing with free words<em>, shared
+argument
+<code>homogeneous-forcing-with-free-words#rigid-power-and-singleton</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> The common last two sentences of the members’ arguments
+continuum-and-power, with the verdicts they support; the rest of each is
+closed-continuum or finite-continuum.</p>
+<h3 id="holds-arithmetic-necessitism.-fails-analytic-necessitism.">Holds
+Arithmetic Necessitism. Fails Analytic Necessitism.</h3>
+<p>The canonical arithmetic instance follows from
+<a class="xref" data-xref="necessary-rigid-comprehension-implies-arithmetic-necessitism" data-default="1" href="../index.html#result/necessary-rigid-comprehension-implies-arithmetic-necessitism">□Rigid
+Comprehension ⇒ Arithmetic Necessitism</a>. At the next generic site the
+new real defines a subset of the transported numbers absent from every
+old real. All rigid carrier and membership extensions are exact images,
+so no proposed rigid continuum is necessarily real.</p>
+<p><em>Write-up: <a
+href="homogeneous-forcing-with-free-words.html">homogeneous-forcing-with-free-words</a>.
+From the group </em>Homogeneous forcing with free words<em>, shared
+argument
+<code>homogeneous-forcing-with-free-words#finite-continuum</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> The first part of finite-cohen-forcing-with-free-words’s
+argument continuum-and-power.</p>
+<h3 id="fails-.3.">Fails .3.</h3>
+<p>Let <span class="math inline">h\in p\setminus q</span> and <span
+class="math inline">h^{\prime}\in q\setminus p</span>. Since <span
+class="math inline">p</span> is persistent, every world after <span
+class="math inline">h</span> is in <span class="math inline">p</span>,
+so <span class="math inline">\Box p\land\neg q</span> holds at <span
+class="math inline">h</span>; symmetrically <span
+class="math inline">\Box q\land\neg p</span> holds at <span
+class="math inline">h^{\prime}</span>. So <span
+class="math inline">\Diamond(\Box p\land\neg q)\land\Diamond(\Box
+q\land\neg p)</span> holds at the evaluation point, against .3. This is
+incomparable-dot-three without fullness: in a full model the sets of
+worlds after two incomparable arrows are such propositions, and in a
+restricted model it is enough that some persistent propositions cross,
+such as the sets of arrows identifying two given points.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-dot-three</code>. It requires that
+Two propositions <span class="math inline">p,q</span> at the evaluation
+object are persistent, <span class="math inline">h\in p</span> implying
+<span class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span> (and likewise for <span
+class="math inline">q</span>), and neither includes the other. Here: The
+two propositions of disjoint-persistent-propositions. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.3.-1">Fails □.3.</h3>
+<p>The argument crossing-persistent-dot-three at the identity of that
+object refutes .3 there; an arrow into it is a world at which .3
+fails.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-necessary-dot-three</code>. It
+requires that At some object reachable from the evaluation point, two
+persistent propositions neither of which includes the other, as in
+crossing-persistent-propositions. Here: At the evaluation object, as in
+crossing-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.">Fails .2.</h3>
+<p>At a world <span class="math inline">h</span> in <span
+class="math inline">p</span> every later world is in <span
+class="math inline">p</span>, so <span class="math inline">\Box p</span>
+holds there; at a world <span class="math inline">h^{\prime}</span> in
+<span class="math inline">q</span> every later world is in <span
+class="math inline">q</span> and so outside <span
+class="math inline">p</span>, so <span class="math inline">\Box\neg
+p</span> holds there. So <span class="math inline">\Diamond\Box
+p\land\Diamond\Box\neg p</span> holds at the evaluation point, against
+.2. This is undirected-dot-two without fullness: in a full model the
+sets of worlds after two arrows with no common later world are such
+propositions.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-dot-two</code>. It requires that Two
+nonempty propositions <span class="math inline">p,q</span> at the
+evaluation object are disjoint and persistent: <span
+class="math inline">h\in p</span> implies <span
+class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span>, and likewise for <span
+class="math inline">q</span>. Here: For the two ordinary letters <span
+class="math inline">a,b</span>, the propositions, given at each word by
+a name for truth or falsity, true at the arrows whose word ends in <span
+class="math inline">a</span>, and in <span class="math inline">b</span>;
+a later arrow’s word ends in the same letter. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.-1">Fails □.2.</h3>
+<p>The argument disjoint-persistent-dot-two at the identity of that
+object refutes .2 there; an arrow into it is a world at which .2
+fails.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-necessary-dot-two</code>. It
+requires that At some object reachable from the evaluation point, two
+nonempty disjoint persistent propositions, as in
+disjoint-persistent-propositions. Here: At the evaluation object, as in
+disjoint-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-mckinsey.">Fails McKinsey.</h3>
+<p>Every world sees a <span class="math inline">p</span>-world and a
+<span class="math inline">\neg p</span>-world, so <span
+class="math inline">\Box\Diamond p\land\Box\Diamond\neg p</span> holds,
+against McKinsey. This is split-by-a-point-mckinsey for a split
+proposition of any kind.</p>
+<p><em>General argument
+<code>arguments/split-proposition-mckinsey</code>. It requires that Some
+proposition <span class="math inline">p</span> at the evaluation object
+is split: after every arrow out of the evaluation object there are a
+later arrow in <span class="math inline">p</span> and a later arrow
+outside it. Here: The propositions, given at each word by a name for
+truth or falsity, true at the arrows whose word has even length: a later
+arrow can add one letter or two. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-mckinsey.-1">Fails □McKinsey.</h3>
+<p>The argument split-proposition-mckinsey at the identity of that
+object refutes McKinsey there; an arrow into it is a world at which
+McKinsey fails.</p>
+<p><em>General argument
+<code>arguments/split-proposition-necessary-mckinsey</code>. It requires
+that At some object reachable from the evaluation point, some
+proposition is split, as in split-proposition. Here: At the evaluation
+object, as in split-proposition. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous forcing with free words, 27 November 2026.</li>
-<li><strong>Continuum Contingency</strong> — Neil Barton and Zachary Goodsell, Continuum Contingency, sections 5.8 and 5.9.</li>
+<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, homogeneous forcing with free words, 27
+November 2026.</li>
+<li><strong>Continuum Contingency</strong> — Neil Barton and Zachary
+Goodsell, Continuum Contingency, sections 5.8 and 5.9.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/finite-cohen-forcing-with-free-words.yaml</code>
+Record:
+<code>topics/classicism/models/finite-cohen-forcing-with-free-words.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Formulation: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — Sections 5.8 and 5.9, represented powers</li>
+<li><strong>Formulation: Continuum Contingency.</strong> Barton, Neil,
+and Zachary Goodsell. Continuum Contingency. Draft dated 14 October
+2026, 47 pages. Stitches a ground model of set theory to the canonical
+model of a forcing extension to show that Classicism with □Rigid
+Comprehension, □Relational Choice and an axiom of infinity is consistent
+with first- and second-order continuum contingency, together with
+□Atomicity at type t (Theorem 21) or with Recombination (Theorem 22,
+which refutes Atomicity at type t, Corollary 23); formalizes the
+coin-toss argument (Theorem 9). Read directly on 19 October 2026;
+locators refer to this draft. — Sections 5.8 and 5.9, represented
+powers</li>
 </ul>
 </body></html>

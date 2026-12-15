@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 23 September 2026
   checked_by: []
   date: '2026-09-23'
-  lean: none
+  lean: stated
 sources:
 - Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, construction and verification of 23 September 2026, at Cian Dorr’s suggestion
   (see the write-up).
@@ -59,6 +59,8 @@ purpose: >-
   [[necessary-distinctness-necessary-r]], [[axiom-of-infinity-t]] and
   [[necessary-relational-choice-r]], which no earlier record settled together.
 meets:
+  retractions: >-
+    Every permutation is retracted by its inverse.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -161,3 +163,14 @@ lean:
     extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ))
     one-individual: Classicism.Map.Meets.mset_one_individual (Equiv.Perm ℕ)
     one-object-action-model: Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ))
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ))'
+    # cloud/l6-topic-arguments (12 December 2026)
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)))
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.MSet.infinitelyManyPropositionsEverywhere (Equiv.Perm ℕ)
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.Premodel.OneIndividual.finitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.R2Meets.mset_oneIndividual _)'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.MSet.model (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.MSet.model_full (Equiv.Perm ℕ)) (Classicism.Meta.Intensional.FullActionModels.perm_nonidentity)'
+    independent-pair: 'Classicism.Meta.Intensional.R3.permFull_independentPair'

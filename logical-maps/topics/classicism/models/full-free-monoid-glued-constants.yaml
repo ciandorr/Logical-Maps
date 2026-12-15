@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 22 September 2026
   checked_by: []
   date: '2026-09-22'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon, Logical Combinatorialism, Philosophical Review 129 (2020), Appendix A.2–A.3, pp. 580–587;
   §2, n. 15, p. 547; §4, n. 48, p. 566.
@@ -62,6 +62,20 @@ purpose: >-
   Bacon's model of Logical Necessity (Logical Combinatorialism, Appendix A), with the individual domain
   chosen self-similar so that the gluing theorem covers type e.
 meets:
+  undirected-arrows: >-
+    The sequences $\langle0\rangle$ and $\langle1\rangle$: the worlds after each extend it, and no sequence extends both.
+  undirected-arrows-somewhere: >-
+    At the sole object, as in undirected-arrows.
+  incomparable-arrows: >-
+    The sequences $\langle0\rangle$ and $\langle1\rangle$: neither extends the other.
+  incomparable-arrows-somewhere: >-
+    At the sole object, as in incomparable-arrows.
+  split-proposition: >-
+    The set of sequences of even length, a proposition since the model is full: every sequence is extended by sequences of either parity.
+  split-proposition-somewhere: >-
+    At the sole object, as in split-proposition.
+  recurrent-proposition: >-
+    The set of sequences of even length, which contains the empty sequence: every sequence is extended by one of odd length and that by one of even length.
   infinitely-many-individuals-everywhere: >-
     There is one object, and its individuals, the functions from the infinite branches of the tree
     to the natural numbers, are infinitely many.
@@ -82,6 +96,16 @@ meets:
     back to the root.
   irreversible-arrow: Any non-identity arrow, since no arrow leads back to the root.
 
+  recurrent-arrow-colouring: >-
+    Colour a nonempty sequence by its last term, the generator applied last, and the empty sequence by
+    $0$. After a sequence $h$ come its extensions by one term, of every colour. The model is full, so
+    the entities carried by the colouring are in the domain.
+  individuals-settled-for-analysis: >-
+    (b): for a set $A$ of natural numbers let $a_A$ be the function sending an infinite branch to $1$ if
+    it is eventually constant with a value in $A$, and to $0$ otherwise. An arrow restricts such a
+    function to the branches through a node $w$, and for $n$ in just one of $A$ and $B$ the branch that
+    continues $w$ by $n,n,n,\dots$ tells $a_A$ from $a_B$ there. The model is full, so the relations
+    carried by the $a_A$ are in the domain.
 arguments:
 
 # Restructured on 2 October 2026 (Claude Opus 5.5, at Cian Dorr's direction): every argument this
@@ -170,10 +194,20 @@ history:
 lean:
   param: Classicism.Meta.Intensional.freeMonoidThread
   meets:
+    recurrent-proposition: Classicism.Meta.Intensional.FreeMonoidMembers.thread_recurrent
+    undirected-arrows: Classicism.Meta.Intensional.FreeMonoidMembers.thread_undirected
+    undirected-arrows-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.thread_undirected_somewhere
+    incomparable-arrows: Classicism.Meta.Intensional.FreeMonoidMembers.thread_incomparable
+    incomparable-arrows-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.thread_incomparable_somewhere
+    split-proposition: Classicism.Meta.Intensional.FreeMonoidMembers.thread_split
+    split-proposition-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.thread_split_somewhere
     one-object-action-model: Classicism.Meta.Intensional.FreeMonoidMembers.thread_oneObject
     unretracted-arrow: Classicism.Meta.Intensional.FreeMonoidMembers.thread_unretracted
     infinitely-many-propositions: Classicism.Meta.Intensional.FreeMonoidMembers.thread_infinitely_many_propositions
     actual-world-isolated: Classicism.Meta.Intensional.FreeMonoidMembers.thread_actual_world_isolated
+    # cloud/l6-topic-arguments (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.FreeMonoidMembers.thread_infinitely_many_individuals_everywhere
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.FreeMonoidMembers.thread_infinitely_many_propositions_everywhere
   verdicts:
   - holds: logical-necessity-r
     ref: Classicism.Map.Models.full_free_monoid_glued_constants.logical_necessity_r

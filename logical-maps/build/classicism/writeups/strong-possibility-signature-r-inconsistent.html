@@ -326,77 +326,509 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Strong Possibility (signature Σ) ⇒ ⊥</h1></header><p>For every signature <span class="math inline">\Sigma</span>, <a class="xref" data-xref="strong-possibility-signature-r" href="../index.html#principle/strong-possibility-signature-r">Strong Possibility (signature Σ)</a> is inconsistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> (<a class="xref" data-xref="maximalization" data-default="1" href="../index.html#background/maximalization">Maximalization and the Completeness Rule</a>); with <span class="math inline">\Sigma</span> empty this is the inconsistency of <a class="xref" data-xref="strong-possibility-r" href="../index.html#principle/strong-possibility-r">Strong Possibility (pure)</a>. Write <span class="math display">\Box_{\ne}p:=\exists q\,.\,q\land\Box(\Diamond q\to p),\qquad
-\Diamond_{\ne}p:=\neg\Box_{\ne}\neg p\;\leftrightarrow\;\forall q\,.\,q\to\Diamond(p\land\Diamond q).</span> So <span class="math inline">p</span> is <span class="math inline">\Diamond_{\ne}</span>-possible when, whatever truth <span class="math inline">q</span> you pick, you can go to a <span class="math inline">p</span>-world and come back to a <span class="math inline">q</span>-world from there. Call <span class="math inline">q</span> the <em>guard</em>. Strong Possibility asks this of every closed sentence consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>; Maximalism alone gives only <span class="math inline">\Diamond P</span>. An explicit model of <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> would satisfy it (<a class="xref" data-xref="explicit-model-initial-and-strong-possibility" data-default="1" href="../index.html#background/maximalization/explicit-model-initial-and-strong-possibility">Proposition (what an explicit model of a maximalized theory would give)</a>), and there is none (<a class="xref" data-xref="separation-rules-out-explicit-models" data-default="1" href="../index.html#background/russell-myhill/separation-rules-out-explicit-models">Theorem (the separation property rules out explicit models)</a>); but the inconsistency of Strong Possibility is the stronger result.</p>
-<p>This needs more than <a class="xref" data-xref="separation-rules-out-explicit-models" data-default="1" href="../index.html#background/russell-myhill/separation-rules-out-explicit-models">Theorem (the separation property rules out explicit models)</a> did, since Strong Possibility has no infinitary rule to call on. In place of the rule it uses models of Maximalism in which every entity is <em>described</em> by a closed term everywhere except at one world. We give the argument for Classicism, and say at the end what an extension of Classicism would have to supply.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Strong Possibility (signature Σ) ⇒ ⊥</h1></header><p>For every signature <span class="math inline">\Sigma</span>,
+<a class="xref" data-xref="strong-possibility-signature-r" href="../index.html#principle/strong-possibility-signature-r">Strong
+Possibility (signature Σ)</a> is inconsistent with <span
+class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>
+(<a class="xref" data-xref="maximalization" data-default="1" href="../index.html#background/maximalization">Maximalization
+and the Completeness Rule</a>); with <span
+class="math inline">\Sigma</span> empty this is the inconsistency of
+<a class="xref" data-xref="strong-possibility-r" href="../index.html#principle/strong-possibility-r">Strong
+Possibility (pure)</a>. Write <span
+class="math display">\Box_{\ne}p:=\exists q\,.\,q\land\Box(\Diamond q\to
+p),\qquad
+\Diamond_{\ne}p:=\neg\Box_{\ne}\neg p\;\leftrightarrow\;\forall
+q\,.\,q\to\Diamond(p\land\Diamond q).</span> So <span
+class="math inline">p</span> is <span
+class="math inline">\Diamond_{\ne}</span>-possible when, whatever truth
+<span class="math inline">q</span> you pick, you can go to a <span
+class="math inline">p</span>-world and come back to a <span
+class="math inline">q</span>-world from there. Call <span
+class="math inline">q</span> the <em>guard</em>. Strong Possibility asks
+this of every closed sentence consistent with <span
+class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>;
+Maximalism alone gives only <span class="math inline">\Diamond P</span>.
+An explicit model of <span
+class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> would
+satisfy it
+(<a class="xref" data-xref="explicit-model-initial-and-strong-possibility" data-default="1" href="../index.html#background/maximalization/explicit-model-initial-and-strong-possibility">Proposition
+(what an explicit model of a maximalized theory would give)</a>), and
+there is none
+(<a class="xref" data-xref="separation-rules-out-explicit-models" data-default="1" href="../index.html#background/russell-myhill/separation-rules-out-explicit-models">Theorem
+(the separation property rules out explicit models)</a>); but the
+inconsistency of Strong Possibility is the stronger result.</p>
+<p>This needs more than
+<a class="xref" data-xref="separation-rules-out-explicit-models" data-default="1" href="../index.html#background/russell-myhill/separation-rules-out-explicit-models">Theorem
+(the separation property rules out explicit models)</a> did, since
+Strong Possibility has no infinitary rule to call on. In place of the
+rule it uses models of Maximalism in which every entity is
+<em>described</em> by a closed term everywhere except at one world. We
+give the argument for Classicism, and say at the end what an extension
+of Classicism would have to supply.</p>
 <h2 id="the-shape-of-the-argument">The shape of the argument</h2>
-<p>Let <span class="math inline">Q</span> be a closed pure term of type <span class="math inline">(tt)t</span> with the <a class="xref" data-xref="separation-property" href="../index.html#background/russell-myhill/separation-property">separation property</a> for Classicism in every signature, such as the term of <a class="xref" data-xref="parameter-free-separation" data-default="1" href="../index.html#background/russell-myhill/parameter-free-separation">Theorem (a pure term with the separation property for Classicism)</a>. Its Russell–Myhill property <span class="math inline">R_Q</span> and the theorem (RM) are those of <a class="xref" data-xref="russell-myhill-theorem" data-default="1" href="../index.html#background/russell-myhill/russell-myhill-theorem">Theorem (the Russell–Myhill theorem)</a>.</p>
-<p>The plan is to find a closed sentence <span class="math inline">J</span> and two closed sentences <span class="math inline">\Psi_J</span> and <span class="math inline">\Psi_{\neg J}</span>, all pure, with two properties:</p>
+<p>Let <span class="math inline">Q</span> be a closed pure term of type
+<span class="math inline">(tt)t</span> with the
+<a class="xref" data-xref="separation-property" href="../index.html#background/russell-myhill/separation-property">separation
+property</a> for Classicism in every signature, such as the term of
+<a class="xref" data-xref="parameter-free-separation" data-default="1" href="../index.html#background/russell-myhill/parameter-free-separation">Theorem
+(a pure term with the separation property for Classicism)</a>. Its
+Russell–Myhill property <span class="math inline">R_Q</span> and the
+theorem (RM) are those of
+<a class="xref" data-xref="russell-myhill-theorem" data-default="1" href="../index.html#background/russell-myhill/russell-myhill-theorem">Theorem
+(the Russell–Myhill theorem)</a>.</p>
+<p>The plan is to find a closed sentence <span
+class="math inline">J</span> and two closed sentences <span
+class="math inline">\Psi_J</span> and <span
+class="math inline">\Psi_{\neg J}</span>, all pure, with two
+properties:</p>
 <ol type="1">
-<li><strong>Each of <span class="math inline">\Psi_J</span>, <span class="math inline">\Psi_{\neg J}</span> is consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>.</strong> Then Strong Possibility gives both <span class="math inline">\Diamond_{\ne}\Psi_J</span> and <span class="math inline">\Diamond_{\ne}\Psi_{\neg J}</span>.</li>
-<li><strong><span class="math inline">\vdash\Diamond_{\ne}\Psi_J\to\neg J</span>, and likewise <span class="math inline">\vdash\Diamond_{\ne}\Psi_{\neg J}\to J</span>.</strong> Together with the first property, these give <span class="math inline">\neg J</span> and <span class="math inline">J</span>.</li>
+<li><strong>Each of <span class="math inline">\Psi_J</span>, <span
+class="math inline">\Psi_{\neg J}</span> is consistent with <span
+class="math inline">\operatorname{Max}(\mathsf
+C(\Sigma))</span>.</strong> Then Strong Possibility gives both <span
+class="math inline">\Diamond_{\ne}\Psi_J</span> and <span
+class="math inline">\Diamond_{\ne}\Psi_{\neg J}</span>.</li>
+<li><strong><span class="math inline">\vdash\Diamond_{\ne}\Psi_J\to\neg
+J</span>, and likewise <span
+class="math inline">\vdash\Diamond_{\ne}\Psi_{\neg J}\to
+J</span>.</strong> Together with the first property, these give <span
+class="math inline">\neg J</span> and <span
+class="math inline">J</span>.</li>
 </ol>
-<p>Ordinary possibility could never do this, since <span class="math inline">\Diamond\Psi_J\land\Diamond\Psi_{\neg J}</span> is harmless. The contradiction uses the guard: we pick, as the truth to be restored, one that <span class="math inline">\Psi_J</span> makes it impossible to restore.</p>
-<p>For a closed sentence <span class="math inline">J</span>, put <span class="math display">\Psi_J\coloneqq\forall F^{tt}\,.\,QF=QR_Q\to\Box\bigl(J\to F(QR_Q)\bigr).</span></p>
-<p>There is a great deal of freedom in the choice of <span class="math inline">J</span>. The guard lemma below works for every <span class="math inline">J</span>, and the consistency step asks only that <span class="math inline">J</span> be false at one model of a certain kind and true at another. Two examples are given below, one of which works for every <span class="math inline">\Sigma</span>. Nothing about <span class="math inline">J</span> interacts with <span class="math inline">Q</span>.</p>
+<p>Ordinary possibility could never do this, since <span
+class="math inline">\Diamond\Psi_J\land\Diamond\Psi_{\neg J}</span> is
+harmless. The contradiction uses the guard: we pick, as the truth to be
+restored, one that <span class="math inline">\Psi_J</span> makes it
+impossible to restore.</p>
+<p>For a closed sentence <span class="math inline">J</span>, put <span
+class="math display">\Psi_J\coloneqq\forall
+F^{tt}\,.\,QF=QR_Q\to\Box\bigl(J\to F(QR_Q)\bigr).</span></p>
+<p>There is a great deal of freedom in the choice of <span
+class="math inline">J</span>. The guard lemma below works for every
+<span class="math inline">J</span>, and the consistency step asks only
+that <span class="math inline">J</span> be false at one model of a
+certain kind and true at another. Two examples are given below, one of
+which works for every <span class="math inline">\Sigma</span>. Nothing
+about <span class="math inline">J</span> interacts with <span
+class="math inline">Q</span>.</p>
 <h2 id="the-guard-lemma">The guard lemma</h2>
-<p><strong>Guard Lemma.</strong> <em><span class="math inline">\vdash\Diamond_{\ne}\Psi_J\to\neg J</span>, for every closed sentence <span class="math inline">J</span>.</em></p>
-<p><em>Proof.</em> Suppose for contradiction that <span class="math inline">J</span> and <span class="math inline">\Diamond_{\ne}\Psi_J</span>. Take <span class="math inline">F</span> as in (RM), and use <span class="math inline">q:=J\land\neg F(QR_Q)</span> as the guard; it is true. Then <span class="math inline">\Diamond_{\ne}\Psi_J</span> implies that <span class="math inline">\Diamond(\Psi_J \wedge \Diamond(J\land\neg F(QR_Q)))</span>. But by the necessity of identity, <span class="math inline">\Box(QF=QR_Q)</span> and thus <span class="math inline">\Box(\Psi_J \to \Box(J\to F(QR_Q)))</span>: contradiction. <span class="math inline">\square</span></p>
-<h2 id="consistency-descriptive-coalesced-sums-and-the-choice-of-j">Consistency: descriptive coalesced sums and the choice of <span class="math inline">J</span></h2>
-<p>It remains to choose <span class="math inline">J</span> and show that <span class="math inline">\Psi_J</span> and <span class="math inline">\Psi_{\neg J}</span> are each consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>. Given the Russell–Myhill argument and the guard lemma, this is initially surprising. The first says that some <span class="math inline">F</span> with <span class="math inline">QF=QR_Q</span> is false of the diagonal. <span class="math inline">\Psi_J</span> says that every such <span class="math inline">F</span> is necessarily true of it wherever <span class="math inline">J</span> holds. The tension is resolved by the difference between what is true of <em>arbitrary</em> properties and what is <em>provable</em> about <em>definable</em> ones. A <a class="xref" data-xref="descriptive-coalesced-sum" href="../index.html#background/models/descriptive-coalesced-sum">descriptive coalesced sum</a> is an action model of <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> in which every entity <span class="math inline">\mathbf h</span> in the domain of the root object <span class="math inline">W_0</span> corresponds to a closed term <span class="math inline">\overline{\mathbf h}</span> such that <span class="math inline">\mathbf h</span> becomes identical to the denotation of <span class="math inline">\overline{\mathbf h}</span> when transported to any object other than the root. In it, if <span class="math inline">Q\mathbf h=QR_Q</span> at the root, then <span class="math inline">\vdash Q\overline{\mathbf h}=QR_Q</span>. By (S), <span class="math inline">\mathbf h</span> is then true of the diagonal everywhere except perhaps at the root itself. So if <span class="math inline">J</span> is false at the root, then <span class="math inline">\Box(J\to\mathbf h(QR_Q))</span> holds there and <span class="math inline">\Psi_J</span> is true there. A suitable <span class="math inline">J</span> is one that is false at the root of some descriptive coalesced sum and true at the root of another.</p>
-<p>A descriptive coalesced sum is built over <span class="math inline">\Sigma^+</span>, which is <span class="math inline">\Sigma</span> with any fresh individual constants we like added (at least one if <span class="math inline">\Sigma</span> has none). Sentences are evaluated at its root <span class="math inline">W_0</span>, which has the following features. The construction is given on the Background page (<a class="xref" data-xref="descriptive-coalesced-sum" data-default="1" href="../index.html#background/models/descriptive-coalesced-sum">Definition (descriptive coalesced sums)</a>); with one copy of each constant it is the model <a class="xref" data-xref="coalesced-definable-root-signature" data-default="1" href="coalesced-definable-root-signature.html">Coalesced sum: exits into components for Σ, definable root</a>.</p>
+<p><strong>Guard Lemma.</strong> <em><span
+class="math inline">\vdash\Diamond_{\ne}\Psi_J\to\neg J</span>, for
+every closed sentence <span class="math inline">J</span>.</em></p>
+<p><em>Proof.</em> Suppose for contradiction that <span
+class="math inline">J</span> and <span
+class="math inline">\Diamond_{\ne}\Psi_J</span>. Take <span
+class="math inline">F</span> as in (RM), and use <span
+class="math inline">q:=J\land\neg F(QR_Q)</span> as the guard; it is
+true. Then <span class="math inline">\Diamond_{\ne}\Psi_J</span> implies
+that <span class="math inline">\Diamond(\Psi_J \wedge
+\Diamond(J\land\neg F(QR_Q)))</span>. But by the necessity of identity,
+<span class="math inline">\Box(QF=QR_Q)</span> and thus <span
+class="math inline">\Box(\Psi_J \to \Box(J\to F(QR_Q)))</span>:
+contradiction. <span class="math inline">\square</span></p>
+<h2
+id="consistency-descriptive-coalesced-sums-and-the-choice-of-j">Consistency:
+descriptive coalesced sums and the choice of <span
+class="math inline">J</span></h2>
+<p>It remains to choose <span class="math inline">J</span> and show that
+<span class="math inline">\Psi_J</span> and <span
+class="math inline">\Psi_{\neg J}</span> are each consistent with <span
+class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>. Given
+the Russell–Myhill argument and the guard lemma, this is initially
+surprising. The first says that some <span class="math inline">F</span>
+with <span class="math inline">QF=QR_Q</span> is false of the diagonal.
+<span class="math inline">\Psi_J</span> says that every such <span
+class="math inline">F</span> is necessarily true of it wherever <span
+class="math inline">J</span> holds. The tension is resolved by the
+difference between what is true of <em>arbitrary</em> properties and
+what is <em>provable</em> about <em>definable</em> ones. A
+<a class="xref" data-xref="descriptive-coalesced-sum" href="../index.html#background/models/descriptive-coalesced-sum">descriptive
+coalesced sum</a> is an action model of <span
+class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> in
+which every entity <span class="math inline">\mathbf h</span> in the
+domain of the root object <span class="math inline">W_0</span>
+corresponds to a closed term <span class="math inline">\overline{\mathbf
+h}</span> such that <span class="math inline">\mathbf h</span> becomes
+identical to the denotation of <span
+class="math inline">\overline{\mathbf h}</span> when transported to any
+object other than the root. In it, if <span class="math inline">Q\mathbf
+h=QR_Q</span> at the root, then <span class="math inline">\vdash
+Q\overline{\mathbf h}=QR_Q</span>. By (S), <span
+class="math inline">\mathbf h</span> is then true of the diagonal
+everywhere except perhaps at the root itself. So if <span
+class="math inline">J</span> is false at the root, then <span
+class="math inline">\Box(J\to\mathbf h(QR_Q))</span> holds there and
+<span class="math inline">\Psi_J</span> is true there. A suitable <span
+class="math inline">J</span> is one that is false at the root of some
+descriptive coalesced sum and true at the root of another.</p>
+<p>A descriptive coalesced sum is built over <span
+class="math inline">\Sigma^+</span>, which is <span
+class="math inline">\Sigma</span> with any fresh individual constants we
+like added (at least one if <span class="math inline">\Sigma</span> has
+none). Sentences are evaluated at its root <span
+class="math inline">W_0</span>, which has the following features. The
+construction is given on the Background page
+(<a class="xref" data-xref="descriptive-coalesced-sum" data-default="1" href="../index.html#background/models/descriptive-coalesced-sum">Definition
+(descriptive coalesced sums)</a>); with one copy of each constant it is
+the model
+<a class="xref" data-xref="coalesced-definable-root-signature" data-default="1" href="coalesced-definable-root-signature.html">Coalesced
+sum: exits into components for Σ, definable root</a>.</p>
 <ul>
-<li><strong>Maximalism holds at <span class="math inline">W_0</span>.</strong> Every closed sentence of <span class="math inline">\Sigma</span> consistent with <span class="math inline">\mathsf C(\Sigma)</span> is true at some world possible from <span class="math inline">W_0</span>.</li>
-<li><strong>The worlds possible from <span class="math inline">W_0</span> are as varied as theories allow.</strong> If a sentence of <span class="math inline">\Sigma^+</span> is consistent with Classicism, it holds at some world <span class="math inline">w\ne W_0</span> possible from <span class="math inline">W_0</span>. Conversely, every theorem holds at every such <span class="math inline">w</span>. This gives Maximalism.</li>
-<li><strong>Every individual at <span class="math inline">W_0</span> is a copy of an individual constant.</strong> Each individual constant <span class="math inline">c</span> of <span class="math inline">\Sigma^+</span> has one or more <em>copies</em> at <span class="math inline">W_0</span>, and <span class="math inline">c</span> denotes one of them. Distinct constants have distinct copies. At every world beyond <span class="math inline">W_0</span>, every copy of <span class="math inline">c</span> behaves exactly as <span class="math inline">c</span> does.</li>
-<li><strong>Away from <span class="math inline">W_0</span>, everything is described by a term.</strong> For every entity <span class="math inline">\mathbf x</span> at <span class="math inline">W_0</span> of relational type there is a closed term <span class="math inline">\overline{\mathbf x}</span> of <span class="math inline">\Sigma^+</span>, its <em>description</em>, such that at every world <span class="math inline">w\ne W_0</span> possible from <span class="math inline">W_0</span>, <span class="math inline">\mathbf x</span> behaves exactly as <span class="math inline">\overline{\mathbf x}</span> does. The description of a copy of <span class="math inline">c</span> is <span class="math inline">c</span>. So a formula with parameters <span class="math inline">\mathbf x_1,\ldots,\mathbf x_k</span> holds at <span class="math inline">w</span> iff the formula with <span class="math inline">\overline{\mathbf x}_1,\ldots,\overline{\mathbf x}_k</span> substituted holds there. At <span class="math inline">W_0</span> itself an entity may be arbitrary: this is the one world where its behaviour is not fixed by its description. And <span class="math inline">W_0</span> is possible from no other world.</li>
-<li><strong>Identity of relational entities at <span class="math inline">W_0</span> is provable identity of descriptions.</strong> If <span class="math inline">\mathbf x=\mathbf y</span> holds at <span class="math inline">W_0</span>, for <span class="math inline">\mathbf x,\mathbf y</span> of relational type, then <span class="math inline">\vdash\overline{\mathbf x}=\overline{\mathbf y}</span>. (This fails for individuals when a constant has two copies.)</li>
+<li><strong>Maximalism holds at <span
+class="math inline">W_0</span>.</strong> Every closed sentence of <span
+class="math inline">\Sigma</span> consistent with <span
+class="math inline">\mathsf C(\Sigma)</span> is true at some world
+possible from <span class="math inline">W_0</span>.</li>
+<li><strong>The worlds possible from <span
+class="math inline">W_0</span> are as varied as theories allow.</strong>
+If a sentence of <span class="math inline">\Sigma^+</span> is consistent
+with Classicism, it holds at some world <span class="math inline">w\ne
+W_0</span> possible from <span class="math inline">W_0</span>.
+Conversely, every theorem holds at every such <span
+class="math inline">w</span>. This gives Maximalism.</li>
+<li><strong>Every individual at <span class="math inline">W_0</span> is
+a copy of an individual constant.</strong> Each individual constant
+<span class="math inline">c</span> of <span
+class="math inline">\Sigma^+</span> has one or more <em>copies</em> at
+<span class="math inline">W_0</span>, and <span
+class="math inline">c</span> denotes one of them. Distinct constants
+have distinct copies. At every world beyond <span
+class="math inline">W_0</span>, every copy of <span
+class="math inline">c</span> behaves exactly as <span
+class="math inline">c</span> does.</li>
+<li><strong>Away from <span class="math inline">W_0</span>, everything
+is described by a term.</strong> For every entity <span
+class="math inline">\mathbf x</span> at <span
+class="math inline">W_0</span> of relational type there is a closed term
+<span class="math inline">\overline{\mathbf x}</span> of <span
+class="math inline">\Sigma^+</span>, its <em>description</em>, such that
+at every world <span class="math inline">w\ne W_0</span> possible from
+<span class="math inline">W_0</span>, <span class="math inline">\mathbf
+x</span> behaves exactly as <span class="math inline">\overline{\mathbf
+x}</span> does. The description of a copy of <span
+class="math inline">c</span> is <span class="math inline">c</span>. So a
+formula with parameters <span class="math inline">\mathbf
+x_1,\ldots,\mathbf x_k</span> holds at <span
+class="math inline">w</span> iff the formula with <span
+class="math inline">\overline{\mathbf x}_1,\ldots,\overline{\mathbf
+x}_k</span> substituted holds there. At <span
+class="math inline">W_0</span> itself an entity may be arbitrary: this
+is the one world where its behaviour is not fixed by its description.
+And <span class="math inline">W_0</span> is possible from no other
+world.</li>
+<li><strong>Identity of relational entities at <span
+class="math inline">W_0</span> is provable identity of
+descriptions.</strong> If <span class="math inline">\mathbf x=\mathbf
+y</span> holds at <span class="math inline">W_0</span>, for <span
+class="math inline">\mathbf x,\mathbf y</span> of relational type, then
+<span class="math inline">\vdash\overline{\mathbf x}=\overline{\mathbf
+y}</span>. (This fails for individuals when a constant has two
+copies.)</li>
 </ul>
-<p>We cannot require the descriptions to be closed terms of <span class="math inline">\Sigma</span>, because the individual domain cannot be empty, and there might not be any individual constants in <span class="math inline">\Sigma</span>; that is why we add individual constants to get <span class="math inline">\Sigma^+</span>. We place no constraints on what these extra constants denote at worlds other than <span class="math inline">W_0</span>. So Maximalism holds at <span class="math inline">W_0</span> for <span class="math inline">\mathsf C(\Sigma^+)</span> and not only for <span class="math inline">\mathsf C(\Sigma)</span>, which is what the fifth feature uses.</p>
-<p>Earlier versions of this proof gave a special role to individuals, but this version mentions them only here, in the make-up of the root, and in the two guards below. The proof of the separation property (<a class="xref" data-xref="parameter-free-separation" data-default="1" href="../index.html#background/russell-myhill/parameter-free-separation">Theorem (a pure term with the separation property for Classicism)</a>) does not give any special role to type <span class="math inline">e</span>.</p>
-<p><strong>Descriptive Sum Lemma.</strong> <em>If <span class="math inline">J</span> is false at the root <span class="math inline">W_0</span> of a descriptive coalesced sum, then <span class="math inline">\Psi_J</span> is true there, so <span class="math inline">\Psi_J</span> is consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>.</em></p>
-<p><em>Proof.</em> Let <span class="math inline">\mathbf h</span> be an entity of type <span class="math inline">tt</span> at <span class="math inline">W_0</span> with <span class="math inline">Q\mathbf h=QR_Q</span> there. Then: - <span class="math inline">Q\mathbf h</span> and <span class="math inline">QR_Q</span> are relational entities with descriptions <span class="math inline">Q\overline{\mathbf h}</span> and <span class="math inline">QR_Q</span>, so <span class="math inline">\vdash Q\overline{\mathbf h}=QR_Q</span>; - by (S), applied in the signature <span class="math inline">\Sigma^+</span>, <span class="math inline">\vdash\overline{\mathbf h}(QR_Q)</span>; - so <span class="math inline">\mathbf h(QR_Q)</span> holds at every world <span class="math inline">w\ne W_0</span> possible from <span class="math inline">W_0</span>, since there it behaves as <span class="math inline">\overline{\mathbf h}(QR_Q)</span> does, and such worlds satisfy every theorem; - at <span class="math inline">W_0</span> itself <span class="math inline">J</span> is false.</p>
-<p>So <span class="math inline">\Box(J\to\mathbf h(QR_Q))</span> holds at <span class="math inline">W_0</span>. This holds for every such <span class="math inline">\mathbf h</span>, so <span class="math inline">\Psi_J</span> is true at <span class="math inline">W_0</span>. <span class="math inline">\square</span></p>
-<p>So the requirement on <span class="math inline">J</span> is exactly this: <strong><span class="math inline">J</span> is false at the root of some descriptive coalesced sum, and true at the root of another.</strong> The second gives <span class="math inline">\Psi_{\neg J}</span> by the same lemma. Consistency of <span class="math inline">J</span> and <span class="math inline">\neg J</span> with Maximalism is necessary but not sufficient for this. Actuality, for example, holds at the root of every descriptive coalesced sum (the proposition with description <span class="math inline">\bot</span> and true at <span class="math inline">W_0</span> is a true atom), although its negation is consistent with Maximalist Classicism. But the definition of a descriptive coalesced sum leaves a good deal open: how many individual constants <span class="math inline">\Sigma^+</span> adds, how many copies each constant has, and which further components the worlds beyond <span class="math inline">W_0</span> include. Any <span class="math inline">J</span> whose truth value at <span class="math inline">W_0</span> turns on these choices will do. Two examples:</p>
+<p>We cannot require the descriptions to be closed terms of <span
+class="math inline">\Sigma</span>, because the individual domain cannot
+be empty, and there might not be any individual constants in <span
+class="math inline">\Sigma</span>; that is why we add individual
+constants to get <span class="math inline">\Sigma^+</span>. We place no
+constraints on what these extra constants denote at worlds other than
+<span class="math inline">W_0</span>. So Maximalism holds at <span
+class="math inline">W_0</span> for <span class="math inline">\mathsf
+C(\Sigma^+)</span> and not only for <span class="math inline">\mathsf
+C(\Sigma)</span>, which is what the fifth feature uses.</p>
+<p>Earlier versions of this proof gave a special role to individuals,
+but this version mentions them only here, in the make-up of the root,
+and in the two guards below. The proof of the separation property
+(<a class="xref" data-xref="parameter-free-separation" data-default="1" href="../index.html#background/russell-myhill/parameter-free-separation">Theorem
+(a pure term with the separation property for Classicism)</a>) does not
+give any special role to type <span class="math inline">e</span>.</p>
+<p><strong>Descriptive Sum Lemma.</strong> <em>If <span
+class="math inline">J</span> is false at the root <span
+class="math inline">W_0</span> of a descriptive coalesced sum, then
+<span class="math inline">\Psi_J</span> is true there, so <span
+class="math inline">\Psi_J</span> is consistent with <span
+class="math inline">\operatorname{Max}(\mathsf
+C(\Sigma))</span>.</em></p>
+<p><em>Proof.</em> Let <span class="math inline">\mathbf h</span> be an
+entity of type <span class="math inline">tt</span> at <span
+class="math inline">W_0</span> with <span class="math inline">Q\mathbf
+h=QR_Q</span> there. Then: - <span class="math inline">Q\mathbf h</span>
+and <span class="math inline">QR_Q</span> are relational entities with
+descriptions <span class="math inline">Q\overline{\mathbf h}</span> and
+<span class="math inline">QR_Q</span>, so <span
+class="math inline">\vdash Q\overline{\mathbf h}=QR_Q</span>; - by (S),
+applied in the signature <span class="math inline">\Sigma^+</span>,
+<span class="math inline">\vdash\overline{\mathbf h}(QR_Q)</span>; - so
+<span class="math inline">\mathbf h(QR_Q)</span> holds at every world
+<span class="math inline">w\ne W_0</span> possible from <span
+class="math inline">W_0</span>, since there it behaves as <span
+class="math inline">\overline{\mathbf h}(QR_Q)</span> does, and such
+worlds satisfy every theorem; - at <span class="math inline">W_0</span>
+itself <span class="math inline">J</span> is false.</p>
+<p>So <span class="math inline">\Box(J\to\mathbf h(QR_Q))</span> holds
+at <span class="math inline">W_0</span>. This holds for every such <span
+class="math inline">\mathbf h</span>, so <span
+class="math inline">\Psi_J</span> is true at <span
+class="math inline">W_0</span>. <span
+class="math inline">\square</span></p>
+<p>So the requirement on <span class="math inline">J</span> is exactly
+this: <strong><span class="math inline">J</span> is false at the root of
+some descriptive coalesced sum, and true at the root of
+another.</strong> The second gives <span class="math inline">\Psi_{\neg
+J}</span> by the same lemma. Consistency of <span
+class="math inline">J</span> and <span class="math inline">\neg J</span>
+with Maximalism is necessary but not sufficient for this. Actuality, for
+example, holds at the root of every descriptive coalesced sum (the
+proposition with description <span class="math inline">\bot</span> and
+true at <span class="math inline">W_0</span> is a true atom), although
+its negation is consistent with Maximalist Classicism. But the
+definition of a descriptive coalesced sum leaves a good deal open: how
+many individual constants <span class="math inline">\Sigma^+</span>
+adds, how many copies each constant has, and which further components
+the worlds beyond <span class="math inline">W_0</span> include. Any
+<span class="math inline">J</span> whose truth value at <span
+class="math inline">W_0</span> turns on these choices will do. Two
+examples:</p>
 <ul>
-<li><strong><span class="math inline">J:=\exists x\,y\,.\,x\ne y</span> (“at least two individuals”), when <span class="math inline">\Sigma</span> has at most one individual constant.</strong> Add a constant if <span class="math inline">\Sigma</span> has none, and give it one copy: then <span class="math inline">W_0</span> has exactly one individual and <span class="math inline">J</span> is false. Add constants until there are two, or give the one constant two copies: then <span class="math inline">J</span> is true. If <span class="math inline">\Sigma</span> has two individual constants, the root of every descriptive coalesced sum has at least two individuals, and this <span class="math inline">J</span> fails the requirement.</li>
-<li><strong><span class="math inline">K:=\forall x^e\,y^e\,.\,x\ne y\to\Diamond\Box(x\ne y)</span> (“every distinction between individuals can become necessary”), for every <span class="math inline">\Sigma</span>.</strong> With one copy of each constant, <span class="math inline">K</span> is true at <span class="math inline">W_0</span>: distinct individuals there are distinct constants <span class="math inline">c,c&#39;</span>, and since <span class="math inline">\Box(c\ne c&#39;)</span> is consistent with <span class="math inline">\mathsf C</span>, it holds at some world beyond <span class="math inline">W_0</span>. With two copies of some constant, <span class="math inline">K</span> is false at <span class="math inline">W_0</span>: the copies are distinct at <span class="math inline">W_0</span> but identical everywhere beyond it.</li>
+<li><strong><span class="math inline">J:=\exists x\,y\,.\,x\ne y</span>
+(“at least two individuals”), when <span
+class="math inline">\Sigma</span> has at most one individual
+constant.</strong> Add a constant if <span
+class="math inline">\Sigma</span> has none, and give it one copy: then
+<span class="math inline">W_0</span> has exactly one individual and
+<span class="math inline">J</span> is false. Add constants until there
+are two, or give the one constant two copies: then <span
+class="math inline">J</span> is true. If <span
+class="math inline">\Sigma</span> has two individual constants, the root
+of every descriptive coalesced sum has at least two individuals, and
+this <span class="math inline">J</span> fails the requirement.</li>
+<li><strong><span class="math inline">K:=\forall x^e\,y^e\,.\,x\ne
+y\to\Diamond\Box(x\ne y)</span> (“every distinction between individuals
+can become necessary”), for every <span
+class="math inline">\Sigma</span>.</strong> With one copy of each
+constant, <span class="math inline">K</span> is true at <span
+class="math inline">W_0</span>: distinct individuals there are distinct
+constants <span class="math inline">c,c&#39;</span>, and since <span
+class="math inline">\Box(c\ne c&#39;)</span> is consistent with <span
+class="math inline">\mathsf C</span>, it holds at some world beyond
+<span class="math inline">W_0</span>. With two copies of some constant,
+<span class="math inline">K</span> is false at <span
+class="math inline">W_0</span>: the copies are distinct at <span
+class="math inline">W_0</span> but identical everywhere beyond it.</li>
 </ul>
-<p>It’s nice that <span class="math inline">K</span> works irrespective of the signature, but nothing in the rest of the proof depends on which <span class="math inline">J</span> we choose.</p>
-<p><strong>What an extension has to supply.</strong> For a theory <span class="math inline">T</span> in place of Classicism, the argument of this section needs three things.</p>
+<p>It’s nice that <span class="math inline">K</span> works irrespective
+of the signature, but nothing in the rest of the proof depends on which
+<span class="math inline">J</span> we choose.</p>
+<p><strong>What an extension has to supply.</strong> For a theory <span
+class="math inline">T</span> in place of Classicism, the argument of
+this section needs three things.</p>
 <ul>
-<li><strong>The necessitated separation property (<span class="math inline">\Box</span>S) for <span class="math inline">T</span></strong>, and also for the theories like <span class="math inline">T</span> in signatures extended with further nonlogical constants (the same axioms and schemas, in the larger language). The Descriptive Sum Lemma applies it in the signature <span class="math inline">\Sigma^+</span> of the descriptive coalesced sum. If <span class="math inline">T</span> is not closed under necessitation, plain (S) is not enough. Since <span class="math inline">\operatorname{Max}(T)</span> is <span class="math inline">T+\operatorname{Max}(T^\Box)</span>, the worlds beyond <span class="math inline">W_0</span> have to realize every sentence consistent with <span class="math inline">T^\Box</span>, so they cannot all satisfy <span class="math inline">T</span>. The Descriptive Sum Lemma uses <span class="math inline">\overline{\mathbf h}(QR_Q)</span> at <em>every</em> world beyond <span class="math inline">W_0</span>, so it needs <span class="math inline">\vdash_T\Box\,\overline{\mathbf h}(QR_Q)</span>.</li>
-<li><strong>Descriptive coalesced sums for <span class="math inline">T</span></strong>: descriptive coalesced sums for <span class="math inline">T^\Box</span> (models with the features listed above, read with <span class="math inline">\vdash_{T^\Box}</span>) at whose root <span class="math inline">W_0</span> every sentence of <span class="math inline">T</span> is true as well. When <span class="math inline">T</span> is not closed under necessitation, whether its other axioms can be made true at <span class="math inline">W_0</span> has to be checked case by case.</li>
-<li><strong>A guard</strong> that is false at the root of one descriptive coalesced sum and true at the root of another.</li>
+<li><strong>The necessitated separation property (<span
+class="math inline">\Box</span>S) for <span
+class="math inline">T</span></strong>, and also for the theories like
+<span class="math inline">T</span> in signatures extended with further
+nonlogical constants (the same axioms and schemas, in the larger
+language). The Descriptive Sum Lemma applies it in the signature <span
+class="math inline">\Sigma^+</span> of the descriptive coalesced sum. If
+<span class="math inline">T</span> is not closed under necessitation,
+plain (S) is not enough. Since <span
+class="math inline">\operatorname{Max}(T)</span> is <span
+class="math inline">T+\operatorname{Max}(T^\Box)</span>, the worlds
+beyond <span class="math inline">W_0</span> have to realize every
+sentence consistent with <span class="math inline">T^\Box</span>, so
+they cannot all satisfy <span class="math inline">T</span>. The
+Descriptive Sum Lemma uses <span class="math inline">\overline{\mathbf
+h}(QR_Q)</span> at <em>every</em> world beyond <span
+class="math inline">W_0</span>, so it needs <span
+class="math inline">\vdash_T\Box\,\overline{\mathbf
+h}(QR_Q)</span>.</li>
+<li><strong>Descriptive coalesced sums for <span
+class="math inline">T</span></strong>: descriptive coalesced sums for
+<span class="math inline">T^\Box</span> (models with the features listed
+above, read with <span class="math inline">\vdash_{T^\Box}</span>) at
+whose root <span class="math inline">W_0</span> every sentence of <span
+class="math inline">T</span> is true as well. When <span
+class="math inline">T</span> is not closed under necessitation, whether
+its other axioms can be made true at <span
+class="math inline">W_0</span> has to be checked case by case.</li>
+<li><strong>A guard</strong> that is false at the root of one
+descriptive coalesced sum and true at the root of another.</li>
 </ul>
-<p>The Background page <a class="xref" data-xref="maximalization" data-default="1" href="../index.html#background/maximalization">Maximalization and the Completeness Rule</a> summarizes which extensions are known to supply them.</p>
-<h2 id="reducing-to-finite-signatures">Reducing to finite signatures</h2>
-<p>A descriptive coalesced sum needs a family of models complete for <span class="math inline">\mathsf C(\Sigma^+)</span>. Completeness for <a class="xref" data-xref="modal-model" href="../index.html#background/models/modal-model">modal models</a> in countable signatures, supplies one when <span class="math inline">\Sigma</span> is countable, and <span class="math inline">\Sigma</span> may even be taken finite. <span class="math inline">\Psi_J</span> is consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> iff it is consistent with each finite subset. A finite subset mentions only the constants of a finite <span class="math inline">\Sigma_0\subseteq\Sigma</span>, and each axiom <span class="math inline">\Diamond P</span> of <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> in it has <span class="math inline">P</span> consistent with <span class="math inline">\mathsf C(\Sigma)</span>, hence with <span class="math inline">\mathsf C(\Sigma_0)</span> by conservativity, so it is an axiom of <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma_0))</span>. So it suffices to show <span class="math inline">\Psi_J</span> consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma_0))</span> for every finite <span class="math inline">\Sigma_0</span>. A finite <span class="math inline">\Sigma_0\subseteq\Sigma</span> has no more individual constants than <span class="math inline">\Sigma</span>, so the guard “at least two individuals” survives the reduction when it applies to <span class="math inline">\Sigma</span>.</p>
-<h2 id="the-two-guards-in-the-construction">The two guards, in the construction</h2>
-<p>The freedom used by the two guards is in <span class="math inline">\Sigma^+</span> and in the sets <span class="math inline">I_c</span> of <a class="xref" data-xref="descriptive-coalesced-sum" data-default="1" href="../index.html#background/models/descriptive-coalesced-sum">Definition (descriptive coalesced sums)</a>.</p>
+<p>The Background page
+<a class="xref" data-xref="maximalization" data-default="1" href="../index.html#background/maximalization">Maximalization
+and the Completeness Rule</a> summarizes which extensions are known to
+supply them.</p>
+<h2 id="reducing-to-finite-signatures">Reducing to finite
+signatures</h2>
+<p>A descriptive coalesced sum needs a family of models complete for
+<span class="math inline">\mathsf C(\Sigma^+)</span>. Completeness for
+<a class="xref" data-xref="modal-model" href="../index.html#background/models/modal-model">modal
+models</a> in countable signatures, supplies one when <span
+class="math inline">\Sigma</span> is countable, and <span
+class="math inline">\Sigma</span> may even be taken finite. <span
+class="math inline">\Psi_J</span> is consistent with <span
+class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> iff it
+is consistent with each finite subset. A finite subset mentions only the
+constants of a finite <span
+class="math inline">\Sigma_0\subseteq\Sigma</span>, and each axiom <span
+class="math inline">\Diamond P</span> of <span
+class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> in it
+has <span class="math inline">P</span> consistent with <span
+class="math inline">\mathsf C(\Sigma)</span>, hence with <span
+class="math inline">\mathsf C(\Sigma_0)</span> by conservativity, so it
+is an axiom of <span class="math inline">\operatorname{Max}(\mathsf
+C(\Sigma_0))</span>. So it suffices to show <span
+class="math inline">\Psi_J</span> consistent with <span
+class="math inline">\operatorname{Max}(\mathsf C(\Sigma_0))</span> for
+every finite <span class="math inline">\Sigma_0</span>. A finite <span
+class="math inline">\Sigma_0\subseteq\Sigma</span> has no more
+individual constants than <span class="math inline">\Sigma</span>, so
+the guard “at least two individuals” survives the reduction when it
+applies to <span class="math inline">\Sigma</span>.</p>
+<h2 id="the-two-guards-in-the-construction">The two guards, in the
+construction</h2>
+<p>The freedom used by the two guards is in <span
+class="math inline">\Sigma^+</span> and in the sets <span
+class="math inline">I_c</span> of
+<a class="xref" data-xref="descriptive-coalesced-sum" data-default="1" href="../index.html#background/models/descriptive-coalesced-sum">Definition
+(descriptive coalesced sums)</a>.</p>
 <ul>
-<li><strong>“At least two individuals.”</strong> If <span class="math inline">\Sigma</span> has at most one individual constant, let <span class="math inline">\Sigma^+</span> have exactly one, with <span class="math inline">I_c=\{0\}</span>: <span class="math inline">W_0</span> has one individual, and <span class="math inline">J</span> is false. Let <span class="math inline">\Sigma^+</span> have two, each with one copy, or one with <span class="math inline">I_c=\{0,1\}</span>: <span class="math inline">W_0</span> has two, and <span class="math inline">J</span> is true.</li>
-<li><strong><span class="math inline">K</span>.</strong> Let <span class="math inline">\Sigma^+</span> be <span class="math inline">\Sigma</span>, with one individual constant added if <span class="math inline">\Sigma</span> has none.
+<li><strong>“At least two individuals.”</strong> If <span
+class="math inline">\Sigma</span> has at most one individual constant,
+let <span class="math inline">\Sigma^+</span> have exactly one, with
+<span class="math inline">I_c=\{0\}</span>: <span
+class="math inline">W_0</span> has one individual, and <span
+class="math inline">J</span> is false. Let <span
+class="math inline">\Sigma^+</span> have two, each with one copy, or one
+with <span class="math inline">I_c=\{0,1\}</span>: <span
+class="math inline">W_0</span> has two, and <span
+class="math inline">J</span> is true.</li>
+<li><strong><span class="math inline">K</span>.</strong> Let <span
+class="math inline">\Sigma^+</span> be <span
+class="math inline">\Sigma</span>, with one individual constant added if
+<span class="math inline">\Sigma</span> has none.
 <ul>
-<li>With every <span class="math inline">I_c=\{0\}</span>, <span class="math inline">K</span> is true at <span class="math inline">W_0</span>. Distinct individuals at <span class="math inline">W_0</span> are <span class="math inline">c</span> and <span class="math inline">c&#39;</span> for distinct constants. The sentence <span class="math inline">\Box(c\ne c&#39;)</span> is consistent with <span class="math inline">\mathsf C</span> (it holds in a one-world model interpreting <span class="math inline">c</span> and <span class="math inline">c&#39;</span> differently), so it holds at some <span class="math inline">W_i</span>, and the exit into <span class="math inline">\mathfrak A_i</span> witnesses <span class="math inline">\Diamond\Box(c\ne c&#39;)</span>.</li>
-<li>With some <span class="math inline">I_c=\{0,1\}</span>, <span class="math inline">K</span> is false at <span class="math inline">W_0</span>. The copies <span class="math inline">(c,0)</span> and <span class="math inline">(c,1)</span> are distinct at <span class="math inline">W_0</span>, and identical at every world beyond <span class="math inline">W_0</span>. So <span class="math inline">\Box((c,0)\ne(c,1))</span> holds at no world possible from <span class="math inline">W_0</span>: not at <span class="math inline">W_0</span>, since it fails beyond, and not beyond <span class="math inline">W_0</span>.</li>
+<li>With every <span class="math inline">I_c=\{0\}</span>, <span
+class="math inline">K</span> is true at <span
+class="math inline">W_0</span>. Distinct individuals at <span
+class="math inline">W_0</span> are <span class="math inline">c</span>
+and <span class="math inline">c&#39;</span> for distinct constants. The
+sentence <span class="math inline">\Box(c\ne c&#39;)</span> is
+consistent with <span class="math inline">\mathsf C</span> (it holds in
+a one-world model interpreting <span class="math inline">c</span> and
+<span class="math inline">c&#39;</span> differently), so it holds at
+some <span class="math inline">W_i</span>, and the exit into <span
+class="math inline">\mathfrak A_i</span> witnesses <span
+class="math inline">\Diamond\Box(c\ne c&#39;)</span>.</li>
+<li>With some <span class="math inline">I_c=\{0,1\}</span>, <span
+class="math inline">K</span> is false at <span
+class="math inline">W_0</span>. The copies <span
+class="math inline">(c,0)</span> and <span
+class="math inline">(c,1)</span> are distinct at <span
+class="math inline">W_0</span>, and identical at every world beyond
+<span class="math inline">W_0</span>. So <span
+class="math inline">\Box((c,0)\ne(c,1))</span> holds at no world
+possible from <span class="math inline">W_0</span>: not at <span
+class="math inline">W_0</span>, since it fails beyond, and not beyond
+<span class="math inline">W_0</span>.</li>
 </ul></li>
 </ul>
-<p>By the Descriptive Sum Lemma, <span class="math inline">\Psi_J</span> and <span class="math inline">\Psi_{\neg J}</span> are consistent with <span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span> for <span class="math inline">J</span> either guard where it applies. With the guard lemma and (S), Strong Possibility (signature Σ) is inconsistent for every <span class="math inline">\Sigma</span>, and in particular, with <span class="math inline">\Sigma</span> empty, <a class="xref" data-xref="strong-possibility-r" href="../index.html#principle/strong-possibility-r">Strong Possibility (pure)</a> is.</p>
-<h2 id="a-guard-that-does-not-mention-individuals-sketch">A guard that does not mention individuals (sketch)</h2>
-<p>Both guards above are about individuals, and they are now the only part of the proof that is. In a type system without <span class="math inline">e</span> a different guard would be needed. Here is a candidate. It is a sketch: the model it uses is not on the map and has not been checked in the detail of the rest.</p>
-<p>Take <span class="math inline">J:=\mathrm{NoReturn}</span> (defined below).</p>
+<p>By the Descriptive Sum Lemma, <span class="math inline">\Psi_J</span>
+and <span class="math inline">\Psi_{\neg J}</span> are consistent with
+<span class="math inline">\operatorname{Max}(\mathsf C(\Sigma))</span>
+for <span class="math inline">J</span> either guard where it applies.
+With the guard lemma and (S), Strong Possibility (signature Σ) is
+inconsistent for every <span class="math inline">\Sigma</span>, and in
+particular, with <span class="math inline">\Sigma</span> empty,
+<a class="xref" data-xref="strong-possibility-r" href="../index.html#principle/strong-possibility-r">Strong
+Possibility (pure)</a> is.</p>
+<h2 id="a-guard-that-does-not-mention-individuals-sketch">A guard that
+does not mention individuals (sketch)</h2>
+<p>Both guards above are about individuals, and they are now the only
+part of the proof that is. In a type system without <span
+class="math inline">e</span> a different guard would be needed. Here is
+a candidate. It is a sketch: the model it uses is not on the map and has
+not been checked in the detail of the rest.</p>
+<p>Take <span class="math inline">J:=\mathrm{NoReturn}</span> (defined
+below).</p>
 <ul>
-<li><em>True at the root of a descriptive coalesced sum.</em> The proposition with description <span class="math inline">\bot</span> that is true at <span class="math inline">W_0</span> is an actual-world proposition there, and no world beyond <span class="math inline">W_0</span> sees <span class="math inline">W_0</span>.</li>
-<li><em>False at a doubled root.</em> Give the root two worlds <span class="math inline">W_0</span> and <span class="math inline">W_0&#39;</span>, each possible from the other, with the same exits. An entity is a description together with an arbitrary extension at each of <span class="math inline">W_0</span> and <span class="math inline">W_0&#39;</span>. The proposition with description <span class="math inline">\bot</span> that is true at <span class="math inline">W_0</span> and false at <span class="math inline">W_0&#39;</span> is a truth at <span class="math inline">W_0</span>, so an actual-world proposition at <span class="math inline">W_0</span> must be that very proposition. But <span class="math inline">W_0&#39;</span> sees <span class="math inline">W_0</span> and is not in it. So <span class="math inline">\mathrm{NoReturn}</span> fails at <span class="math inline">W_0</span>, and likewise at <span class="math inline">W_0&#39;</span>.</li>
+<li><em>True at the root of a descriptive coalesced sum.</em> The
+proposition with description <span class="math inline">\bot</span> that
+is true at <span class="math inline">W_0</span> is an actual-world
+proposition there, and no world beyond <span
+class="math inline">W_0</span> sees <span
+class="math inline">W_0</span>.</li>
+<li><em>False at a doubled root.</em> Give the root two worlds <span
+class="math inline">W_0</span> and <span
+class="math inline">W_0&#39;</span>, each possible from the other, with
+the same exits. An entity is a description together with an arbitrary
+extension at each of <span class="math inline">W_0</span> and <span
+class="math inline">W_0&#39;</span>. The proposition with description
+<span class="math inline">\bot</span> that is true at <span
+class="math inline">W_0</span> and false at <span
+class="math inline">W_0&#39;</span> is a truth at <span
+class="math inline">W_0</span>, so an actual-world proposition at <span
+class="math inline">W_0</span> must be that very proposition. But <span
+class="math inline">W_0&#39;</span> sees <span
+class="math inline">W_0</span> and is not in it. So <span
+class="math inline">\mathrm{NoReturn}</span> fails at <span
+class="math inline">W_0</span>, and likewise at <span
+class="math inline">W_0&#39;</span>.</li>
 </ul>
-<p>The Descriptive Sum Lemma goes through at a doubled root provided <span class="math inline">J</span> is false at both <span class="math inline">W_0</span> and <span class="math inline">W_0&#39;</span>, since both are possible from <span class="math inline">W_0</span>.</p>
+<p>The Descriptive Sum Lemma goes through at a doubled root provided
+<span class="math inline">J</span> is false at both <span
+class="math inline">W_0</span> and <span
+class="math inline">W_0&#39;</span>, since both are possible from <span
+class="math inline">W_0</span>.</p>
 <h2 id="lean-verification">Lean verification</h2>
-<p>The map’s Lean proof follows the same plan with an earlier term in place of <span class="math inline">Q</span>: the unary diagonal of type <span class="math inline">e\to((e\to t)\to t)\to e\to t</span>, found by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, whose separation property is read off a layer of upper worlds in which two individuals are distinct and below which they merge. The guards are the same, realized at the root with one copy of each name and at the doubled-names root. <a href="../lean/Classicism/StrongPossibility/Permanent.lean">Permanence and reflection</a> · <a href="../lean/Classicism/StrongPossibility/UnaryUniformPositive.lean">First licence</a> · <a href="../lean/Classicism/StrongPossibility/UnaryUniformNegative.lean">Second licence</a> · <a href="../lean/Classicism/StrongPossibility/UnarySeparation.lean">Diagonal reading</a> · <a href="../lean/Classicism/StrongPossibility/UnaryArbitrarySignature.lean">Uniform signature theorem</a></p>
-<p>The exports <code>Classicism.Map.strong_possibility_signature_r_inconsistent</code> and <code>Classicism.Map.strong_possibility_r_inconsistent</code> are verified, each using exactly <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. From <code>topics/classicism/lean/</code>, <code>lake env lean scripts/StrongPossibility.lean</code> traces both proof bodies to the unary reading theorem. A Lean proof through the parameter-free term of <a class="xref" data-xref="parameter-free-separation" data-default="1" href="../index.html#background/russell-myhill/parameter-free-separation">Theorem (a pure term with the separation property for Classicism)</a> is planned.</p>
+<p>The map’s Lean proof follows the same plan with an earlier term in
+place of <span class="math inline">Q</span>: the unary diagonal of type
+<span class="math inline">e\to((e\to t)\to t)\to e\to t</span>, found by
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, whose separation
+property is read off a layer of upper worlds in which two individuals
+are distinct and below which they merge. The guards are the same,
+realized at the root with one copy of each name and at the doubled-names
+root. <a
+href="../lean/Classicism/StrongPossibility/Permanent.lean">Permanence
+and reflection</a> · <a
+href="../lean/Classicism/StrongPossibility/UnaryUniformPositive.lean">First
+licence</a> · <a
+href="../lean/Classicism/StrongPossibility/UnaryUniformNegative.lean">Second
+licence</a> · <a
+href="../lean/Classicism/StrongPossibility/UnarySeparation.lean">Diagonal
+reading</a> · <a
+href="../lean/Classicism/StrongPossibility/UnaryArbitrarySignature.lean">Uniform
+signature theorem</a></p>
+<p>The exports
+<code>Classicism.Map.strong_possibility_signature_r_inconsistent</code>
+and <code>Classicism.Map.strong_possibility_r_inconsistent</code> are
+verified, each using exactly <code>propext</code>,
+<code>Classical.choice</code> and <code>Quot.sound</code>. From
+<code>topics/classicism/lean/</code>,
+<code>lake env lean scripts/StrongPossibility.lean</code> traces both
+proof bodies to the unary reading theorem. A Lean proof through the
+parameter-free term of
+<a class="xref" data-xref="parameter-free-separation" data-default="1" href="../index.html#background/russell-myhill/parameter-free-separation">Theorem
+(a pure term with the separation property for Classicism)</a> is
+planned.</p>
 <h2 id="history">History</h2>
-<p>Strong Possibility was introduced in <em>Classicism</em> (§2.6), whose authors did not know whether it was consistent (p. 42). Cian Dorr conjectured on 22 November 2026 that it is inconsistent in every signature. Cian Dorr and Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, proved it on 21–22 November for signatures with a constant one of whose argument types itself takes an argument of a type other than <span class="math inline">e</span>, using a closed term injective on closed terms. Zachary Goodsell recorded the pure case as a conjecture on 26 November. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, proved both on 27 November: first with a six-place diagonal, and then with the unary diagonal, the guard lemma, and descriptive coalesced sums with doubled names, all formalized in Lean. On 28 November Claude Fable 5.2, prompted by Cian Dorr, isolated the separation property, replaced the unary term by the parameter-free one, and wrote the exposition this write-up is adapted from.</p>
-<p>The three proofs share their shape: a term with the separation property, a guard lemma, and descriptive coalesced sums. They differ in the term and in the model that proves its separation property.</p>
+<p>Strong Possibility was introduced in <em>Classicism</em> (§2.6),
+whose authors did not know whether it was consistent (p. 42). Cian Dorr
+conjectured on 22 November 2026 that it is inconsistent in every
+signature. Cian Dorr and Claude Fable 5.2 (Anthropic), prompted by Cian
+Dorr, proved it on 21–22 November for signatures with a constant one of
+whose argument types itself takes an argument of a type other than <span
+class="math inline">e</span>, using a closed term injective on closed
+terms. Zachary Goodsell recorded the pure case as a conjecture on 26
+November. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, proved both on
+27 November: first with a six-place diagonal, and then with the unary
+diagonal, the guard lemma, and descriptive coalesced sums with doubled
+names, all formalized in Lean. On 28 November Claude Fable 5.2, prompted
+by Cian Dorr, isolated the separation property, replaced the unary term
+by the parameter-free one, and wrote the exposition this write-up is
+adapted from.</p>
+<p>The three proofs share their shape: a term with the separation
+property, a guard lemma, and descriptive coalesced sums. They differ in
+the term and in the model that proves its separation property.</p>
 <table>
 <colgroup>
 <col style="width: 25%" />
@@ -422,7 +854,8 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <tr>
 <td>Flag</td>
 <td>six arguments, for four kinds of world</td>
-<td>the pair <span class="math inline">a,b</span>, supplied as arguments</td>
+<td>the pair <span class="math inline">a,b</span>, supplied as
+arguments</td>
 <td>a proposition, found by a quantifier</td>
 </tr>
 <tr>
@@ -447,6 +880,15 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 </table>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Origin: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.5, pp. 37–39; §2.6, pp. 41–42. Strong Possibility and the distinctness-preserving modality; its consistency is left open there, among the main questions the paper raises. Credited to Classicism as the source of the question, per Cian Dorr, 4 December 2026.</li>
+<li><strong>Origin: Classicism.</strong> Bacon, Andrew, and Cian Dorr
+(2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §2.5,
+pp. 37–39; §2.6, pp. 41–42. Strong Possibility and the
+distinctness-preserving modality; its consistency is left open there,
+among the main questions the paper raises. Credited to Classicism as the
+source of the question, per Cian Dorr, 4 December 2026.</li>
 </ul>
 </body></html>

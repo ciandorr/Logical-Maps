@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 28 October 2026
   checked_by: []
   date: '2026-10-28'
-  lean: none
+  lean: stated
 sources:
 - >-
   GPT-6 Astra (OpenAI), prompted by Daniel Kodsi, Symmetric ideally-full model: recurrent finite colour
@@ -201,3 +201,10 @@ lean:
     transposable: Classicism.Meta.Intensional.SymIdeal.colour_transposable
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.colour_separable
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.colour_hullConditions
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.colourBase)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.colourBase_independentPair'
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.R5SymMeets.colour_infinitelyManyIndividualsEverywhere
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5SymMeets.colour_finiteExtensionPropertiesEverywhere

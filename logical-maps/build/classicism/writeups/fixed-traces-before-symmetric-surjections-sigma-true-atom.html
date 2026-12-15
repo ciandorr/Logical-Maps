@@ -327,80 +327,384 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Invariant traces before symmetric surjections [Σ true atom]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two independent OpenAI Codex (GPT-6) reviews, 27 November 2026.
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026; checked by Two independent
+OpenAI Codex (GPT-6) reviews, 27 November 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth is ND-necessary. In C this is the identity <span class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
-<li><strong>□Transversal.</strong> Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.</li>
-<li><strong>□Boolean Completeness.</strong> Necessarily, every property of entities of a relational type has a greatest lower bound in that type.</li>
-<li><strong>Atomicity.</strong> Every non-bottom entity of each relational type has an atom below it.</li>
-<li><strong>Well-Ordering.</strong> Every type, including e, is well-ordered by some relation.</li>
-<li><strong>Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
-<li><strong>Rigid Comprehension.</strong> Every relation, including a proposition, is coextensive with a rigid one.</li>
-<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>□Weakly Rigid Power.</strong> Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>¬ □Actuality.</strong> Necessarily, there is a true proposition that entails every true proposition.</li>
-<li><strong>¬ BF (type t).</strong> If every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>¬ Self-Atomicity (type t).</strong> Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.</li>
-<li><strong>¬ Rigid Rigidity.</strong> Being rigid is a rigid property of relations, including propositions.</li>
-<li><strong>¬ Weakly Rigid Weak Rigidity.</strong> Being weakly rigid is a weakly rigid property of relations, including propositions.</li>
-<li><strong>¬ Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.</li>
-<li><strong>¬ Potential Infinity (type e).</strong> For every natural number, there could be at least that many individuals: each number counted at type <span class="math inline">e</span> possibly holds of some property of individuals.</li>
-<li><strong>¬ Modal Freedom (signature Σ).</strong> For pure formulas P and Q with free variables among the disjoint tuples x and y, and distinct constants c and d of matching types, if P is possible at c and Q is possible at d then P and Q are jointly possible there.</li>
-<li><strong>¬ No Contingency (signature Σ).</strong> Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth
+is ND-necessary. In C this is the identity <span
+class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
+<li><strong>□Transversal.</strong> Necessarily, there is a property of
+properties that picks out exactly one property from each coextension
+class, that is, exactly one property coextensive with any given
+property.</li>
+<li><strong>□Boolean Completeness.</strong> Necessarily, every property
+of entities of a relational type has a greatest lower bound in that
+type.</li>
+<li><strong>Atomicity.</strong> Every non-bottom entity of each
+relational type has an atom below it.</li>
+<li><strong>Well-Ordering.</strong> Every type, including e, is
+well-ordered by some relation.</li>
+<li><strong>Truths are ND-necessary.</strong> Every truth is
+ND-necessary, that is, necessary under the distinctness-preserving
+modality.</li>
+<li><strong>Rigid Comprehension.</strong> Every relation, including a
+proposition, is coextensive with a rigid one.</li>
+<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid
+relation, including a proposition, is rigid.</li>
+<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid,
+so is the property of being a rigid relation that entails it.</li>
+<li><strong>□Weakly Rigid Power.</strong> Necessarily, if a relation is
+weakly rigid, so is the property of being a weakly rigid relation that
+entails it.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>¬ McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
+<li><strong>¬ .2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>¬ □Actuality.</strong> Necessarily, there is a true
+proposition that entails every true proposition.</li>
+<li><strong>¬ BF (type t).</strong> If every proposition necessarily has
+a property, then necessarily every proposition has it.</li>
+<li><strong>¬ Self-Atomicity (type t).</strong> Every possible
+proposition is entailed by a self-atom: a possible proposition that
+necessarily, if true, is an atom, that is, one that entails that it is
+the actual world.</li>
+<li><strong>¬ Rigid Rigidity.</strong> Being rigid is a rigid property
+of relations, including propositions.</li>
+<li><strong>¬ Weakly Rigid Weak Rigidity.</strong> Being weakly rigid is
+a weakly rigid property of relations, including propositions.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are
+not finitely many individuals: the Axiom of Infinity at this type, under
+a diamond.</li>
+<li><strong>¬ Potential Infinity (type e).</strong> For every natural
+number, there could be at least that many individuals: each number
+counted at type <span class="math inline">e</span> possibly holds of
+some property of individuals.</li>
+<li><strong>¬ Modal Freedom (signature Σ).</strong> For pure formulas P
+and Q with free variables among the disjoint tuples x and y, and
+distinct constants c and d of matching types, if P is possible at c and
+Q is possible at d then P and Q are jointly possible there.</li>
+<li><strong>¬ No Contingency (signature Σ).</strong> Each closed
+sentence of the language of the fixed signature Sigma, if true, is
+necessary. A sentence schema, standing to No Pure Contingency as
+Possibility Maximalism (signature Σ) stands to Possibility Maximalism
+(pure).</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>A symmetric ideally-full model with two objects and pinning sets of size at most <span class="math inline">\kappa</span>: an isolated-identity <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a> <span class="math inline">R</span>, whose only arrow to itself is its identity, with one <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a> <span class="math inline">e</span> into the one object <span class="math inline">O</span> of a κ-pinned surjection product (the frame surjection-product, with free words and all permutations), every arrow out of <span class="math inline">R</span> other than <span class="math inline">1_R</span> being <span class="math inline">e</span> followed by an arrow of <span class="math inline">O</span>. <span class="math inline">O</span> keeps its points, pinning sets and symmetries <span class="math inline">\{1_K\}\times\operatorname{Sym}(U)</span>; <span class="math inline">R</span> has only its identity as symmetry, <span class="math inline">e</span> acts on the points as the identity, and the pinning sets at <span class="math inline">R</span> contain no member of <span class="math inline">U</span>. So a root entity’s extension at <span class="math inline">(k,s)\circ e</span> depends only on the word <span class="math inline">k</span>, and by symmetry is invariant under every permutation of <span class="math inline">U</span>: its old value is an old entity fixed by every permutation.</p>
-<p>Prepend an isolated-identity root to the symmetric surjection product with free words and singleton individuals. The coefficients are surjections on a set of size <span class="math inline">\kappa^+</span> and pins have size at most <span class="math inline">\kappa</span>. All exits are the new entrance followed by an old arrow. Each root relation consists of an unrestricted actual extension and one old whole entity fixed by every permutation of the coefficient set. The old object is <a class="xref" data-xref="symmetric-surjections-free-words-glued" data-default="1" href="symmetric-surjections-free-words-glued.html">Symmetric surjection product: κ-pinned surjections and free words, glued constants</a> with Σ top; compare the roots with a single entrance in <a class="xref" data-xref="coalesced-sums" data-default="1" href="../index.html#group/coalesced-sums">Coalesced sums</a>, whose entities are not restricted to invariant traces.</p>
-<p>Individuals, fixed for this record: there is a single individual at every object. The arrows still act on the base as the construction says, and the base still supplies the pinning sets and the symmetry groups.</p>
-<p>Interpretation of Σ, fixed for this record: one designated relational constant <span class="math inline">c</span> of type <span class="math inline">\tau=\bar\sigma t</span> denotes <span class="math inline">\lambda\bar x\, .\,a</span>, where <span class="math inline">a</span> is the unique true atom of the model, the actual-world proposition, the symmetry group; a second designated constant <span class="math inline">d</span> of the same type denotes <span class="math inline">\lambda\bar x\, .\,\neg a</span>; every other constant of Σ, of which there is at least one, is relational and denotes the top element of its type.</p>
-<p><em>A member of the group Symmetric ideally-full models, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>A symmetric ideally-full model with two objects and pinning sets of
+size at most <span class="math inline">\kappa</span>: an
+isolated-identity
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a>
+<span class="math inline">R</span>, whose only arrow to itself is its
+identity, with one
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>
+<span class="math inline">e</span> into the one object <span
+class="math inline">O</span> of a κ-pinned surjection product (the frame
+surjection-product, with free words and all permutations), every arrow
+out of <span class="math inline">R</span> other than <span
+class="math inline">1_R</span> being <span class="math inline">e</span>
+followed by an arrow of <span class="math inline">O</span>. <span
+class="math inline">O</span> keeps its points, pinning sets and
+symmetries <span
+class="math inline">\{1_K\}\times\operatorname{Sym}(U)</span>; <span
+class="math inline">R</span> has only its identity as symmetry, <span
+class="math inline">e</span> acts on the points as the identity, and the
+pinning sets at <span class="math inline">R</span> contain no member of
+<span class="math inline">U</span>. So a root entity’s extension at
+<span class="math inline">(k,s)\circ e</span> depends only on the word
+<span class="math inline">k</span>, and by symmetry is invariant under
+every permutation of <span class="math inline">U</span>: its old value
+is an old entity fixed by every permutation.</p>
+<p>Prepend an isolated-identity root to the symmetric surjection product
+with free words and singleton individuals. The coefficients are
+surjections on a set of size <span class="math inline">\kappa^+</span>
+and pins have size at most <span class="math inline">\kappa</span>. All
+exits are the new entrance followed by an old arrow. Each root relation
+consists of an unrestricted actual extension and one old whole entity
+fixed by every permutation of the coefficient set. The old object is
+<a class="xref" data-xref="symmetric-surjections-free-words-glued" data-default="1" href="symmetric-surjections-free-words-glued.html">Symmetric
+surjection product: κ-pinned surjections and free words, glued
+constants</a> with Σ top; compare the roots with a single entrance in
+<a class="xref" data-xref="coalesced-sums" data-default="1" href="../index.html#group/coalesced-sums">Coalesced
+sums</a>, whose entities are not restricted to invariant traces.</p>
+<p>Individuals, fixed for this record: there is a single individual at
+every object. The arrows still act on the base as the construction says,
+and the base still supplies the pinning sets and the symmetry
+groups.</p>
+<p>Interpretation of Σ, fixed for this record: one designated relational
+constant <span class="math inline">c</span> of type <span
+class="math inline">\tau=\bar\sigma t</span> denotes <span
+class="math inline">\lambda\bar x\, .\,a</span>, where <span
+class="math inline">a</span> is the unique true atom of the model, the
+actual-world proposition, the symmetry group; a second designated
+constant <span class="math inline">d</span> of the same type denotes
+<span class="math inline">\lambda\bar x\, .\,\neg a</span>; every other
+constant of Σ, of which there is at least one, is relational and denotes
+the top element of its type.</p>
+<p><em>A member of the group Symmetric ideally-full models, which
+supplies this definition with the record’s settings, and the arguments
+marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-truths-are-nd-necessary-transversal.">Holds □Truths are ND-necessary, □Transversal.</h3>
-<p>The source has a true identity-only atom and arbitrary actual extensions. At the old object every truth with pin P has the guard that the coefficient is injective on P and the word is empty. Any arrow that can reach this guard already agrees with a permutation on P and has empty word, so it satisfies the truth. The old component also has necessary coextension Transversal by the support-intersection argument. The source and its entire old cone therefore satisfy both principles.</p>
-<p><em>Write-up: <a href="fixed-traces-before-symmetric-surjections.html">fixed-traces-before-symmetric-surjections</a>. Address: <code>fixed-traces-before-symmetric-surjections-sigma-true-atom#old-cone-necessity-and-transversal</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-boolean-completeness-atomicity-well-ordering-truths-are-nd-necessary.-fails-actuality-bf-type-t-self-atomicity-type-t.">Holds □Boolean Completeness, Atomicity, Well-Ordering, Truths are ND-necessary. Fails □Actuality, BF (type t), Self-Atomicity (type t).</h3>
-<p>Permuting a pin disjointly away gives a second pin of the same fixed entity. Surjections interpolate both prescriptions, so a fixed old profile is precisely a word-indexed list of invariant tuple sets. These admit all unions. The root algebra is the product with a free current power set and is atomic, with word-and-orbit atoms in its old factor. Its current-only true atom witnesses ND-necessity, and actual extensions admit well-orders. The old point is atomless. No self-atom can lie below a nonzero old-only proposition, since such a self-atom would be instantiated at an atomless old point. A tester for invariant old propositions excludes a noninvariant collision test.</p>
-<p><em>Write-up: <a href="fixed-traces-before-symmetric-surjections.html">fixed-traces-before-symmetric-surjections</a>. Address: <code>fixed-traces-before-symmetric-surjections-sigma-true-atom#complete-algebras</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-rigid-comprehension-tame-rigidity-rigid-power-weakly-rigid-power.-fails-rigid-rigidity-weakly-rigid-weak-rigidity.">Holds Rigid Comprehension, □Tame Rigidity, □Rigid Power, □Weakly Rigid Power. Fails Rigid Rigidity, Weakly Rigid Weak Rigidity.</h3>
-<p>Each tuple projected from the root remains fixed and depends only on the word. Its arbitrary image sets give an admitted rigid relation. Weak rigidity forces exactly those images. Every weakly rigid or rigid future subrelation of a root bound lifts using the preimage of its extension inside that bound; the old component supplies both hereditary powers. The old haecceity of a noninvariant proposition is rigid and fails the tester for invariant entities which necessarily accepts all root inputs.</p>
-<p><em>Write-up: <a href="fixed-traces-before-symmetric-surjections.html">fixed-traces-before-symmetric-surjections</a>. Address: <code>fixed-traces-before-symmetric-surjections-sigma-true-atom#rigid-images</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-mathematical-possibilism.">Holds Mathematical Possibilism.</h3>
-<p>Singleton individuals bound the ordinal benchmark by finitely many thresholds. Free actual extensions make every countably infinite subset power-closed, so only finite carriers are revised-small. A suitable finite union of word atoms supplies every finite Boolean interval.</p>
-<p><em>Write-up: <a href="fixed-traces-before-symmetric-surjections.html">fixed-traces-before-symmetric-surjections</a>. Address: <code>fixed-traces-before-symmetric-surjections-sigma-true-atom#mathematical-possibilism</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).</h3>
-<p>No two individuals are distinct, and the numeral <span class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the universal property at type <span class="math inline">e</span> at every world.</p>
-<p><em>General argument <code>arguments/one-individual</code>. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic.</p>
-<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type e).</h3>
-<p>The numeral <span class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type <span class="math inline">e</span>) fails, at that number. This is the strongest of the failures of infinity at type <span class="math inline">e</span> in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.</p>
-<p><em>General argument <code>arguments/potential-infinity-one-individual</code>. It requires that There is exactly one individual, at every world. Here: There is a single individual at every object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
-<h3 id="fails-modal-freedom-signature-σ.">Fails Modal Freedom (signature Σ).</h3>
-<p>Let <span class="math inline">P(X)</span> be the pure formula <span class="math inline">\forall\bar x\, .\,X\bar x</span>. Then <span class="math inline">P(c)</span> denotes <span class="math inline">a</span>, which is true, so possible, and <span class="math inline">P(d)</span> denotes <span class="math inline">\neg a</span>, which is possible because the actual world is contingent. But <span class="math inline">P(c)\land P(d)</span> denotes <span class="math inline">a\land\neg a</span>, which is impossible. Since <span class="math inline">c</span> and <span class="math inline">d</span> are distinct constants, this is a failing instance of Modal Freedom (signature Σ). The second constant changes no other verdict: <span class="math inline">d</span> denotes what <span class="math inline">\neg c</span> does, so every sentence of the signature means what one without <span class="math inline">d</span> means.</p>
-<p><em>General argument <code>arguments/sigma-true-atom-modal-freedom</code>. It requires that Σ has a designated relational constant <span class="math inline">c</span> of type <span class="math inline">\tau=\bar\sigma t</span> denoting <span class="math inline">\lambda\bar x\, .\,a</span>, where <span class="math inline">a</span> is the actual-world proposition, the unique true atom, and a second designated constant <span class="math inline">d</span> of the same type denoting <span class="math inline">\lambda\bar x\, .\,\neg a</span>; every other constant, of which there is at least one, is relational and denotes the top element of its type. Here: This is the interpretation. It requires that The actual-world proposition <span class="math inline">a</span>, the strongest truth, is in the domain; it is necessary at no world, and some arrow does not fix it. Here: The actual-world proposition <span class="math inline">\{1_R\}</span> is in the domain, actual extensions being unrestricted and its old value empty; it is necessary at no world, since the entrance carries it to <span class="math inline">\bot</span>, and the entrance does not fix it. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-02.</em></p>
-<h3 id="fails-no-contingency-signature-σ-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails No Contingency (signature Σ), Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>No Contingency (signature Σ) fails, since the Σ-sentence <span class="math inline">\forall\bar x\, .\,c\bar x</span> denotes <span class="math inline">a</span>, true and contingent; Witnessed Possibility fails for the pure formula <span class="math inline">x=\top_\tau</span>, witnessed by <span class="math inline">\top_\tau</span>, since <span class="math inline">\Diamond(c=\top_\tau)</span> is <span class="math inline">\Diamond\Box a</span> and <span class="math inline">a</span> is necessary at no world; Separated Structure fails with it, being equivalent to Possibly Witnessed Possibility; Independence (signature Σ) and Distinctness Maximalism (signature Σ) fail through the other relational constants: such a constant <span class="math inline">c&#39;</span> of type <span class="math inline">\tau&#39;</span> denotes what the closed pure term <span class="math inline">\top_{\tau&#39;}</span> denotes, and <span class="math inline">c&#39;=\top_{\tau&#39;}</span> is a true identity that C(Σ) does not prove. The designated constant refutes neither: closed pure terms denote entities fixed by every arrow (Classicism, §3.5, p. 58), whereas some arrow does not fix <span class="math inline">a</span>, so no closed pure term denotes <span class="math inline">\lambda\bar x\, .\,a</span>.</p>
-<p><em>General argument <code>arguments/sigma-true-atom</code>. It requires that Σ has a designated relational constant <span class="math inline">c</span> of type <span class="math inline">\tau=\bar\sigma t</span> denoting <span class="math inline">\lambda\bar x\, .\,a</span>, where <span class="math inline">a</span> is the actual-world proposition, the unique true atom, and a second designated constant <span class="math inline">d</span> of the same type denoting <span class="math inline">\lambda\bar x\, .\,\neg a</span>; every other constant, of which there is at least one, is relational and denotes the top element of its type. Here: This is the interpretation. It requires that The actual-world proposition <span class="math inline">a</span>, the strongest truth, is in the domain; it is necessary at no world, and some arrow does not fix it. Here: The actual-world proposition <span class="math inline">\{1_R\}</span> is in the domain, actual extensions being unrestricted and its old value empty; it is necessary at no world, since the entrance carries it to <span class="math inline">\bot</span>, and the entrance does not fix it. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The verbatim copies in ten records (finite-support, symmetric and full action models) stated once for the topic. Its B clause is now sigma-true-atom-b, which needs an arrow from which the actual world is out of reach. “<span class="math inline">a</span> is fixed by no arrow but the identity” became “some arrow does not fix <span class="math inline">a</span>”: in a symmetric model the actual-world proposition is the symmetry group, which its members fix, and the conclusion needs only the weaker claim.</p>
+<h3 id="fails-mckinsey-.2.">Fails McKinsey, .2.</h3>
+<p>A root proposition may take as its old value any proposition of <span
+class="math inline">O</span> fixed by every permutation, such as the
+arrows whose word ends in a letter <span class="math inline">x</span>,
+or whose word has even length. The argument of
+<a class="xref" data-xref="symmetric-surjections-free-words-glued" data-default="1" href="symmetric-surjections-free-words-glued.html">Symmetric
+surjection product: κ-pinned surjections and free words, glued
+constants</a> then applies to the worlds after the entrance: .2 and
+McKinsey fail.</p>
+<p><em>Address:
+<code>fixed-traces-before-symmetric-surjections-sigma-true-atom#visible-words</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-09.</em></p>
+<h3 id="holds-truths-are-nd-necessary-transversal.">Holds □Truths are
+ND-necessary, □Transversal.</h3>
+<p>The source has a true identity-only atom and arbitrary actual
+extensions. At the old object every truth with pin P has the guard that
+the coefficient is injective on P and the word is empty. Any arrow that
+can reach this guard already agrees with a permutation on P and has
+empty word, so it satisfies the truth. The old component also has
+necessary coextension Transversal by the support-intersection argument.
+The source and its entire old cone therefore satisfy both
+principles.</p>
+<p><em>Write-up: <a
+href="fixed-traces-before-symmetric-surjections.html">fixed-traces-before-symmetric-surjections</a>.
+Address:
+<code>fixed-traces-before-symmetric-surjections-sigma-true-atom#old-cone-necessity-and-transversal</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-boolean-completeness-atomicity-well-ordering-truths-are-nd-necessary.-fails-actuality-bf-type-t-self-atomicity-type-t.">Holds
+□Boolean Completeness, Atomicity, Well-Ordering, Truths are
+ND-necessary. Fails □Actuality, BF (type t), Self-Atomicity (type
+t).</h3>
+<p>Permuting a pin disjointly away gives a second pin of the same fixed
+entity. Surjections interpolate both prescriptions, so a fixed old
+profile is precisely a word-indexed list of invariant tuple sets. These
+admit all unions. The root algebra is the product with a free current
+power set and is atomic, with word-and-orbit atoms in its old factor.
+Its current-only true atom witnesses ND-necessity, and actual extensions
+admit well-orders. The old point is atomless. No self-atom can lie below
+a nonzero old-only proposition, since such a self-atom would be
+instantiated at an atomless old point. A tester for invariant old
+propositions excludes a noninvariant collision test.</p>
+<p><em>Write-up: <a
+href="fixed-traces-before-symmetric-surjections.html">fixed-traces-before-symmetric-surjections</a>.
+Address:
+<code>fixed-traces-before-symmetric-surjections-sigma-true-atom#complete-algebras</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="holds-rigid-comprehension-tame-rigidity-rigid-power-weakly-rigid-power.-fails-rigid-rigidity-weakly-rigid-weak-rigidity.">Holds
+Rigid Comprehension, □Tame Rigidity, □Rigid Power, □Weakly Rigid Power.
+Fails Rigid Rigidity, Weakly Rigid Weak Rigidity.</h3>
+<p>Each tuple projected from the root remains fixed and depends only on
+the word. Its arbitrary image sets give an admitted rigid relation. Weak
+rigidity forces exactly those images. Every weakly rigid or rigid future
+subrelation of a root bound lifts using the preimage of its extension
+inside that bound; the old component supplies both hereditary powers.
+The old haecceity of a noninvariant proposition is rigid and fails the
+tester for invariant entities which necessarily accepts all root
+inputs.</p>
+<p><em>Write-up: <a
+href="fixed-traces-before-symmetric-surjections.html">fixed-traces-before-symmetric-surjections</a>.
+Address:
+<code>fixed-traces-before-symmetric-surjections-sigma-true-atom#rigid-images</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3 id="holds-mathematical-possibilism.">Holds Mathematical
+Possibilism.</h3>
+<p>Singleton individuals bound the ordinal benchmark by finitely many
+thresholds. Free actual extensions make every countably infinite subset
+power-closed, so only finite carriers are revised-small. A suitable
+finite union of word atoms supplies every finite Boolean interval.</p>
+<p><em>Write-up: <a
+href="fixed-traces-before-symmetric-surjections.html">fixed-traces-before-symmetric-surjections</a>.
+Address:
+<code>fixed-traces-before-symmetric-surjections-sigma-true-atom#mathematical-possibilism</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails
+Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity
+(type e).</h3>
+<p>No two individuals are distinct, and the numeral <span
+class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the
+universal property at type <span class="math inline">e</span> at every
+world.</p>
+<p><em>General argument <code>arguments/one-individual</code>. It
+requires that There is exactly one individual, at every world. Here:
+There is a single individual at every object. By Claude Opus 5.5
+(Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic.</p>
+<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type
+e).</h3>
+<p>The numeral <span
+class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>,
+a finite cardinality, holds of no property at any world: a property it
+holds of has two distinct instances, and no two individuals are
+distinct. So Potential Infinity (type <span
+class="math inline">e</span>) fails, at that number. This is the
+strongest of the failures of infinity at type <span
+class="math inline">e</span> in such a model, the Axiom of Infinity and
+Possible Infinity each implying Potential Infinity.</p>
+<p><em>General argument
+<code>arguments/potential-infinity-one-individual</code>. It requires
+that There is exactly one individual, at every world. Here: There is a
+single individual at every object. By Claude Fable 5.2 (Anthropic),
+prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="fails-modal-freedom-signature-σ.">Fails Modal Freedom (signature
+Σ).</h3>
+<p>Let <span class="math inline">P(X)</span> be the pure formula <span
+class="math inline">\forall\bar x\, .\,X\bar x</span>. Then <span
+class="math inline">P(c)</span> denotes <span
+class="math inline">a</span>, which is true, so possible, and <span
+class="math inline">P(d)</span> denotes <span class="math inline">\neg
+a</span>, which is possible because the actual world is contingent. But
+<span class="math inline">P(c)\land P(d)</span> denotes <span
+class="math inline">a\land\neg a</span>, which is impossible. Since
+<span class="math inline">c</span> and <span
+class="math inline">d</span> are distinct constants, this is a failing
+instance of Modal Freedom (signature Σ). The second constant changes no
+other verdict: <span class="math inline">d</span> denotes what <span
+class="math inline">\neg c</span> does, so every sentence of the
+signature means what one without <span class="math inline">d</span>
+means.</p>
+<p><em>General argument
+<code>arguments/sigma-true-atom-modal-freedom</code>. It requires that Σ
+has a designated relational constant <span class="math inline">c</span>
+of type <span class="math inline">\tau=\bar\sigma t</span> denoting
+<span class="math inline">\lambda\bar x\, .\,a</span>, where <span
+class="math inline">a</span> is the actual-world proposition, the unique
+true atom, and a second designated constant <span
+class="math inline">d</span> of the same type denoting <span
+class="math inline">\lambda\bar x\, .\,\neg a</span>; every other
+constant, of which there is at least one, is relational and denotes the
+top element of its type. Here: This is the interpretation. It requires
+that The actual-world proposition <span class="math inline">a</span>,
+the strongest truth, is in the domain; it is necessary at no world, and
+some arrow <span class="math inline">k</span> out of the evaluation
+object takes it to a proposition false at <span
+class="math inline">k</span>’s target (<span class="math inline">1\notin
+k\cdot a</span>). Here: The actual-world proposition <span
+class="math inline">\{1_R\}</span> is in the domain, actual extensions
+being unrestricted and its old value empty; it is necessary at no world,
+since the entrance carries it to <span class="math inline">\bot</span>,
+and the entrance does not fix it. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-02.</em></p>
+<h3
+id="fails-no-contingency-signature-σ-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+No Contingency (signature Σ), Witnessed Possibility, Separated
+Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
+<p>No Contingency (signature Σ) fails, since the Σ-sentence <span
+class="math inline">\forall\bar x\, .\,c\bar x</span> denotes <span
+class="math inline">a</span>, true and contingent; Witnessed Possibility
+fails for the pure formula <span class="math inline">x=\top_\tau</span>,
+witnessed by <span class="math inline">\top_\tau</span>, since <span
+class="math inline">\Diamond(c=\top_\tau)</span> is <span
+class="math inline">\Diamond\Box a</span> and <span
+class="math inline">a</span> is necessary at no world; Separated
+Structure fails with it, being equivalent to Possibly Witnessed
+Possibility; Independence (signature Σ) and Distinctness Maximalism
+(signature Σ) fail through the other relational constants: such a
+constant <span class="math inline">c&#39;</span> of type <span
+class="math inline">\tau&#39;</span> denotes what the closed pure term
+<span class="math inline">\top_{\tau&#39;}</span> denotes, and <span
+class="math inline">c&#39;=\top_{\tau&#39;}</span> is a true identity
+that C(Σ) does not prove. These two failures need only the other
+constants, not the designated ones.</p>
+<p><em>General argument <code>arguments/sigma-true-atom</code>. It
+requires that Σ has a designated relational constant <span
+class="math inline">c</span> of type <span
+class="math inline">\tau=\bar\sigma t</span> denoting <span
+class="math inline">\lambda\bar x\, .\,a</span>, where <span
+class="math inline">a</span> is the actual-world proposition, the unique
+true atom, and a second designated constant <span
+class="math inline">d</span> of the same type denoting <span
+class="math inline">\lambda\bar x\, .\,\neg a</span>; every other
+constant, of which there is at least one, is relational and denotes the
+top element of its type. Here: This is the interpretation. It requires
+that The actual-world proposition <span class="math inline">a</span>,
+the strongest truth, is in the domain; it is necessary at no world, and
+some arrow <span class="math inline">k</span> out of the evaluation
+object takes it to a proposition false at <span
+class="math inline">k</span>’s target (<span class="math inline">1\notin
+k\cdot a</span>). Here: The actual-world proposition <span
+class="math inline">\{1_R\}</span> is in the domain, actual extensions
+being unrestricted and its old value empty; it is necessary at no world,
+since the entrance carries it to <span class="math inline">\bot</span>,
+and the entrance does not fix it. By Claude Fable 5.1 (Anthropic), at
+Cian Dorr’s request, 2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The verbatim copies in ten records (finite-support,
+symmetric and full action models) stated once for the topic. Its B
+clause is now sigma-true-atom-b, which needs an arrow from which the
+actual world is out of reach. “<span class="math inline">a</span> is
+fixed by no arrow but the identity” became “some arrow does not fix
+<span class="math inline">a</span>”: in a symmetric model the
+actual-world proposition is the symmetry group, which its members fix,
+and the conclusion needs only the weaker claim.</p>
+<p><em>Revised 2026-12-12 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> Dropped the closing remark that no closed pure term
+denotes <span class="math inline">\lambda\bar x\, .\,a</span>. It is
+false in some models meeting the conditions: in the full two-object
+chain <span class="math inline">W_0\to W_1</span> the closed pure
+sentence <span class="math inline">\exists p\,(\Diamond
+p\wedge\Diamond\neg p)</span> denotes the actual-world proposition. No
+verdict depended on it (found by the Lean work of 12 December 2026).</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Symmetric surjection products</strong> — GPT-6 Astra at Daniel Kodsi’s direction, 22 October 2026, extending Cian Dorr’s symmetric all-surjections model. Claude Opus 5.5 checked and presented the symmetric surjection products on 28 October.</li>
-<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the entrance restricted to invariant traces, its external joins and power lifting.</li>
+<li><strong>Symmetric surjection products</strong> — GPT-6 Astra at
+Daniel Kodsi’s direction, 22 October 2026, extending Cian Dorr’s
+symmetric all-surjections model. Claude Opus 5.5 checked and presented
+the symmetric surjection products on 28 October.</li>
+<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026, the entrance restricted to
+invariant traces, its external joins and power lifting.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/fixed-traces-before-symmetric-surjections.yaml</code>
+Record:
+<code>topics/classicism/models/fixed-traces-before-symmetric-surjections.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Definitions 15–18 and Proposition 20. Symmetric action profiles in the old component.</li>
+<li><strong>Background: Boolean Completeness does not imply Rigid
+Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply
+Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27
+pages. All page, proposition and lemma locators for this source refer to
+that draft. Parts of the draft were drafted with AI assistance; its
+mathematical claims are attributed to the author. — Definitions 15–18
+and Proposition 20. Symmetric action profiles in the old component.</li>
 </ul>
 </body></html>

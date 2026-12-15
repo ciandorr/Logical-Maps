@@ -16,6 +16,7 @@
 - **□BF.** Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **□Self-atoms are strong atoms (type t).** Necessarily, every self-atom is a strong atom.
 - **□Strong Atomicity (type t).** Necessarily, every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
+- **¬ Grz.** The Grzegorczyk axiom: every truth could be true and necessarily impossible if false.
 - **¬ Possibly Witnessed Possibility.** For pure formulas P with free variables among a finite tuple x and distinct matching constants c, a possible witness to P entails that P at those constants is possible. Equivalently, P necessary at the constants is necessary universally.
 - **¬ □Potential Infinity (type e).** Necessarily, for every natural number there could be at least that many individuals.
 - **¬ □Truths are 5-necessary.** Necessarily, every truth is 5-necessary: necessary under every S5 operator. In C this is the identity $\Box_5=\lambda p\, .\,p$.
@@ -35,6 +36,12 @@ A root relation has an arbitrary actual extension and one freely chosen whole va
 *A member of the group Coalesced sums, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Fails Grz.
+
+Let Grz fail at the point of $C$ for $q$: $q$ holds there, and after every $q$-world of $C$ some $\neg q$-world is followed by a $q$-world. Let $p$ be true at the root, $q$ in $C$ and false elsewhere. The $p$-worlds after the root are the root and the $q$-worlds of $C$; neither witnesses Grz, since the root sees the point of $C$ and so the pattern that follows it. So Grz fails at the root.
+
+*From the group *Coalesced sums*, shared argument `coalesced-sums#component-fails-grz-root`. It requires that The root's only arrow to itself is its identity; every other arrow out of it is an entrance into a component followed by an arrow of that component; no arrow returns to the root. A root proposition holds at such an arrow just when its transport along the entrance, a proposition of the component, holds at the component arrow. Here: This is the construction: the identity, the entrance and its composites with old arrows, and the catalogue entrances, with no arrow back; a root relation is its actual extension with its transports. It requires that For each component $C$ and proposition $q$ of $C$ at the point its entrance reaches, some root proposition is true at the root, has transport $q$ into $C$, and is false throughout every other component. Here: Take the actual extension true and the whole value $q$ at $w$; with a Stone catalogue, the constantly false section at its terminals. It requires that Grz fails at the point of some component that its entrance reaches. Here: Grz fails in [[ultraproduct-countable-full-s5-finite-individuals]], whose pure reduct is the component; Grz is a pure sentence. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Holds □Weakly Rigid Power.
 

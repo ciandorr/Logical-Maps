@@ -192,7 +192,7 @@ arguments:
   text: The unique true atom splits across the two independent returns at the first site.
 - id: ordinary-site-obstructions
   when: {stages: atomic-multiset, point: site}
-  fails: [actuality, transversal-r, transversal-choice-r, relational-choice-r, weakly-rigid-power-r, rigid-power-r, countable-boolean-completeness-r, boolean-completeness-t]
+  fails: [actuality, transversal-r, transversal-choice-r, relational-choice-r, weakly-rigid-power-r, rigid-power-r, countable-boolean-completeness-t, boolean-completeness-t]
   by: OpenAI Codex (GPT-6), prompted by Daniel Kodsi
   date: '2026-11-27'
   choice: uses

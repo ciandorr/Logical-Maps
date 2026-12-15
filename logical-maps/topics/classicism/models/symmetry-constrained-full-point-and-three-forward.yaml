@@ -9,7 +9,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026
   checked_by: []
   date: '2026-10-29'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, suggestion of 29 October 2026, in conversation with Claude Opus 5.5 (Anthropic) (session
   transcript).
@@ -39,6 +39,26 @@ purpose: >-
   unfolded into this group's form (see the notes) and recorded for its verdicts on Strong Atomicity and on atoms that are not self-atoms:
   [[necessary-strong-atomicity-t]] holds and [[atoms-are-self-atoms-r]] fails.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and the $h_n$, with $h_m=g\circ h_n$ for a permutation $g$ taking $n$ to $m$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ as in comparable-arrows; out of $X$ only the permutations, with $g^{\prime}=g^{\prime}g^{-1}\circ g$.
+  maximal-preorder-up-to-symmetry: >-
+    The arrows out of $W_0$ are its identity and the $h_n$, each later than the identity; the $h_n$
+    are later than one another only as images under permutations, and a symmetric set containing
+    some $h_n$ has it as the member required, otherwise the set is the identity alone.
+  maximal-preorder-up-to-symmetry-everywhere: >-
+    At $W_0$ as stated; at $X$ every arrow is a permutation, the image of the identity under a
+    symmetry.
+  directed-arrows: >-
+    Every world sees $h_0$: $g\circ h_n=h_0$ for a permutation $g$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees $h_0$; out of $X$ every arrow is a permutation and sees the
+    identity.
+  symmetric-dead-end: >-
+    $h_0$: every later arrow is $g\circ h_0$ for a permutation $g$.
+  symmetric-dead-end-everywhere: >-
+    $h_0$ out of $W_0$; the identity of $X$, all of whose later arrows are permutations.
   finitely-many-propositions-everywhere: >-
     Four propositions at $W_0$, two at $X$.
   symmetric-domains: >-
@@ -158,3 +178,25 @@ notes: 'Cian Dorr''s two-world model, unfolded into this group: his model has on
   so the two models agree on every formula. It is point-and-three without the non-injective maps of $X$
   and the map back to $W_0$, which are what make the orbit of the $h_n$ there an atom that is not a
   self-atom.'
+# cloud/r6-result-models (12 December 2026)
+lean:
+  model: Classicism.Meta.Intensional.R6PointThreeForward.model
+  is_model: Classicism.Meta.Intensional.R6PointThreeForward.model_isModel
+  meets:
+    comparable-arrows: Classicism.Meta.Intensional.R6PointThreeForward.fwd_comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_comparable_everywhere
+    maximal-preorder-up-to-symmetry: Classicism.Meta.Intensional.R6PointThreeForward.fwd_maxPreorderSym
+    maximal-preorder-up-to-symmetry-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_maxPreorderSym_everywhere
+    directed-arrows: Classicism.Meta.Intensional.R6PointThreeForward.fwd_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_directed_everywhere
+    symmetric-dead-end: Classicism.Meta.Intensional.R6PointThreeForward.fwd_symmetricDeadEnd
+    symmetric-dead-end-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_symmetricDeadEnd_everywhere
+    extensionally-full: Classicism.Meta.Intensional.R6PointThreeForward.fwd_extFull
+    finitely-many-propositions: Classicism.Meta.Intensional.R6PointThreeForward.fwd_finitely_many_propositions
+    finitely-many-propositions-everywhere: Classicism.Meta.Intensional.R6PointThreeForward.fwd_finitely_many_propositions_everywhere
+    rigid-haecceity-disjunctions: Classicism.Meta.Intensional.R6PointThreeForward.fwd_rhd
+    # integration round 3 (12 December 2026)
+    finitely-many-arrows-everywhere: Classicism.Meta.Intensional.IntegrationR3.pointThreeForward_finitelyManyArrowsEverywhere
+    finitely-many-individuals-everywhere: Classicism.Meta.Intensional.IntegrationR3.pointThreeForward_finitelyManyIndividualsEverywhere
+    boundedly-many-individuals: Classicism.Meta.Intensional.IntegrationR3.pointThreeForward_boundedlyManyIndividuals
+    boundedly-many-propositions: Classicism.Meta.Intensional.IntegrationR3.pointThreeForward_boundedlyManyPropositions

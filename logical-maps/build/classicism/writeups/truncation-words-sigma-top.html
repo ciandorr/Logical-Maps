@@ -327,118 +327,738 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Truncations of a regular cardinal with free words [Σ top]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two additional GPT-6 agents independently checked the signature construction and necessary Atomicity without Actuality..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by Two additional GPT-6 agents independently checked the
+signature construction and necessary Atomicity without Actuality..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>□Atomicity.</strong> Necessarily, every non-bottom entity of each relational type has an atom below it.</li>
-<li><strong>□Countable Boolean Completeness.</strong> Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type <span class="math inline">\sigma</span> as in Countable Boolean Completeness; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>□Weakly Rigid Power.</strong> Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>Infinity Schema (type t).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
-<li><strong>□Self-atoms are atoms.</strong> Necessarily, at each relational type, every self-atom is an atom.</li>
-<li><strong>□Self-atoms are strong atoms.</strong> Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>No Pure Contingency.</strong> Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.</li>
-<li><strong>Necessity of Second-Order Analysis.</strong> Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each second-order analytical sentence.</li>
-<li><strong>Transversal Choice.</strong> Every equivalence relation, at any type including e, has a transversal, that is, a property with exactly one instance in each of its cells.</li>
-<li><strong>No Contingency (signature Σ).</strong> Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).</li>
-<li><strong>B for sentences of Σ.</strong> The B instance for every closed sentence of the language of the fixed signature Sigma.</li>
-<li><strong>¬ Actuality.</strong> There is a true proposition that entails every true proposition.</li>
-<li><strong>¬ Atoms are self-atoms (type t).</strong> Every atom is a self-atom: necessarily, if it is true, it is an atom.</li>
-<li><strong>¬ Boolean Completeness (type t).</strong> Every property of propositions has a greatest lower bound.</li>
-<li><strong>¬ Weakly Inextensible Comprehension.</strong> Every relation, including a proposition, is coextensive with a weakly inextensible one.</li>
-<li><strong>¬ Self-Atomicity (type t).</strong> Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.</li>
-<li><strong>¬ Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are not finitely many individuals: the Axiom of Infinity at this type, under a diamond.</li>
-<li><strong>¬ Potential Infinity (type e).</strong> For every natural number, there could be at least that many individuals: each number counted at type <span class="math inline">e</span> possibly holds of some property of individuals.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
+<li><strong>□Atomicity.</strong> Necessarily, every non-bottom entity of
+each relational type has an atom below it.</li>
+<li><strong>□Countable Boolean Completeness.</strong> Necessarily, every
+countable property of entities of a relational type has a least upper
+bound in that type, with countability relative to a type <span
+class="math inline">\sigma</span> as in Countable Boolean Completeness;
+one instance for each <span class="math inline">\sigma</span>.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid
+relation, including a proposition, is rigid.</li>
+<li><strong>□Weakly Rigid Power.</strong> Necessarily, if a relation is
+weakly rigid, so is the property of being a weakly rigid relation that
+entails it.</li>
+<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid,
+so is the property of being a rigid relation that entails it.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>Infinity Schema (type t).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>□Self-atoms are atoms.</strong> Necessarily, at each
+relational type, every self-atom is an atom.</li>
+<li><strong>□Self-atoms are strong atoms.</strong> Necessarily, at each
+relational type, every self-atom is a strong atom: it necessarily
+entails every entity of the type or its negation.</li>
+<li><strong>No Pure Contingency.</strong> Each closed sentence of the
+pure language, if true, is necessary. This is a sentence schema, not a
+quantifier over propositions.</li>
+<li><strong>Necessity of Second-Order Analysis.</strong> Every
+second-order analytical sentence is either true in every real number
+structure in every possible world or false in every real number
+structure in every possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each second-order analytical
+sentence.</li>
+<li><strong>Transversal Choice.</strong> Every equivalence relation, at
+any type including e, has a transversal, that is, a property with
+exactly one instance in each of its cells.</li>
+<li><strong>No Contingency (signature Σ).</strong> Each closed sentence
+of the language of the fixed signature Sigma, if true, is necessary. A
+sentence schema, standing to No Pure Contingency as Possibility
+Maximalism (signature Σ) stands to Possibility Maximalism (pure).</li>
+<li><strong>B for sentences of Σ.</strong> The B instance for every
+closed sentence of the language of the fixed signature Sigma.</li>
+<li><strong>¬ Actuality.</strong> There is a true proposition that
+entails every true proposition.</li>
+<li><strong>¬ Atoms are self-atoms (type t).</strong> Every atom is a
+self-atom: necessarily, if it is true, it is an atom.</li>
+<li><strong>¬ Boolean Completeness (type t).</strong> Every property of
+propositions has a greatest lower bound.</li>
+<li><strong>¬ Weakly Inextensible Comprehension.</strong> Every
+relation, including a proposition, is coextensive with a weakly
+inextensible one.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ .2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>¬ □.2.</strong> Necessarily, whatever is possibly necessary
+is necessarily possible.</li>
+<li><strong>¬ Self-Atomicity (type t).</strong> Every possible
+proposition is entailed by a self-atom: a possible proposition that
+necessarily, if true, is an atom, that is, one that entails that it is
+the actual world.</li>
+<li><strong>¬ Axiom of Infinity (type e).</strong> There are not
+finitely many individuals. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ Possible Infinity (type e).</strong> Possibly there are
+not finitely many individuals: the Axiom of Infinity at this type, under
+a diamond.</li>
+<li><strong>¬ Potential Infinity (type e).</strong> For every natural
+number, there could be at least that many individuals: each number
+counted at type <span class="math inline">e</span> possibly holds of
+some property of individuals.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
+<li><strong>¬ McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
+<li><strong>¬ □McKinsey.</strong> Necessarily, whatever is necessarily
+possible is possibly necessary.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Fix a signature Σ and an infinite cardinal <span class="math inline">\kappa</span>: <span class="math inline">\kappa=\max(\aleph_0,|\Sigma|)</span>, and a regular cardinal <span class="math inline">\lambda&gt;\kappa</span>. Let <span class="math inline">W</span> be the <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">free monoid</a> of finite words on an alphabet of <span class="math inline">\kappa</span> letters, with empty word <span class="math inline">\varepsilon</span>, and let <span class="math inline">C</span> be a monoid of <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">coefficients</a>, each a function on an index set <span class="math inline">I</span>: <span class="math inline">I</span> is a regular cardinal <span class="math inline">\lambda&gt;\kappa</span>, and <span class="math inline">C</span> consists of the identity and the truncations <span class="math inline">g_\alpha(\beta):=\min(\alpha,\beta)</span> for <span class="math inline">\alpha&lt;\lambda</span>. Pins have size less than <span class="math inline">\lambda</span>, and there is no observation beyond the word. There is one object. Its arrows are the pairs <span class="math inline">(c,w)</span> with <span class="math inline">c\in C</span> and <span class="math inline">w\in W</span>, composed componentwise, <span class="math inline">(c&#39;,w&#39;)(c,w):=(c&#39;c,w&#39;w)</span>, the later word prepended; the identity is <span class="math inline">(1,\varepsilon)</span>. There is a single individual, fixed by every arrow; the index set only carries the pins. At a relational type an entity is a profile <span class="math inline">X</span> assigning to each arrow an extension of argument tuples, admitted when one <a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">pin</a> <span class="math inline">N\subseteq I</span> of <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">index points</a>, of size at most <span class="math inline">\kappa</span> unless the coefficients say otherwise, makes the extensions equal at any two arrows with the same word and the same <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">observations</a> whose coefficients agree on <span class="math inline">N</span>; at the propositional type the extensions are truth values. Transport is precomposition, <span class="math inline">(h\cdot X)_j:=X_{jh}</span>. In place of gluing, keep the pure reduct of the model so described, with the same arrow action, domains and evaluation point, and let Σ be a single propositional constant denoting <span class="math inline">\top</span> throughout. A pure formula has the same denotation on every assignment as in the glued model, by induction on terms. Evaluation point: the identity.</p>
-<p>The truncation model <a class="xref" data-xref="finite-support-truncations" data-default="1" href="finite-support-truncations.html">Finite-support action model: truncations of N</a> of Classicism, Proposition D.5(6), with pins below a regular <span class="math inline">\lambda</span> and a free-word factor.</p>
-<p><em>A member of the group Pinned coefficients with free words, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Fix a signature Σ and an infinite cardinal <span
+class="math inline">\kappa</span>: <span
+class="math inline">\kappa=\max(\aleph_0,|\Sigma|)</span>, and a regular
+cardinal <span class="math inline">\lambda&gt;\kappa</span>. Let <span
+class="math inline">W</span> be the
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">free
+monoid</a> of finite words on an alphabet of <span
+class="math inline">\kappa</span> letters, with empty word <span
+class="math inline">\varepsilon</span>, and let <span
+class="math inline">C</span> be a monoid of
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">coefficients</a>,
+each a function on an index set <span class="math inline">I</span>:
+<span class="math inline">I</span> is a regular cardinal <span
+class="math inline">\lambda&gt;\kappa</span>, and <span
+class="math inline">C</span> consists of the identity and the
+truncations <span
+class="math inline">g_\alpha(\beta):=\min(\alpha,\beta)</span> for <span
+class="math inline">\alpha&lt;\lambda</span>. Pins have size less than
+<span class="math inline">\lambda</span>, and there is no observation
+beyond the word. There is one object. Its arrows are the pairs <span
+class="math inline">(c,w)</span> with <span class="math inline">c\in
+C</span> and <span class="math inline">w\in W</span>, composed
+componentwise, <span
+class="math inline">(c&#39;,w&#39;)(c,w):=(c&#39;c,w&#39;w)</span>, the
+later word prepended; the identity is <span
+class="math inline">(1,\varepsilon)</span>. There is a single
+individual, fixed by every arrow; the index set only carries the pins.
+At a relational type an entity is a profile <span
+class="math inline">X</span> assigning to each arrow an extension of
+argument tuples, admitted when one
+<a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">pin</a>
+<span class="math inline">N\subseteq I</span> of
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">index
+points</a>, of size at most <span class="math inline">\kappa</span>
+unless the coefficients say otherwise, makes the extensions equal at any
+two arrows with the same word and the same
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">observations</a>
+whose coefficients agree on <span class="math inline">N</span>; at the
+propositional type the extensions are truth values. Transport is
+precomposition, <span class="math inline">(h\cdot X)_j:=X_{jh}</span>.
+In place of gluing, keep the pure reduct of the model so described, with
+the same arrow action, domains and evaluation point, and let Σ be a
+single propositional constant denoting <span
+class="math inline">\top</span> throughout. A pure formula has the same
+denotation on every assignment as in the glued model, by induction on
+terms. Evaluation point: the identity.</p>
+<p>The truncation model
+<a class="xref" data-xref="finite-support-truncations" data-default="1" href="finite-support-truncations.html">Finite-support
+action model: truncations of N</a> of Classicism, Proposition D.5(6),
+with pins below a regular <span class="math inline">\lambda</span> and a
+free-word factor.</p>
+<p><em>A member of the group Pinned coefficients with free words, which
+supplies this definition with the record’s settings, and the arguments
+marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-axiom-of-infinity-type-t.">Holds □Axiom of Infinity (type t).</h3>
-<p>The truncations, word action and support bounds on the pure sort domains are those of the source. The pure verdicts below are those of the source or consequences of its recorded verdicts over C. They transfer by the pure term induction in the group definition.</p>
-<p><em>Address: <code>truncation-words-sigma-top#pure-reduct</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-atomicity.-fails-actuality-atoms-are-self-atoms-type-t.">Holds □Atomicity. Fails Actuality, Atoms are self-atoms (type t).</h3>
-<p>An individual truncation address at a fixed word is isolated by the marker <span class="math inline">\alpha+1</span> and supports a singleton tuple atom. A profile occupied at an identity-truncation address is also occupied at every sufficiently high truncation at that word. Hence every nonzero relation contains an atom, but every true proposition contains many disjoint atoms. A truncation singleton splits when transported by its idempotent.</p>
-<p><em>Write-up: <a href="truncation-words.html">truncation-words</a>. Address: <code>truncation-words-sigma-top#atomic-without-actuality</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-countable-boolean-completeness-mathematical-possibilism.-fails-boolean-completeness-type-t.">Holds □Countable Boolean Completeness, Mathematical Possibilism. Fails Boolean Completeness (type t).</h3>
-<p>Countable families have a rowwise-union profile on the union of their pins. Current full extensions bound the Frege numbers by the standard numeral orbit, so internal countability implies external countability. A cofinal and co-cofinal family of singleton truncations at the empty word has no join. The singleton individual bounds the inexact ordinal benchmark by the three closed thresholds, so all revised-small algebras are finite. Arbitrary finite sets of isolated addresses give every finite Boolean interval.</p>
-<p><em>Write-up: <a href="truncation-words.html">truncation-words</a>. Address: <code>truncation-words-sigma-top#countable-and-missing-joins</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-tame-rigidity-weakly-rigid-power-rigid-power.-fails-weakly-inextensible-comprehension.">Holds □Tame Rigidity, □Weakly Rigid Power, □Rigid Power. Fails Weakly Inextensible Comprehension.</h3>
-<p>The actual universal extension is repeated at all sufficiently high truncations. A tester full except for the image at one such isolated truncation necessarily accepts every old proposition but misses a new one, excluding any weakly inextensible coextension. For a weakly rigid bound the same tests force exact images at isolated truncations. Its current members thus share one idempotent fixing them all, and the exact-image description holds at the identity-truncation addresses too. Subsets inherit this common bound, so every later power member lifts.</p>
-<p><em>Write-up: <a href="truncation-words.html">truncation-words</a>. Address: <code>truncation-words-sigma-top#inextensibility-and-rigid-powers</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-countable-boolean-completeness.">Holds □Countable Boolean Completeness.</h3>
-<p>The external set of standard numeral values at any base type is an admitted current inductive extension, with constant extensions and the empty pin. All current internal numbers therefore belong to this at most countable set. A countable family’s nonempty, pairwise disjoint numerical fibers then show that it is externally at most countable. Its rowwise union is admitted by taking the union of a countable choice of pins (still of size at most <span class="math inline">\kappa</span>, countable in the two-colour model, or below <span class="math inline">\lambda</span> for truncations), and it is the least upper bound, entailment being inclusion at each arrow. The argument holds at the sole object, so necessarily.</p>
-<p><em>From the group </em>Pinned coefficients with free words<em>, shared argument <code>pinned-coefficients-with-free-words#countable-joins</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-arithmetic-necessitism.">Holds Arithmetic Necessitism.</h3>
-<p>The numbers at a type <span class="math inline">\sigma</span> are the instances of <span class="math inline">\mathbb N_\sigma</span>, the least property containing <span class="math inline">\mathbf 0_\sigma</span> and closed under <span class="math inline">\operatorname{Suc}_\sigma</span> (Background); the numerals <span class="math inline">\mathbf 0_\sigma</span>, <span class="math inline">\operatorname{Suc}_\sigma\mathbf 0_\sigma,\ldots</span> are closed terms, so each denotes at every object, and transport along an arrow carries its denotation at the source to its denotation at the target. At any object <span class="math inline">v</span> reachable from the evaluation point, extensional fullness gives a property whose extension at <span class="math inline">v</span> is exactly the numerals there; it contains <span class="math inline">\mathbf 0_\sigma</span> and is closed under successor, so the numbers at <span class="math inline">v</span> are exactly the numerals, every numeral being an instance of every inductive property. Persistence of <span class="math inline">\mathbb N_\sigma</span> and, given <span class="math inline">\Box I^*_\sigma</span>, the necessary distinctness of the numbers are theorems of C (the proof of necessary-rigid-comprehension-implies-arithmetic-necessitism). Inextensibility, <span class="math inline">\Box\forall X\,.\,(\forall n\,.\,\mathbb N_\sigma n\to\Box Xn)\to\mathbb N_\sigma\le X</span>: at a reachable <span class="math inline">v</span> and for an arrow <span class="math inline">j</span> from <span class="math inline">v</span> to <span class="math inline">u</span>, the numbers at <span class="math inline">u</span> are the numerals there, which are the transports along <span class="math inline">j</span> of the numbers at <span class="math inline">v</span>, so any <span class="math inline">X</span> that necessarily holds of the numbers at <span class="math inline">v</span> holds at <span class="math inline">u</span> of the numbers there. So <span class="math inline">\mathbb N_\sigma</span> is rigid, and Arithmetic Necessitism holds at every type. No choice is used.</p>
-<p><em>General argument <code>arguments/arithmetic-necessitism-extensionally-full</code>. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: Each constant-extension profile has empty truncation pin. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.</em></p>
-<h3 id="holds-axiom-of-infinity-type-t-infinity-schema-type-t.">Holds Axiom of Infinity (type t), Infinity Schema (type t).</h3>
-<p>As for individuals (the argument infinitely-many-individuals), at type <span class="math inline">t</span>: the Infinity schema holds, and by extensional fullness the property of cardinalities that hold only of properties with finite extensions is in the domain, has every finite cardinality, and excludes those holding of the universal property of propositions, whose extension is infinite.</p>
-<p><em>General argument <code>arguments/infinitely-many-propositions</code>. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: Each constant-extension profile has empty truncation pin. It requires that There are infinitely many propositions at the evaluation world. Here: Distinct isolated truncation addresses yield distinct singleton propositions. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-06.</em></p>
-<h3 id="holds-necessity-of-arithmetic.">Holds Necessity of Arithmetic.</h3>
-<p>At each type <span class="math inline">\sigma</span>. At any object <span class="math inline">v</span> reachable from the evaluation point the numbers at <span class="math inline">\sigma</span> are the numerals there, as in the argument arithmetic-necessitism-extensionally-full. If the numerals are pairwise distinct at <span class="math inline">v</span>, as they are when <span class="math inline">\sigma</span> has infinitely many entities there, the <span class="math inline">n</span>th being the cardinality of the properties with <span class="math inline">n</span> instances, then <span class="math inline">\operatorname{Sum}_\sigma</span> and <span class="math inline">\operatorname{Prod}_\sigma</span> are the least relations closed under their clauses, and by extensional fullness the relations whose extensions are the graphs of addition and multiplication on the numerals are present and closed under them, so the two are standard. So an arithmetical sentence <span class="math inline">A</span> at <span class="math inline">\sigma</span> has at <span class="math inline">v</span> its truth value in the standard model. If two numerals coincide at <span class="math inline">v</span>, then <span class="math inline">I^*_\sigma</span> fails at <span class="math inline">v</span>, since zero is a numeral other than every successor and successor is injective on the numerals only when they are pairwise distinct; and then <span class="math inline">I_\sigma=\Diamond I^*_\sigma</span> is false at <span class="math inline">v</span> too, <span class="math inline">I^*_\sigma</span> being true if possible (Background, <a class="xref" data-xref="potential-infinity-forms" data-default="1" href="../index.html#background/arithmetic/potential-infinity-forms">Lemma (the forms of Potential Infinity)</a>). So <span class="math inline">\Box(I_\sigma\to A)</span> holds when <span class="math inline">A</span> is true in the standard model and <span class="math inline">\Box(I_\sigma\to\neg A)</span> when it is false. No choice is used.</p>
-<p><em>General argument <code>arguments/necessity-of-arithmetic-extensionally-full</code>. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: Each constant-extension profile has empty truncation pin. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-30.</em></p>
-<p><em>Revised 2026-11-24 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:</em> The case of a type with finitely many entities at <span class="math inline">v</span> had argued that two numerals then coincide at every object <span class="math inline">v</span> sees, the type being finite at each by the condition finite-types-stay-finite. That needs a finite bound on those objects, not only that each is finite: in <a class="xref" data-xref="full-omega-chain-new-individuals" data-default="1" href="full-omega-chain-new-individuals.html">Full action model: ω-chain, one new individual at each step</a> every object has finitely many individuals and the numerals at type <span class="math inline">e</span> are pairwise distinct at each. The cases are now divided by whether the numerals are pairwise distinct at <span class="math inline">v</span>, and the condition is no longer required: where they coincide <span class="math inline">I^*_\sigma</span> fails, and with it <span class="math inline">I_\sigma</span>, which is Potential Infinity at <span class="math inline">\sigma</span>.</p>
-<h3 id="holds-self-atoms-are-atoms-self-atoms-are-strong-atoms.-fails-self-atomicity-type-t.">Holds □Self-atoms are atoms, □Self-atoms are strong atoms. Fails Self-Atomicity (type t).</h3>
-<p>A self-atom of any relational type at an object <span class="math inline">W</span> is instantiated at some arrow <span class="math inline">k</span> out of <span class="math inline">W</span>, and its transport along <span class="math inline">k</span> is an atom at <span class="math inline">k</span>’s target instantiated at the identity there. The existential projection of an atom <span class="math inline">I</span> of a relational type, the proposition <span class="math inline">\exists\bar x\, .\,I\bar x</span>, is an atom of type <span class="math inline">t</span>: it is in the domain, it is not bottom, and for any proposition <span class="math inline">p</span> the entity <span class="math inline">I\land\lambda\bar x\, .\,p</span> lies below the atom <span class="math inline">I</span>, so is <span class="math inline">I</span> or bottom, which puts <span class="math inline">p</span> above the projection or disjoint from it. So the projection is a true atom at <span class="math inline">k</span>’s target, which the condition excludes. Hence no reachable object has a self-atom, and Self-atoms are atoms and Self-atoms are strong atoms hold vacuously at every type and every reachable object, while Self-Atomicity (type t) fails at the evaluation point, the top proposition having no self-atom below it.</p>
-<p><em>General argument <code>arguments/no-actuality-no-self-atoms</code>. It requires that Actuality fails at the identity of every object reachable from the evaluation point: no atom of the domain of propositions there contains that identity. In a one-object model this is the failure of Actuality at the evaluation point, Actuality being a closed sentence. Here: No true proposition at the one object is an atom. By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t.">Holds □Axiom of Infinity (type
+t).</h3>
+<p>The truncations, word action and support bounds on the pure sort
+domains are those of the source. The pure verdicts below are those of
+the source or consequences of its recorded verdicts over C. They
+transfer by the pure term induction in the group definition.</p>
+<p><em>Address: <code>truncation-words-sigma-top#pure-reduct</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-atomicity.-fails-actuality-atoms-are-self-atoms-type-t.">Holds
+□Atomicity. Fails Actuality, Atoms are self-atoms (type t).</h3>
+<p>An individual truncation address at a fixed word is isolated by the
+marker <span class="math inline">\alpha+1</span> and supports a
+singleton tuple atom. A profile occupied at an identity-truncation
+address is also occupied at every sufficiently high truncation at that
+word. Hence every nonzero relation contains an atom, but every true
+proposition contains many disjoint atoms. A truncation singleton splits
+when transported by its idempotent.</p>
+<p><em>Write-up: <a href="truncation-words.html">truncation-words</a>.
+Address:
+<code>truncation-words-sigma-top#atomic-without-actuality</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-countable-boolean-completeness-mathematical-possibilism.-fails-boolean-completeness-type-t.">Holds
+□Countable Boolean Completeness, Mathematical Possibilism. Fails Boolean
+Completeness (type t).</h3>
+<p>Countable families have a rowwise-union profile on the union of their
+pins. Current full extensions bound the Frege numbers by the standard
+numeral orbit, so internal countability implies external countability. A
+cofinal and co-cofinal family of singleton truncations at the empty word
+has no join. The singleton individual bounds the inexact ordinal
+benchmark by the three closed thresholds, so all revised-small algebras
+are finite. Arbitrary finite sets of isolated addresses give every
+finite Boolean interval.</p>
+<p><em>Write-up: <a href="truncation-words.html">truncation-words</a>.
+Address:
+<code>truncation-words-sigma-top#countable-and-missing-joins</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-tame-rigidity-weakly-rigid-power-rigid-power.-fails-weakly-inextensible-comprehension.">Holds
+□Tame Rigidity, □Weakly Rigid Power, □Rigid Power. Fails Weakly
+Inextensible Comprehension.</h3>
+<p>The actual universal extension is repeated at all sufficiently high
+truncations. A tester full except for the image at one such isolated
+truncation necessarily accepts every old proposition but misses a new
+one, excluding any weakly inextensible coextension. For a weakly rigid
+bound the same tests force exact images at isolated truncations. Its
+current members thus share one idempotent fixing them all, and the
+exact-image description holds at the identity-truncation addresses too.
+Subsets inherit this common bound, so every later power member
+lifts.</p>
+<p><em>Write-up: <a href="truncation-words.html">truncation-words</a>.
+Address:
+<code>truncation-words-sigma-top#inextensibility-and-rigid-powers</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-countable-boolean-completeness.">Holds □Countable Boolean
+Completeness.</h3>
+<p>The external set of standard numeral values at any base type is an
+admitted current inductive extension, with constant extensions and the
+empty pin. All current internal numbers therefore belong to this at most
+countable set. A countable family’s nonempty, pairwise disjoint
+numerical fibers then show that it is externally at most countable. Its
+rowwise union is admitted by taking the union of a countable choice of
+pins (still of size at most <span class="math inline">\kappa</span>,
+countable in the two-colour model, or below <span
+class="math inline">\lambda</span> for truncations), and it is the least
+upper bound, entailment being inclusion at each arrow. The argument
+holds at the sole object, so necessarily.</p>
+<p><em>From the group </em>Pinned coefficients with free words<em>,
+shared argument
+<code>pinned-coefficients-with-free-words#countable-joins</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-arithmetic-necessitism.">Holds Arithmetic
+Necessitism.</h3>
+<p>The numbers at a type <span class="math inline">\sigma</span> are the
+instances of <span class="math inline">\mathbb N_\sigma</span>, the
+least property containing <span class="math inline">\mathbf
+0_\sigma</span> and closed under <span
+class="math inline">\operatorname{Suc}_\sigma</span> (Background); the
+numerals <span class="math inline">\mathbf 0_\sigma</span>, <span
+class="math inline">\operatorname{Suc}_\sigma\mathbf
+0_\sigma,\ldots</span> are closed terms, so each denotes at every
+object, and transport along an arrow carries its denotation at the
+source to its denotation at the target. At any object <span
+class="math inline">v</span> reachable from the evaluation point,
+extensional fullness gives a property whose extension at <span
+class="math inline">v</span> is exactly the numerals there; it contains
+<span class="math inline">\mathbf 0_\sigma</span> and is closed under
+successor, so the numbers at <span class="math inline">v</span> are
+exactly the numerals, every numeral being an instance of every inductive
+property. Persistence of <span class="math inline">\mathbb
+N_\sigma</span> and, given <span class="math inline">\Box
+I^*_\sigma</span>, the necessary distinctness of the numbers are
+theorems of C (the proof of
+necessary-rigid-comprehension-implies-arithmetic-necessitism).
+Inextensibility, <span class="math inline">\Box\forall X\,.\,(\forall
+n\,.\,\mathbb N_\sigma n\to\Box Xn)\to\mathbb N_\sigma\le X</span>: at a
+reachable <span class="math inline">v</span> and for an arrow <span
+class="math inline">j</span> from <span class="math inline">v</span> to
+<span class="math inline">u</span>, the numbers at <span
+class="math inline">u</span> are the numerals there, which are the
+transports along <span class="math inline">j</span> of the numbers at
+<span class="math inline">v</span>, so any <span
+class="math inline">X</span> that necessarily holds of the numbers at
+<span class="math inline">v</span> holds at <span
+class="math inline">u</span> of the numbers there. So <span
+class="math inline">\mathbb N_\sigma</span> is rigid, and Arithmetic
+Necessitism holds at every type. No choice is used.</p>
+<p><em>General argument
+<code>arguments/arithmetic-necessitism-extensionally-full</code>. It
+requires that The model is extensionally full at every object: every set
+of tuples from the domains at an object is the extension, at the
+identity arrow, of an element of the domain of the matching relational
+type there. Here: Each constant-extension profile has empty truncation
+pin. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell,
+2026-10-23.</em></p>
+<h3 id="fails-.3.">Fails .3.</h3>
+<p>Let <span class="math inline">h\in p\setminus q</span> and <span
+class="math inline">h^{\prime}\in q\setminus p</span>. Since <span
+class="math inline">p</span> is persistent, every world after <span
+class="math inline">h</span> is in <span class="math inline">p</span>,
+so <span class="math inline">\Box p\land\neg q</span> holds at <span
+class="math inline">h</span>; symmetrically <span
+class="math inline">\Box q\land\neg p</span> holds at <span
+class="math inline">h^{\prime}</span>. So <span
+class="math inline">\Diamond(\Box p\land\neg q)\land\Diamond(\Box
+q\land\neg p)</span> holds at the evaluation point, against .3. This is
+incomparable-dot-three without fullness: in a full model the sets of
+worlds after two incomparable arrows are such propositions, and in a
+restricted model it is enough that some persistent propositions cross,
+such as the sets of arrows identifying two given points.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-dot-three</code>. It requires that
+Two propositions <span class="math inline">p,q</span> at the evaluation
+object are persistent, <span class="math inline">h\in p</span> implying
+<span class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span> (and likewise for <span
+class="math inline">q</span>), and neither includes the other. Here: The
+two propositions of disjoint-persistent-propositions. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.3.-1">Fails □.3.</h3>
+<p>The argument crossing-persistent-dot-three at the identity of that
+object refutes .3 there; an arrow into it is a world at which .3
+fails.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-necessary-dot-three</code>. It
+requires that At some object reachable from the evaluation point, two
+persistent propositions neither of which includes the other, as in
+crossing-persistent-propositions. Here: At the sole object, as in
+crossing-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.">Fails .2.</h3>
+<p>At a world <span class="math inline">h</span> in <span
+class="math inline">p</span> every later world is in <span
+class="math inline">p</span>, so <span class="math inline">\Box p</span>
+holds there; at a world <span class="math inline">h^{\prime}</span> in
+<span class="math inline">q</span> every later world is in <span
+class="math inline">q</span> and so outside <span
+class="math inline">p</span>, so <span class="math inline">\Box\neg
+p</span> holds there. So <span class="math inline">\Diamond\Box
+p\land\Diamond\Box\neg p</span> holds at the evaluation point, against
+.2. This is undirected-dot-two without fullness: in a full model the
+sets of worlds after two arrows with no common later world are such
+propositions.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-dot-two</code>. It requires that Two
+nonempty propositions <span class="math inline">p,q</span> at the
+evaluation object are disjoint and persistent: <span
+class="math inline">h\in p</span> implies <span
+class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span>, and likewise for <span
+class="math inline">q</span>. Here: For distinct letters <span
+class="math inline">a,b</span>, the profiles true at the arrows whose
+word ends in <span class="math inline">a</span>, and in <span
+class="math inline">b</span>, admitted with the empty pin; a later word
+keeps the last letter. By Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.-1">Fails □.2.</h3>
+<p>The argument disjoint-persistent-dot-two at the identity of that
+object refutes .2 there; an arrow into it is a world at which .2
+fails.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-necessary-dot-two</code>. It
+requires that At some object reachable from the evaluation point, two
+nonempty disjoint persistent propositions, as in
+disjoint-persistent-propositions. Here: At the sole object, as in
+disjoint-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="holds-axiom-of-infinity-type-t-infinity-schema-type-t.">Holds
+Axiom of Infinity (type t), Infinity Schema (type t).</h3>
+<p>As for individuals (the argument infinitely-many-individuals), at
+type <span class="math inline">t</span>: the Infinity schema holds, and
+by extensional fullness the property of cardinalities that hold only of
+properties with finite extensions is in the domain, has every finite
+cardinality, and excludes those holding of the universal property of
+propositions, whose extension is infinite.</p>
+<p><em>General argument
+<code>arguments/infinitely-many-propositions</code>. It requires that
+The model is extensionally full at every object: every set of tuples
+from the domains at an object is the extension, at the identity arrow,
+of an element of the domain of the matching relational type there. Here:
+Each constant-extension profile has empty truncation pin. It requires
+that There are infinitely many propositions at the evaluation world.
+Here: Distinct isolated truncation addresses yield distinct singleton
+propositions. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction,
+2026-10-06.</em></p>
+<h3 id="holds-necessity-of-arithmetic.">Holds Necessity of
+Arithmetic.</h3>
+<p>At each type <span class="math inline">\sigma</span>. At any object
+<span class="math inline">v</span> reachable from the evaluation point
+the numbers at <span class="math inline">\sigma</span> are the numerals
+there, as in the argument arithmetic-necessitism-extensionally-full. If
+the numerals are pairwise distinct at <span
+class="math inline">v</span>, as they are when <span
+class="math inline">\sigma</span> has infinitely many entities there,
+the <span class="math inline">n</span>th being the cardinality of the
+properties with <span class="math inline">n</span> instances, then <span
+class="math inline">\operatorname{Sum}_\sigma</span> and <span
+class="math inline">\operatorname{Prod}_\sigma</span> are the least
+relations closed under their clauses, and by extensional fullness the
+relations whose extensions are the graphs of addition and multiplication
+on the numerals are present and closed under them, so the two are
+standard. So an arithmetical sentence <span class="math inline">A</span>
+at <span class="math inline">\sigma</span> has at <span
+class="math inline">v</span> its truth value in the standard model. If
+two numerals coincide at <span class="math inline">v</span>, then <span
+class="math inline">I^*_\sigma</span> fails at <span
+class="math inline">v</span>, since zero is a numeral other than every
+successor and successor is injective on the numerals only when they are
+pairwise distinct; and then <span class="math inline">I_\sigma=\Diamond
+I^*_\sigma</span> is false at <span class="math inline">v</span> too,
+<span class="math inline">I^*_\sigma</span> being true if possible
+(Background,
+<a class="xref" data-xref="potential-infinity-forms" data-default="1" href="../index.html#background/arithmetic/potential-infinity-forms">Lemma
+(the forms of Potential Infinity)</a>). So <span
+class="math inline">\Box(I_\sigma\to A)</span> holds when <span
+class="math inline">A</span> is true in the standard model and <span
+class="math inline">\Box(I_\sigma\to\neg A)</span> when it is false. No
+choice is used.</p>
+<p><em>General argument
+<code>arguments/necessity-of-arithmetic-extensionally-full</code>. It
+requires that The model is extensionally full at every object: every set
+of tuples from the domains at an object is the extension, at the
+identity arrow, of an element of the domain of the matching relational
+type there. Here: Each constant-extension profile has empty truncation
+pin. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-30.</em></p>
+<p><em>Revised 2026-11-24 by Claude Fable 5.2 (Anthropic), prompted by
+Zachary Goodsell:</em> The case of a type with finitely many entities at
+<span class="math inline">v</span> had argued that two numerals then
+coincide at every object <span class="math inline">v</span> sees, the
+type being finite at each by the condition finite-types-stay-finite.
+That needs a finite bound on those objects, not only that each is
+finite: in
+<a class="xref" data-xref="full-omega-chain-new-individuals" data-default="1" href="full-omega-chain-new-individuals.html">Full
+action model: ω-chain, one new individual at each step</a> every object
+has finitely many individuals and the numerals at type <span
+class="math inline">e</span> are pairwise distinct at each. The cases
+are now divided by whether the numerals are pairwise distinct at <span
+class="math inline">v</span>, and the condition is no longer required:
+where they coincide <span class="math inline">I^*_\sigma</span> fails,
+and with it <span class="math inline">I_\sigma</span>, which is
+Potential Infinity at <span class="math inline">\sigma</span>.</p>
+<h3
+id="holds-self-atoms-are-atoms-self-atoms-are-strong-atoms.-fails-self-atomicity-type-t.">Holds
+□Self-atoms are atoms, □Self-atoms are strong atoms. Fails
+Self-Atomicity (type t).</h3>
+<p>A self-atom of any relational type at an object <span
+class="math inline">W</span> is instantiated at some arrow <span
+class="math inline">k</span> out of <span class="math inline">W</span>,
+and its transport along <span class="math inline">k</span> is an atom at
+<span class="math inline">k</span>’s target instantiated at the identity
+there. The existential projection of an atom <span
+class="math inline">I</span> of a relational type, the proposition <span
+class="math inline">\exists\bar x\, .\,I\bar x</span>, is an atom of
+type <span class="math inline">t</span>: it is in the domain, it is not
+bottom, and for any proposition <span class="math inline">p</span> the
+entity <span class="math inline">I\land\lambda\bar x\, .\,p</span> lies
+below the atom <span class="math inline">I</span>, so is <span
+class="math inline">I</span> or bottom, which puts <span
+class="math inline">p</span> above the projection or disjoint from it.
+So the projection is a true atom at <span class="math inline">k</span>’s
+target, which the condition excludes. Hence no reachable object has a
+self-atom, and Self-atoms are atoms and Self-atoms are strong atoms hold
+vacuously at every type and every reachable object, while Self-Atomicity
+(type t) fails at the evaluation point, the top proposition having no
+self-atom below it.</p>
+<p><em>General argument
+<code>arguments/no-actuality-no-self-atoms</code>. It requires that
+Actuality fails at the identity of every object reachable from the
+evaluation point: no atom of the domain of propositions there contains
+that identity. In a one-object model this is the failure of Actuality at
+the evaluation point, Actuality being a closed sentence. Here: No true
+proposition at the one object is an atom. By Claude Fable 5.1
+(Anthropic), prompted by Cian Dorr, 25 October 2026.</em></p>
 <h3 id="holds-no-pure-contingency.">Holds No Pure Contingency.</h3>
-<p>Closed pure terms denote entities fixed by every arrow (§3.5, p. 58). With a single object, a proposition fixed by every arrow contains every arrow if it contains the identity and no arrow otherwise, so a true closed pure sentence is necessary: the source’s one-object No Pure Contingency observation (p. 79), applied to each closed instance.</p>
-<p><em>Source: Classicism, §3.5, p. 58; p. 79. General argument <code>arguments/no-pure-contingency-one-object</code>. It requires that The model is an action model (Classicism, Appendix D), or an intensional action model in the sense of Dorr’s draft (Boolean Completeness does not imply Rigid Comprehension), with a single object. Here: There is one object, with the indicated arrow monoid. By Andrew Bacon and Cian Dorr, 2026-09-17.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic, for every one-object action model; the reason the source’s observation holds is spelled out in place of “Boxed positive flags use the source’s explicit one-object No Pure Contingency observation, applied separately to each closed instance.”</p>
-<h3 id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity (type e).</h3>
-<p>No two individuals are distinct, and the numeral <span class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the universal property at type <span class="math inline">e</span> at every world.</p>
-<p><em>General argument <code>arguments/one-individual</code>. It requires that There is exactly one individual, at every world. Here: The unique individual is fixed by every arrow. By Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic.</p>
-<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type e).</h3>
-<p>The numeral <span class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>, a finite cardinality, holds of no property at any world: a property it holds of has two distinct instances, and no two individuals are distinct. So Potential Infinity (type <span class="math inline">e</span>) fails, at that number. This is the strongest of the failures of infinity at type <span class="math inline">e</span> in such a model, the Axiom of Infinity and Possible Infinity each implying Potential Infinity.</p>
-<p><em>General argument <code>arguments/potential-infinity-one-individual</code>. It requires that There is exactly one individual, at every world. Here: The unique individual is fixed by every arrow. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
-<h3 id="holds-necessity-of-second-order-analysis.">Holds Necessity of Second-Order Analysis.</h3>
-<p>Let <span class="math inline">v</span> be any object reachable from the evaluation point and <span class="math inline">\mathfrak R</span> a real number structure at <span class="math inline">v</span> (Background, Analysis). Its clauses are tested against the properties present at <span class="math inline">v</span>, and by extensional fullness every set of entities of its type there is the extension at the identity of one of them. So the extension of <span class="math inline">N</span>, the least property containing <span class="math inline">0</span> and closed under <span class="math inline">S</span>, is the closure of <span class="math inline">0</span> under successor, that set being the extension of a property, and the numbers with <span class="math inline">0</span> and <span class="math inline">S</span> are a copy of the natural numbers. Every set of numbers is the set of members of exactly one real, each such set being the extension of a property, so the reals with membership are a copy of the sets of natural numbers. The structure’s sum and product are those of the natural numbers, the relations that define them being all the relations on the numbers. A second-order analytical sentence <span class="math inline">A(\mathfrak R)</span> quantifies over the relations among entities of the structure’s type at <span class="math inline">v</span>, applied to the structure’s numbers and reals, and their extensions at the identity are all the relations on these, again by extensional fullness. So <span class="math inline">A(\mathfrak R)</span> holds at <span class="math inline">v</span> exactly when <span class="math inline">A</span> holds of the natural numbers with all their sets under full semantics, which depends neither on <span class="math inline">v</span> nor on <span class="math inline">\mathfrak R</span>. Hence <span class="math inline">\Box\forall\mathfrak R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to A(\mathfrak R)</span> holds when <span class="math inline">A</span> is true of them and <span class="math inline">\Box\forall\mathfrak R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to\neg A(\mathfrak R)</span> when it is false: every instance of the Necessity of Second-Order Analysis holds, and with it the Necessity of Analysis and the Non-contingency of the Continuum Hypothesis, as recorded. No choice is used.</p>
-<p><em>General argument <code>arguments/second-order-analysis-extensionally-full</code>. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: Each constant-extension profile has empty truncation pin. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 2026-10-23.</em></p>
-<p><em>Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell:</em> Reworded for real number structures as numbers and reals with a membership relation (Background, Analysis), in place of complete ordered fields. The verdict is unchanged. Huntington’s theorem is no longer used: the structure is standard because its numbers are the closure of zero under successor and its reals correspond to all the sets of them.</p>
-<h3 id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>Let <span class="math inline">c\in\Sigma</span> have relational type <span class="math inline">\tau</span>, so <span class="math inline">c=\top_\tau</span> necessarily. Witnessed Possibility fails for the pure formula <span class="math inline">x\ne\top_\tau</span>, witnessed by <span class="math inline">\bot_\tau</span> but impossible of <span class="math inline">c</span>; Separated Structure fails since <span class="math inline">\lambda x\, .\,x</span> and <span class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span class="math inline">c</span> and differ; Independence (signature Σ) fails since <span class="math inline">c</span> denotes what the closed pure term <span class="math inline">\top_\tau</span> denotes; Distinctness Maximalism (signature Σ) fails since <span class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does not prove.</p>
-<p><em>General argument <code>arguments/sigma-top</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: The sole constant is propositional and denotes top. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic; it uses nothing about the model.</p>
-<h3 id="holds-countable-boolean-completeness.-1">Holds Countable Boolean Completeness.</h3>
-<p><em>Withdrawn 2026-10-16 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction: Countable Boolean Completeness now measures countability at every type, not only by the finite cardinalities of individuals. The argument shows only the instance counting at <span class="math inline">e</span>; at a type with infinitely many entities a countable property may have infinitely many instances, so the verdict no longer follows.</em></p>
-<p>The natural numbers are the finite cardinalities at type <span class="math inline">e</span> (Background, after Goodsell), and with a single individual there are three: <span class="math inline">\mathbf{0}_e</span>, true of the empty property; <span class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span>, true of the universal one; and the empty cardinality, which is <span class="math inline">\operatorname{Suc}_e</span> of the second and of itself. By extensional fullness the property of being one of these three is in the domain, so it bounds natural numberhood. A countable property therefore has at most three members in its extension, and their join is its least upper bound.</p>
-<p><em>General argument <code>arguments/three-numbers</code>. It requires that There is exactly one individual, at every world. Here: The unique individual is fixed by every arrow. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: Each constant-extension profile has empty truncation pin. By Claude Opus 5.5 (Anthropic), on Cian Dorr’s question whether the failure of Boolean Completeness at type <span class="math inline">t</span> refutes its countable form here, 2026-10-02.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic.</p>
+<p>Closed pure terms denote entities fixed by every arrow (§3.5, p. 58).
+With a single object, a proposition fixed by every arrow contains every
+arrow if it contains the identity and no arrow otherwise, so a true
+closed pure sentence is necessary: the source’s one-object No Pure
+Contingency observation (p. 79), applied to each closed instance.</p>
+<p><em>Source: Classicism, §3.5, p. 58; p. 79. General argument
+<code>arguments/no-pure-contingency-one-object</code>. It requires that
+The model is an action model (Classicism, Appendix D), or an intensional
+action model in the sense of Dorr’s draft (Boolean Completeness does not
+imply Rigid Comprehension), with a single object. Here: There is one
+object, with the indicated arrow monoid. By Andrew Bacon and Cian Dorr,
+2026-09-17.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic, for every one-object action model; the reason the source’s
+observation holds is spelled out in place of “Boxed positive flags use
+the source’s explicit one-object No Pure Contingency observation,
+applied separately to each closed instance.”</p>
+<h3
+id="fails-axiom-of-infinity-type-e-infinity-schema-type-e-possible-infinity-type-e.">Fails
+Axiom of Infinity (type e), Infinity Schema (type e), Possible Infinity
+(type e).</h3>
+<p>No two individuals are distinct, and the numeral <span
+class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span> holds of the
+universal property at type <span class="math inline">e</span> at every
+world.</p>
+<p><em>General argument <code>arguments/one-individual</code>. It
+requires that There is exactly one individual, at every world. Here: The
+unique individual is fixed by every arrow. By Claude Opus 5.5
+(Anthropic), at Cian Dorr’s direction, 2026-10-02.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic.</p>
+<h3 id="fails-potential-infinity-type-e.">Fails Potential Infinity (type
+e).</h3>
+<p>The numeral <span
+class="math inline">\operatorname{Suc}_e\operatorname{Suc}_e\mathbf{0}_e</span>,
+a finite cardinality, holds of no property at any world: a property it
+holds of has two distinct instances, and no two individuals are
+distinct. So Potential Infinity (type <span
+class="math inline">e</span>) fails, at that number. This is the
+strongest of the failures of infinity at type <span
+class="math inline">e</span> in such a model, the Axiom of Infinity and
+Possible Infinity each implying Potential Infinity.</p>
+<p><em>General argument
+<code>arguments/potential-infinity-one-individual</code>. It requires
+that There is exactly one individual, at every world. Here: The unique
+individual is fixed by every arrow. By Claude Fable 5.2 (Anthropic),
+prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="holds-necessity-of-second-order-analysis.">Holds Necessity of
+Second-Order Analysis.</h3>
+<p>Let <span class="math inline">v</span> be any object reachable from
+the evaluation point and <span class="math inline">\mathfrak R</span> a
+real number structure at <span class="math inline">v</span> (Background,
+Analysis). Its clauses are tested against the properties present at
+<span class="math inline">v</span>, and by extensional fullness every
+set of entities of its type there is the extension at the identity of
+one of them. So the extension of <span class="math inline">N</span>, the
+least property containing <span class="math inline">0</span> and closed
+under <span class="math inline">S</span>, is the closure of <span
+class="math inline">0</span> under successor, that set being the
+extension of a property, and the numbers with <span
+class="math inline">0</span> and <span class="math inline">S</span> are
+a copy of the natural numbers. Every set of numbers is the set of
+members of exactly one real, each such set being the extension of a
+property, so the reals with membership are a copy of the sets of natural
+numbers. The structure’s sum and product are those of the natural
+numbers, the relations that define them being all the relations on the
+numbers. A second-order analytical sentence <span
+class="math inline">A(\mathfrak R)</span> quantifies over the relations
+among entities of the structure’s type at <span
+class="math inline">v</span>, applied to the structure’s numbers and
+reals, and their extensions at the identity are all the relations on
+these, again by extensional fullness. So <span
+class="math inline">A(\mathfrak R)</span> holds at <span
+class="math inline">v</span> exactly when <span
+class="math inline">A</span> holds of the natural numbers with all their
+sets under full semantics, which depends neither on <span
+class="math inline">v</span> nor on <span class="math inline">\mathfrak
+R</span>. Hence <span class="math inline">\Box\forall\mathfrak
+R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to A(\mathfrak R)</span>
+holds when <span class="math inline">A</span> is true of them and <span
+class="math inline">\Box\forall\mathfrak
+R\,.\,\operatorname{Real}_\sigma(\mathfrak R)\to\neg A(\mathfrak
+R)</span> when it is false: every instance of the Necessity of
+Second-Order Analysis holds, and with it the Necessity of Analysis and
+the Non-contingency of the Continuum Hypothesis, as recorded. No choice
+is used.</p>
+<p><em>General argument
+<code>arguments/second-order-analysis-extensionally-full</code>. It
+requires that The model is extensionally full at every object: every set
+of tuples from the domains at an object is the extension, at the
+identity arrow, of an element of the domain of the matching relational
+type there. Here: Each constant-extension profile has empty truncation
+pin. By Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell,
+2026-10-23.</em></p>
+<p><em>Revised 2026-11-26 by Claude Fable 5.2 (Anthropic), prompted by
+Zachary Goodsell:</em> Reworded for real number structures as numbers
+and reals with a membership relation (Background, Analysis), in place of
+complete ordered fields. The verdict is unchanged. Huntington’s theorem
+is no longer used: the structure is standard because its numbers are the
+closure of zero under successor and its reals correspond to all the sets
+of them.</p>
+<h3
+id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+Witnessed Possibility, Separated Structure, Independence (signature Σ),
+Maximalism (signature Σ).</h3>
+<p>Let <span class="math inline">c\in\Sigma</span> have relational type
+<span class="math inline">\tau</span>, so <span
+class="math inline">c=\top_\tau</span> necessarily. Witnessed
+Possibility fails for the pure formula <span
+class="math inline">x\ne\top_\tau</span>, witnessed by <span
+class="math inline">\bot_\tau</span> but impossible of <span
+class="math inline">c</span>; Separated Structure fails since <span
+class="math inline">\lambda x\, .\,x</span> and <span
+class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span
+class="math inline">c</span> and differ; Independence (signature Σ)
+fails since <span class="math inline">c</span> denotes what the closed
+pure term <span class="math inline">\top_\tau</span> denotes;
+Distinctness Maximalism (signature Σ) fails since <span
+class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does
+not prove.</p>
+<p><em>General argument <code>arguments/sigma-top</code>. It requires
+that Every constant of Σ is relational, and each denotes the top element
+of its type. Here: The sole constant is propositional and denotes top.
+By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request,
+2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic; it uses nothing about the model.</p>
+<h3 id="fails-mckinsey.">Fails McKinsey.</h3>
+<p>Every world sees a <span class="math inline">p</span>-world and a
+<span class="math inline">\neg p</span>-world, so <span
+class="math inline">\Box\Diamond p\land\Box\Diamond\neg p</span> holds,
+against McKinsey. This is split-by-a-point-mckinsey for a split
+proposition of any kind.</p>
+<p><em>General argument
+<code>arguments/split-proposition-mckinsey</code>. It requires that Some
+proposition <span class="math inline">p</span> at the evaluation object
+is split: after every arrow out of the evaluation object there are a
+later arrow in <span class="math inline">p</span> and a later arrow
+outside it. Here: The profile true at the arrows whose word has even
+length, admitted with the empty pin: a later arrow can add one letter or
+two. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-11.</em></p>
+<h3 id="fails-mckinsey.-1">Fails □McKinsey.</h3>
+<p>The argument split-proposition-mckinsey at the identity of that
+object refutes McKinsey there; an arrow into it is a world at which
+McKinsey fails.</p>
+<p><em>General argument
+<code>arguments/split-proposition-necessary-mckinsey</code>. It requires
+that At some object reachable from the evaluation point, some
+proposition is split, as in split-proposition. Here: At the sole object,
+as in split-proposition. By Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr, 2026-12-11.</em></p>
+<h3 id="holds-countable-boolean-completeness.-1">Holds Countable Boolean
+Completeness.</h3>
+<p><em>Withdrawn 2026-10-16 by Claude Opus 5.5 (Anthropic), at Cian
+Dorr’s direction: Countable Boolean Completeness now measures
+countability at every type, not only by the finite cardinalities of
+individuals. The argument shows only the instance counting at <span
+class="math inline">e</span>; at a type with infinitely many entities a
+countable property may have infinitely many instances, so the verdict no
+longer follows.</em></p>
+<p>The natural numbers are the finite cardinalities at type <span
+class="math inline">e</span> (Background, after Goodsell), and with a
+single individual there are three: <span
+class="math inline">\mathbf{0}_e</span>, true of the empty property;
+<span class="math inline">\operatorname{Suc}_e\mathbf{0}_e</span>, true
+of the universal one; and the empty cardinality, which is <span
+class="math inline">\operatorname{Suc}_e</span> of the second and of
+itself. By extensional fullness the property of being one of these three
+is in the domain, so it bounds natural numberhood. A countable property
+therefore has at most three members in its extension, and their join is
+its least upper bound.</p>
+<p><em>General argument <code>arguments/three-numbers</code>. It
+requires that There is exactly one individual, at every world. Here: The
+unique individual is fixed by every arrow. It requires that The model is
+extensionally full at every object: every set of tuples from the domains
+at an object is the extension, at the identity arrow, of an element of
+the domain of the matching relational type there. Here: Each
+constant-extension profile has empty truncation pin. By Claude Opus 5.5
+(Anthropic), on Cian Dorr’s question whether the failure of Boolean
+Completeness at type <span class="math inline">t</span> refutes its
+countable form here, 2026-10-02.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic.</p>
 <h3 id="holds-transversal-choice.">Holds Transversal Choice.</h3>
-<p>For an equivalence relation at the evaluation point, a transversal of its extension there, chosen in the metatheory, is by extensional fullness the extension of an element of the domain; the equivalence and transversal conditions are unboxed.</p>
-<p><em>General argument <code>arguments/transversal-choice-extensionally-full</code>. It requires that The model is extensionally full at every object: every set of tuples from the domains at an object is the extension, at the identity arrow, of an element of the domain of the matching relational type there. Here: Each constant-extension profile has empty truncation pin. By Cian Dorr (observation); recorded by Claude Fable 5.1 (Anthropic), on a question of Zachary Goodsell, after an observation of Christopher Sun, 2026-09-25.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The Relational Choice and Transversal Choice arguments merged into one, stated for every extensionally full model.</p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic. Its first sentence, deriving extensional fullness from ideal fullness, is now the group’s reason for meeting extensionally-full.</p>
-<h3 id="holds-no-contingency-signature-σ-b-for-sentences-of-σ.">Holds No Contingency (signature Σ), B for sentences of Σ.</h3>
-<p>Each constant of Σ denotes what the closed pure term <span class="math inline">\top_\tau</span> of its type denotes, so a closed sentence of the language of Σ denotes what the pure sentence with <span class="math inline">\top_\tau</span> in place of each constant denotes; if true it is necessary by No Pure Contingency, which holds here. So No Contingency (signature Σ) holds, and B for sentences of Σ with it: a true Σ-sentence is necessary, hence necessarily possible.</p>
-<p><em>General argument <code>arguments/sigma-top-npc</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: The sole constant is propositional and denotes top. By Cian Dorr (observation); recorded by Claude Opus 5.5 (Anthropic), 2026-10-02.</em></p>
-<p><em>Revised 2026-10-03 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The argument sigma-single-top, for Σ a single constant of type <span class="math inline">t</span> denoting <span class="math inline">\top</span>, stated for every interpretation of Σ by top elements, now that such interpretations have no individual constants. It replaces that argument and nc-sigma-homogeneous, which reached the same verdicts through an individual constant when the model’s automorphisms carry every individual to every other. With an individual constant and no such automorphisms the verdicts were unknown in 19 models, and nowhere did the individual constants settle a verdict differently.</p>
+<p>For an equivalence relation at the evaluation point, a transversal of
+its extension there, chosen in the metatheory, is by extensional
+fullness the extension of an element of the domain; the equivalence and
+transversal conditions are unboxed.</p>
+<p><em>General argument
+<code>arguments/transversal-choice-extensionally-full</code>. It
+requires that The model is extensionally full at every object: every set
+of tuples from the domains at an object is the extension, at the
+identity arrow, of an element of the domain of the matching relational
+type there. Here: Each constant-extension profile has empty truncation
+pin. By Cian Dorr (observation); recorded by Claude Fable 5.1
+(Anthropic), on a question of Zachary Goodsell, after an observation of
+Christopher Sun, 2026-09-25.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The Relational Choice and Transversal Choice arguments
+merged into one, stated for every extensionally full model.</p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic. Its first sentence, deriving extensional fullness from ideal
+fullness, is now the group’s reason for meeting extensionally-full.</p>
+<h3 id="holds-no-contingency-signature-σ-b-for-sentences-of-σ.">Holds No
+Contingency (signature Σ), B for sentences of Σ.</h3>
+<p>Each constant of Σ denotes what the closed pure term <span
+class="math inline">\top_\tau</span> of its type denotes, so a closed
+sentence of the language of Σ denotes what the pure sentence with <span
+class="math inline">\top_\tau</span> in place of each constant denotes;
+if true it is necessary by No Pure Contingency, which holds here. So No
+Contingency (signature Σ) holds, and B for sentences of Σ with it: a
+true Σ-sentence is necessary, hence necessarily possible.</p>
+<p><em>General argument <code>arguments/sigma-top-npc</code>. It
+requires that Every constant of Σ is relational, and each denotes the
+top element of its type. Here: The sole constant is propositional and
+denotes top. By Cian Dorr (observation); recorded by Claude Opus 5.5
+(Anthropic), 2026-10-02.</em></p>
+<p><em>Revised 2026-10-03 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The argument sigma-single-top, for Σ a single constant
+of type <span class="math inline">t</span> denoting <span
+class="math inline">\top</span>, stated for every interpretation of Σ by
+top elements, now that such interpretations have no individual
+constants. It replaces that argument and nc-sigma-homogeneous, which
+reached the same verdicts through an individual constant when the
+model’s automorphisms carry every individual to every other. With an
+individual constant and no such automorphisms the verdicts were unknown
+in 19 models, and nowhere did the individual constants settle a verdict
+differently.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Classicism</strong> — Andrew Bacon and Cian Dorr, Classicism, Appendix D, Proposition D.5(6), truncation example.</li>
-<li><strong>Codex via Kodsi, 26 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, regular-cardinal truncations with free words, 26 November 2026.</li>
+<li><strong>Classicism</strong> — Andrew Bacon and Cian Dorr,
+Classicism, Appendix D, Proposition D.5(6), truncation example.</li>
+<li><strong>Codex via Kodsi, 26 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, regular-cardinal truncations with free words,
+26 November 2026.</li>
 </ul>
 <p class="cert">
 Record: <code>topics/classicism/models/truncation-words.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, Proposition D.5(6), pp. 74–75, 78–79</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, Proposition D.5(6), pp. 74–75, 78–79</li>
 </ul>
 </body></html>

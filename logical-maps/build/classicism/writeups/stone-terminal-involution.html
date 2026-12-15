@@ -327,69 +327,206 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Stone terminals with a root involution</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi.
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>Well-Ordering.</strong> Every type, including e, is well-ordered by some relation.</li>
-<li><strong>Possibility+ (signature Σ).</strong> The Possibility+ schema for the fixed nonlogical signature Sigma: for a formula P of L(Sigma) consistent with C(Sigma) whose free variables are the displayed individual variables, if those individuals are pairwise distinct and distinct from every individual denoted by a constant occurring in P, then P is possible. Include the empty tuple.</li>
-<li><strong>Strong Actuality.</strong> There is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is an atom.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ Boolean Completeness (type t).</strong> Every property of propositions has a greatest lower bound.</li>
-<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily many pairwise distinct entities of this fixed type; one sentence for each positive integer n.</li>
-<li><strong>¬ BF (type t).</strong> If every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>¬ Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
-<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for every natural number there could be at least that many individuals.</li>
-<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for every natural number there could be at least that many propositions.</li>
-<li><strong>¬ B for pure sentences.</strong> The B instance for every closed sentence in the pure language.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>Well-Ordering.</strong> Every type, including e, is
+well-ordered by some relation.</li>
+<li><strong>Possibility+ (signature Σ).</strong> The Possibility+ schema
+for the fixed nonlogical signature Sigma: for a formula P of L(Sigma)
+consistent with C(Sigma) whose free variables are the displayed
+individual variables, if those individuals are pairwise distinct and
+distinct from every individual denoted by a constant occurring in P,
+then P is possible. Include the empty tuple.</li>
+<li><strong>Strong Actuality.</strong> There is a true strong atom: a
+true proposition that necessarily entails every proposition or its
+negation.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ Boolean Completeness (type t).</strong> Every property of
+propositions has a greatest lower bound.</li>
+<li><strong>¬ Infinity Schema (type e).</strong> There are arbitrarily
+many pairwise distinct entities of this fixed type; one sentence for
+each positive integer n.</li>
+<li><strong>¬ BF (type t).</strong> If every proposition necessarily has
+a property, then necessarily every proposition has it.</li>
+<li><strong>¬ Truths are ND-necessary.</strong> Every truth is
+ND-necessary, that is, necessary under the distinctness-preserving
+modality.</li>
+<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for
+every natural number there could be at least that many individuals.</li>
+<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
+every natural number there could be at least that many
+propositions.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Add a <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a> in front of the old components and of a <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">Stone catalogue</a>: for each ultrafilter of a Boolean algebra, usually a product of complete Boolean algebras, one <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a> to a full one-world <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminal</a> (unless the catalogue says otherwise). The algebra is the product of representatives of all the nontrivial complete Boolean algebras of size below a strong limit μ, chosen after the old components, individual carrier and root loops are fixed, as in the construction proof. Each terminal has the full type hierarchy over a single individual, to which every root individual goes. Use that signature-definable point and an independent copy of the pure definable root that fails propositional Barcan. Its signature expansion sends the proposition name to top. Both entrances preserve the sole individual. The root has a two-element group of loops and an unrestricted extension at each loop. Every entrance absorbs the loops, which act trivially on the root individuals; the root’s designated symmetry group is trivial. At each relational type a root entity consists of its extensions at the root loops, a whole value at each old component, and whole values at the terminals forming a locally constant section, all chosen independently. Use the prescribed old coordinates for the signature constants, constant loop tables, and homogeneous terminal interpretations. Evaluate at the identity of the root.</p>
-<p><a class="xref" data-xref="stone-terminal-maximalist" data-default="1" href="stone-terminal-maximalist.html">Stone terminals over the signature-definable coalesced point</a> with a two-element group of root loops and the paired old components.</p>
-<p><em>A member of the group Roots with Stone catalogues of terminals, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Add a
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a>
+in front of the old components and of a
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">Stone
+catalogue</a>: for each ultrafilter of a Boolean algebra, usually a
+product of complete Boolean algebras, one
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>
+to a full one-world
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminal</a>
+(unless the catalogue says otherwise). The algebra is the product of
+representatives of all the nontrivial complete Boolean algebras of size
+below a strong limit μ, chosen after the old components, individual
+carrier and root loops are fixed, as in the construction proof. Each
+terminal has the full type hierarchy over a single individual, to which
+every root individual goes. Use that signature-definable point and an
+independent copy of the pure definable root that fails propositional
+Barcan. Its signature expansion sends the proposition name to top. Both
+entrances preserve the sole individual. The root has a two-element group
+of loops and an unrestricted extension at each loop. Every entrance
+absorbs the loops, which act trivially on the root individuals; the
+root’s designated symmetry group is trivial. At each relational type a
+root entity consists of its extensions at the root loops, a whole value
+at each old component, and whole values at the terminals forming a
+locally constant section, all chosen independently. Use the prescribed
+old coordinates for the signature constants, constant loop tables, and
+homogeneous terminal interpretations. Evaluate at the identity of the
+root.</p>
+<p><a class="xref" data-xref="stone-terminal-maximalist" data-default="1" href="stone-terminal-maximalist.html">Stone
+terminals over the signature-definable coalesced point</a> with a
+two-element group of root loops and the paired old components.</p>
+<p><em>A member of the group Roots with Stone catalogues of terminals,
+which supplies this definition with the record’s settings, and the
+arguments marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-mathematical-possibilism.">Holds Mathematical Possibilism.</h3>
-<p>Rigid-family limits preserve constancy across the homogeneous terminals. The admitted ordinal closure test bounds the root inexact ordinals before the terminal space is chosen. Every revised-small algebra then has size below μ and occurs as its own principal interval.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#small-algebra-intervals</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-mathematical-possibilism.">Holds Mathematical
+Possibilism.</h3>
+<p>Rigid-family limits preserve constancy across the homogeneous
+terminals. The admitted ordinal closure test bounds the root inexact
+ordinals before the terminal space is chosen. Every revised-small
+algebra then has size below μ and occurs as its own principal
+interval.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#small-algebra-intervals</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h3 id="holds-well-ordering.">Holds Well-Ordering.</h3>
-<p>The current graph of an external well-order at any type is admitted with constant loop table and empty entrance coordinates.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#current-graphs</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-self-atoms-are-atoms-type-t-atomicity-type-t.">Fails Self-atoms are atoms (type t), Atomicity (type t).</h3>
-<p>The proposition supported on the regular-open Cantor algebra factor has no atom below it. Wherever it is true it is the top of a two-valued terminal, so it is a self-atom.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#terminal-self-atom</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-boolean-completeness-type-t.">Fails Boolean Completeness (type t).</h3>
-<p>An old propositional algebra lacking a join is a principal interval of the root algebra. Its offending family is admitted as a current property.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#old-missing-join</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-possibility-signature-σ.">Holds Possibility+ (signature Σ).</h3>
-<p>The entrance into the signature-definable point preserves the individuals and their named values. Each eligible tuple there retains its Possibility+ witness by composition.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#old-signature-witnesses</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-infinity-schema-type-e.">Fails Infinity Schema (type e).</h3>
+<p>The current graph of an external well-order at any type is admitted
+with constant loop table and empty entrance coordinates.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#current-graphs</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-self-atoms-are-atoms-type-t-atomicity-type-t.">Fails
+Self-atoms are atoms (type t), Atomicity (type t).</h3>
+<p>The proposition supported on the regular-open Cantor algebra factor
+has no atom below it. Wherever it is true it is the top of a two-valued
+terminal, so it is a self-atom.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#terminal-self-atom</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-boolean-completeness-type-t.">Fails Boolean Completeness
+(type t).</h3>
+<p>An old propositional algebra lacking a join is a principal interval
+of the root algebra. Its offending family is admitted as a current
+property.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#old-missing-join</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-possibility-signature-σ.">Holds Possibility+ (signature
+Σ).</h3>
+<p>The entrance into the signature-definable point preserves the
+individuals and their named values. Each eligible tuple there retains
+its Possibility+ witness by composition.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#old-signature-witnesses</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-infinity-schema-type-e.">Fails Infinity Schema (type
+e).</h3>
 <p>There is exactly one individual at the root.</p>
-<p><em>From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#one-current-individual</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<p><em>From the group </em>Roots with Stone catalogues of terminals<em>,
+shared argument
+<code>stone-terminal-roots#one-current-individual</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h3 id="fails-bf-type-t.">Fails BF (type t).</h3>
-<p>Lift the old dual Barcan counterexample on the second branch with every other coordinate empty. Its possible instance survives and no new current argument can witness it possibly.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#lifted-barcan-failure</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<p>Lift the old dual Barcan counterexample on the second branch with
+every other coordinate empty. Its possible instance survives and no new
+current argument can witness it possibly.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#lifted-barcan-failure</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h3 id="holds-strong-actuality.">Holds Strong Actuality.</h3>
-<p>The proposition supported at the identity loop is true and a strong atom. Along each loop it remains a singleton and on every entrance it becomes bottom.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#isolated-identity</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-truths-are-nd-necessary.">Fails Truths are ND-necessary.</h3>
-<p>Choose a truth false at another loop. Every proposed true guard becomes possibly true there, by returning along the inverse loop.</p>
-<p><em>Write-up: <a href="stone-terminal-cantor.html">stone-terminal-cantor</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#returning-loop</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-axiom-of-infinity-type-t.-fails-potential-infinity-type-e-potential-infinity-type-t-b-for-pure-sentences.">Holds Axiom of Infinity (type t). Fails □Potential Infinity (type e), □Potential Infinity (type t), B for pure sentences.</h3>
-<p>Actual extensions admit the standard-numeral cut, and the Stone algebra gives infinitely many root propositions. At an ordinary terminal there is one individual and there are two propositions. The second and third Frege numerals respectively count nothing even possibly. A contingent truth exists at the root, but its existence is impossible at that terminal.</p>
-<p><em>Write-up: <a href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#finite-terminal-carriers</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<p>The proposition supported at the identity loop is true and a strong
+atom. Along each loop it remains a singleton and on every entrance it
+becomes bottom.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#isolated-identity</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-truths-are-nd-necessary.">Fails Truths are
+ND-necessary.</h3>
+<p>Choose a truth false at another loop. Every proposed true guard
+becomes possibly true there, by returning along the inverse loop.</p>
+<p><em>Write-up: <a
+href="stone-terminal-cantor.html">stone-terminal-cantor</a>. From the
+group </em>Roots with Stone catalogues of terminals<em>, shared argument
+<code>stone-terminal-roots#returning-loop</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-axiom-of-infinity-type-t.-fails-potential-infinity-type-e-potential-infinity-type-t-b-for-pure-sentences.">Holds
+Axiom of Infinity (type t). Fails □Potential Infinity (type e),
+□Potential Infinity (type t), B for pure sentences.</h3>
+<p>Actual extensions admit the standard-numeral cut, and the Stone
+algebra gives infinitely many root propositions. At an ordinary terminal
+there is one individual and there are two propositions. The second and
+third Frege numerals respectively count nothing even possibly. A
+contingent truth exists at the root, but its existence is impossible at
+that terminal.</p>
+<p><em>Write-up: <a
+href="stone-terminal-maximalist.html">stone-terminal-maximalist</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#finite-terminal-carriers</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Kodsi and Codex, 26 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, homogeneous Stone-terminal construction and verification of this variant, 26 November 2026.</li>
+<li><strong>Kodsi and Codex, 26 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, homogeneous Stone-terminal construction and
+verification of this variant, 26 November 2026.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/stone-terminal-involution.yaml</code>
+Record:
+<code>topics/classicism/models/stone-terminal-involution.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, action models, and Appendix E, coalesced sums.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, action models, and Appendix E, coalesced sums.</li>
 </ul>
 </body></html>

@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5 (Anthropic), prompted by Cian Dorr, 19 September 2026
   checked_by: []
   date: '2026-09-19'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, draft of 30 July 2026, Definition
   39, p. 19; Proposition 40 and Proposition 41, p. 20; Remark 42, p. 21.
@@ -35,6 +35,21 @@ settings:
   individuals: base
   sigma: top
 meets:
+  bounded-rank-on-finite-sets: >-
+    $r_N(h)$, the number of pairs from $N$ that $h$ identifies, plus one if $h$ leads to the second object: no arrow leads back, a later arrow identifies at least those pairs, and arrows into the same object identifying the same pairs from $N$ differ on $N$ by a permutation.
+  crossing-persistent-propositions: >-
+    $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a function into the second object collapsing $0,1$ and nothing else is in $p\setminus q$, one collapsing $1,2$ and nothing else in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the first object, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    Every arrow leads to a constant map into the second object.
+  directed-arrows-everywhere: >-
+    At both objects every arrow leads to a constant map into the second object.
+  symmetric-dead-end: >-
+    A constant map into the second object: every later arrow is another, its image under a
+    permutation.
+  symmetric-dead-end-everywhere: >-
+    At both objects, a constant map into the second object.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -89,6 +104,28 @@ meets:
     to the first object is a permutation and so separated by any set, while for arrows to the second,
     splicing is unconstrained, every function being an arrow; points are moved off a finite set by a permutation
     of the first object.'
+  real-number-structure-of-propositions-possible: >-
+    At the second object, where every symmetric intension is in the domain. For a set $A$ of positive
+    integers let $q_A$ be the proposition that the arrow, a function from the second object to itself,
+    has a finite range whose size is in $A$: symmetric, fixed by transport along every permutation, and
+    different for different $A$. A set of tuples of such propositions tagged at the identity generates,
+    under the symmetries, a symmetric intension with just those tuples as its extension at the identity
+    (it adds the same tuples tagged at the permutations). So the relations copying the numbers and their
+    sets onto the $q_{\{n\}}$ and the $q_A$ are in the domain, and they form a real number structure of
+    propositions there: leastness holds by induction in the metatheory and fullness because every set of
+    its numbers is the set of members of one of its reals.
+  no-real-number-structure-of-propositions: >-
+    At the first object every entity is symmetric and pinned down by a finite set, and Lemma 6 of the
+    write-up analytic-necessitism-instance-by-instance applies with $F_0=\varnothing$: let $F$ be finite
+    and let a proposition $p$, pinned down by $N$, be fixed by the permutations of the first object
+    fixing $F$ pointwise; it is then pinned down by $g(N)$ for each such $g$. Arrows $k,k^{\prime}$ with
+    one target agreeing on $F$ are joined by an arrow agreeing with $k$ on $N$ and with $k^{\prime}$ on
+    $g(N)$, for a suitable $g$ with $g(N)\cap N\subseteq F$: any function, when the target is the second
+    object, and a permutation, when it is the first, taking $g$ with $k^{\prime}(g(N\setminus F))$
+    disjoint from $k(N)$. So $p$ is pinned down by $F$ and, being symmetric, is a set of classes of
+    restrictions to $F$ under composition with permutations, of which there are finitely many. Only
+    finitely many propositions being fixed by those permutations, no successor relation among infinitely
+    many propositions is in the domain.
 arguments:
 - holds:
   - atoms-are-self-atoms-r
@@ -331,11 +368,28 @@ history:
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.twoBase
   meets:
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.two_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.two_crossing
+    symmetric-dead-end: Classicism.Meta.Intensional.SymIdeal.two_symmetricDeadEnd
+    symmetric-dead-end-everywhere: Classicism.Meta.Intensional.SymIdeal.two_symmetricDeadEnd_everywhere
+    directed-arrows: Classicism.Meta.Intensional.SymIdeal.two_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.SymIdeal.two_directed_everywhere
     transposable: Classicism.Meta.Intensional.SymIdeal.two_transposable
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.two_infinitelyManyIndividuals
     separable-collapses: Classicism.Meta.Intensional.SymIdeal.two_separable
     actual-world-isolated: Classicism.Meta.Intensional.SymIdeal.two_actualWorldIsolated
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.two_hullConditions
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.twoBase)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.twoBase_independentPair'
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.twoBase_actualityContingent'
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.R5SymMeets.Two.infinitelyManyIndividualsEverywhere
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.R5SymMeets.Two.infinitelyManyPropositionsEverywhere
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5SymMeets.Two.finiteExtensionPropertiesEverywhere
+    # integration round 3 (12 December 2026)
+    irreversible-arrow: Classicism.Meta.Intensional.IntegrationR3.twoBase_irreversibleArrow
   verdicts:
   - holds: necessary-boolean-completeness-r
     ref: Classicism.Map.Models.symmetric_two_object_unpinned.necessary_boolean_completeness_r

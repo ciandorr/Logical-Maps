@@ -327,81 +327,429 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Integer stages with injective old-and-new coordinates [Σ top]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026; checked by Two independent OpenAI Codex (GPT-6) reviews of the joins, strong atoms, gluing and comprehension counterexamples, 27 November 2026.
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi, 27 November 2026; recorded by OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026; checked by Two independent
+OpenAI Codex (GPT-6) reviews of the joins, strong atoms, gluing and
+comprehension counterexamples, 27 November 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>No Pure Contingency.</strong> Each closed sentence of the pure language, if true, is necessary. This is a sentence schema, not a quantifier over propositions.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>□Boolean Completeness.</strong> Necessarily, every property of entities of a relational type has a greatest lower bound in that type.</li>
-<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
-<li><strong>□Atomicity.</strong> Necessarily, every non-bottom entity of each relational type has an atom below it.</li>
-<li><strong>□Transversal.</strong> Necessarily, there is a property of properties that picks out exactly one property from each coextension class, that is, exactly one property coextensive with any given property.</li>
-<li><strong>□Intensional Choice.</strong> Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.</li>
-<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>No Contingency (signature Σ).</strong> Each closed sentence of the language of the fixed signature Sigma, if true, is necessary. A sentence schema, standing to No Pure Contingency as Possibility Maximalism (signature Σ) stands to Possibility Maximalism (pure).</li>
-<li><strong>B for sentences of Σ.</strong> The B instance for every closed sentence of the language of the fixed signature Sigma.</li>
-<li><strong>¬ Inextensible Comprehension.</strong> Every relation, including a proposition, is coextensive with a inextensible one.</li>
-<li><strong>¬ Tame Rigidity.</strong> Every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>¬ BF (type t).</strong> If every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>¬ Relational Choice.</strong> Every serial binary relation has a functional subrelation.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
-<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema for the fixed nonlogical signature Σ: every closed identity of its language not provable in C(Σ) is false.</li>
+<li><strong>No Pure Contingency.</strong> Each closed sentence of the
+pure language, if true, is necessary. This is a sentence schema, not a
+quantifier over propositions.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>□Boolean Completeness.</strong> Necessarily, every property
+of entities of a relational type has a greatest lower bound in that
+type.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>□Atomicity.</strong> Necessarily, every non-bottom entity of
+each relational type has an atom below it.</li>
+<li><strong>□Transversal.</strong> Necessarily, there is a property of
+properties that picks out exactly one property from each coextension
+class, that is, exactly one property coextensive with any given
+property.</li>
+<li><strong>□Intensional Choice.</strong> Necessarily, if a property is
+necessarily instantiated, then some property entailing it is necessarily
+uniquely instantiated.</li>
+<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid,
+so is the property of being a rigid relation that entails it.</li>
+<li><strong>No Contingency (signature Σ).</strong> Each closed sentence
+of the language of the fixed signature Sigma, if true, is necessary. A
+sentence schema, standing to No Pure Contingency as Possibility
+Maximalism (signature Σ) stands to Possibility Maximalism (pure).</li>
+<li><strong>B for sentences of Σ.</strong> The B instance for every
+closed sentence of the language of the fixed signature Sigma.</li>
+<li><strong>¬ Inextensible Comprehension.</strong> Every relation,
+including a proposition, is coextensive with a inextensible one.</li>
+<li><strong>¬ Tame Rigidity.</strong> Every weakly rigid relation,
+including a proposition, is rigid.</li>
+<li><strong>¬ BF (type t).</strong> If every proposition necessarily has
+a property, then necessarily every proposition has it.</li>
+<li><strong>¬ Relational Choice.</strong> Every serial binary relation
+has a functional subrelation.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ .2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>¬ □.2.</strong> Necessarily, whatever is possibly necessary
+is necessarily possible.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ Independence (signature Σ).</strong> No constant of Sigma
+is a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>¬ Maximalism (signature Σ).</strong> The Maximalism schema
+for the fixed nonlogical signature Σ: every closed identity of its
+language not provable in C(Σ) is false.</li>
+<li><strong>¬ McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
+<li><strong>¬ □McKinsey.</strong> Necessarily, whatever is necessarily
+possible is possibly necessary.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>The objects are <a class="xref" data-xref="core-and-stages" href="../index.html#background/models/core-and-stages">stages</a> indexed by the integers. Here <span class="math inline">\kappa\ge2^{\aleph_0}</span>. At stage <span class="math inline">n</span> the points have a coordinate for each integer <span class="math inline">i</span>: an ordinary pool of size <span class="math inline">\kappa^+</span>, together with one <a class="xref" data-xref="markers-and-doublets" href="../index.html#background/models/markers-and-doublets">marker</a> <span class="math inline">*_i</span> just when <span class="math inline">i\le n</span>. Arrows act coordinatewise: at an unmarked target coordinate by any injection; at a marked one by an injection into the ordinary pool, or, when the source coordinate is also marked, by a permutation fixing the marker. Target symmetries permute each ordinary pool separately. The points are the individuals, and the coefficient is the arrow’s action on them. Every arrow carries a <a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">coefficient</a>, relating the points of its source stage to those of its target as follows. An arrow <span class="math inline">n\to m</span> is an injection of individuals sending ordinary individuals to ordinary ones, such that a marker of the target is the image of nothing but the same marker. There is no further coefficient. Each arrow is also decorated by a word of a free monoid (<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">free words</a>) on an alphabet of <span class="math inline">\max(\aleph_0,|\Sigma|)</span> letters; composition composes coefficients and concatenates words. At a relational type an entity is a <a class="xref" data-xref="tagged-tuples" href="../index.html#background/models/tagged-tuples">profile</a> assigning to each arrow out of its stage an extension of argument tuples at the arrow’s target. The profile is <a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">pinned</a> by at most <span class="math inline">\kappa</span> source points: two arrows with common word and target agreeing on the pin have the same extension. The profile is equivariant under the target symmetries, which bear the empty word, permute ordinary individuals and fix every marker. Transport is precomposition. Evaluate at the identity at stage 0.</p>
+<p>The objects are
+<a class="xref" data-xref="core-and-stages" href="../index.html#background/models/core-and-stages">stages</a>
+indexed by the integers. Here <span
+class="math inline">\kappa\ge2^{\aleph_0}</span>. At stage <span
+class="math inline">n</span> the points have a coordinate for each
+integer <span class="math inline">i</span>: an ordinary pool of size
+<span class="math inline">\kappa^+</span>, together with one
+<a class="xref" data-xref="markers-and-doublets" href="../index.html#background/models/markers-and-doublets">marker</a>
+<span class="math inline">*_i</span> just when <span
+class="math inline">i\le n</span>. Arrows act coordinatewise: at an
+unmarked target coordinate by any injection; at a marked one by an
+injection into the ordinary pool, or, when the source coordinate is also
+marked, by a permutation fixing the marker. Target symmetries permute
+each ordinary pool separately. The points are the individuals, and the
+coefficient is the arrow’s action on them. Every arrow carries a
+<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">coefficient</a>,
+relating the points of its source stage to those of its target as
+follows. An arrow <span class="math inline">n\to m</span> is an
+injection of individuals sending ordinary individuals to ordinary ones,
+such that a marker of the target is the image of nothing but the same
+marker. There is no further coefficient. Each arrow is also decorated by
+a word of a free monoid
+(<a class="xref" data-xref="words-and-coefficients" href="../index.html#background/models/words-and-coefficients">free
+words</a>) on an alphabet of <span
+class="math inline">\max(\aleph_0,|\Sigma|)</span> letters; composition
+composes coefficients and concatenates words. At a relational type an
+entity is a
+<a class="xref" data-xref="tagged-tuples" href="../index.html#background/models/tagged-tuples">profile</a>
+assigning to each arrow out of its stage an extension of argument tuples
+at the arrow’s target. The profile is
+<a class="xref" data-xref="pins-and-supports" href="../index.html#background/models/pins-and-supports">pinned</a>
+by at most <span class="math inline">\kappa</span> source points: two
+arrows with common word and target agreeing on the pin have the same
+extension. The profile is equivariant under the target symmetries, which
+bear the empty word, permute ordinary individuals and fix every marker.
+Transport is precomposition. Evaluate at the identity at stage 0.</p>
 <p>Σ is one propositional name, denoting top.</p>
-<p><em>A member of the group Translation-homogeneous integer stages, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p><em>A member of the group Translation-homogeneous integer stages,
+which supplies this definition with the record’s settings, and the
+arguments marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
 <h3 id="holds-no-pure-contingency.">Holds No Pure Contingency.</h3>
-<p>Simultaneous translation of stages and coordinate labels identifies the pure structures at every point. All the listed verdicts concern pure formulas on their unchanged domains and arrow actions. In particular the onto-range representatives still lift rigid subrelations, while admitting one new marker refutes inextensibility and Tame Rigidity.</p>
-<p><em>Address: <code>injective-integer-stages-sigma-top#pure-reduct</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-strong-actuality-boolean-completeness.">Holds □Strong Actuality, □Boolean Completeness.</h3>
-<p>All countably many source markers fit into one pin. Each arrow kind, word and target is a scalar atom; the kind preserving every current marker becomes one return kind or bottom. For each kind choose a representative bijective onto each local permitted range. Conjugating symmetries along it preserves the source markers, so unions of representative extensions of any current family have one common pin and give its least upper bound.</p>
-<p><em>Write-up: <a href="injective-integer-stages.html">injective-integer-stages</a>. Address: <code>injective-integer-stages-sigma-top#modal-and-boolean</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="fails-inextensible-comprehension-tame-rigidity-bf-type-t-relational-choice.">Fails Inextensible Comprehension, Tame Rigidity, BF (type t), Relational Choice.</h3>
-<p>At the coordinate about to gain a marker, ordinary individuals form a weakly rigid predicate. Any possible ordinary member can be realized without changing a tester’s pin. At the next stage the new point is missing. On a return its image lies in the extension, breaking weak inextensibility there. The same return defeats every inextensible coextension of the original coordinate. Roots cannot lift the proposition testing preservation of that new marker. A fresh transposition prevents selection from pairs of individuals.</p>
-<p><em>Write-up: <a href="injective-integer-stages.html">injective-integer-stages</a>. Address: <code>injective-integer-stages-sigma-top#comprehension-and-tameness</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t-arithmetic-necessitism-necessity-of-arithmetic.">Holds □Axiom of Infinity (type e), □Axiom of Infinity (type t), Arithmetic Necessitism, Necessity of Arithmetic.</h3>
-<p>The standard numeral denotations give an admitted inductive extension at each target and type. Each stage has infinite individual and proposition carriers. At Peano types the arithmetic is standard, with exactly the images of the same necessarily distinct numerals under the necessary Peano guard.</p>
-<p><em>Write-up: <a href="injective-integer-stages.html">injective-integer-stages</a>. Address: <code>injective-integer-stages-sigma-top#arithmetic</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="holds-atomicity-transversal-intensional-choice.">Holds □Atomicity, □Transversal, □Intensional Choice.</h3>
-<p>Each positive extension can be restricted to one orbit of a tuple and its marked source preimages, an atom by interpolation on joint pins. Supports of a current tuple set are closed under intersection, giving an equivariant representative for every coextension class. For a necessarily occupied profile, choose one target tuple per arrow kind. Additional source probes carry its ordinary support to every arrow of that kind. The number of kinds and the resulting common pin are at most the chosen support bound.</p>
-<p><em>Write-up: <a href="injective-integer-stages.html">injective-integer-stages</a>. Address: <code>injective-integer-stages-sigma-top#atomicity-and-selections</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
+<p>Simultaneous translation of stages and coordinate labels identifies
+the pure structures at every point. All the listed verdicts concern pure
+formulas on their unchanged domains and arrow actions. In particular the
+onto-range representatives still lift rigid subrelations, while
+admitting one new marker refutes inextensibility and Tame Rigidity.</p>
+<p><em>Address:
+<code>injective-integer-stages-sigma-top#pure-reduct</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-strong-actuality-boolean-completeness.">Holds □Strong
+Actuality, □Boolean Completeness.</h3>
+<p>All countably many source markers fit into one pin. Each arrow kind,
+word and target is a scalar atom; the kind preserving every current
+marker becomes one return kind or bottom. For each kind choose a
+representative bijective onto each local permitted range. Conjugating
+symmetries along it preserves the source markers, so unions of
+representative extensions of any current family have one common pin and
+give its least upper bound.</p>
+<p><em>Write-up: <a
+href="injective-integer-stages.html">injective-integer-stages</a>.
+Address:
+<code>injective-integer-stages-sigma-top#modal-and-boolean</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="fails-inextensible-comprehension-tame-rigidity-bf-type-t-relational-choice.">Fails
+Inextensible Comprehension, Tame Rigidity, BF (type t), Relational
+Choice.</h3>
+<p>At the coordinate about to gain a marker, ordinary individuals form a
+weakly rigid predicate. Any possible ordinary member can be realized
+without changing a tester’s pin. At the next stage the new point is
+missing. On a return its image lies in the extension, breaking weak
+inextensibility there. The same return defeats every inextensible
+coextension of the original coordinate. Roots cannot lift the
+proposition testing preservation of that new marker. A fresh
+transposition prevents selection from pairs of individuals.</p>
+<p><em>Write-up: <a
+href="injective-integer-stages.html">injective-integer-stages</a>.
+Address:
+<code>injective-integer-stages-sigma-top#comprehension-and-tameness</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3
+id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t-arithmetic-necessitism-necessity-of-arithmetic.">Holds
+□Axiom of Infinity (type e), □Axiom of Infinity (type t), Arithmetic
+Necessitism, Necessity of Arithmetic.</h3>
+<p>The standard numeral denotations give an admitted inductive extension
+at each target and type. Each stage has infinite individual and
+proposition carriers. At Peano types the arithmetic is standard, with
+exactly the images of the same necessarily distinct numerals under the
+necessary Peano guard.</p>
+<p><em>Write-up: <a
+href="injective-integer-stages.html">injective-integer-stages</a>.
+Address: <code>injective-integer-stages-sigma-top#arithmetic</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3 id="holds-atomicity-transversal-intensional-choice.">Holds
+□Atomicity, □Transversal, □Intensional Choice.</h3>
+<p>Each positive extension can be restricted to one orbit of a tuple and
+its marked source preimages, an atom by interpolation on joint pins.
+Supports of a current tuple set are closed under intersection, giving an
+equivariant representative for every coextension class. For a
+necessarily occupied profile, choose one target tuple per arrow kind.
+Additional source probes carry its ordinary support to every arrow of
+that kind. The number of kinds and the resulting common pin are at most
+the chosen support bound.</p>
+<p><em>Write-up: <a
+href="injective-integer-stages.html">injective-integer-stages</a>.
+Address:
+<code>injective-integer-stages-sigma-top#atomicity-and-selections</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
 <h3 id="holds-rigid-power.">Holds □Rigid Power.</h3>
-<p>At an arrow bijective onto the ranges permitted by its kind, every weakly rigid relation has as its extension the direct image of its actual extension. A symmetry-supported subset of the actual extension of a fully rigid relation again gives a fully rigid relation when defined by these extensions. For two successive representatives, their composite differs from an onto-range representative on the left by an injection of the ordinary pools fixing the combined parameter pin and all target markers. This injection acts by local interpolation with symmetries. Full rigidity makes it surjective on the larger representative extension, whence it is also surjective on the supported subset. A future rigid subrelation therefore lifts by taking its inverse image within the current bound at a representative. The proof applies at every stage.</p>
-<p><em>Write-up: <a href="injective-integer-stage-rigid-power.html">injective-integer-stage-rigid-power</a>. Address: <code>injective-integer-stages-sigma-top#rigid-power</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</em></p>
-<h3 id="fails-mathematical-possibilism.">Fails Mathematical Possibilism.</h3>
-<p>Every scalar is a union of injection kinds, invariant under source symmetries. Word events provide real codes; arbitrary current graphs on these and the pure ordinal thresholds are admitted. The resulting small complete atomless algebra cannot occur in an atomic scalar interval.</p>
-<p><em>Write-up: <a href="countable-bases-and-mathematical-possibilism.html">countable-bases-and-mathematical-possibilism</a>. Address: <code>injective-integer-stages-sigma-top#ordinal-benchmark-and-scalar-intervals</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-mathematical-possibilism.-1">Fails Mathematical Possibilism.</h3>
-<p>The word events and pure ordinal thresholds are invariant under every stage symmetry, admitting all the current comparisons for the small Cantor algebra. Every scalar is a union of injection kinds, so its nonzero interval contains an atom.</p>
-<p><em>Write-up: <a href="countable-bases-and-mathematical-possibilism.html">countable-bases-and-mathematical-possibilism</a>. Address: <code>injective-integer-stages-sigma-top#ordinal-benchmark-and-scalar-intervals-top</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-no-contingency-signature-σ-b-for-sentences-of-σ.">Holds No Contingency (signature Σ), B for sentences of Σ.</h3>
-<p>Each constant of Σ denotes what the closed pure term <span class="math inline">\top_\tau</span> of its type denotes, so a closed sentence of the language of Σ denotes what the pure sentence with <span class="math inline">\top_\tau</span> in place of each constant denotes; if true it is necessary by No Pure Contingency, which holds here. So No Contingency (signature Σ) holds, and B for sentences of Σ with it: a true Σ-sentence is necessary, hence necessarily possible.</p>
-<p><em>General argument <code>arguments/sigma-top-npc</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: The sole constant is propositional and denotes top. By Cian Dorr (observation); recorded by Claude Opus 5.5 (Anthropic), 2026-10-02.</em></p>
-<p><em>Revised 2026-10-03 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> The argument sigma-single-top, for Σ a single constant of type <span class="math inline">t</span> denoting <span class="math inline">\top</span>, stated for every interpretation of Σ by top elements, now that such interpretations have no individual constants. It replaces that argument and nc-sigma-homogeneous, which reached the same verdicts through an individual constant when the model’s automorphisms carry every individual to every other. With an individual constant and no such automorphisms the verdicts were unknown in 19 models, and nowhere did the individual constants settle a verdict differently.</p>
-<h3 id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails Witnessed Possibility, Separated Structure, Independence (signature Σ), Maximalism (signature Σ).</h3>
-<p>Let <span class="math inline">c\in\Sigma</span> have relational type <span class="math inline">\tau</span>, so <span class="math inline">c=\top_\tau</span> necessarily. Witnessed Possibility fails for the pure formula <span class="math inline">x\ne\top_\tau</span>, witnessed by <span class="math inline">\bot_\tau</span> but impossible of <span class="math inline">c</span>; Separated Structure fails since <span class="math inline">\lambda x\, .\,x</span> and <span class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span class="math inline">c</span> and differ; Independence (signature Σ) fails since <span class="math inline">c</span> denotes what the closed pure term <span class="math inline">\top_\tau</span> denotes; Distinctness Maximalism (signature Σ) fails since <span class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does not prove.</p>
-<p><em>General argument <code>arguments/sigma-top</code>. It requires that Every constant of Σ is relational, and each denotes the top element of its type. Here: The sole constant is propositional and denotes top. By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request, 2026-09-22.</em></p>
-<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s direction:</em> Moved from the group finite-support-one-object to the topic; it uses nothing about the model.</p>
+<p>At an arrow bijective onto the ranges permitted by its kind, every
+weakly rigid relation has as its extension the direct image of its
+actual extension. A symmetry-supported subset of the actual extension of
+a fully rigid relation again gives a fully rigid relation when defined
+by these extensions. For two successive representatives, their composite
+differs from an onto-range representative on the left by an injection of
+the ordinary pools fixing the combined parameter pin and all target
+markers. This injection acts by local interpolation with symmetries.
+Full rigidity makes it surjective on the larger representative
+extension, whence it is also surjective on the supported subset. A
+future rigid subrelation therefore lifts by taking its inverse image
+within the current bound at a representative. The proof applies at every
+stage.</p>
+<p><em>Write-up: <a
+href="injective-integer-stage-rigid-power.html">injective-integer-stage-rigid-power</a>.
+Address: <code>injective-integer-stages-sigma-top#rigid-power</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November
+2026.</em></p>
+<h3 id="fails-mathematical-possibilism.">Fails Mathematical
+Possibilism.</h3>
+<p>Every scalar is a union of injection kinds, invariant under source
+symmetries. Word events provide real codes; arbitrary current graphs on
+these and the pure ordinal thresholds are admitted. The resulting small
+complete atomless algebra cannot occur in an atomic scalar interval.</p>
+<p><em>Write-up: <a
+href="countable-bases-and-mathematical-possibilism.html">countable-bases-and-mathematical-possibilism</a>.
+Address:
+<code>injective-integer-stages-sigma-top#ordinal-benchmark-and-scalar-intervals</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-mathematical-possibilism.-1">Fails Mathematical
+Possibilism.</h3>
+<p>The word events and pure ordinal thresholds are invariant under every
+stage symmetry, admitting all the current comparisons for the small
+Cantor algebra. Every scalar is a union of injection kinds, so its
+nonzero interval contains an atom.</p>
+<p><em>Write-up: <a
+href="countable-bases-and-mathematical-possibilism.html">countable-bases-and-mathematical-possibilism</a>.
+Address:
+<code>injective-integer-stages-sigma-top#ordinal-benchmark-and-scalar-intervals-top</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-.3.">Fails .3.</h3>
+<p>Let <span class="math inline">h\in p\setminus q</span> and <span
+class="math inline">h^{\prime}\in q\setminus p</span>. Since <span
+class="math inline">p</span> is persistent, every world after <span
+class="math inline">h</span> is in <span class="math inline">p</span>,
+so <span class="math inline">\Box p\land\neg q</span> holds at <span
+class="math inline">h</span>; symmetrically <span
+class="math inline">\Box q\land\neg p</span> holds at <span
+class="math inline">h^{\prime}</span>. So <span
+class="math inline">\Diamond(\Box p\land\neg q)\land\Diamond(\Box
+q\land\neg p)</span> holds at the evaluation point, against .3. This is
+incomparable-dot-three without fullness: in a full model the sets of
+worlds after two incomparable arrows are such propositions, and in a
+restricted model it is enough that some persistent propositions cross,
+such as the sets of arrows identifying two given points.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-dot-three</code>. It requires that
+Two propositions <span class="math inline">p,q</span> at the evaluation
+object are persistent, <span class="math inline">h\in p</span> implying
+<span class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span> (and likewise for <span
+class="math inline">q</span>), and neither includes the other. Here: The
+two propositions of disjoint-persistent-propositions. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.3.-1">Fails □.3.</h3>
+<p>The argument crossing-persistent-dot-three at the identity of that
+object refutes .3 there; an arrow into it is a world at which .3
+fails.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-necessary-dot-three</code>. It
+requires that At some object reachable from the evaluation point, two
+persistent propositions neither of which includes the other, as in
+crossing-persistent-propositions. Here: At the evaluation object, as in
+crossing-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.">Fails .2.</h3>
+<p>At a world <span class="math inline">h</span> in <span
+class="math inline">p</span> every later world is in <span
+class="math inline">p</span>, so <span class="math inline">\Box p</span>
+holds there; at a world <span class="math inline">h^{\prime}</span> in
+<span class="math inline">q</span> every later world is in <span
+class="math inline">q</span> and so outside <span
+class="math inline">p</span>, so <span class="math inline">\Box\neg
+p</span> holds there. So <span class="math inline">\Diamond\Box
+p\land\Diamond\Box\neg p</span> holds at the evaluation point, against
+.2. This is undirected-dot-two without fullness: in a full model the
+sets of worlds after two arrows with no common later world are such
+propositions.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-dot-two</code>. It requires that Two
+nonempty propositions <span class="math inline">p,q</span> at the
+evaluation object are disjoint and persistent: <span
+class="math inline">h\in p</span> implies <span
+class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span>, and likewise for <span
+class="math inline">q</span>. Here: For distinct letters <span
+class="math inline">a,b</span>, the profiles, admitted since they depend
+only on the word, true at the arrows whose word ends in <span
+class="math inline">a</span>, and in <span class="math inline">b</span>;
+a later arrow’s word ends in the same letter. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.-1">Fails □.2.</h3>
+<p>The argument disjoint-persistent-dot-two at the identity of that
+object refutes .2 there; an arrow into it is a world at which .2
+fails.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-necessary-dot-two</code>. It
+requires that At some object reachable from the evaluation point, two
+nonempty disjoint persistent propositions, as in
+disjoint-persistent-propositions. Here: At the evaluation object, as in
+disjoint-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="holds-no-contingency-signature-σ-b-for-sentences-of-σ.">Holds No
+Contingency (signature Σ), B for sentences of Σ.</h3>
+<p>Each constant of Σ denotes what the closed pure term <span
+class="math inline">\top_\tau</span> of its type denotes, so a closed
+sentence of the language of Σ denotes what the pure sentence with <span
+class="math inline">\top_\tau</span> in place of each constant denotes;
+if true it is necessary by No Pure Contingency, which holds here. So No
+Contingency (signature Σ) holds, and B for sentences of Σ with it: a
+true Σ-sentence is necessary, hence necessarily possible.</p>
+<p><em>General argument <code>arguments/sigma-top-npc</code>. It
+requires that Every constant of Σ is relational, and each denotes the
+top element of its type. Here: The sole constant is propositional and
+denotes top. By Cian Dorr (observation); recorded by Claude Opus 5.5
+(Anthropic), 2026-10-02.</em></p>
+<p><em>Revised 2026-10-03 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> The argument sigma-single-top, for Σ a single constant
+of type <span class="math inline">t</span> denoting <span
+class="math inline">\top</span>, stated for every interpretation of Σ by
+top elements, now that such interpretations have no individual
+constants. It replaces that argument and nc-sigma-homogeneous, which
+reached the same verdicts through an individual constant when the
+model’s automorphisms carry every individual to every other. With an
+individual constant and no such automorphisms the verdicts were unknown
+in 19 models, and nowhere did the individual constants settle a verdict
+differently.</p>
+<h3
+id="fails-witnessed-possibility-separated-structure-independence-signature-σ-maximalism-signature-σ.">Fails
+Witnessed Possibility, Separated Structure, Independence (signature Σ),
+Maximalism (signature Σ).</h3>
+<p>Let <span class="math inline">c\in\Sigma</span> have relational type
+<span class="math inline">\tau</span>, so <span
+class="math inline">c=\top_\tau</span> necessarily. Witnessed
+Possibility fails for the pure formula <span
+class="math inline">x\ne\top_\tau</span>, witnessed by <span
+class="math inline">\bot_\tau</span> but impossible of <span
+class="math inline">c</span>; Separated Structure fails since <span
+class="math inline">\lambda x\, .\,x</span> and <span
+class="math inline">\lambda x\, .\,\top_\tau</span> agree on <span
+class="math inline">c</span> and differ; Independence (signature Σ)
+fails since <span class="math inline">c</span> denotes what the closed
+pure term <span class="math inline">\top_\tau</span> denotes;
+Distinctness Maximalism (signature Σ) fails since <span
+class="math inline">c=\top_\tau</span> is a true identity that C(Σ) does
+not prove.</p>
+<p><em>General argument <code>arguments/sigma-top</code>. It requires
+that Every constant of Σ is relational, and each denotes the top element
+of its type. Here: The sole constant is propositional and denotes top.
+By Claude Fable 5.1 (Anthropic), at Cian Dorr’s request,
+2026-09-22.</em></p>
+<p><em>Revised 2026-10-02 by Claude Opus 5.5 (Anthropic), at Cian Dorr’s
+direction:</em> Moved from the group finite-support-one-object to the
+topic; it uses nothing about the model.</p>
+<h3 id="fails-mckinsey.">Fails McKinsey.</h3>
+<p>Every world sees a <span class="math inline">p</span>-world and a
+<span class="math inline">\neg p</span>-world, so <span
+class="math inline">\Box\Diamond p\land\Box\Diamond\neg p</span> holds,
+against McKinsey. This is split-by-a-point-mckinsey for a split
+proposition of any kind.</p>
+<p><em>General argument
+<code>arguments/split-proposition-mckinsey</code>. It requires that Some
+proposition <span class="math inline">p</span> at the evaluation object
+is split: after every arrow out of the evaluation object there are a
+later arrow in <span class="math inline">p</span> and a later arrow
+outside it. Here: The profiles, admitted since they depend only on the
+word, true at the arrows whose word has even length: a later arrow can
+add one letter or two. By Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 2026-12-11.</em></p>
+<h3 id="fails-mckinsey.-1">Fails □McKinsey.</h3>
+<p>The argument split-proposition-mckinsey at the identity of that
+object refutes McKinsey there; an arrow into it is a world at which
+McKinsey fails.</p>
+<p><em>General argument
+<code>arguments/split-proposition-necessary-mckinsey</code>. It requires
+that At some object reachable from the evaluation point, some
+proposition is split, as in split-proposition. Here: At the evaluation
+object, as in split-proposition. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Dorr and Claude, 6 Oct</strong> — Claude Fable 5.1 at Cian Dorr’s direction, the old-and-new individuals model, 6 October 2026, with the corrected inextensibility argument by Claude Opus 5.5.</li>
-<li><strong>Integer stages and marked individuals</strong> — Integer-stage translation and free-word gluing in the integer-stages-paired-individuals-glued-constants construction; single-new-individual joins in the upper-point model.</li>
-<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026, the stagewise injection product and its joint verdicts.</li>
+<li><strong>Dorr and Claude, 6 Oct</strong> — Claude Fable 5.1 at Cian
+Dorr’s direction, the old-and-new individuals model, 6 October 2026,
+with the corrected inextensibility argument by Claude Opus 5.5.</li>
+<li><strong>Integer stages and marked individuals</strong> —
+Integer-stage translation and free-word gluing in the
+integer-stages-paired-individuals-glued-constants construction;
+single-new-individual joins in the upper-point model.</li>
+<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026, the stagewise injection
+product and its joint verdicts.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/injective-integer-stages.yaml</code>
+Record:
+<code>topics/classicism/models/injective-integer-stages.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Boolean Completeness does not imply Rigid Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27 pages. All page, proposition and lemma locators for this source refer to that draft. Parts of the draft were drafted with AI assistance; its mathematical claims are attributed to the author. — Definitions 15–18 and Proposition 20. Source pinning and target equivariance in symmetric action models.</li>
+<li><strong>Background: Boolean Completeness does not imply Rigid
+Comprehension.</strong> Dorr, Cian. Boolean Completeness does not imply
+Rigid Comprehension. Unpublished draft in progress, 30 July 2026, 27
+pages. All page, proposition and lemma locators for this source refer to
+that draft. Parts of the draft were drafted with AI assistance; its
+mathematical claims are attributed to the author. — Definitions 15–18
+and Proposition 20. Source pinning and target equivariance in symmetric
+action models.</li>
 </ul>
 </body></html>

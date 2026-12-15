@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026
   checked_by: []
   date: '2026-10-29'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, construction of 29 October 2026, in conversation with Claude Opus 5.5 (Anthropic).
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, draft of 30 July 2026, §3.1, p. 9 (Base
@@ -39,6 +39,18 @@ settings:
     [[symmetric-collapse-pair]], with a point added as in [[symmetric-two-object-all-maps]].
   sigma: top
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a surjection collapsing $\{0,1,2\}$ and nothing else is in $p\setminus q$, one collapsing $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At $W_0$, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    Every arrow out of $W_0$ leads to $k_0$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every arrow leads to $k_0$; out of $W_1$ every arrow leads back to its identity,
+    $!\circ c_n=1_{W_1}$.
+  split-by-a-point: >-
+    $a$ any point, $E$ the fixed pair: every world sees $k_0$, with value in the pair, and $k_2$,
+    with value outside it.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 3 December 2026, checking a survey's proposal:
   # with it the group derives full-continuum-everywhere, and the general argument
   # second-order-analysis-full-continuum applies.
@@ -108,6 +120,30 @@ meets:
     surjection: it is a collapser. There is one arrow into $W_1$. (B2) As for symmetric-collapse-pair: a
     permutation fixing $N\supseteq\{0,1\}$ pointwise preserves the pair and moves the finitely many points of
     $P\setminus N$ off $Q$.
+  no-real-number-structures-at-small-types: >-
+    At $W_1$ these types have finitely many entities: the arrows out of it are its identity and the
+    $c_n$, a symmetric proposition contains $c_n$ together with every $c_{g(n)}$, $g$ a symmetry of
+    $W_0$, there is one individual, and an entity of type $e^mt$ is determined by whether it contains
+    the one tuple tagged at the identity and by a set of orbits, under the symmetries of $W_0$, of
+    tuples $(\bar x,n)$ tagged at $c_n$, of which there are finitely many. At $W_0$ every entity is
+    symmetric and pinned down by a finite set, and Lemma 6 of the write-up analytic-necessitism-
+    instance-by-instance applies with $F_0=\{0,1\}$: let $F\supseteq\{0,1\}$ be finite and let a
+    proposition $p$, pinned down by $N$, be fixed by the symmetries fixing $F$ pointwise; it is then
+    pinned down by $g(N)$ for each such $g$. Arrows $k,k^{\prime}:W_0\to W_0$ agreeing on $F$ are both
+    permutations preserving the pair or both identify $0$ and $1$. Take $g$ with $g(N)\cap N\subseteq F$
+    and, in the first case, with $k^{\prime}(g(N\setminus F))$ disjoint from $k(N)$: in the first case
+    the two restrictions are jointly injective and extend to a permutation preserving the pair, in the
+    second a surjection agreeing with $k$ on $N$ and with $k^{\prime}$ on $g(N)$ is a collapser. So $p$
+    is pinned down by $F$ and, being symmetric, is one of finitely many. Likewise an entity of type
+    $e^mt$ fixed by them is pinned down by $F$, with its extension at $k$ invariant under the symmetries
+    fixing $k(F)$ pointwise; and the individuals fixed by them are the members of $F$.
+  orbit-sequences-of-propositions-within-reach: >-
+    At $W_0$, which is reachable from $W_1$: the propositions $E_n$ ($n\ge1$) that the arrow is constant
+    on $\{0,\dots,n\}$, a set including the pair, symmetric and pinned down by that set. Transport along
+    a symmetry $g$ carries being constant on $N$ to being constant on $g(N)$, and these differ for sets
+    $N\ne N^{\prime}$ including the pair, a collapser constant on $N$ and injective off it with other
+    values there being constant on no set not included in $N$. So $E_n$ and $E_m$ are in different
+    orbits for $n\ne m$.
 arguments:
 - id: barcan-at-root
   holds: [barcan-r]
@@ -180,6 +216,11 @@ notes: >-
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.ptBase
   meets:
+    split-by-a-point: Classicism.Meta.Intensional.SymIdeal.pt_split
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.pt_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.pt_crossing
+    directed-arrows: Classicism.Meta.Intensional.SymIdeal.pt_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.SymIdeal.pt_directed_everywhere
     finite-pinning: fun _ _ h => h
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.pt_infinitelyManyIndividuals
     transposable: Classicism.Meta.Intensional.SymIdeal.pt_transposable
@@ -187,3 +228,14 @@ lean:
     symmetry-group-pinned: Classicism.Meta.Intensional.SymIdeal.pt_symmetryGroupPinned
     actual-world-isolated: Classicism.Meta.Intensional.SymIdeal.pt_actualWorldIsolated
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.pt_hullConditions
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.ptBase)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.ptBase_actualityContingent'
+    independent-pair: 'Classicism.Meta.Intensional.R3.ptBase_independentPair'
+    # integration round 3 (12 December 2026)
+    irreversible-arrow: Classicism.Meta.Intensional.IntegrationR3.ptBase_irreversibleArrow
+    finitely-many-individuals-somewhere: Classicism.Meta.Intensional.IntegrationR3.ptBase_finitelyManyIndividualsSomewhere
+    infinitely-many-individuals-eventually-everywhere: Classicism.Meta.Intensional.IntegrationR3.pt_individualsEventuallyEverywhere
+    infinitely-many-propositions-eventually-everywhere: Classicism.Meta.Intensional.IntegrationR3.pt_propositionsEventuallyEverywhere
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere Classicism.Meta.Intensional.SymIdeal.ptBase

@@ -326,31 +326,314 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Free words with definable exits</h1></header><p>Possibility+ in the pure language and Witnessed Possibility hold together here. Maximalism for the signature fails even with a single propositional name. More generally, the same construction works for every signature containing a relational name or at least two individual names.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Free words with definable exits</h1></header><p>Possibility+ in the pure language and Witnessed Possibility hold
+together here. Maximalism for the signature fails even with a single
+propositional name. More generally, the same construction works for
+every signature containing a relational name or at least two individual
+names.</p>
 <h2 id="the-action">The action</h2>
-<p>Take a set of disjoint pure action models complete for C. Include any full finite models used below. Let <span class="math inline">o</span> be a new object with one individual <span class="math inline">*</span> and let its endomorphisms form the free monoid <span class="math inline">W</span> on <span class="math inline">\max(\aleph_0,|\Sigma|)</span> letters. They fix <span class="math inline">*</span>. For each word <span class="math inline">w</span>, each old object <span class="math inline">V</span> and each <span class="math inline">a\in D_e(V)</span> include an exit <span class="math inline">(w,V,a):o\to V</span>, sending <span class="math inline">*</span> to <span class="math inline">a</span>. Precomposition by a word <span class="math inline">v</span> gives <span class="math inline">(wv,V,a)</span>, and postcomposition by an old arrow <span class="math inline">k:V\to V&#39;</span> gives <span class="math inline">(w,V&#39;,ka)</span>. There are no arrows from old objects to <span class="math inline">o</span>. In addition take one special extensionalist sink <span class="math inline">K</span> in which the individual domain is infinite and the carrier at each type is countable. A countable elementary substructure of the many-sorted full extensional hierarchy over the naturals suffices. At each word <span class="math inline">w</span> give the source one independent entrance <span class="math inline">h_w</span> to <span class="math inline">K</span>, sending <span class="math inline">*</span> to one fixed individual, with <span class="math inline">h_w v=h_{wv}</span>.</p>
-<p>At a relational type <span class="math inline">\bar\sigma t</span>, a source entity has at each word <span class="math inline">w</span> an arbitrary actual extension <span class="math inline">E_w\subseteq\prod_iD_{\sigma_i}(o)</span> and a term <span class="math inline">u_w(z)</span> of its type in the pure language with one free individual marker. Its value at <span class="math inline">(w,V,a)</span> is the old entity <span class="math inline">u_w(a)</span>. Identify terms agreeing at all the old interpretations. They then agree after old continuations as well. At each <span class="math inline">h_w</span> give the relation an independent whole <span class="math inline">K</span>-value <span class="math inline">k_w</span>. An endomorphism <span class="math inline">v</span> acts by reading <span class="math inline">(E_{wv},u_{wv},k_{wv})_w</span>. At the identity use <span class="math inline">E_1</span> for application. This inductive definition on types includes propositions, whose extensions at the words are bits. It combines <a href="coalesced-definable-root.html">Dorr’s definable exits</a> with <a href="full-free-monoid-glued-constants.html">signature gluing on free words</a>.</p>
-<p>For a lambda abstract, compute each extension at the word from the body at the transported parameters and all current tuples. At an exit over <span class="math inline">w</span>, substitute the parameters’ terms <span class="math inline">u_w(z)</span> in the body, substituting <span class="math inline">z</span> for each individual parameter. Abstraction gives a term of the required type in that same one-marker language, uniformly at every old object and interpretation of the marker. At the independent entrance compute the abstract inside <span class="math inline">K</span>, using its whole parameter values. The old term calculation commutes with postcomposition. Induction on terms therefore gives the prescribed transports, including the modal and quantified clauses. Distinct entities differ on some extension at the word or on some old value, where the old action distinguishes them. This gives the Henkin action conditions for C.</p>
+<p>Take a set of disjoint pure action models complete for C. Include any
+full finite models used below. Let <span class="math inline">o</span> be
+a new object with one individual <span class="math inline">*</span> and
+let its endomorphisms form the free monoid <span
+class="math inline">W</span> on <span
+class="math inline">\max(\aleph_0,|\Sigma|)</span> letters. They fix
+<span class="math inline">*</span>. For each word <span
+class="math inline">w</span>, each old object <span
+class="math inline">V</span> and each <span class="math inline">a\in
+D_e(V)</span> include an exit <span class="math inline">(w,V,a):o\to
+V</span>, sending <span class="math inline">*</span> to <span
+class="math inline">a</span>. Precomposition by a word <span
+class="math inline">v</span> gives <span
+class="math inline">(wv,V,a)</span>, and postcomposition by an old arrow
+<span class="math inline">k:V\to V&#39;</span> gives <span
+class="math inline">(w,V&#39;,ka)</span>. There are no arrows from old
+objects to <span class="math inline">o</span>. In addition take one
+special extensionalist sink <span class="math inline">K</span> in which
+the individual domain is infinite and the carrier at each type is
+countable. A countable elementary substructure of the many-sorted full
+extensional hierarchy over the naturals suffices. At each word <span
+class="math inline">w</span> give the source one independent entrance
+<span class="math inline">h_w</span> to <span
+class="math inline">K</span>, sending <span class="math inline">*</span>
+to one fixed individual, with <span class="math inline">h_w
+v=h_{wv}</span>.</p>
+<p>At a relational type <span class="math inline">\bar\sigma t</span>, a
+source entity has at each word <span class="math inline">w</span> an
+arbitrary actual extension <span
+class="math inline">E_w\subseteq\prod_iD_{\sigma_i}(o)</span> and a term
+<span class="math inline">u_w(z)</span> of its type in the pure language
+with one free individual marker. Its value at <span
+class="math inline">(w,V,a)</span> is the old entity <span
+class="math inline">u_w(a)</span>. Identify terms agreeing at all the
+old interpretations. They then agree after old continuations as well. At
+each <span class="math inline">h_w</span> give the relation an
+independent whole <span class="math inline">K</span>-value <span
+class="math inline">k_w</span>. An endomorphism <span
+class="math inline">v</span> acts by reading <span
+class="math inline">(E_{wv},u_{wv},k_{wv})_w</span>. At the identity use
+<span class="math inline">E_1</span> for application. This inductive
+definition on types includes propositions, whose extensions at the words
+are bits. It combines <a href="coalesced-definable-root.html">Dorr’s
+definable exits</a> with <a
+href="full-free-monoid-glued-constants.html">signature gluing on free
+words</a>.</p>
+<p>For a lambda abstract, compute each extension at the word from the
+body at the transported parameters and all current tuples. At an exit
+over <span class="math inline">w</span>, substitute the parameters’
+terms <span class="math inline">u_w(z)</span> in the body, substituting
+<span class="math inline">z</span> for each individual parameter.
+Abstraction gives a term of the required type in that same one-marker
+language, uniformly at every old object and interpretation of the
+marker. At the independent entrance compute the abstract inside <span
+class="math inline">K</span>, using its whole parameter values. The old
+term calculation commutes with postcomposition. Induction on terms
+therefore gives the prescribed transports, including the modal and
+quantified clauses. Distinct entities differ on some extension at the
+word or on some old value, where the old action distinguishes them. This
+gives the Henkin action conditions for C.</p>
 <h2 id="the-two-positive-schemata">The two positive schemata</h2>
-<p>A consistent closed pure sentence is witnessed in an old component. For a one-individual pure matrix <span class="math inline">P(x)</span> consistent with C, choose <span class="math inline">V,a</span> witnessing it and take <span class="math inline">(1,V,a)</span>, which realizes <span class="math inline">P(*)</span>. An instance with at least two displayed individuals has a false distinctness antecedent. Thus Possibility+ (pure) holds.</p>
-<p>For each pure matrix with an actual witnessing tuple and each list of distinct matching signature constants, choose such a tuple and reserve a different letter <span class="math inline">v</span>. There are at most <span class="math inline">\max(\aleph_0,|\Sigma|)</span> requirements. For each corresponding relational name, copy the witness’s extension, its entire exit term and its <span class="math inline">K</span>-coordinate at <span class="math inline">w</span> to that name at <span class="math inline">wv</span>, for every <span class="math inline">w</span>. The sectors for distinct final letters are disjoint. Fill unused entries with empty extensions and bottom terms. The only source individual interprets every individual name. At <span class="math inline">v</span> the transported names now coincide as whole entities with the selected tuple. Since the matrix is pure, its truth at <span class="math inline">o</span> with that tuple gives its truth after <span class="math inline">v</span> with the named parameters. This proves Witnessed Possibility.</p>
+<p>A consistent closed pure sentence is witnessed in an old component.
+For a one-individual pure matrix <span class="math inline">P(x)</span>
+consistent with C, choose <span class="math inline">V,a</span>
+witnessing it and take <span class="math inline">(1,V,a)</span>, which
+realizes <span class="math inline">P(*)</span>. An instance with at
+least two displayed individuals has a false distinctness antecedent.
+Thus Possibility+ (pure) holds.</p>
+<p>For each pure matrix with an actual witnessing tuple and each list of
+distinct matching signature constants, choose such a tuple and reserve a
+different letter <span class="math inline">v</span>. There are at most
+<span class="math inline">\max(\aleph_0,|\Sigma|)</span> requirements.
+For each corresponding relational name, copy the witness’s extension,
+its entire exit term and its <span
+class="math inline">K</span>-coordinate at <span
+class="math inline">w</span> to that name at <span
+class="math inline">wv</span>, for every <span
+class="math inline">w</span>. The sectors for distinct final letters are
+disjoint. Fill unused entries with empty extensions and bottom terms.
+The only source individual interprets every individual name. At <span
+class="math inline">v</span> the transported names now coincide as whole
+entities with the selected tuple. Since the matrix is pure, its truth at
+<span class="math inline">o</span> with that tuple gives its truth after
+<span class="math inline">v</span> with the named parameters. This
+proves Witnessed Possibility.</p>
 <h2 id="failure-in-the-signature">Failure in the signature</h2>
-<p>Two different individual names always agree, including at every exit. Their disequality is C-consistent. With these two named positions, a pair of distinct individuals is possibly witnessed at an old object, so Possibly Witnessed Possibility also fails.</p>
-<p>For any relational name <span class="math inline">c^{\bar\sigma t}</span>, put <span class="math inline">U(c)=\forall\bar x\,c(\bar x)</span>, using <span class="math inline">c</span> itself in the propositional case. Write <span class="math inline">E_1^e</span> for having just one individual and use the single pure guard <span class="math display">G=\Box\mathrm{ND}_t\land\mathrm{Atomicity}_t\land\Box E_1^e.</span> The closed signature sentence <span class="math inline">G\land U(c)\land\Diamond\neg U(c)</span> is C-consistent. Use a full two-world S5 cluster with one individual, constant domains and all relational intensions. Interpret <span class="math inline">c</span> by the full extension at the first point and the empty extension at the second. The scalar algebra has four elements and all transports are bijective.</p>
-<p>At <span class="math inline">o</span> the proposition true only on the identity, with every exit value bottom, differs from bottom and becomes bottom after any exit. Thus <span class="math inline">G</span> is false at the endpoint of every word. At an exit <span class="math inline">(w,V,a)</span> satisfying <span class="math inline">G</span>, the name <span class="math inline">c</span> is given throughout that cone by <span class="math inline">u_w(a)</span>. Since there is necessarily exactly one individual, <span class="math inline">U(c)</span> there agrees throughout with the closed pure sentence <span class="math inline">\forall z^e\,U(u_w(z))</span>. Necessary ND at type <span class="math inline">t</span> gives necessary ND at all types. Together with Atomicity at <span class="math inline">t</span> it gives <a href="c5-and-atomicity-imply-no-pure-contingency.html">No Pure Contingency</a>. At <span class="math inline">K</span> the guard fails because its individual domain is infinite. Hence the displayed signature sentence holds at no exit. Its existential abstraction is nevertheless possible, by the same full S5 component. This proves failure of Maximalism for the signature and of Possibly Witnessed Possibility. The former also refutes its stronger Possibility+ schema using the empty displayed tuple.</p>
-<p>The signature restriction is sharp for the two implications in the opening paragraph. With only an individual name <span class="math inline">a</span>, pure Possibility+ gives signature Possibility+: abstract <span class="math inline">a</span>, if it occurs in the matrix, into one additional individual argument. The signature antecedent already supplies every distinctness required by pure Possibility+. Even ordinary pure Maximalism gives ordinary Maximalism for this signature. If <span class="math inline">P(a)</span> is consistent, choose a model and witness <span class="math inline">b</span> realizing the pure abstraction <span class="math inline">P(b)</span>. Prepend a singleton-individual object with an entrance sending its sole individual to <span class="math inline">b</span>; include all old continuations of this entrance. Give the new object arbitrary actual extensions and free whole target coordinates, as in the ordinary coalescence. This is a C-model of the pure sentence <span class="math inline">E_1^e\land\forall x^e\,\Diamond P(x)</span>. Pure Maximalism therefore reaches such a singleton in any model satisfying it. The actual name goes to its unique individual and then to a point realizing <span class="math inline">P(a)</span>. In the empty signature the two language versions coincide.</p>
-<h2 id="further-verdicts-at-the-source">Further verdicts at the source</h2>
-<p>An arbitrary current well-order or transversal is an allowed actual extension. For inextensible comprehension copy the given actual extension at the identity and make every other extension at the word and every exit value empty. At a proper arrow this relation becomes bottom. At the identity any tester necessarily true of its current members thus bounds the whole relation. The identity-only scalar truth is a strong atom, becoming bottom along every proper arrow. It also witnesses ND-necessity of any truth, since it never becomes possible again after a proper arrow. There is just one actual individual.</p>
-<p>The scalar algebra is the product <span class="math inline">(2\times B\times 2)^W</span>, where <span class="math inline">B</span> is the countable Lindenbaum Boolean algebra in the pure language with one individual marker. Indeed pointwise implication throughout every old exit is precisely the order in <span class="math inline">B</span>, and each word bit, term and special-sink bit can be chosen independently. In one <span class="math inline">B</span>-coordinate use the pairwise disjoint nonzero cells “the Fregean Axiom holds and there are exactly <span class="math inline">n+1</span> individuals”, for standard <span class="math inline">n</span>. Take zero at all the other coordinates. Distinct subfamilies with joins would give distinct elements of <span class="math inline">B</span> in this coordinate, since the complement of any omitted cell is an upper bound. So some subfamily has no join. It is admitted as an actual extension. Its injection into the standard Frege numerals at <span class="math inline">t</span> is an admitted current graph; the numerals differ by testing on finite sets of propositions. This refutes even Countable Boolean Completeness.</p>
-<p>Weak Rigid Comprehension fails. Include the full extensional one-world hierarchy on infinitely many individuals among the components, and fix a marker there. There are only countably many one-marker terms at the type of properties of individual Frege numbers. Choose a set <span class="math inline">S</span> of standard natural numbers outside the family of their traces on the numerals there. At the source take the actual extension consisting exactly of the numeral entities <span class="math inline">\bar n_e</span> with <span class="math inline">n\in S</span>. A weakly rigid coextension contains their images at the chosen exit by weak persistence. For each standard <span class="math inline">m\notin S</span>, the tester <span class="math inline">\lambda y\, .\, I^*_e\to y\ne\bar m_e</span> holds necessarily of every current member, since under the Peano guard distinct standard numerals differ. Weak inextensibility bounds the relation by this tester. Hence its exit descriptor has exactly the missing trace <span class="math inline">S</span>, an impossibility.</p>
-<p>For revised Mathematical Possibilism the <a href="coalesced-definable-root.html">finite ordinal thresholds</a> are pairwise distinct members of the actual inexact ordinal benchmark <span class="math inline">H</span>: each pair separates in an old extensional model of appropriate finite individual size. Current graphs give an injection of a countably infinite set into <span class="math inline">H</span>. All external current sets and graphs are admitted, and the independent word bits supply continuum many propositions. On a set of that size code the complete atomless Boolean algebra of regular open sets of Cantor space. Its carrier is revised-small. Indeed, if a subcarrier <span class="math inline">Y</span> exceeds <span class="math inline">H</span>, then <span class="math inline">Y</span> is uncountable. A countably infinite <span class="math inline">A\subset Y</span> is strictly smaller, but all its subsets are represented, so an exact power code for <span class="math inline">A</span> requires at least continuum many elements, at least <span class="math inline">|Y|</span>. No smaller subcarrier can code it.</p>
-<p>Every nonzero externally complete principal interval of <span class="math inline">(2\times B\times 2)^W</span> contains an atom. Such an interval is a product of principal factor intervals; its completeness gives completeness of each factor interval by taking subsets supported only in that factor. Any nonzero factor interval is either the two-element algebra or a nonzero countable complete Boolean algebra. An atomless one would contain a sequence of disjoint nonzero elements whose subfamilies have distinct joins, contradicting countability. An atom in a nonzero factor gives an atom in the product. The coded complete atomless algebra consequently has no representing principal interval. Full actual extensions ensure that external completeness and these order comparisons have their current mathematical meanings.</p>
+<p>Two different individual names always agree, including at every exit.
+Their disequality is C-consistent. With these two named positions, a
+pair of distinct individuals is possibly witnessed at an old object, so
+Possibly Witnessed Possibility also fails.</p>
+<p>For any relational name <span class="math inline">c^{\bar\sigma
+t}</span>, put <span class="math inline">U(c)=\forall\bar x\,c(\bar
+x)</span>, using <span class="math inline">c</span> itself in the
+propositional case. Write <span class="math inline">E_1^e</span> for
+having just one individual and use the single pure guard <span
+class="math display">G=\Box\mathrm{ND}_t\land\mathrm{Atomicity}_t\land\Box
+E_1^e.</span> The closed signature sentence <span
+class="math inline">G\land U(c)\land\Diamond\neg U(c)</span> is
+C-consistent. Use a full two-world S5 cluster with one individual,
+constant domains and all relational intensions. Interpret <span
+class="math inline">c</span> by the full extension at the first point
+and the empty extension at the second. The scalar algebra has four
+elements and all transports are bijective.</p>
+<p>At <span class="math inline">o</span> the proposition true only on
+the identity, with every exit value bottom, differs from bottom and
+becomes bottom after any exit. Thus <span class="math inline">G</span>
+is false at the endpoint of every word. At an exit <span
+class="math inline">(w,V,a)</span> satisfying <span
+class="math inline">G</span>, the name <span
+class="math inline">c</span> is given throughout that cone by <span
+class="math inline">u_w(a)</span>. Since there is necessarily exactly
+one individual, <span class="math inline">U(c)</span> there agrees
+throughout with the closed pure sentence <span
+class="math inline">\forall z^e\,U(u_w(z))</span>. Necessary ND at type
+<span class="math inline">t</span> gives necessary ND at all types.
+Together with Atomicity at <span class="math inline">t</span> it gives
+<a href="c5-and-atomicity-imply-no-pure-contingency.html">No Pure
+Contingency</a>. At <span class="math inline">K</span> the guard fails
+because its individual domain is infinite. Hence the displayed signature
+sentence holds at no exit. Its existential abstraction is nevertheless
+possible, by the same full S5 component. This proves failure of
+Maximalism for the signature and of Possibly Witnessed Possibility. The
+former also refutes its stronger Possibility+ schema using the empty
+displayed tuple.</p>
+<p>The signature restriction is sharp for the two implications in the
+opening paragraph. With only an individual name <span
+class="math inline">a</span>, pure Possibility+ gives signature
+Possibility+: abstract <span class="math inline">a</span>, if it occurs
+in the matrix, into one additional individual argument. The signature
+antecedent already supplies every distinctness required by pure
+Possibility+. Even ordinary pure Maximalism gives ordinary Maximalism
+for this signature. If <span class="math inline">P(a)</span> is
+consistent, choose a model and witness <span
+class="math inline">b</span> realizing the pure abstraction <span
+class="math inline">P(b)</span>. Prepend a singleton-individual object
+with an entrance sending its sole individual to <span
+class="math inline">b</span>; include all old continuations of this
+entrance. Give the new object arbitrary actual extensions and free whole
+target coordinates, as in the ordinary coalescence. This is a C-model of
+the pure sentence <span class="math inline">E_1^e\land\forall
+x^e\,\Diamond P(x)</span>. Pure Maximalism therefore reaches such a
+singleton in any model satisfying it. The actual name goes to its unique
+individual and then to a point realizing <span
+class="math inline">P(a)</span>. In the empty signature the two language
+versions coincide.</p>
+<h2 id="further-verdicts-at-the-source">Further verdicts at the
+source</h2>
+<p>An arbitrary current well-order or transversal is an allowed actual
+extension. For inextensible comprehension copy the given actual
+extension at the identity and make every other extension at the word and
+every exit value empty. At a proper arrow this relation becomes bottom.
+At the identity any tester necessarily true of its current members thus
+bounds the whole relation. The identity-only scalar truth is a strong
+atom, becoming bottom along every proper arrow. It also witnesses
+ND-necessity of any truth, since it never becomes possible again after a
+proper arrow. There is just one actual individual.</p>
+<p>The scalar algebra is the product <span class="math inline">(2\times
+B\times 2)^W</span>, where <span class="math inline">B</span> is the
+countable Lindenbaum Boolean algebra in the pure language with one
+individual marker. Indeed pointwise implication throughout every old
+exit is precisely the order in <span class="math inline">B</span>, and
+each word bit, term and special-sink bit can be chosen independently. In
+one <span class="math inline">B</span>-coordinate use the pairwise
+disjoint nonzero cells “the Fregean Axiom holds and there are exactly
+<span class="math inline">n+1</span> individuals”, for standard <span
+class="math inline">n</span>. Take zero at all the other coordinates.
+Distinct subfamilies with joins would give distinct elements of <span
+class="math inline">B</span> in this coordinate, since the complement of
+any omitted cell is an upper bound. So some subfamily has no join. It is
+admitted as an actual extension. Its injection into the standard Frege
+numerals at <span class="math inline">t</span> is an admitted current
+graph; the numerals differ by testing on finite sets of propositions.
+This refutes even Countable Boolean Completeness.</p>
+<p>Weak Rigid Comprehension fails. Include the full extensional
+one-world hierarchy on infinitely many individuals among the components,
+and fix a marker there. There are only countably many one-marker terms
+at the type of properties of individual Frege numbers. Choose a set
+<span class="math inline">S</span> of standard natural numbers outside
+the family of their traces on the numerals there. At the source take the
+actual extension consisting exactly of the numeral entities <span
+class="math inline">\bar n_e</span> with <span class="math inline">n\in
+S</span>. A weakly rigid coextension contains their images at the chosen
+exit by weak persistence. For each standard <span
+class="math inline">m\notin S</span>, the tester <span
+class="math inline">\lambda y\, .\, I^*_e\to y\ne\bar m_e</span> holds
+necessarily of every current member, since under the Peano guard
+distinct standard numerals differ. Weak inextensibility bounds the
+relation by this tester. Hence its exit descriptor has exactly the
+missing trace <span class="math inline">S</span>, an impossibility.</p>
+<p>For revised Mathematical Possibilism the <a
+href="coalesced-definable-root.html">finite ordinal thresholds</a> are
+pairwise distinct members of the actual inexact ordinal benchmark <span
+class="math inline">H</span>: each pair separates in an old extensional
+model of appropriate finite individual size. Current graphs give an
+injection of a countably infinite set into <span
+class="math inline">H</span>. All external current sets and graphs are
+admitted, and the independent word bits supply continuum many
+propositions. On a set of that size code the complete atomless Boolean
+algebra of regular open sets of Cantor space. Its carrier is
+revised-small. Indeed, if a subcarrier <span
+class="math inline">Y</span> exceeds <span class="math inline">H</span>,
+then <span class="math inline">Y</span> is uncountable. A countably
+infinite <span class="math inline">A\subset Y</span> is strictly
+smaller, but all its subsets are represented, so an exact power code for
+<span class="math inline">A</span> requires at least continuum many
+elements, at least <span class="math inline">|Y|</span>. No smaller
+subcarrier can code it.</p>
+<p>Every nonzero externally complete principal interval of <span
+class="math inline">(2\times B\times 2)^W</span> contains an atom. Such
+an interval is a product of principal factor intervals; its completeness
+gives completeness of each factor interval by taking subsets supported
+only in that factor. Any nonzero factor interval is either the
+two-element algebra or a nonzero countable complete Boolean algebra. An
+atomless one would contain a sequence of disjoint nonzero elements whose
+subfamilies have distinct joins, contradicting countability. An atom in
+a nonzero factor gives an atom in the product. The coded complete
+atomless algebra consequently has no representing principal interval.
+Full actual extensions ensure that external completeness and these order
+comparisons have their current mathematical meanings.</p>
 <h2 id="the-two-power-principles">The two power principles</h2>
-<p>Let <span class="math inline">A</span> be the set of source unary individual predicates with bottom as their ordinary exit term at every word. Their extensions at the words and independent <span class="math inline">K</span>-coordinates are unrestricted. Every word shift maps <span class="math inline">A</span> onto <span class="math inline">A</span>, every ordinary exit maps it to the singleton containing bottom, and every special entrance maps it onto <span class="math inline">D_{et}(K)</span>. Let <span class="math inline">U\subset A</span> consist of countably many different predicates, each true just at one letter on the sole individual, with bottom at every exit. Their image at each exit is the singleton containing bottom. The relation <span class="math inline">R_U</span> with exactly the direct images of <span class="math inline">U</span> at every arrow is admitted. It has arbitrary allowed extensions at words, the common bottom haecceity as ordinary exit term, and this same haecceity at each independent entrance. Exact direct images along all arrows, including old continuations, imply rigidity by composition.</p>
-<p>Write <span class="math inline">h=h_1</span> and fix a letter <span class="math inline">d</span>. Choose a nonempty external subset <span class="math inline">V\subset D_{et}(K)</span> that no current <span class="math inline">K</span>-predicate represents. There are countably many <span class="math inline">K</span>-predicates and infinitely many unary individual predicates. Choose an external surjection <span class="math inline">\beta:A\to D_{et}(K)</span> sending <span class="math inline">U</span> onto <span class="math inline">V</span>. The independent word bits leave at least continuum many members of <span class="math inline">A</span> outside <span class="math inline">U</span>. Set <span class="math display">D=\{a\in A:h a=\beta(d a)\}.</span> Every nonempty word has image <span class="math inline">A</span> on <span class="math inline">D</span>: prescribe the profiles on that final-word sector, then choose the independent <span class="math inline">h</span> coordinate after fixing <span class="math inline">da</span>. At any ordinary exit the image is the singleton containing bottom. At <span class="math inline">h</span> the image is all of <span class="math inline">D_{et}(K)</span> by surjectivity of <span class="math inline">d</span> on <span class="math inline">A</span> and of <span class="math inline">\beta</span>. At every other special entrance arbitrarily prescribe its entry and then fill <span class="math inline">h</span>. Thus the exact-image relation <span class="math inline">R_D</span> is admitted and rigid, using the bottom haecceity at the ordinary exits and top at special entrances. At the word <span class="math inline">d</span>, <span class="math inline">R_U\le dR_D</span>: every later word image of <span class="math inline">U</span> belongs to <span class="math inline">A</span>, and every later exit respects the indicated bounds.</p>
-<p>For a weakly rigid source subrelation <span class="math inline">Z\le R_D</span> let <span class="math inline">E\subseteq D</span> be its actual extension. At the word <span class="math inline">d</span> and the entrance <span class="math inline">h</span>, weak persistence includes the direct images of <span class="math inline">E</span>. For the reverse inclusions, a tester omitting any one tuple outside that image just at the indicated address, full everywhere else, holds necessarily of every current member. The omitted singleton at <span class="math inline">h</span> has a complement in <span class="math inline">K</span>. Weak inextensibility therefore forces exact images at these two addresses. If <span class="math inline">dZ=R_U</span> then <span class="math inline">d[E]=U</span> and <span class="math inline">h[E]=\beta[U]=V</span>, which the admitted <span class="math inline">K</span>-value of <span class="math inline">Z</span> cannot represent. In the tester for the power property omit only <span class="math inline">R_U</span> at word <span class="math inline">d</span>, using full extensions and full exit values everywhere else. It holds necessarily of every actual weakly rigid subrelation of <span class="math inline">R_D</span>, hence also of every rigid one. Yet <span class="math inline">R_U</span> is a rigid subrelation of <span class="math inline">dR_D</span> at <span class="math inline">d</span>. This refutes weak inextensibility for each of the two powers, and so refutes both Rigid Power and Weakly Rigid Power. The use of a separate restricted coordinate adapts the <a href="free-words-over-disagreeing-arithmetics.html">free-word power obstruction</a>.</p>
+<p>Let <span class="math inline">A</span> be the set of source unary
+individual predicates with bottom as their ordinary exit term at every
+word. Their extensions at the words and independent <span
+class="math inline">K</span>-coordinates are unrestricted. Every word
+shift maps <span class="math inline">A</span> onto <span
+class="math inline">A</span>, every ordinary exit maps it to the
+singleton containing bottom, and every special entrance maps it onto
+<span class="math inline">D_{et}(K)</span>. Let <span
+class="math inline">U\subset A</span> consist of countably many
+different predicates, each true just at one letter on the sole
+individual, with bottom at every exit. Their image at each exit is the
+singleton containing bottom. The relation <span
+class="math inline">R_U</span> with exactly the direct images of <span
+class="math inline">U</span> at every arrow is admitted. It has
+arbitrary allowed extensions at words, the common bottom haecceity as
+ordinary exit term, and this same haecceity at each independent
+entrance. Exact direct images along all arrows, including old
+continuations, imply rigidity by composition.</p>
+<p>Write <span class="math inline">h=h_1</span> and fix a letter <span
+class="math inline">d</span>. Choose a nonempty external subset <span
+class="math inline">V\subset D_{et}(K)</span> that no current <span
+class="math inline">K</span>-predicate represents. There are countably
+many <span class="math inline">K</span>-predicates and infinitely many
+unary individual predicates. Choose an external surjection <span
+class="math inline">\beta:A\to D_{et}(K)</span> sending <span
+class="math inline">U</span> onto <span class="math inline">V</span>.
+The independent word bits leave at least continuum many members of <span
+class="math inline">A</span> outside <span class="math inline">U</span>.
+Set <span class="math display">D=\{a\in A:h a=\beta(d a)\}.</span> Every
+nonempty word has image <span class="math inline">A</span> on <span
+class="math inline">D</span>: prescribe the profiles on that final-word
+sector, then choose the independent <span class="math inline">h</span>
+coordinate after fixing <span class="math inline">da</span>. At any
+ordinary exit the image is the singleton containing bottom. At <span
+class="math inline">h</span> the image is all of <span
+class="math inline">D_{et}(K)</span> by surjectivity of <span
+class="math inline">d</span> on <span class="math inline">A</span> and
+of <span class="math inline">\beta</span>. At every other special
+entrance arbitrarily prescribe its entry and then fill <span
+class="math inline">h</span>. Thus the exact-image relation <span
+class="math inline">R_D</span> is admitted and rigid, using the bottom
+haecceity at the ordinary exits and top at special entrances. At the
+word <span class="math inline">d</span>, <span
+class="math inline">R_U\le dR_D</span>: every later word image of <span
+class="math inline">U</span> belongs to <span
+class="math inline">A</span>, and every later exit respects the
+indicated bounds.</p>
+<p>For a weakly rigid source subrelation <span class="math inline">Z\le
+R_D</span> let <span class="math inline">E\subseteq D</span> be its
+actual extension. At the word <span class="math inline">d</span> and the
+entrance <span class="math inline">h</span>, weak persistence includes
+the direct images of <span class="math inline">E</span>. For the reverse
+inclusions, a tester omitting any one tuple outside that image just at
+the indicated address, full everywhere else, holds necessarily of every
+current member. The omitted singleton at <span
+class="math inline">h</span> has a complement in <span
+class="math inline">K</span>. Weak inextensibility therefore forces
+exact images at these two addresses. If <span
+class="math inline">dZ=R_U</span> then <span
+class="math inline">d[E]=U</span> and <span
+class="math inline">h[E]=\beta[U]=V</span>, which the admitted <span
+class="math inline">K</span>-value of <span class="math inline">Z</span>
+cannot represent. In the tester for the power property omit only <span
+class="math inline">R_U</span> at word <span
+class="math inline">d</span>, using full extensions and full exit values
+everywhere else. It holds necessarily of every actual weakly rigid
+subrelation of <span class="math inline">R_D</span>, hence also of every
+rigid one. Yet <span class="math inline">R_U</span> is a rigid
+subrelation of <span class="math inline">dR_D</span> at <span
+class="math inline">d</span>. This refutes weak inextensibility for each
+of the two powers, and so refutes both Rigid Power and Weakly Rigid
+Power. The use of a separate restricted coordinate adapts the <a
+href="free-words-over-disagreeing-arithmetics.html">free-word power
+obstruction</a>.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix E, Definition E.2, pp. 80–83</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix E, Definition E.2, pp. 80–83</li>
 </ul>
 </body></html>

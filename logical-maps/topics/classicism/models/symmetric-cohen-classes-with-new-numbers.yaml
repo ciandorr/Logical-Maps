@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex agents independently reviewed the model, the support and forcing arguments and the failure of weak inextensibility, 27 November 2026.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, original construction and verification, 27 November 2026.
 source_names:
@@ -53,7 +53,7 @@ arguments:
     The successor's number given by the sequence of these numerals fails the tester.
 - id: atomlessness
   holds: [necessary-atomlessness]
-  fails: [boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [boolean-completeness-t, countable-boolean-completeness-t]
   choice: uses
   writeup: symmetric-cohen-classes-with-new-numbers
   text: >-
@@ -115,7 +115,7 @@ arguments:
 - id: supported-relations
   when: {individuals: labels}
   holds: [necessary-atomlessness]
-  fails: [boolean-completeness-t, countable-boolean-completeness-r, plenitude-r,
+  fails: [boolean-completeness-t, countable-boolean-completeness-t, plenitude-r,
     weak-rigid-comprehension-r, relational-choice-r]
   choice: uses
   writeup: symmetric-cohen-classes-with-new-numbers
@@ -126,3 +126,91 @@ arguments:
     Comprehension by comparison with ground top values. A supported selection of a
     distinct class mate for every label code contradicts a within-class swap. The
     constructions use the same sorts and numerals as in the singleton case.
+- id: source-loops-guard
+  fails: [finite-inextensibility-r]
+  choice: uses
+  by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-10'
+  text: >-
+    Let $s$ be the source proposition with actual value top and germ bottom. The source loops fix it
+    and the entrance sends it to the bottom proposition of the ultrapower, so it is true exactly at
+    the source's loops. It is what the closed sentence saying that $\mathbb N_t$ is not weakly
+    inextensible denotes: that sentence is true at the source by the tester for the new Frege number,
+    and false in the auxiliary model, where the numerals are fixed by the permutations, hence false at
+    the ultrapower by Łoś. The property $\lambda p\, .\,s$ of propositions is coextensive with
+    $\lambda p\, .\,\top$ at the source, so it is not finite, by the Axiom of Infinity at $t$. It is
+    weakly inextensible at the source. Let $X$, with actual extension $d$, necessarily hold of every
+    source proposition $p$. Then $g(d(p))$ belongs to the generic filter for every finite permutation
+    $g$, so $d(p)$ is top, since some permutation moves any nonzero value into the filter. So $X$
+    holds of every source proposition at every loop, and after the entrance $\lambda p\, .\,s$ holds
+    of nothing. So $\lambda p\, .\,s\le X$. It is inextensible as well. The loops fix it, so it is
+    weakly inextensible at each of them. After the entrance, from which nothing returns to the
+    source, it is necessarily empty, and a necessarily empty relation is weakly inextensible. So
+    Finite Inextensibility fails, and with it Finite Weak Inextensibility. The individuals play no
+    part.
+- id: sink-finite-rigidity
+  fails: [necessary-finite-rigidity-r]
+  choice: uses
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026
+  date: '2026-12-12'
+  text: >-
+    Finite Rigidity fails in the auxiliary model $E$, and so at the sink, which is accessible from the
+    source. In $E$ the arrows are the group $G$ of finite permutations, an entity of type $\tau t$ is a
+    ground finitely supported function to $B$, identity is crisp, and $\Box p$ holds just when $p=1$.
+    Call an entity *invariant* if every permutation fixes it. For a finite set $S$ of propositions the
+    disjunction $D_S$ of their haecceities has crisp values and extension exactly $S$; a permutation
+    carries it to $D_{gS}$, with $|gS|=|S|$. For a set $A$ of positive integers let $Y_A$ be the function
+    on entities of type $tt$ with value $1$ at the $D_S$ with $|S|\in A$ and $0$ elsewhere: it is
+    invariant (supported by $\varnothing$), so in $E_{(tt)t}$, and the $Y_A$ are pairwise distinct, $B$
+    being infinite. Let $C\in E_{((tt)t)t}$ have value $1$ at the invariant entities of type $(tt)t$ and
+    $0$ elsewhere; it is invariant, and its extension is the set of invariant entities, among them every
+    $Y_A$. $C$ is rigid: its values are crisp and invariant, so it holds of the same entities at every
+    world (each $g\cdot X$ with $X$ invariant is $X$), and a tester $Z$ with $\Box ZX$ for each current
+    member $X$ has $Z(X)=1$ for each of them, which gives $\Box\forall X\, .\,CX\to ZX$. Its extension is
+    infinite, while the Frege numbers of $E$ are standard (argument new-frege-number) and a standard
+    numeral counts only a finite crisp extension; so $C$ is not [[finite-relations|finite]], and Finite
+    Rigidity, a closed pure sentence at type $((tt)t)t$, fails in $E$. The sink is the external ultrapower
+    of $E$ with the same pure theory (Łoś), so Finite Rigidity fails there, and since the sink is reached
+    from the source by the arrows $h\pi$, □Finite Rigidity fails at the source. The individuals play no
+    part. Whether Finite Rigidity itself holds at the source is open: the analogue of $C$ there is not
+    inextensible, since a source tester whose germ is that of $C$ minus one $Y_{A_n}$ at the $n$th
+    coordinate, for distinct $A_n$, holds necessarily of each current member but not of the new member
+    $[Y_{A_n}]$ at the sink.
+- id: class-bit-orbit
+  fails: [finite-rigidity-r]
+  choice: uses
+  by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 12 December 2026
+  date: '2026-12-12'
+  writeup: symmetric-cohen-classes-with-new-numbers
+  text: >-
+    Finite Rigidity fails at the source itself, at type $tt$. For a label $l$ let $b_l\in B$ be the value
+    of "the real of the class of $l$ has first bit one", and $u_l$ the source proposition with actual
+    value $b_l$ and the germ of the constant sequence $b_l$; the $b_l$ are pairwise distinct, a finite
+    permutation $g$ sends $b_l$ to $b_{gl}$, and $\pi u_l=[b_l]_V$. Let $F$ be the source property of
+    propositions with actual extension $1$ at each $u_l$ and $0$ elsewhere, and germ the constant
+    sequence of the auxiliary property $O$ that is $1$ at each $b_l$ and $0$ elsewhere. Both are fixed
+    by every permutation, so $F$ is a source entity, fixed by the source loops, and $\pi F=[O]_V$ is
+    fixed by the sink loops. Its actual instances are the $u_l$, infinitely many, and no numeral counts
+    them (argument new-frege-number), so $F$ is not [[finite-relations|finite]]. *Persistent:* at a
+    loop $g$ the instances of $F$ are again the $u_l$, and $gu_l=u_{gl}$; after an arrow $h\pi g$ the
+    value of $F$ at the image of $u_l$ is $1$. At the sink, an instance of $[O]_V$ is a class
+    $[b_{l(n)}]_V$, and every sink loop sends it to another such class. *Testers at the source:* let
+    $Z$, with actual extension $z$ and germ the ground sequence $(w_n)$ supported as a sequence by the
+    finite set $S$, necessarily hold of every $u_l$. At the loops $g(z(u_l))$ is in the generic filter
+    for every $g$, so $z(u_l)=1$, some permutation moving any nonzero value into the filter. At the
+    sink, $h_n(w_n(b_l))$ is in the filter for $V$-most $n$, for every sequence of permutations
+    $(h_n)$, so $A_l:=\{n:w_n(b_l)=1\}\in V$ (the set is in the ground, and off it the $h_n$ can move
+    the complement into the filter). A permutation fixing $S$ fixes each $w_n$ and carries $b_l$ to
+    $b_{l'}$ for any two labels $l,l'$ outside $S$, so $A_l$ is the same set for all $l\notin S$. With
+    the finitely many $A_l$, $l\in S$, this gives one set $A\in V$ on which $w_n(b_l)=1$ for every
+    label $l$ at once. So $Z$ holds, with value $1$, of every instance of $F$ at every loop, and of
+    every class $[b_{l(n)}]_V$ after every arrow to the sink, whatever the labels $l(n)$: $F\le Z$.
+    The diagonal classes $[b_{l(n)}]_V$ are new instances at the sink, but a supported sequence cannot
+    leave them out one index at a time, as the tester of new-frege-number does for the numerals, which
+    every permutation fixes. *Testers at the sink:* a tester there is a class $[w_n]_V$ of auxiliary
+    entities with any supports; it necessarily holds of every $[b_{l(n)}]_V$, so for $V$-most $n$,
+    $w_n(b_l)=1$ for every $l$ (otherwise choose $l(n)$ where this fails, and permutations moving the
+    complements into the filter), and then $[O]_V\le[w_n]_V$. So $F$ is weakly inextensible at the
+    source, at each of its loops and at every point of the sink: $F$ is rigid and not finite. The
+    individuals play no part, so this holds in both variants. The same $F$ refutes Finite Weak
+    Rigidity (derived). Contrast argument sink-finite-rigidity, which left the source open.

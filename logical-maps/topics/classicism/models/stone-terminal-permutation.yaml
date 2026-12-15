@@ -27,4 +27,33 @@ definition: >-
 purpose: >-
   Varies [[stone-terminal-maximalist]] to get necessary Tame Rigidity, Rigid Power and Weakly Rigid Power, with
   necessary Barcan and every atom strong, beside revised Mathematical Possibilism.
-arguments: []
+meets:
+  dead-end-arrow: >-
+    Any entrance to a terminal, its target having only its identity.
+  disjoint-persistent-propositions: >-
+    For a nontrivial clopen set $U$ of terminals, the root propositions false at the root and at the component, with terminal section $U$, and $X\setminus U$: entrances to terminals are dead ends.
+  disjoint-persistent-propositions-somewhere: >-
+    At the root, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At the root, as in crossing-persistent-propositions.
+arguments:
+- id: permutation-cluster-after-root
+  holds: [necessary-irrecoverability]
+  fails: [grz, necessary-mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-11'
+  text: >-
+    The worlds after the root are the root, the entrances to the terminals, each seeing only itself, and
+    the arrows into the component, whose arrows are permutations, so that its worlds form a cluster;
+    nothing returns to the root. In the component a proposition true at the identity and false elsewhere,
+    such as the permutations fixing $0$, refutes Grz and McKinsey, which therefore fail at the entrance to
+    it, and □McKinsey fails. Let $p$ be true at the root, have that proposition as its whole value at the
+    component, and be false at the terminals: every $p$-world after the root sees a $\neg p$-world of the
+    cluster followed by a $p$-world, so Grz fails at the root. Irrecoverability holds at the root: if $p$
+    holds in the component, a $p$-world there witnesses it, every later world seeing it back; if not but
+    at a terminal, that terminal does; otherwise the root does, after which no $\neg p$-world is followed by
+    a $p$-world. In the component every world sees every other, so Irrecoverability holds there, and
+    trivially at the terminals; so it is necessary.

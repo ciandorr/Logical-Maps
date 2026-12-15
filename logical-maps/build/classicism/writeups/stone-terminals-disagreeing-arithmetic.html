@@ -327,87 +327,480 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Stone terminals with infinite individuals and three countable Zermelo components, one believing Zermelo set theory inconsistent and two split on CH</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independent mathematical reviews of the construction and verdicts.
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi,
+independent mathematical reviews of the construction and verdicts.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>□Boolean Completeness (type t).</strong> Necessarily, every property of propositions has a greatest lower bound.</li>
-<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.</li>
-<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a relation that is necessarily a well-order of it.</li>
-<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>□Inextensible Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with an inextensible one.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>□Rigid Rigidity.</strong> Necessarily, being rigid is a rigid property of relations, including propositions.</li>
-<li><strong>□Weakly Rigid Weak Rigidity.</strong> Necessarily, being weakly rigid is a weakly rigid property of relations, including propositions.</li>
-<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth is ND-necessary. In C this is the identity <span class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
-<li><strong>¬ Countable Boolean Completeness.</strong> Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type <span class="math inline">\sigma</span> when it injects into the finite cardinalities of properties of type <span class="math inline">\sigma</span>; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for every natural number there could be at least that many propositions.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is an atom.</li>
-<li><strong>¬ Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Second-Order Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to <span class="math inline">n</span>: rigid properties of rigid relations among the structure’s numbers and reals that necessarily represent every relation on them. One sentence for each type <span class="math inline">\sigma</span> and each <span class="math inline">n\ge1</span>.</li>
-<li><strong>¬ Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Necessity of Analysis.</strong> Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each first-order analytical sentence.</li>
-<li><strong>¬ Non-contingency of the Continuum Hypothesis.</strong> Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>¬ B for pure sentences.</strong> The B instance for every closed sentence in the pure language.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>□Boolean Completeness (type t).</strong> Necessarily, every
+property of propositions has a greatest lower bound.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>□BF.</strong> Necessarily, the Barcan Formula holds at every
+type. The predicate formulation closes the formula schema using lambda
+abstraction.</li>
+<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a
+relation that is necessarily a well-order of it.</li>
+<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid
+relation, including a proposition, is rigid.</li>
+<li><strong>□Inextensible Comprehension.</strong> Necessarily, every
+relation, including a proposition, is coextensive with an inextensible
+one.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each
+relational type, every atom is a strong atom: it necessarily entails
+every entity of the type or its negation.</li>
+<li><strong>□Rigid Rigidity.</strong> Necessarily, being rigid is a
+rigid property of relations, including propositions.</li>
+<li><strong>□Weakly Rigid Weak Rigidity.</strong> Necessarily, being
+weakly rigid is a weakly rigid property of relations, including
+propositions.</li>
+<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth
+is ND-necessary. In C this is the identity <span
+class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
+<li><strong>McKinsey.</strong> The McKinsey axiom: whatever is
+necessarily possible is possibly necessary.</li>
+<li><strong>□McKinsey.</strong> Necessarily, whatever is necessarily
+possible is possibly necessary.</li>
+<li><strong>Grz.</strong> The Grzegorczyk axiom: every truth could be
+true and necessarily impossible if false.</li>
+<li><strong>□Grz.</strong> Necessarily, every truth could be true and
+necessarily impossible if false.</li>
+<li><strong>¬ Countable Boolean Completeness.</strong> Every countable
+property of entities of a relational type has a least upper bound in
+that type, where a property is countable relative to a type <span
+class="math inline">\sigma</span> when it injects into the finite
+cardinalities of properties of type <span
+class="math inline">\sigma</span>; one instance for each <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
+every natural number there could be at least that many
+propositions.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Second-Order Analytic Necessitism.</strong> If there could
+be a real number structure, there is a rigid one, necessarily a real
+number structure, together with represented powers of every arity up to
+<span class="math inline">n</span>: rigid properties of rigid relations
+among the structure’s numbers and reals that necessarily represent every
+relation on them. One sentence for each type <span
+class="math inline">\sigma</span> and each <span
+class="math inline">n\ge1</span>.</li>
+<li><strong>¬ Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Arithmetic Necessitism.</strong> Given that necessarily
+zero is not a successor and successor is injective on numbers, the
+numbers at <span class="math inline">\sigma</span> form a rigid
+property. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Necessity of Analysis.</strong> Every first-order
+analytical sentence is either true in every real number structure in
+every possible world or false in every real number structure in every
+possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each first-order analytical
+sentence.</li>
+<li><strong>¬ Non-contingency of the Continuum Hypothesis.</strong>
+Either necessarily every real number structure satisfies the continuum
+hypothesis, or necessarily every real number structure falsifies it:
+that every subproperty of the continuum either injects into the natural
+numbers or is in bijection with the continuum. One sentence for each
+type <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly
+rigid, so is the property of being a weakly rigid relation that entails
+it.</li>
+<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the
+property of being a rigid relation that entails it.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
+<li><strong>¬ .3.</strong> The axiom .3: of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ □.3.</strong> Necessarily, of any two propositions,
+necessarily the first is false unless settled true, or necessarily the
+second is.</li>
+<li><strong>¬ .2.</strong> The Geach axiom, or .2: whatever is possibly
+necessary is necessarily possible.</li>
+<li><strong>¬ □.2.</strong> Necessarily, whatever is possibly necessary
+is necessarily possible.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Add a <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a> in front of the old components and of a <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">Stone catalogue</a>: for each ultrafilter of a Boolean algebra, usually a product of complete Boolean algebras, one <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a> to a full one-world <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminal</a> (unless the catalogue says otherwise). The algebra is the product of representatives of all the nontrivial complete Boolean algebras of size below a strong limit μ, chosen after the old components, individual carrier and root loops are fixed, as in the construction proof. Each terminal has the full type hierarchy over the naturals. A root individual is a tuple of one natural and one individual of each old component, and each entrance projects it to its coordinate. Add three isolated one-world classical Henkin components, the hierarchies computed over the internal naturals of countable models of Zermelo set theory with Choice. One model believes that this set theory proves a contradiction. Two other models disagree on structural CH. Only the identity loop is present. Its extension is unrestricted. At each relational type a root entity consists of its extensions at the root loops, a whole value at each old component, and whole values at the terminals forming a locally constant section, all chosen independently. Interpret each relational name by top. Evaluate at the identity of the root.</p>
-<p><em>A member of the group Roots with Stone catalogues of terminals, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Add a
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">root</a>
+in front of the old components and of a
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">Stone
+catalogue</a>: for each ultrafilter of a Boolean algebra, usually a
+product of complete Boolean algebras, one
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>
+to a full one-world
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminal</a>
+(unless the catalogue says otherwise). The algebra is the product of
+representatives of all the nontrivial complete Boolean algebras of size
+below a strong limit μ, chosen after the old components, individual
+carrier and root loops are fixed, as in the construction proof. Each
+terminal has the full type hierarchy over the naturals. A root
+individual is a tuple of one natural and one individual of each old
+component, and each entrance projects it to its coordinate. Add three
+isolated one-world classical Henkin components, the hierarchies computed
+over the internal naturals of countable models of Zermelo set theory
+with Choice. One model believes that this set theory proves a
+contradiction. Two other models disagree on structural CH. Only the
+identity loop is present. Its extension is unrestricted. At each
+relational type a root entity consists of its extensions at the root
+loops, a whole value at each old component, and whole values at the
+terminals forming a locally constant section, all chosen independently.
+Interpret each relational name by top. Evaluate at the identity of the
+root.</p>
+<p><em>A member of the group Roots with Stone catalogues of terminals,
+which supplies this definition with the record’s settings, and the
+arguments marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-mathematical-possibilism.">Holds Mathematical Possibilism.</h3>
-<p>Take the inductive test of ordinal codes with extension-invariant current application and constant ordinary terminal value. A homogeneous tester for the terminal values of a rigid family’s current members keeps its limit inside the test. The bound on codes is independent of the Stone factor. Every revised-small complete algebra then has size below the cut and is represented by its own principal interval.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#represent-small-algebras</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-boolean-completeness-type-t.-fails-countable-boolean-completeness.">Holds □Boolean Completeness (type t). Fails Countable Boolean Completeness.</h3>
-<p>The root proposition algebra is a Boolean product of complete algebras and each terminal is classical. At individual-property type take the countable family whose nth member is the singleton of n at its own isolated Stone point and empty elsewhere. A join would take infinitely many distinct terminal values. Compactness gives every section finite range.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#completeness</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t-bf.-fails-potential-infinity-type-t.">Holds □Axiom of Infinity (type e), Axiom of Infinity (type t), □BF. Fails □Potential Infinity (type t).</h3>
-<p>Full current tests give just the external standard Frege numerals at the root. Every terminal satisfies its internal individual infinity assertion. The root proposition carrier is infinite. At an ordinary terminal the third Frege numeral counts nothing, even possibly, since the terminal has just two propositions. Constant ordinary sections, independent isolated coordinates and the projections on individuals give surjectivity at every type.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#individual-infinity</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-mathematical-possibilism.">Holds Mathematical
+Possibilism.</h3>
+<p>Take the inductive test of ordinal codes with extension-invariant
+current application and constant ordinary terminal value. A homogeneous
+tester for the terminal values of a rigid family’s current members keeps
+its limit inside the test. The bound on codes is independent of the
+Stone factor. Every revised-small complete algebra then has size below
+the cut and is represented by its own principal interval.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#represent-small-algebras</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-boolean-completeness-type-t.-fails-countable-boolean-completeness.">Holds
+□Boolean Completeness (type t). Fails Countable Boolean
+Completeness.</h3>
+<p>The root proposition algebra is a Boolean product of complete
+algebras and each terminal is classical. At individual-property type
+take the countable family whose nth member is the singleton of n at its
+own isolated Stone point and empty elsewhere. A join would take
+infinitely many distinct terminal values. Compactness gives every
+section finite range.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#completeness</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t-bf.-fails-potential-infinity-type-t.">Holds
+□Axiom of Infinity (type e), Axiom of Infinity (type t), □BF. Fails
+□Potential Infinity (type t).</h3>
+<p>Full current tests give just the external standard Frege numerals at
+the root. Every terminal satisfies its internal individual infinity
+assertion. The root proposition carrier is infinite. At an ordinary
+terminal the third Frege numeral counts nothing, even possibly, since
+the terminal has just two propositions. Constant ordinary sections,
+independent isolated coordinates and the projections on individuals give
+surjectivity at every type.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#individual-infinity</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
 <h3 id="holds-modal-well-ordering.">Holds Modal Well-Ordering.</h3>
-<p>Choose a current well-order, one constant well-order for all ordinary terminals, and an internal well-order from each isolated component. Together they necessarily well-order the type.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#well-orders</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-tame-rigidity-inextensible-comprehension.">Holds □Tame Rigidity, □Inextensible Comprehension.</h3>
-<p>Use the prescribed actual extension and bottom at every other coordinate for an inextensible coextension. Word extensions of a weakly rigid relation are exact images of its actual extension. Copying a tester into a suffix extends the weak inextensibility argument to every word. All other targets have only their identity arrow.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#rigidity-at-terminals</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-strong-actuality-atoms-are-strong-atoms.-fails-atomicity-type-t-self-atoms-are-atoms-type-t.">Holds □Strong Actuality, □Atoms are strong atoms. Fails Atomicity (type t), Self-atoms are atoms (type t).</h3>
-<p>Every atom is a singleton in one coordinate. An atomic section must live on a single isolated Stone point since clopens separate points. Its transports are atoms or bottom. The isolated identity is a true strong atom. The proposition supporting the regular-open Cantor factor is a self-atom with no atom below it.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#atomic-profiles</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-analytic-necessitism-second-order-analytic-necessitism.">Fails Analytic Necessitism, Second-Order Analytic Necessitism.</h3>
-<p>The powerset-of-naturals factor provides a continuum of root propositions, and all current relations for a real number structure are available. No ordinary terminal has three distinct propositions.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#no-necessary-continuum-on-propositions</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-necessity-of-arithmetic-arithmetic-necessitism-necessity-of-analysis-non-contingency-of-the-continuum-hypothesis.">Fails Necessity of Arithmetic, Arithmetic Necessitism, Necessity of Analysis, Non-contingency of the Continuum Hypothesis.</h3>
-<p>An ordinary terminal and the nonstandard component disagree on the arithmetical consistency sentence. A tester full except for one nonstandard Frege number there refutes inextensibility of the numbers. At individual-property type each isolated component has its internal real number structure. Two such components disagree on CH.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#disagreement</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-rigid-rigidity-weakly-rigid-weak-rigidity.">Holds □Rigid Rigidity, □Weakly Rigid Weak Rigidity.</h3>
-<p>For each relation at a terminal, lift its argument tuples while fixing every other independent component. The root relation with these current tuples and their exact terminal images is rigid. Every terminal relation therefore has a rigid lift, giving rigidity of the rigidity predicate. All terminal relations are weakly rigid as well, and root weak rigidity implies rigidity.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#lifting-rigid-relations</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-weakly-rigid-power-rigid-power.">Fails Weakly Rigid Power, Rigid Power.</h3>
-<p>At infinitely many isolated terminals interchange a different pair of labels. The family of all labels has constant image and forms a rigid bound. Its even labels at a further isolated terminal determine all the current members of any weakly rigid lift below the bound. Their forced images at the swap terminals take infinitely many different values, violating compactness.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#isolated-terminal-swaps</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="fails-weakly-rigid-power-rigid-power.-1">Fails Weakly Rigid Power, Rigid Power.</h3>
-<p>Correlate the ordinary and nonstandard coordinates of root individuals by an external bijection. This bound’s entire image is present at both terminals. A rigid subcollection at an isolated ordinary terminal can have noninternal image under the bijection. Lifting it would require a root weakly rigid subrelation with precisely that noninternal image in the nonstandard component.</p>
-<p><em>Write-up: <a href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#correlated-subrelations</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
-<h3 id="holds-truths-are-nd-necessary.-fails-b-for-pure-sentences.">Holds □Truths are ND-necessary. Fails B for pure sentences.</h3>
-<p>The proposition true only at the identity word cannot return to truth after any nonidentity arrow. It witnesses ND-necessity for each truth at a root, and every terminal is classical. A pure sentence asserting the existence of a contingent truth holds at the root and is impossible at an ordinary terminal.</p>
-<p><em>Write-up: <a href="stone-terminals-witnessed-possibility.html">stone-terminals-witnessed-possibility</a>. From the group </em>Roots with Stone catalogues of terminals<em>, shared argument <code>stone-terminal-roots#identity-guard</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<p>Choose a current well-order, one constant well-order for all ordinary
+terminals, and an internal well-order from each isolated component.
+Together they necessarily well-order the type.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#well-orders</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-tame-rigidity-inextensible-comprehension.">Holds □Tame
+Rigidity, □Inextensible Comprehension.</h3>
+<p>Use the prescribed actual extension and bottom at every other
+coordinate for an inextensible coextension. Word extensions of a weakly
+rigid relation are exact images of its actual extension. Copying a
+tester into a suffix extends the weak inextensibility argument to every
+word. All other targets have only their identity arrow.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#rigidity-at-terminals</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-strong-actuality-atoms-are-strong-atoms.-fails-atomicity-type-t-self-atoms-are-atoms-type-t.">Holds
+□Strong Actuality, □Atoms are strong atoms. Fails Atomicity (type t),
+Self-atoms are atoms (type t).</h3>
+<p>Every atom is a singleton in one coordinate. An atomic section must
+live on a single isolated Stone point since clopens separate points. Its
+transports are atoms or bottom. The isolated identity is a true strong
+atom. The proposition supporting the regular-open Cantor factor is a
+self-atom with no atom below it.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#atomic-profiles</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="fails-analytic-necessitism-second-order-analytic-necessitism.">Fails
+Analytic Necessitism, Second-Order Analytic Necessitism.</h3>
+<p>The powerset-of-naturals factor provides a continuum of root
+propositions, and all current relations for a real number structure are
+available. No ordinary terminal has three distinct propositions.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument
+<code>stone-terminal-roots#no-necessary-continuum-on-propositions</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="fails-necessity-of-arithmetic-arithmetic-necessitism-necessity-of-analysis-non-contingency-of-the-continuum-hypothesis.">Fails
+Necessity of Arithmetic, Arithmetic Necessitism, Necessity of Analysis,
+Non-contingency of the Continuum Hypothesis.</h3>
+<p>An ordinary terminal and the nonstandard component disagree on the
+arithmetical consistency sentence. A tester full except for one
+nonstandard Frege number there refutes inextensibility of the numbers.
+At individual-property type each isolated component has its internal
+real number structure. Two such components disagree on CH.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#disagreement</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="holds-rigid-rigidity-weakly-rigid-weak-rigidity.">Holds □Rigid
+Rigidity, □Weakly Rigid Weak Rigidity.</h3>
+<p>For each relation at a terminal, lift its argument tuples while
+fixing every other independent component. The root relation with these
+current tuples and their exact terminal images is rigid. Every terminal
+relation therefore has a rigid lift, giving rigidity of the rigidity
+predicate. All terminal relations are weakly rigid as well, and root
+weak rigidity implies rigidity.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#lifting-rigid-relations</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-weakly-rigid-power-rigid-power.">Fails Weakly Rigid Power,
+Rigid Power.</h3>
+<p>At infinitely many isolated terminals interchange a different pair of
+labels. The family of all labels has constant image and forms a rigid
+bound. Its even labels at a further isolated terminal determine all the
+current members of any weakly rigid lift below the bound. Their forced
+images at the swap terminals take infinitely many different values,
+violating compactness.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#isolated-terminal-swaps</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-weakly-rigid-power-rigid-power.-1">Fails Weakly Rigid
+Power, Rigid Power.</h3>
+<p>Correlate the ordinary and nonstandard coordinates of root
+individuals by an external bijection. This bound’s entire image is
+present at both terminals. A rigid subcollection at an isolated ordinary
+terminal can have noninternal image under the bijection. Lifting it
+would require a root weakly rigid subrelation with precisely that
+noninternal image in the nonstandard component.</p>
+<p><em>Write-up: <a
+href="stone-terminals-infinite-individuals.html">stone-terminals-infinite-individuals</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#correlated-subrelations</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3
+id="holds-truths-are-nd-necessary.-fails-b-for-pure-sentences.">Holds
+□Truths are ND-necessary. Fails B for pure sentences.</h3>
+<p>The proposition true only at the identity word cannot return to truth
+after any nonidentity arrow. It witnesses ND-necessity for each truth at
+a root, and every terminal is classical. A pure sentence asserting the
+existence of a contingent truth holds at the root and is impossible at
+an ordinary terminal.</p>
+<p><em>Write-up: <a
+href="stone-terminals-witnessed-possibility.html">stone-terminals-witnessed-possibility</a>.
+From the group </em>Roots with Stone catalogues of terminals<em>, shared
+argument <code>stone-terminal-roots#identity-guard</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-26.</em></p>
+<h3 id="fails-.3.">Fails .3.</h3>
+<p>Let <span class="math inline">h\in p\setminus q</span> and <span
+class="math inline">h^{\prime}\in q\setminus p</span>. Since <span
+class="math inline">p</span> is persistent, every world after <span
+class="math inline">h</span> is in <span class="math inline">p</span>,
+so <span class="math inline">\Box p\land\neg q</span> holds at <span
+class="math inline">h</span>; symmetrically <span
+class="math inline">\Box q\land\neg p</span> holds at <span
+class="math inline">h^{\prime}</span>. So <span
+class="math inline">\Diamond(\Box p\land\neg q)\land\Diamond(\Box
+q\land\neg p)</span> holds at the evaluation point, against .3. This is
+incomparable-dot-three without fullness: in a full model the sets of
+worlds after two incomparable arrows are such propositions, and in a
+restricted model it is enough that some persistent propositions cross,
+such as the sets of arrows identifying two given points.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-dot-three</code>. It requires that
+Two propositions <span class="math inline">p,q</span> at the evaluation
+object are persistent, <span class="math inline">h\in p</span> implying
+<span class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span> (and likewise for <span
+class="math inline">q</span>), and neither includes the other. Here: The
+two propositions of disjoint-persistent-propositions. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.3.-1">Fails □.3.</h3>
+<p>The argument crossing-persistent-dot-three at the identity of that
+object refutes .3 there; an arrow into it is a world at which .3
+fails.</p>
+<p><em>General argument
+<code>arguments/crossing-persistent-necessary-dot-three</code>. It
+requires that At some object reachable from the evaluation point, two
+persistent propositions neither of which includes the other, as in
+crossing-persistent-propositions. Here: At the root, as in
+crossing-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="holds-mckinsey.">Holds McKinsey.</h3>
+<p>At a dead end <span class="math inline">h</span> the only world seen
+is <span class="math inline">h</span> itself, so for every proposition
+<span class="math inline">p</span> at the evaluation object, <span
+class="math inline">\Box p</span> holds at <span
+class="math inline">h</span> if <span class="math inline">p</span> does
+and <span class="math inline">\Box\neg p</span> if not. So <span
+class="math inline">\Diamond(\Box p\lor\Box\neg p)</span> holds at the
+evaluation point for every <span class="math inline">p</span>: the
+settled form of McKinsey. No fullness is needed.</p>
+<p><em>General argument <code>arguments/dead-end-mckinsey</code>. It
+requires that Some arrow <span class="math inline">h</span> out of the
+evaluation object is a dead end, a world that sees only itself: <span
+class="math inline">m\circ h=h</span> for every arrow <span
+class="math inline">m</span> out of its target. Here: Any entrance, its
+target having only its identity. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-09.</em></p>
+<h3 id="holds-mckinsey.-1">Holds □McKinsey.</h3>
+<p>The argument dead-end-mckinsey at the identity of every reachable
+object gives McKinsey there; a closed sentence holds at an arrow out of
+the evaluation object just when it holds at the identity of the arrow’s
+target, so McKinsey is necessary.</p>
+<p><em>General argument
+<code>arguments/dead-end-necessary-mckinsey</code>. It requires that Out
+of every object reachable from the evaluation point there is a dead-end
+arrow <span class="math inline">h</span>, with <span
+class="math inline">m\circ h=h</span> for every arrow <span
+class="math inline">m</span> out of its target. Here: An entrance out of
+the root; the identity at each terminal or component. By Claude Opus 5.5
+(Anthropic), prompted by Cian Dorr, 2026-12-09.</em></p>
+<h3 id="fails-.2.">Fails .2.</h3>
+<p>At a world <span class="math inline">h</span> in <span
+class="math inline">p</span> every later world is in <span
+class="math inline">p</span>, so <span class="math inline">\Box p</span>
+holds there; at a world <span class="math inline">h^{\prime}</span> in
+<span class="math inline">q</span> every later world is in <span
+class="math inline">q</span> and so outside <span
+class="math inline">p</span>, so <span class="math inline">\Box\neg
+p</span> holds there. So <span class="math inline">\Diamond\Box
+p\land\Diamond\Box\neg p</span> holds at the evaluation point, against
+.2. This is undirected-dot-two without fullness: in a full model the
+sets of worlds after two arrows with no common later world are such
+propositions.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-dot-two</code>. It requires that Two
+nonempty propositions <span class="math inline">p,q</span> at the
+evaluation object are disjoint and persistent: <span
+class="math inline">h\in p</span> implies <span
+class="math inline">m\circ h\in p</span> for every arrow <span
+class="math inline">m</span> out of the target of <span
+class="math inline">h</span>, and likewise for <span
+class="math inline">q</span>. Here: For a nontrivial clopen set <span
+class="math inline">U</span> of terminals, the root propositions false
+at the root and at any component, with terminal section <span
+class="math inline">U</span>, and <span class="math inline">X\setminus
+U</span>: entrances are dead ends. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="fails-.2.-1">Fails □.2.</h3>
+<p>The argument disjoint-persistent-dot-two at the identity of that
+object refutes .2 there; an arrow into it is a world at which .2
+fails.</p>
+<p><em>General argument
+<code>arguments/disjoint-persistent-necessary-dot-two</code>. It
+requires that At some object reachable from the evaluation point, two
+nonempty disjoint persistent propositions, as in
+disjoint-persistent-propositions. Here: At the root, as in
+disjoint-persistent-propositions. By Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-12-11.</em></p>
+<h3 id="holds-grz.">Holds Grz.</h3>
+<p>Let <span class="math inline">p</span> be a proposition true at the
+evaluation point, and <span class="math inline">x</span> a maximal
+member of the set of worlds where <span class="math inline">p</span>
+holds. If a world <span class="math inline">y</span> after <span
+class="math inline">x</span> had <span class="math inline">\neg p</span>
+and a world <span class="math inline">z</span> after <span
+class="math inline">y</span> had <span class="math inline">p</span>,
+then <span class="math inline">z</span> would be after <span
+class="math inline">x</span> and in the set, so <span
+class="math inline">z=x</span> by maximality; then <span
+class="math inline">x</span> and <span class="math inline">y</span> are
+each after the other, so <span class="math inline">y=x</span> by
+antisymmetry, against <span class="math inline">\neg p</span> at <span
+class="math inline">y</span>. So <span
+class="math inline">p\land\Box(\neg p\to\Box\neg p)</span> holds at
+<span class="math inline">x</span>, and Grz holds. Grz is valid on such
+a frame, so no fullness is needed: it holds whatever propositions the
+domain contains. Maximal members are taken outright, so no choice is
+used.</p>
+<p><em>General argument
+<code>arguments/maximal-partial-order-grz</code>. It requires that The
+arrows out of the evaluation object, each seeing its later arrows <span
+class="math inline">m\circ h</span>, form a partial order in which every
+nonempty set of arrows has a maximal member: no two distinct arrows are
+each later than the other, and every nonempty set contains an arrow
+after which no other member of the set comes. Here: The root has only
+its identity loop and every other arrow out of it enters a one-world
+terminal or component, which sees only itself; nothing returns to the
+root. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-09.</em></p>
+<h3 id="holds-grz.-1">Holds □Grz.</h3>
+<p>The argument maximal-partial-order-grz at the identity of every
+reachable object gives Grz there, so Grz is necessary.</p>
+<p><em>General argument
+<code>arguments/maximal-partial-order-necessary-grz</code>. It requires
+that At every object reachable from the evaluation point, the arrows out
+of it form a partial order in which every nonempty set has a maximal
+member, as in maximal-partial-order. Here: At the root as in
+maximal-partial-order; each terminal or component has a single world. By
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Kodsi and Codex, 26 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, infinite-individual variant of the homogeneous Stone-terminal model, 26 November 2026.</li>
-<li><strong>Dorr coalesced sums</strong> — Cian Dorr’s coalesced constructions with classical Henkin components.</li>
+<li><strong>Kodsi and Codex, 26 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, infinite-individual variant of the homogeneous
+Stone-terminal model, 26 November 2026.</li>
+<li><strong>Dorr coalesced sums</strong> — Cian Dorr’s coalesced
+constructions with classical Henkin components.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/stone-terminals-disagreeing-arithmetic.yaml</code>
+Record:
+<code>topics/classicism/models/stone-terminals-disagreeing-arithmetic.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and coalesced sums.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendices D and E, action models and coalesced sums.</li>
 </ul>
 </body></html>

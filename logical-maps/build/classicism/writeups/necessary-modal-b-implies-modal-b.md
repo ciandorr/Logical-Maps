@@ -8,7 +8,7 @@
 
 ## Conclusion
 
-- **B.** Every true proposition is necessarily possible.
+- **B.** Brouwer's axiom: Every true proposition is necessarily possible.
 
 ## Proof
 

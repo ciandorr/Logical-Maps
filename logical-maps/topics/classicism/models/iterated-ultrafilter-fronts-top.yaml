@@ -33,7 +33,7 @@ arguments:
 - id: pure-reduct
   holds: [modal-well-ordering-r, necessary-axiom-of-infinity-e, necessary-axiom-of-infinity-t, necessary-barcan-relational,
     necessary-strong-atomicity-r, necessary-tame-rigidity-r, necessary-truths-are-nd-necessary, no-pure-contingency-r]
-  fails: [arithmetic-necessitism, barcan-r, boolean-completeness-t, weakly-rigid-power-r]
+  fails: [arithmetic-necessitism, barcan-r, boolean-completeness-t, countable-boolean-completeness-t, weakly-rigid-power-r]
   choice: uses
   text: The one-step branching front introduces an ultrapower Frege number omitted by the root tester. The
     same obstruction prevents a rigid real-number structure. The iterated Łoś calculation makes the stages

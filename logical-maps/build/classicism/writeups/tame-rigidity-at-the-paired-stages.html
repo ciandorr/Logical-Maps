@@ -326,12 +326,127 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Tame Rigidity at the paired stages</h1></header><p>Necessary Tame Rigidity holds in the <a href="integer-stages-paired-individuals-glued-constants.html">unrestricted paired stages</a>, their <a href="fixed-or-collapsed-pairs.html">fixed-or-collapsed restriction</a>, and the <a href="paired-stages-with-zero-arrows.html">variant with zero coefficients</a>. In the unrestricted case the finite-support factorization for the original two-object model extends to countable pins. The restriction calls for a different factorization, since a pair sent to two different intermediate sites must stay fixed. <a href="paired-individuals-two-object.html">The original paired-individuals model</a></p>
-<p>Fix a weakly rigid relation <span class="math inline">F</span> at stage <span class="math inline">n</span>, with actual extension <span class="math inline">E</span>. For any countable pin <span class="math inline">S</span> containing a pin of <span class="math inline">F</span>, define <span class="math inline">B_S(E)_a</span> to consist of <span class="math inline">d z</span> for <span class="math inline">z\in E</span> and ordinary arrows <span class="math inline">d</span> of the same word and target as the ordinary arrow <span class="math inline">a</span>, with <span class="math inline">d|S=a|S</span>. In a model with zero coefficients, put <span class="math inline">B_S(E)_a=a[E]</span> at each zero of its specified word and target. This is an admitted tester with pin <span class="math inline">S</span>. It necessarily accepts every member of <span class="math inline">E</span>. Weak inextensibility yields <span class="math inline">F\le B_S(E)</span>. Weak persistence implies <span class="math inline">dz\in F_d</span>, and <span class="math inline">F_d=F_a</span> at the compared ordinary arrows, so the reverse inclusion holds. At zeros it follows directly by weak persistence. In particular, <span class="math display">F_a=B_S(E)_a</span> for every such enlarged <span class="math inline">S</span>. Weak inextensibility applied to <span class="math inline">x\mapsto\Box F(x)</span> likewise gives persisting membership at every successor, since <span class="math inline">\Box F(x)</span> already holds necessarily for each <span class="math inline">x\in E</span>.</p>
-<p>Let <span class="math inline">h:n\to m</span> and <span class="math inline">k:m\to l</span> be ordinary arrows. Suppose a tester <span class="math inline">W</span> at <span class="math inline">m</span>, pinned by <span class="math inline">P</span>, necessarily accepts every tuple in <span class="math inline">F_h</span>. To prove <span class="math inline">F_{kh}\subseteq W_k</span>, it suffices to factor a member <span class="math inline">y</span> as <span class="math inline">k&#39;h&#39;z</span>, with <span class="math inline">z\in E</span>, <span class="math inline">h&#39;</span> agreeing with <span class="math inline">h</span> on the original pin of <span class="math inline">F</span>, and <span class="math inline">k&#39;</span> agreeing with <span class="math inline">k</span> on <span class="math inline">P</span>. Keep the words of <span class="math inline">h,k</span> respectively on <span class="math inline">h&#39;,k&#39;</span>.</p>
-<p>At any two stages the ordinary pair labels in each coordinate are identical. Start the source pin <span class="math inline">S</span> with the original pin and all source singletons. Close it under ordinary pair partners. For each intermediate ordinary pair meeting <span class="math inline">P\cup h[S]</span>, add both seats of its source copy to <span class="math inline">S</span>. Repeat these enlargements countably many times and take the union. It is still countable, and any intermediate ordinary pair meeting <span class="math inline">P\cup h[S]</span> now has its source copy in <span class="math inline">S</span>. Let <span class="math inline">Q</span> be the block closure of <span class="math inline">P\cup h[S]</span> at <span class="math inline">m</span>. By the extension equality, <span class="math inline">y=dz</span> for <span class="math inline">z\in E</span> and ordinary <span class="math inline">d</span> agreeing with <span class="math inline">kh</span> on this final <span class="math inline">S</span>. Let <span class="math inline">L</span> be a countable, block-closed pin of <span class="math inline">z</span>.</p>
-<p>Prescribe <span class="math inline">h&#39;=h</span> on <span class="math inline">S</span> and <span class="math inline">k&#39;=k</span> on <span class="math inline">Q</span>. These prescriptions already yield <span class="math inline">k&#39;h&#39;=d</span> on <span class="math inline">S</span>. In the fixed-or-collapsed model, take each ordinary pair of <span class="math inline">L</span> outside <span class="math inline">S</span> that <span class="math inline">d</span> leaves pointwise fixed. Its intermediate copy misses <span class="math inline">Q</span> by the closure rule. Set <span class="math inline">h&#39;</span> and <span class="math inline">k&#39;</span> to the identity on its two copies. For each remaining ordinary pair of <span class="math inline">L</span> outside <span class="math inline">S</span>, the two images under <span class="math inline">d</span> coincide. Choose a separate fresh intermediate ordinary pair in its coordinate, avoiding <span class="math inline">Q</span> and the pairs just required to stay fixed. Collapse the source pair to one seat of this intermediate pair under <span class="math inline">h&#39;</span> and collapse the intermediate pair to the prescribed value under <span class="math inline">k&#39;</span>. These countably many prescriptions never exhaust the uncountable supply in any coordinate. Complete both maps blockwise on the remaining sites. All source singletons already lie in <span class="math inline">S</span>. We have <span class="math inline">k&#39;h&#39;=d</span> on <span class="math inline">L</span>.</p>
-<p>In the unrestricted model one may instead send each new <span class="math inline">L</span>-pair bijectively to a fresh intermediate pair, on which <span class="math inline">k&#39;</span> copies both of its values under <span class="math inline">d</span>. Its two output sites belong to one block by admissibility of <span class="math inline">d</span>. This also gives <span class="math inline">k&#39;h&#39;=d</span> on <span class="math inline">L</span>.</p>
-<p>In either case <span class="math inline">h&#39;z\in F_{h&#39;}=F_h</span> by persistence and pinning. Necessity of the tester at that tuple gives <span class="math inline">k&#39;h&#39;z\in W_{k&#39;}=W_k</span>. The matching word and agreement on <span class="math inline">L</span> give <span class="math inline">k&#39;h&#39;z=dz=y</span> as whole tuples. This proves weak inextensibility after <span class="math inline">h</span>. If either coefficient in the composite is zero, <span class="math inline">F_{kh}=(kh)[E]</span> by the isolated zero extension. Each member thus already has the form <span class="math inline">k(hz)</span> with <span class="math inline">hz\in F_h</span>, giving the same conclusion directly. Together with the persistence assertion, every transport of <span class="math inline">F</span> is weakly rigid. Since the initial stage was arbitrary this proves necessary Tame Rigidity.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two other OpenAI Codex agents independently reviewed the closure of the source pin and the factorization for fixed-or-collapsed pairs.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Tame Rigidity at the paired stages</h1></header><p>Necessary Tame Rigidity holds in the <a
+href="integer-stages-paired-individuals-glued-constants.html">unrestricted
+paired stages</a>, their <a
+href="fixed-or-collapsed-pairs.html">fixed-or-collapsed restriction</a>,
+and the <a href="paired-stages-with-zero-arrows.html">variant with zero
+coefficients</a>. In the unrestricted case the finite-support
+factorization for the original two-object model extends to countable
+pins. The restriction calls for a different factorization, since a pair
+sent to two different intermediate sites must stay fixed. <a
+href="paired-individuals-two-object.html">The original
+paired-individuals model</a></p>
+<p>Fix a weakly rigid relation <span class="math inline">F</span> at
+stage <span class="math inline">n</span>, with actual extension <span
+class="math inline">E</span>. For any countable pin <span
+class="math inline">S</span> containing a pin of <span
+class="math inline">F</span>, define <span
+class="math inline">B_S(E)_a</span> to consist of <span
+class="math inline">d z</span> for <span class="math inline">z\in
+E</span> and ordinary arrows <span class="math inline">d</span> of the
+same word and target as the ordinary arrow <span
+class="math inline">a</span>, with <span
+class="math inline">d|S=a|S</span>. In a model with zero coefficients,
+put <span class="math inline">B_S(E)_a=a[E]</span> at each zero of its
+specified word and target. This is an admitted tester with pin <span
+class="math inline">S</span>. It necessarily accepts every member of
+<span class="math inline">E</span>. Weak inextensibility yields <span
+class="math inline">F\le B_S(E)</span>. Weak persistence implies <span
+class="math inline">dz\in F_d</span>, and <span
+class="math inline">F_d=F_a</span> at the compared ordinary arrows, so
+the reverse inclusion holds. At zeros it follows directly by weak
+persistence. In particular, <span
+class="math display">F_a=B_S(E)_a</span> for every such enlarged <span
+class="math inline">S</span>. Weak inextensibility applied to <span
+class="math inline">x\mapsto\Box F(x)</span> likewise gives persisting
+membership at every successor, since <span class="math inline">\Box
+F(x)</span> already holds necessarily for each <span
+class="math inline">x\in E</span>.</p>
+<p>Let <span class="math inline">h:n\to m</span> and <span
+class="math inline">k:m\to l</span> be ordinary arrows. Suppose a tester
+<span class="math inline">W</span> at <span
+class="math inline">m</span>, pinned by <span
+class="math inline">P</span>, necessarily accepts every tuple in <span
+class="math inline">F_h</span>. To prove <span
+class="math inline">F_{kh}\subseteq W_k</span>, it suffices to factor a
+member <span class="math inline">y</span> as <span
+class="math inline">k&#39;h&#39;z</span>, with <span
+class="math inline">z\in E</span>, <span
+class="math inline">h&#39;</span> agreeing with <span
+class="math inline">h</span> on the original pin of <span
+class="math inline">F</span>, and <span
+class="math inline">k&#39;</span> agreeing with <span
+class="math inline">k</span> on <span class="math inline">P</span>. Keep
+the words of <span class="math inline">h,k</span> respectively on <span
+class="math inline">h&#39;,k&#39;</span>.</p>
+<p>At any two stages the ordinary pair labels in each coordinate are
+identical. Start the source pin <span class="math inline">S</span> with
+the original pin and all source singletons. Close it under ordinary pair
+partners. For each intermediate ordinary pair meeting <span
+class="math inline">P\cup h[S]</span>, add both seats of its source copy
+to <span class="math inline">S</span>. Repeat these enlargements
+countably many times and take the union. It is still countable, and any
+intermediate ordinary pair meeting <span class="math inline">P\cup
+h[S]</span> now has its source copy in <span
+class="math inline">S</span>. Let <span class="math inline">Q</span> be
+the block closure of <span class="math inline">P\cup h[S]</span> at
+<span class="math inline">m</span>. By the extension equality, <span
+class="math inline">y=dz</span> for <span class="math inline">z\in
+E</span> and ordinary <span class="math inline">d</span> agreeing with
+<span class="math inline">kh</span> on this final <span
+class="math inline">S</span>. Let <span class="math inline">L</span> be
+a countable, block-closed pin of <span class="math inline">z</span>.</p>
+<p>Prescribe <span class="math inline">h&#39;=h</span> on <span
+class="math inline">S</span> and <span
+class="math inline">k&#39;=k</span> on <span
+class="math inline">Q</span>. These prescriptions already yield <span
+class="math inline">k&#39;h&#39;=d</span> on <span
+class="math inline">S</span>. In the fixed-or-collapsed model, take each
+ordinary pair of <span class="math inline">L</span> outside <span
+class="math inline">S</span> that <span class="math inline">d</span>
+leaves pointwise fixed. Its intermediate copy misses <span
+class="math inline">Q</span> by the closure rule. Set <span
+class="math inline">h&#39;</span> and <span
+class="math inline">k&#39;</span> to the identity on its two copies. For
+each remaining ordinary pair of <span class="math inline">L</span>
+outside <span class="math inline">S</span>, the two images under <span
+class="math inline">d</span> coincide. Choose a separate fresh
+intermediate ordinary pair in its coordinate, avoiding <span
+class="math inline">Q</span> and the pairs just required to stay fixed.
+Collapse the source pair to one seat of this intermediate pair under
+<span class="math inline">h&#39;</span> and collapse the intermediate
+pair to the prescribed value under <span
+class="math inline">k&#39;</span>. These countably many prescriptions
+never exhaust the uncountable supply in any coordinate. Complete both
+maps blockwise on the remaining sites. All source singletons already lie
+in <span class="math inline">S</span>. We have <span
+class="math inline">k&#39;h&#39;=d</span> on <span
+class="math inline">L</span>.</p>
+<p>In the unrestricted model one may instead send each new <span
+class="math inline">L</span>-pair bijectively to a fresh intermediate
+pair, on which <span class="math inline">k&#39;</span> copies both of
+its values under <span class="math inline">d</span>. Its two output
+sites belong to one block by admissibility of <span
+class="math inline">d</span>. This also gives <span
+class="math inline">k&#39;h&#39;=d</span> on <span
+class="math inline">L</span>.</p>
+<p>In either case <span class="math inline">h&#39;z\in
+F_{h&#39;}=F_h</span> by persistence and pinning. Necessity of the
+tester at that tuple gives <span class="math inline">k&#39;h&#39;z\in
+W_{k&#39;}=W_k</span>. The matching word and agreement on <span
+class="math inline">L</span> give <span
+class="math inline">k&#39;h&#39;z=dz=y</span> as whole tuples. This
+proves weak inextensibility after <span class="math inline">h</span>. If
+either coefficient in the composite is zero, <span
+class="math inline">F_{kh}=(kh)[E]</span> by the isolated zero
+extension. Each member thus already has the form <span
+class="math inline">k(hz)</span> with <span class="math inline">hz\in
+F_h</span>, giving the same conclusion directly. Together with the
+persistence assertion, every transport of <span
+class="math inline">F</span> is weakly rigid. Since the initial stage
+was arbitrary this proves necessary Tame Rigidity.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two
+other OpenAI Codex agents independently reviewed the closure of the
+source pin and the factorization for fixed-or-collapsed pairs.</p>
 </body></html>

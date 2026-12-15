@@ -1,0 +1,11 @@
+id: separate-components-dot-two
+requires: [two-actual-components]
+choice: free
+fails: [modal-dot-two]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  Take two of the components, $A$ and $B$, and let $p$ be the root proposition true throughout $A$ and
+  false throughout the other components, with either value at the root; the root domain contains it. A
+  world inside $A$ sees only worlds of $A$, so $\Box p$ holds there, and $\Box\neg p$ holds inside $B$:
+  $\Diamond\Box p\land\Diamond\Box\neg p$ at the root, against .2.

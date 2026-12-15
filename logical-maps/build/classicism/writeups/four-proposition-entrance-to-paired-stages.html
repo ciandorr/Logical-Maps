@@ -326,18 +326,94 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Four propositions at an entrance to the paired stages</h1></header><p>Atomicity at type <span class="math inline">t</span> can hold while a later point separates 5-necessity from two-hat necessity and two-hat necessity from ND-necessity. In this example the entrance has just four propositions. It has a true strong atom, full actual extensions at every type, and propositional Boolean Completeness.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Four propositions at an entrance to the paired stages</h1></header><p>Atomicity at type <span class="math inline">t</span> can hold while a
+later point separates 5-necessity from two-hat necessity and two-hat
+necessity from ND-necessity. In this example the entrance has just four
+propositions. It has a true strong atom, full actual extensions at every
+type, and propositional Boolean Completeness.</p>
 <h2 id="the-old-component">The old component</h2>
-<p>Use the integer-stage model on the paired coefficient sets. At stage <span class="math inline">n</span> the coefficient labels in coordinate <span class="math inline">i</span> form disjoint doublets, with an additional singleton when <span class="math inline">i\le n</span>. Ordinary arrows are coordinate-preserving, block-respecting maps with free word labels. There is one actual individual. Each higher-type profile has arbitrary extensions subject to a common countable pin in the source coefficient labels. One may take the version with additional zero arrows at every pair of stages. Its zero extensions are independent of the ordinary extensions. Translating <span class="math inline">n</span> and <span class="math inline">i</span> by one gives an automorphism of the pure model and preserves the unique individual. <a href="paired-stages-with-zero-arrows.html">Integer stages with zero arrows</a></p>
-<p>At an old point a proposition can be 5-necessary without being two-hat necessary. Another can be two-hat necessary without being ND-necessary. The first test distinguishes stages depending on whether the designated coordinate has a singleton. Pinning both partners of any coefficient label bars a map that collapses them to that singleton, and the Barcan theorem for the 5-operator then gives 5-necessity. The inclusion of a new singleton coordinate defeats every two-hat guard. The second test uses a return that forgets where a fresh pair maps, defeating ND-necessity for a proposition with a two-hat guard. Only the old component is used to evaluate these tests. <a href="integer-stages-paired-individuals-glued-constants.html">Proof of both separations</a></p>
+<p>Use the integer-stage model on the paired coefficient sets. At stage
+<span class="math inline">n</span> the coefficient labels in coordinate
+<span class="math inline">i</span> form disjoint doublets, with an
+additional singleton when <span class="math inline">i\le n</span>.
+Ordinary arrows are coordinate-preserving, block-respecting maps with
+free word labels. There is one actual individual. Each higher-type
+profile has arbitrary extensions subject to a common countable pin in
+the source coefficient labels. One may take the version with additional
+zero arrows at every pair of stages. Its zero extensions are independent
+of the ordinary extensions. Translating <span
+class="math inline">n</span> and <span class="math inline">i</span> by
+one gives an automorphism of the pure model and preserves the unique
+individual. <a href="paired-stages-with-zero-arrows.html">Integer stages
+with zero arrows</a></p>
+<p>At an old point a proposition can be 5-necessary without being
+two-hat necessary. Another can be two-hat necessary without being
+ND-necessary. The first test distinguishes stages depending on whether
+the designated coordinate has a singleton. Pinning both partners of any
+coefficient label bars a map that collapses them to that singleton, and
+the Barcan theorem for the 5-operator then gives 5-necessity. The
+inclusion of a new singleton coordinate defeats every two-hat guard. The
+second test uses a return that forgets where a fresh pair maps,
+defeating ND-necessity for a proposition with a two-hat guard. Only the
+old component is used to evaluate these tests. <a
+href="integer-stages-paired-individuals-glued-constants.html">Proof of
+both separations</a></p>
 <h2 id="the-entrance">The entrance</h2>
-<p>Prepend an object <span class="math inline">r</span> with just its identity loop, an arrow <span class="math inline">u</span> to the old stage <span class="math inline">0</span>, and the composites <span class="math inline">hu</span> for all old arrows <span class="math inline">h</span> out of <span class="math inline">0</span>. Make the latter a separate copy of the old arrows, with composition given by old postcomposition. The old objects have no arrows back to <span class="math inline">r</span>.</p>
-<p>The individual at <span class="math inline">r</span> maps to the unique old individual. For each relational type, a root entity consists of an arbitrary actual extension on its argument domains at <span class="math inline">r</span> together with the value at <span class="math inline">0</span> of one closed term of that type in the old pure language with a marker for its unique individual. Root entities with the same two coordinates are identical. Transport along <span class="math inline">u</span> projects to the old coordinate, and transport along <span class="math inline">hu</span> then applies <span class="math inline">h</span>. Take any nonlogical relational names in the original signature to denote top; individual names denote the unique individual. No signature principle is required here.</p>
-<p>These domains admit the typed terms. For a lambda with root parameters, the actual extension is the extension of its body. On the old side, simultaneously substitute closed descriptors for its parameters, including the individual marker where necessary. This gives one closed old descriptor for the whole abstract. Quantification at an old point still ranges over its original domains. The same induction applies to the logical operations and their modal formulas. Present extension and old trace distinguish every two distinct relational entities through some argument and continuation. This gives a C model. <a href="coalesced-definable-root.html">The descriptor-root construction</a></p>
-<p>Every closed old proposition has the same truth at all old stages, since translations preserve the interpretation and the sole individual marker. Its transport to any target is the denotation of that same closed term. Thus its entire old propositional profile is top or bottom. Both occur among the descriptors, independently of either current bit. The propositional algebra at <span class="math inline">r</span> is therefore <span class="math inline">2\times 2</span>. Its two atoms are the proposition true only here and the proposition true throughout the old cone. The first is a true strong atom. The second transports to top, which at the old stage can be split by newly available propositions.</p>
-<p>The old stages and all their future domains retain their original semantics, so the two modal separations persist there. At <span class="math inline">r</span> this refutes the necessary implication from 5-necessity to two-hat necessity, the necessary implication from two-hat necessity to ND-necessity, and consequently the necessary implication from 5-necessity to ND-necessity.</p>
+<p>Prepend an object <span class="math inline">r</span> with just its
+identity loop, an arrow <span class="math inline">u</span> to the old
+stage <span class="math inline">0</span>, and the composites <span
+class="math inline">hu</span> for all old arrows <span
+class="math inline">h</span> out of <span class="math inline">0</span>.
+Make the latter a separate copy of the old arrows, with composition
+given by old postcomposition. The old objects have no arrows back to
+<span class="math inline">r</span>.</p>
+<p>The individual at <span class="math inline">r</span> maps to the
+unique old individual. For each relational type, a root entity consists
+of an arbitrary actual extension on its argument domains at <span
+class="math inline">r</span> together with the value at <span
+class="math inline">0</span> of one closed term of that type in the old
+pure language with a marker for its unique individual. Root entities
+with the same two coordinates are identical. Transport along <span
+class="math inline">u</span> projects to the old coordinate, and
+transport along <span class="math inline">hu</span> then applies <span
+class="math inline">h</span>. Take any nonlogical relational names in
+the original signature to denote top; individual names denote the unique
+individual. No signature principle is required here.</p>
+<p>These domains admit the typed terms. For a lambda with root
+parameters, the actual extension is the extension of its body. On the
+old side, simultaneously substitute closed descriptors for its
+parameters, including the individual marker where necessary. This gives
+one closed old descriptor for the whole abstract. Quantification at an
+old point still ranges over its original domains. The same induction
+applies to the logical operations and their modal formulas. Present
+extension and old trace distinguish every two distinct relational
+entities through some argument and continuation. This gives a C model.
+<a href="coalesced-definable-root.html">The descriptor-root
+construction</a></p>
+<p>Every closed old proposition has the same truth at all old stages,
+since translations preserve the interpretation and the sole individual
+marker. Its transport to any target is the denotation of that same
+closed term. Thus its entire old propositional profile is top or bottom.
+Both occur among the descriptors, independently of either current bit.
+The propositional algebra at <span class="math inline">r</span> is
+therefore <span class="math inline">2\times 2</span>. Its two atoms are
+the proposition true only here and the proposition true throughout the
+old cone. The first is a true strong atom. The second transports to top,
+which at the old stage can be split by newly available propositions.</p>
+<p>The old stages and all their future domains retain their original
+semantics, so the two modal separations persist there. At <span
+class="math inline">r</span> this refutes the necessary implication from
+5-necessity to two-hat necessity, the necessary implication from two-hat
+necessity to ND-necessity, and consequently the necessary implication
+from 5-necessity to ND-necessity.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and coalesced sums.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendices D and E, action models and coalesced sums.</li>
 </ul>
 </body></html>

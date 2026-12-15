@@ -1,0 +1,611 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reduced-power stack over an index-symmetric base</title><link rel="icon" type="image/png" href="../favicon.png">
+<style>/* Fixed forest palette, adapted from the supplied style example.
+   Semantic and source hues retain their meaning in both modes. */
+:root {
+  --bg: #f3f1e8;
+  --panel: #f8f7f0;
+  --panel-2: #e9ecdf;
+  --line: #d4d9c9;
+  --line-strong: #a2ae97;
+  --ink: #283c28;
+  --ink-2: #4f604b;
+  --ink-3: #5f6d58;
+  --accent: #356044;
+  --link-hover: #914b30;
+  --human: #3e7052;
+  --assisted: #746044;
+  --ai: #a35b36;
+  --derived: #7b8271;
+  --indep: #a0483a;
+  --open: #e2e5d9;
+  --open-ink: #65705f;
+  --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
+  --node-fill: #f8f7f0;
+  --node-stroke: #98a68b;
+  --junction: #52634b;
+  --hl: #e0e7cd;
+  --focus: #914b30;
+  --badge-ink: #ffffff;
+  --warning-bg: #f4e6dc;
+  --source-forest: #3e7052;
+  --source-rust: #a25336;
+  --source-ochre: #896b27;
+  --source-slate: #4c7279;
+  --source-berry: #80556d;
+  --source-olive: #69753c;
+  --source-misc: #696d61;
+  --shadow: 0 4px 24px rgb(40 60 40 / 12%);
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  --serif: var(--sans);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: #0e1912;
+  --panel: #142018;
+  --panel-2: #1d2b20;
+  --line: #304332;
+  --line-strong: #596e51;
+  --ink: #d7dfca;
+  --ink-2: #b3c1a7;
+  --ink-3: #96aa8d;
+  --accent: #a6c699;
+  --link-hover: #dfab89;
+  --human: #94bc95;
+  --assisted: #c1ad8d;
+  --ai: #dca17b;
+  --derived: #83937c;
+  --indep: #e09b86;
+  --open: #243327;
+  --open-ink: #a2b398;
+  --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
+  --node-fill: #19261c;
+  --node-stroke: #627957;
+  --junction: #b3c1a7;
+  --hl: #30422a;
+  --focus: #dfab89;
+  --badge-ink: #0e1912;
+  --warning-bg: #32251f;
+  --source-forest: #94bc95;
+  --source-rust: #dca17b;
+  --source-ochre: #d0b36b;
+  --source-slate: #95bcc1;
+  --source-berry: #c5a0b7;
+  --source-olive: #b6c383;
+  --source-misc: #a9b09c;
+  --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); scrollbar-color: var(--line-strong) var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); }
+button, input, select { font: inherit; color: inherit; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; text-underline-offset: 3px; }
+input[type="checkbox"] { accent-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+::selection { background: var(--hl); color: var(--ink); }
+.theme-toggle { border: 0; padding: 6px 0; background: transparent; color: var(--ink-2); cursor: pointer; font: 13px var(--sans); white-space: nowrap; }
+.theme-toggle:hover { color: var(--link-hover); }
+.display-toggles { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 16px; }
+.theme-toggle[aria-pressed="true"] { color: var(--accent); }
+
+/* A prismatic name: one rainbow wheel around a point in the word, spinning;
+   --prism-x and --prism-y move that point off the middle.
+   Pure spectral stops, turned by a registered angle rather than a hue
+   filter, which would muddy them. */
+@property --prism { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.prismatic { font-weight: 600; color: transparent; background: conic-gradient(from var(--prism) at var(--prism-x, 50%) var(--prism-y, 50%), #ff1a1a, #ff8a00, #ffd000, #22c33a, #00a8f0, #3d4bff, #b026ff, #ff1a1a); -webkit-background-clip: text; background-clip: text; animation: prism-spin 6s linear infinite; }
+/* As a link it keeps the gradient on hover, under an accent underline. */
+a.prismatic, a.prismatic:hover { color: transparent; }
+a.prismatic:hover { text-decoration-color: var(--accent); }
+@keyframes prism-spin { to { --prism: 360deg; } }
+@media (prefers-reduced-motion: reduce) { .prismatic { animation: none; } }
+
+/* Standalone write-ups use the same quiet, ruled typography as the map. */
+html:has(body.writeup-page) { background: var(--bg); }
+body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; font: 16px/1.7 var(--sans); overflow-wrap: anywhere; }
+.writeup-nav { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; font-size: 13px; }
+.writeup-page h1 { font-size: 1.4em; line-height: 1.4; margin: 0 0 20px; color: var(--ink); }
+.writeup-page h2 { font-size: 1.15em; line-height: 1.4; margin: 1.8em 0 .5em; padding-top: 14px; border-top: 1px solid var(--line); }
+.writeup-page h3 { font-size: 1em; }
+.writeup-page p { margin: 0 0 12px; }
+.writeup-page .cert { color: var(--ink-2); font-size: .85em; }
+.writeup-page code, .writeup-page pre { font: .85em/1.6 var(--mono); color: var(--ink); }
+.writeup-page pre { padding: 14px; background: var(--panel-2); overflow-x: auto; }
+.writeup-page blockquote { color: var(--ink-2); border-left: 2px solid var(--line-strong); margin-left: 0; padding-left: 20px; }
+.writeup-page math[display="block"] { display: block; overflow-x: auto; padding: 8px 0; }
+.writeup-page table { display: block; overflow-x: auto; border-collapse: collapse; }
+.writeup-page th, .writeup-page td { border-bottom: 1px solid var(--line); padding: 8px 12px; }
+@media (max-width: 600px) {
+  body.writeup-page { margin: 1.5em auto; padding: 0 1em 2em; }
+}
+@media print {
+  :root, :root[data-theme="dark"] { --bg: white; --ink: #283c28; --ink-2: #4f604b; --accent: #356044; --line: #d4d9c9; color-scheme: light; }
+  .writeup-nav { display: none; }
+  body.writeup-page { max-width: none; margin: 0; padding: 0; }
+}
+
+/* Teal-grey, muted rust, deep teal and warm stone. Screen-only overrides
+   preserve print styling. */
+@media screen {
+  :root {
+    --bg: #ebf1f1;
+    --panel: #e1eae9;
+    --panel-2: #d0dfde;
+    --line: #c0cecd;
+    --line-strong: #849997;
+    --ink: #303b3a;
+    --ink-2: #4a5a59;
+    --ink-3: #526160;
+    --accent: #884932;
+    --link-hover: #6f3827;
+    --derived: #6f8180;
+    --open: #d6e2e1;
+    --open-ink: #526160;
+    --node-fill: #f1f6f6;
+    --node-stroke: #7f9391;
+    --junction: #596b6a;
+    --human: #2f6b66;
+    --source-forest: #2f6b66;
+    --hl: #e6ddd0;
+    --focus: #884932;
+    --shadow: 0 4px 24px rgb(48 59 58 / 10%);
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #171e1d;
+    --panel: #202a29;
+    --panel-2: #2b3736;
+    --line: #3d4b4a;
+    --line-strong: #6b817f;
+    --ink: #dbe8e7;
+    --ink-2: #b9cbca;
+    --ink-3: #a6bdbb;
+    --accent: #e2ad92;
+    --link-hover: #f0c3aa;
+    --derived: #87a09e;
+    --open: #303d3c;
+    --open-ink: #aec6c4;
+    --node-fill: #263130;
+    --node-stroke: #738d8b;
+    --junction: #b3cbc9;
+    --human: #86c0b6;
+    --source-forest: #86c0b6;
+    --hl: #463f37;
+    --focus: #e2ad92;
+    --badge-ink: #171e1a;
+    --shadow: 0 4px 24px rgb(0 0 0 / 24%);
+  }
+}
+
+/* Shared Okabe–Ito palette: https://jfly.uni-koeln.de/color/#pallet
+   Loaded after topic themes. Sky blue and orange distinguish positive and
+   negative relations; darker inks keep small labels readable in light mode.
+   Neutral surfaces are identical across maps. Print uses the shared theme. */
+@media screen {
+  :root[data-palette="colourblind"] {
+    --bg: #f4f5f6;
+    --panel: #ffffff;
+    --panel-2: #e9edf0;
+    --line: #d0d6da;
+    --line-strong: #87949d;
+    --ink: #202930;
+    --ink-2: #45535d;
+    --ink-3: #586670;
+    --accent: #0072b2;
+    --link-hover: #925f00;
+    --human: #0072b2;
+    --assisted: #80506a;
+    --ai: #a44500;
+    --derived: #687780;
+    --indep: #925f00;
+    --open: #e9edf0;
+    --open-ink: #586670;
+    --conj: #80506a;
+    --node-fill: #ffffff;
+    --node-stroke: #7a8b96;
+    --junction: #45535d;
+    --hl: #dce4ea;
+    --focus: #0072b2;
+    --badge-ink: #ffffff;
+    --warning-bg: #fff0ce;
+    --source-forest: #56b4e9;
+    --source-rust: #e69f00;
+    --source-ochre: #d55e00;
+    --source-slate: #0072b2;
+    --source-berry: #cc79a7;
+    --source-olive: #009e73;
+    --source-misc: #687780;
+    --rel-positive: #56b4e9;
+    --rel-negative: #e69f00;
+    --shadow: 0 4px 24px rgb(32 41 48 / 12%);
+  }
+  :root[data-palette="colourblind"][data-theme="dark"] {
+    --bg: #111820;
+    --panel: #18222b;
+    --panel-2: #23303b;
+    --line: #354550;
+    --line-strong: #718492;
+    --ink: #edf2f5;
+    --ink-2: #c1ced7;
+    --ink-3: #a5b5c1;
+    --accent: #56b4e9;
+    --link-hover: #e69f00;
+    --human: #56b4e9;
+    --assisted: #cc79a7;
+    --ai: #e69f00;
+    --derived: #91a1ad;
+    --indep: #e69f00;
+    --open: #23303b;
+    --open-ink: #a5b5c1;
+    --conj: #cc79a7;
+    --node-fill: #1c2933;
+    --node-stroke: #8094a3;
+    --junction: #c1ced7;
+    --hl: #354654;
+    --focus: #56b4e9;
+    --badge-ink: #111820;
+    --warning-bg: #352b18;
+    --source-misc: #91a1ad;
+    --shadow: 0 4px 24px rgb(0 0 0 / 25%);
+  }
+  /* Source swatches use the unmodified palette; outlined badges allow their
+     text to keep the normal contrast on both light and dark surfaces. */
+  :root[data-palette="colourblind"] .badge.source {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--source-color);
+    border-left-width: 4px;
+  }
+}
+</style>
+<script>/* Apply before paint; share the preference between every map and write-up. */
+(() => {
+  const key = 'pmap-theme';
+  const paletteKey = 'pmap-palette';
+  const system = window.matchMedia?.('(prefers-color-scheme: dark)');
+  let preference;
+  let palette;
+  try { preference = localStorage.getItem(key); } catch (_) {}
+  try { palette = localStorage.getItem(paletteKey); } catch (_) {}
+  if (!['light', 'dark'].includes(preference)) preference = null;
+  if (palette !== 'colourblind') palette = 'default';
+  function apply(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.textContent = theme === 'dark' ? '[Light mode]' : '[Dark mode]';
+      button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
+    });
+  }
+  function applyPalette() {
+    document.documentElement.dataset.palette = palette;
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.setAttribute('aria-pressed', String(palette === 'colourblind'));
+      button.textContent = `[Colourblind mode: ${palette === 'colourblind' ? 'on' : 'off'}]`;
+    });
+  }
+  const initial = () => preference || (system?.matches ? 'dark' : 'light');
+  apply(initial());
+  applyPalette();
+  document.addEventListener('DOMContentLoaded', () => {
+    apply(initial());
+    applyPalette();
+    document.querySelectorAll('[data-theme-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        apply(preference);
+        try { localStorage.setItem(key, preference); } catch (_) {}
+      });
+    });
+    document.querySelectorAll('[data-colourblind-toggle]').forEach(button => {
+      button.addEventListener('click', () => {
+        palette = palette === 'colourblind' ? 'default' : 'colourblind';
+        applyPalette();
+        try { localStorage.setItem(paletteKey, palette); } catch (_) {}
+      });
+    });
+  });
+  system?.addEventListener('change', () => { if (!preference) apply(initial()); });
+  window.addEventListener('storage', event => {
+    if (event.key === key || event.key === null) {
+      preference = ['light', 'dark'].includes(event.newValue) ? event.newValue : null;
+      apply(initial());
+    }
+    if (event.key === paletteKey || event.key === null) {
+      palette = event.newValue === 'colourblind' ? 'colourblind' : 'default';
+      applyPalette();
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="../math/katex.min.css">
+<script defer src="../math/katex.min.js"></script>
+<script defer src="../math/contrib/auto-render.min.js"></script>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Reduced-power stack over an index-symmetric base</h1></header><p>A model of C in which Finite Inextensibility, and hence Finite
+Rigidity, is necessary, while Finite Weak Rigidity fails: at the
+evaluation point Weak Rigid Comprehension and Boolean Completeness hold
+and there are infinitely many propositions. Construction and proofs by
+Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026, in
+answer to his question whether necessary Finite Rigidity implies Finite
+Weak Rigidity. It modifies the
+<a class="xref" data-xref="reduced-power-stack" data-default="1" href="reduced-power-stack.html">Reduced-power
+stack</a> of Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 11
+December 2026, whose notation and lemmas are used throughout. Nothing
+here has an independent checker or a Lean verification.</p>
+<h2 id="the-idea">The idea</h2>
+<p>In the stack, an infinite weakly persistent relation <span
+class="math inline">F</span> fails weak inextensibility because a tester
+can omit, at the entrance <span class="math inline">n</span>, the image
+of the <span class="math inline">k(n)</span>th member of <span
+class="math inline">F</span>, for a slowly growing <span
+class="math inline">k</span>: each member is omitted at finitely many
+entrances only, so it necessarily satisfies the tester, while <span
+class="math inline">F</span> does not entail it. The tester treats
+different indices differently. Here the evaluation point has only
+testers that treat all indices alike, so it cannot run this diagonal
+argument, and an infinite relation can be weakly rigid there. Every
+entrance from it leads to a stage with all the stack’s testers, so no
+infinite relation is weakly rigid at those, and since weak rigidity at
+the evaluation point concerns the evaluation point only while rigidity
+is necessary weak rigidity, Finite Rigidity survives at the evaluation
+point.</p>
+<h2 id="the-symmetric-entities">The symmetric entities</h2>
+<p>Let <span class="math inline">\Pi</span> be the group of finitary
+permutations of <span class="math inline">\mathbb N</span>, acting on
+<span class="math inline">\mathbb N^+</span> coordinatewise. It acts on
+the stack’s entities by recursion on the type: on the individual
+trivially, and on an entity <span class="math inline">x</span> of
+relational type by acting on the members of its extensions and forecast
+values and reindexing its forecasts,</p>
+<p><span class="math display">(\pi
+x)_m:=\bigl(\pi[E^x_m],\;[s\mapsto\pi[G^x_m(\pi^{-1}s)]]\bigr).</span></p>
+<p>From the definitions, <span class="math inline">\pi j=j\pi</span>,
+<span class="math inline">\pi h_n=h_{\pi n}\pi</span>, and <span
+class="math inline">\pi(F\cdot x)=(\pi F)\cdot(\pi x)</span>.</p>
+<p>Call a function <span class="math inline">G</span> on <span
+class="math inline">\mathbb N^+</span> with values sets of tuples
+<em>equivariant</em> if <span class="math inline">G(\pi
+s)=\pi[G(s)]</span> for all <span class="math inline">\pi</span> and
+<span class="math inline">s</span>, and call an entity
+<em>symmetric</em> if every layer has an equivariant representative of
+its forecast and every member of its extensions is symmetric (for
+forecast values, see below). A symmetric entity is fixed by every <span
+class="math inline">\pi</span>.</p>
+<p>Call <span class="math inline">s</span> <em>injective</em> if it has
+no repeated term. The injective sequences, with the empty one, form a
+broad tree, and they make up, for each length, a single orbit of <span
+class="math inline">\Pi</span>.</p>
+<p><strong>Lemma 1.</strong> If <span
+class="math inline">S\subseteq\mathbb N^+</span> is preserved by <span
+class="math inline">\Pi</span> and contains the nonempty members of a
+broad tree <span class="math inline">T</span>, then <span
+class="math inline">S</span> contains every injective sequence.</p>
+<p><em>Proof.</em> Given an injective <span class="math inline">s</span>
+of length <span class="math inline">L</span>, choose <span
+class="math inline">t_1,\ldots,t_L</span> one after another, each in the
+cofinite set of continuations allowed by <span
+class="math inline">T</span> and distinct from the earlier ones. Then
+<span class="math inline">t\in T</span> is injective, and some finitary
+<span class="math inline">\pi</span> maps <span
+class="math inline">s_i</span> to <span class="math inline">t_i</span>;
+so <span class="math inline">s=\pi^{-1}t\in S</span>. <span
+class="math inline">\square</span></p>
+<p>So two equivariant representatives of one forecast agree at every
+injective sequence, and a symmetric entity has a canonical
+representative, equivariant and empty off the injective sequences.</p>
+<h2 id="stages-and-domains">Stages and domains</h2>
+<p>A stage reached from the evaluation point is described, as in the
+stack, by a word <span class="math inline">h_sj^m</span>; its
+<em>depth</em> is the number of entrances in <span
+class="math inline">s</span> that have not been undone by returns, which
+in the normal form <span class="math inline">h_sj^m</span> is <span
+class="math inline">|s|</span>. The base stages are the stages of depth
+0 (the evaluation point and the stages reached by returns from it). The
+domains are defined together, by recursion on the type:</p>
+<ul>
+<li><span class="math inline">B_\tau</span>, the domain of a base stage,
+consists of the symmetric entities whose layer-<span
+class="math inline">m</span> extension is a set of tuples from the <span
+class="math inline">B</span>-domains and whose layer-<span
+class="math inline">m</span> forecast at <span
+class="math inline">s</span> is a set of tuples from the <span
+class="math inline">D_{|s|}</span>-domains;</li>
+<li><span class="math inline">D_d</span>, for <span
+class="math inline">d\ge1</span>, consists of the entities <span
+class="math inline">y</span> whose top <span
+class="math inline">d</span> layers are arbitrary, subject to the same
+constraint on where their tuples come from (layer <span
+class="math inline">k&lt;d</span> speaks of depth <span
+class="math inline">d-k</span>, its forecast at <span
+class="math inline">s</span> of depth <span
+class="math inline">d-k+|s|</span>), and with <span
+class="math inline">j^dy\in B</span>.</li>
+</ul>
+<p><span class="math inline">j</span> maps <span
+class="math inline">D_d</span> to <span
+class="math inline">D_{d-1}</span> (<span
+class="math inline">D_0:=B</span>) and <span
+class="math inline">B</span> to <span class="math inline">B</span>;
+<span class="math inline">h_n</span> maps <span
+class="math inline">D_d</span> to <span
+class="math inline">D_{d+1}</span>. Every permutation maps each domain
+onto itself and commutes with <span class="math inline">j</span>, <span
+class="math inline">h_n</span> and application; and application maps
+<span class="math inline">D_d\times D_d</span> into <span
+class="math inline">D_d</span>, because the bottom part of <span
+class="math inline">F\cdot x</span> is <span
+class="math inline">j^dF\cdot j^dx</span>, an application of symmetric
+entities.</p>
+<p>The interpretation is that of the stack write-up, with each
+quantifier at a stage of depth <span class="math inline">d</span>
+ranging over <span class="math inline">D_d</span>, so that the
+layer-<span class="math inline">m</span> extension of <span
+class="math inline">[\![\lambda x\, .\,M]\!]^g</span> quantifies over
+the domain of depth <span class="math inline">d-m</span> (base if <span
+class="math inline">m\ge d</span>) and its forecast at <span
+class="math inline">s</span> over depth <span
+class="math inline">d-m+|s|</span>, and with each logical constant given
+at each stage by the same recipe on that stage’s domain. The transport
+identities (2) of the stack, the truth conditions, substitution, β, η
+and Logical Equivalence go through as there. The one thing to add is
+that denotations lie in the domains: by induction on terms, <span
+class="math inline">[\![M]\!]^{\pi g}=\pi[\![M]\!]^g</span>, since <span
+class="math inline">\pi</span> is an automorphism of the whole
+structure; so a term whose parameters are symmetric denotes a symmetric
+entity, and the representative computed from equivariant representatives
+of the parameters is itself equivariant. The bottom part of a denotation
+at depth <span class="math inline">d</span> is the denotation under
+<span class="math inline">j^dg</span>, which has symmetric values. Every
+set <span class="math inline">S\subseteq B_\sigma</span> is the layer-0
+extension of a member of <span class="math inline">B</span> (all other
+entries empty), since its members are fixed by <span
+class="math inline">\Pi</span>; so identity is also Leibniz identity at
+base stages. At stages of positive depth the same holds, the top layer
+being arbitrary.</p>
+<p><strong>Necessity</strong> is as in the stack: <span
+class="math inline">\Box\varphi</span> holds iff <span
+class="math inline">\varphi</span> holds after any number of returns
+followed by almost any sequence of entrances. At a base stage, by Lemma
+1, a condition on a symmetric tuple that holds for almost all sequences
+holds at every injective sequence, so <span class="math inline">X\le
+Y</span> for symmetric <span class="math inline">X,Y</span> iff, layer
+by layer, <span class="math inline">E^X_m\subseteq E^Y_m</span> and
+<span class="math inline">G^X_m(s)\subseteq G^Y_m(s)</span> at every
+injective <span class="math inline">s</span> (canonical
+representatives).</p>
+<h2 id="weak-rigid-comprehension-at-base-stages">Weak Rigid
+Comprehension at base stages</h2>
+<p>Let <span class="math inline">S</span> be a set of tuples from <span
+class="math inline">B</span>, and let <span class="math inline">W</span>
+have layer <span class="math inline">m</span></p>
+<p><span class="math display">\bigl(j^m[S],\;[s\mapsto
+h_s[j^m[S]]]\bigr),</span></p>
+<p>with the canonical representatives, so <span
+class="math inline">W</span> is symmetric. For <span
+class="math inline">\bar e\in S</span>, <span
+class="math inline">W\cdot\bar e=\top</span>, so <span
+class="math inline">W</span> is weakly persistent. Suppose <span
+class="math inline">Z\in B</span> and every <span
+class="math inline">\bar e\in S</span> necessarily satisfies <span
+class="math inline">Z</span>. Then for each <span
+class="math inline">m</span>, <span class="math inline">j^m\bar e\in
+E^Z_m</span>, and the set of <span class="math inline">s</span> with
+<span class="math inline">h_sj^m\bar e\in G^Z_m(s)</span> is preserved
+by <span class="math inline">\Pi</span> (because <span
+class="math inline">Z</span> and <span class="math inline">\bar e</span>
+are symmetric) and contains a broad tree, so by Lemma 1 it contains
+every injective <span class="math inline">s</span>. So, at every
+injective <span class="math inline">s</span>, <span
+class="math inline">h_s[j^m[S]]\subseteq G^Z_m(s)</span>, and <span
+class="math inline">W\le Z</span>. Hence <span
+class="math inline">W</span> is weakly rigid, and it is coextensive with
+every relation whose actual extension is <span
+class="math inline">S</span>.</p>
+<p>Taking for <span class="math inline">S</span> the set <span
+class="math inline">\{p_k:k\in\mathbb N\}</span>, where <span
+class="math inline">p_k</span> has truth value 1 in layer <span
+class="math inline">k</span> and 0 elsewhere and forecasts constantly 0
+(symmetric), gives an infinite weakly rigid property of propositions: by
+the stack’s lemma on finiteness, which holds at base stages because the
+numerals are closed terms and every set of propositions is an extension,
+it is not finite. So Finite Weak Rigidity fails at the evaluation point.
+(It also follows from Weak Rigid Comprehension and the Axiom of Infinity
+at <span class="math inline">t</span>, by the recorded results.)</p>
+<h2 id="finite-inextensibility-at-every-stage">Finite Inextensibility at
+every stage</h2>
+<p><em>Stages of positive depth.</em> Let <span
+class="math inline">d\ge1</span>. The stack’s arguments that an
+inextensible, or weakly rigid, relation has a finite actual extension
+use testers that are full except in the top layer (case 2 and the
+weak-rigidity argument) or in the layer under the top of an entity one
+entrance further on (case 1). At depth <span
+class="math inline">d</span> these testers have arbitrary top layers, at
+depth <span class="math inline">d+1\ge2</span> the layer under the top
+is also arbitrary, and the full remainder is the symmetric entity <span
+class="math inline">\top</span>. So they lie in the domains, and every
+inextensible and every weakly rigid relation at a stage of positive
+depth is finite.</p>
+<p><em>Base stages.</em> Let <span class="math inline">F\in B</span> be
+inextensible, with layer-0 extension <span class="math inline">E</span>
+and forecast <span class="math inline">G</span>. For almost all <span
+class="math inline">n</span>, <span class="math inline">h_nF</span> is
+inextensible at a stage of depth 1, so <span
+class="math inline">G(n)</span> is finite by the previous paragraph. If
+<span class="math inline">\bar a\in E\setminus j[G(n)]</span>, the
+tester <span class="math inline">T\in D_1</span> that is full except
+that layer 1 has extension <span class="math inline">A\setminus\{\bar
+a\}</span> is admissible: layer 1 belongs to the bottom part, which is
+the symmetric entity with that extension in layer 0 (<span
+class="math inline">\bar a</span> is fixed by <span
+class="math inline">\Pi</span>). As in case 1 of the stack, every member
+of <span class="math inline">h_nF</span> necessarily satisfies <span
+class="math inline">T</span>, while <span
+class="math inline">jh_nF=F</span> holds of <span
+class="math inline">\bar a</span> and <span
+class="math inline">jT</span> does not; so <span
+class="math inline">h_nF</span> is not weakly inextensible. Hence <span
+class="math inline">E\subseteq j[G(n)]</span> for almost all <span
+class="math inline">n</span>, and <span class="math inline">E</span> is
+finite.</p>
+<p>Thus Finite Inextensibility holds at every stage, and so is necessary
+at the evaluation point; so is Finite Rigidity. (Directly for Finite
+Rigidity: a weakly persistent <span class="math inline">F\in B</span>
+has <span class="math inline">h_n[E]\subseteq G(n)</span> for
+<em>every</em> <span class="math inline">n</span>, by Lemma 1, <span
+class="math inline">h_n</span> is injective, and the image <span
+class="math inline">h_nF</span> must be weakly rigid at depth 1.)</p>
+<h2 id="propositions-and-completeness">Propositions and
+completeness</h2>
+<p>At a base stage, by the description of <span
+class="math inline">\le</span>, the order on <span
+class="math inline">B_\tau</span> is the product, over layers, of
+inclusion of extensions and inclusion of forecast values at injective
+sequences. The pointwise union of any set of members of <span
+class="math inline">B_\tau</span> is in <span
+class="math inline">B_\tau</span> (unions of equivariant functions are
+equivariant) and is their least upper bound. So Boolean Completeness
+holds at the evaluation point, at every relational type. At type <span
+class="math inline">t</span>, <span class="math inline">\Pi</span> acts
+trivially on truth values, so a symmetric forecast is constant on the
+injective sequences of each length: the propositions are the power-set
+algebra of <span class="math inline">\mathbb N\times(\{\ast\}\cup\mathbb
+N^+)</span>, one coordinate for the truth value of each layer and one
+for each length of its forecast. It is atomic.</p>
+<p>At a stage of depth one the propositions include all forecasts in
+their top layer, and the stack’s argument against Countable Boolean
+Completeness at <span class="math inline">t</span> applies there. So
+Countable Boolean Completeness is not necessary.</p>
+<h2 id="other-facts">Other facts</h2>
+<p>There is one individual at every stage, so the Infinity Schema fails
+at <span class="math inline">e</span>, and Potential Infinity fails at
+<span class="math inline">e</span>: that there are two individuals is
+false at every stage. There are infinitely many propositions at every
+stage (the <span class="math inline">p_k</span> at base stages, the
+stack’s at the others), so the Axiom of Infinity at <span
+class="math inline">t</span> is necessary.</p>
+<p>The choices used are those of the stack’s finiteness arguments (a
+sequence of distinct members of an infinite extension); everything else
+is explicit.</p>
+<h2 id="choice">Choice</h2>
+<p>Transversal Choice holds at the evaluation point: it concerns actual
+extensions only, and every set of tuples from <span
+class="math inline">B</span> is the layer-0 extension of a member of
+<span class="math inline">B</span>, so a transversal chosen in the
+metatheory is the extension of a relation of the model. Relational
+Choice follows by the recorded implication.</p>
+<h2 id="paper-references">Paper references</h2>
+<ul>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §1.3,
+the definition of C; §§3.4–3.5, pp. 55–61, action models</li>
+</ul>
+</body></html>

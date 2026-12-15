@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026
   checked_by: []
   date: '2026-09-17'
-  lean: none
+  lean: stated
   # migration: the `trawl` block moves to
   # provenance/admission-c0a37bbe6b6c45cc985428b174812564.yaml, which holds the blocks of the eight
   # records admitted together: this record's discovery and evidence in its entry, and the
@@ -39,6 +39,15 @@ settings:
   sigma: top
 
 meets:
+  comparable-arrows: >-
+    $g_n\circ g_m=g_{\min\{n,m\}}$, so $g_n=g_n\circ g_m$ for $n\le m$; the identity comes before every arrow.
+  comparable-arrows-everywhere: >-
+    There is one object, as in comparable-arrows.
+  non-increasing-arrows: >-
+    $g_n(x)=\min\{x,n\}\le x$.
+  eventually-fixed-on-finite-sets: >-
+    $g_0$ sends everything to $0$, $g_0\circ h=g_0$ for every arrow $h$, and every arrow sends $0$
+    to $0$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -74,6 +83,16 @@ meets:
     $\{0,\ldots,N\}$, so the least one is $\bigcup F\cup\{1_{\mathbb N}\}\cup\{g_m : m\ge N\}$,
     which strictly shrinks as $N$ grows.
 
+  countably-many-propositions-everywhere: >-
+    Every arrow $h$ has $hm\le m$, so the arrows have finitely many restrictions to each finite set of
+    points. A proposition is given by a finite set of points and a set of restrictions of arrows to it,
+    so the propositions are countable, and an enumeration of these finite data gives one of the
+    propositions without repetition. They are infinitely many: the propositions $\{1\}\cup\{g_n:n\ge
+    m\}$, that the arrow fixes $m$, are pairwise distinct.
+  countably-many-individuals-everywhere:
+    when: {individuals: naturals}
+    text: >-
+      The individuals at the sole object are the natural numbers.
 arguments:
 
 # Rewritten at Cian Dorr's direction on 2 October 2026 (Claude Opus 5.5): every argument this
@@ -228,7 +247,27 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.truncs
   meets:
+    eventually-fixed-on-finite-sets: Classicism.Meta.Intensional.Monoids.truncs_eventuallyFixed
+    non-increasing-arrows: Classicism.Meta.Intensional.Monoids.truncs_nonIncreasing
+    comparable-arrows: Classicism.Meta.Intensional.Monoids.truncs_comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.Monoids.truncs_comparable_everywhere
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.truncs)
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.truncs)
+    infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.truncs)'
+    infinitely-many-individuals: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.truncs)'
+    infinitely-many-propositions: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.truncs)'
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.truncs_noLeastPinnedCover
+    evens-avoidable: Classicism.Meta.Intensional.Monoids.truncs_evensAvoidable
+    pinned-atoms: Classicism.Meta.Intensional.MonoidModel.pinnedAtoms_of_singletons Classicism.Meta.Intensional.Monoids.Truncs.singletons
+    arrows-finitely-determined: Classicism.Meta.Intensional.Monoids.truncs_arrowsFinitelyDetermined
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.truncs_independentPair'
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _
   verdicts:
   - fails: actuality
     ref: Classicism.Map.Models.finite_support_truncations.actuality

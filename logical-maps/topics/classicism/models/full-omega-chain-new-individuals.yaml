@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 24 November 2026
   checked_by: []
   date: '2026-11-24'
-  lean: none
+  lean: stated
 sources:
 - Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 24 November 2026, in a survey of the connections
   of Potential Infinity; after Cian Dorr's two-object chain with a new individual, suggestion of 11 October
@@ -41,6 +41,14 @@ purpose: >-
 # the full-model conditions are the group's; sigma-apart and irreversible-arrow added, opening the
 # Σ-true-atom variant.
 meets:
+  comparable-arrows: >-
+    Out of $W_0$, $f_{0k}=f_{jk}\circ f_{0j}$ for $j\le k$.
+  comparable-arrows-everywhere: >-
+    Out of each $W_i$, $f_{ik}=f_{jk}\circ f_{ij}$ for $i\le j\le k$.
+  directed-arrows: >-
+    The arrows out of $W_0$ form a chain.
+  directed-arrows-everywhere: >-
+    The arrows out of each $W_j$ form a chain.
   sigma-apart: The construction does not mention Σ.
   irreversible-arrow: The world $f_{01}$ sees only worlds $f_{0k}$ with $k\ge1$, at none of which the
     actual-world proposition, the singleton of the identity of $W_0$, is true.
@@ -73,7 +81,32 @@ meets:
   finitely-many-individuals-everywhere: There are $k+1$ individuals at $W_k$.
   finitely-many-individuals-somewhere: $W_0$, reached by its identity, has one individual.
   sigma-top: This is the interpretation the definition fixes.
+  recurrent-arrow-colouring: >-
+    Colour $f_{0k}$ by the exponent of $2$ in $k+1$. After $f_{0j}$ come the arrows $f_{0k}$ with $k\ge
+    j$, of every colour. The model is full, so the entities carried by the colouring are in the domain.
+  individuals-settled-for-analysis: >-
+    (a): the individuals at $W_k$ are $0,\dots,k$, finitely many.
 arguments:
+- id: even-stages-mckinsey
+  fails: [mckinsey]
+  choice: free
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-09'
+  text: >-
+    Let $p$ be the arrows $f_{0k}$ with $k$ even, a proposition as the model is full. Every world
+    sees later worlds of both parities, so $\Box\Diamond p\land\Box\Diamond\neg p$ holds, against
+    McKinsey.
+- id: irrecoverability-even-stages
+  fails: [irrecoverability]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    Let $p$ be the set of arrows $f_{0k}$ with $k$ even, true at the identity. A world where $p$ is true
+    is some $f_{0,2j}$; there the quantifier over $q$ ranges over the propositions at $W_{2j}$, among them
+    the singleton of its identity, which is true. The later world $f_{0,2j+1}$ has $\neg p$ and the world
+    $f_{0,2j+2}$ after it has $p$, but from there no world sees $W_{2j}$ again, so the singleton is not
+    possible. So no world has $p$ together with the matrix of Irrecoverability.
+
 - id: potential-infinity-e
   holds:
   - necessary-potential-infinity-e
@@ -129,3 +162,38 @@ notes: 'Every world has finitely many individuals and sees worlds with more, so 
   the haecceity of the individual $0$ is necessary of everything at $W_0$ and fails of $1$ after $f_{01}$.
   The numbers counted at type $e$ are rigid with necessarily distinct instances, though no world has more
   than finitely many individuals.'
+
+# Lean model added 11 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+# (Classicism/Models/SmallFull/).
+lean:
+  model: Classicism.Meta.Intensional.SmallFull.omegaModel
+  is_model: Classicism.Meta.Intensional.SmallFull.omega_isModel
+  meets:
+    full-model: Classicism.Meta.Intensional.SmallFull.omega_full
+    full-action-model: Classicism.Meta.Intensional.SmallFull.omega_full
+    extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.omega_full
+    identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.omega_full
+    nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.omega_nonidentity
+    unretracted-arrow: Classicism.Meta.Intensional.SmallFull.omega_unretracted
+    actual-world-isolated: Classicism.Meta.Intensional.SmallFull.omega_isolated
+    unique-retractions-everywhere: Classicism.Meta.Intensional.SmallFull.omega_unique_retractions
+    infinitely-many-propositions: Classicism.Meta.Intensional.SmallFull.omega_infinitely_many
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.omega_comparable'
+    comparable-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.omega_comparable_everywhere'
+    directed-arrows: 'Classicism.Meta.Intensional.SmallFull.omega_directed'
+    directed-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.omega_directed_everywhere'
+    infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.SmallFull.omega_infinitely_many_everywhere'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.omega_full)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.omega_full)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.omega_full))'
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.omega_finitelyManyIndividualsEverywhere'
+    finitely-many-individuals-somewhere: 'Classicism.Meta.Intensional.Premodel.FinitelyManyIndividualsEverywhere.somewhere Classicism.Meta.Intensional.R2Meets.omega_finitelyManyIndividualsEverywhere'
+    trivial-left-stabilisers-everywhere: 'Classicism.Meta.Intensional.R2Meets.omega_trivialLeftStabilisersEverywhere'
+    relationally-epic-arrows: 'Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _'
+    comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _'
+    uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.preorder_uniquelyFactoredFreeArrowsEverywhere _'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_nonidentity)'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.SmallFull.omegaModel) (Classicism.Meta.Intensional.SmallFull.omega_full) (Classicism.Meta.Intensional.SmallFull.omega_unretracted)'

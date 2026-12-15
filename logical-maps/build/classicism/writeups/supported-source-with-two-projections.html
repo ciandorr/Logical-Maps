@@ -326,33 +326,221 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Distinctness can persist while Rigid Power fails at a successor</h1></header><p>At one point, things of every type that are distinct remain distinct, Actuality holds, and there is a transversal of coextension at every type. At a successor neither Rigid Power nor Weakly Rigid Power holds. The obstruction is a rigid binary-coordinate graph whose two projections cannot both be represented at the earlier point.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Distinctness can persist while Rigid Power fails at a successor</h1></header><p>At one point, things of every type that are distinct remain distinct,
+Actuality holds, and there is a transversal of coextension at every
+type. At a successor neither Rigid Power nor Weakly Rigid Power holds.
+The obstruction is a rigid binary-coordinate graph whose two projections
+cannot both be represented at the earlier point.</p>
 <h2 id="the-two-object-model">The two-object model</h2>
-<p>There are objects <span class="math inline">w,v</span>, an arrow <span class="math inline">f:w\to v</span>, two arrows <span class="math inline">j_0,j_1:v\to w</span>, and the equations <span class="math inline">j_i f=1_w</span>. The other endomorphisms at <span class="math inline">v</span> are <span class="math inline">fj_0,fj_1</span> and there are no other arrows. The individuals at <span class="math inline">w</span> form <span class="math inline">A=\mathbb N\times\{0,1\}</span>. The individuals at <span class="math inline">v</span> form <span class="math inline">A^2</span>, with <span class="math inline">f</span> the diagonal and <span class="math inline">j_i</span> the two projections. Let <span class="math inline">G</span> independently exchange the two members of each pair in <span class="math inline">A</span>; it acts diagonally on <span class="math inline">A^2</span>. A set or entity is supported if fixing finitely many pair indices pointwise suffices to preserve it.</p>
-<p>For a relational type with input tuple domains <span class="math inline">D^w,D^v</span>, define</p>
-<p><span class="math display">D_\tau(w)=\{(S,U): S\subseteq D^w,\ U\subseteq D^v,\text{ and one finite pin supports both}\},
+<p>There are objects <span class="math inline">w,v</span>, an arrow
+<span class="math inline">f:w\to v</span>, two arrows <span
+class="math inline">j_0,j_1:v\to w</span>, and the equations <span
+class="math inline">j_i f=1_w</span>. The other endomorphisms at <span
+class="math inline">v</span> are <span
+class="math inline">fj_0,fj_1</span> and there are no other arrows. The
+individuals at <span class="math inline">w</span> form <span
+class="math inline">A=\mathbb N\times\{0,1\}</span>. The individuals at
+<span class="math inline">v</span> form <span
+class="math inline">A^2</span>, with <span class="math inline">f</span>
+the diagonal and <span class="math inline">j_i</span> the two
+projections. Let <span class="math inline">G</span> independently
+exchange the two members of each pair in <span
+class="math inline">A</span>; it acts diagonally on <span
+class="math inline">A^2</span>. A set or entity is supported if fixing
+finitely many pair indices pointwise suffices to preserve it.</p>
+<p>For a relational type with input tuple domains <span
+class="math inline">D^w,D^v</span>, define</p>
+<p><span class="math display">D_\tau(w)=\{(S,U): S\subseteq D^w,\
+U\subseteq D^v,\text{ and one finite pin supports both}\},
 \qquad
 D_\tau(v)=\mathcal P(D^v)\times D_\tau(w)\times D_\tau(w).</span></p>
-<p>The group acts on each coordinate by its action on lower types. At <span class="math inline">v</span> the first coordinate is an unrestricted subset. Application reads the first coordinate at either object. On these carriers set</p>
-<p><span class="math display">f(S,U)=(U,(S,U),(S,U)),\qquad j_i(B,y_0,y_1)=y_i.</span></p>
-<p>The maps are equivariant and satisfy the category equations. A root pair gives its actual extension at <span class="math inline">1_w</span> and the extension <span class="math inline">U</span> at <span class="math inline">f</span>. A triple at <span class="math inline">v</span> supplies its actual extension and the extensions of each of its two <span class="math inline">w</span>-coordinates, giving its values at all five arrows out of <span class="math inline">v</span>. Thus distinct relational entities are distinguished at some continuation and tuple.</p>
-<p>For a lambda at <span class="math inline">w</span> take the actual extension of its body at <span class="math inline">w</span> and the extension at <span class="math inline">v</span> on the <span class="math inline">f</span>-images of the parameters. The ordinary group action commutes with evaluation: it preserves the arrow maps, equality, application, and permutes the entire domains of bound variables at each object. Hence the finite union of the parameters’ pins supports both complete extensions. For a lambda at <span class="math inline">v</span> take the actual extension of its body, and take the two whole <span class="math inline">w</span>-lambdas on the parameter lists transported by <span class="math inline">j_0,j_1</span>. The <span class="math inline">f</span>-image of a <span class="math inline">w</span>-lambda agrees with the corresponding <span class="math inline">v</span>-lambda even in its two return coordinates because <span class="math inline">j_i f=1_w</span>. These clauses give the term-and-transport induction at all types. No finite pin is imposed on the first extension at <span class="math inline">v</span>. All original relational names may denote top and any individual names may use a fixed individual at <span class="math inline">w</span> and its diagonal at <span class="math inline">v</span>.</p>
-<p>Every map out of <span class="math inline">w</span> is either the identity or <span class="math inline">f</span>, and <span class="math inline">f</span> has a left inverse at every type. This proves unboxed ND there. Its propositional algebra is <span class="math inline">2\times2</span>, so the identity-only proposition is a true atom. At each relation type the pair <span class="math inline">(S,\varnothing)</span> represents the actual extension <span class="math inline">S</span>. The current class of precisely those pairs is <span class="math inline">G</span>-invariant, so using it as a first extension with empty extension at <span class="math inline">v</span> gives an admitted predicate selecting exactly one representative of each actual coextension class. This is Transversal as defined on the map.</p>
-<h2 id="a-rigid-bound-and-its-two-projections">A rigid bound and its two projections</h2>
-<p>Let <span class="math inline">E\subset A</span> consist of both members of each even-indexed pair. It is <span class="math inline">G</span>-invariant. Choose a bijection <span class="math inline">b:A\to A</span> sending <span class="math inline">E</span> onto <span class="math inline">\mathbb N\times\{0\}</span>, which has no finite support. Write <span class="math inline">\Delta S=\{(a,a):a\in S\}</span>. The individual property <span class="math inline">U=(A,\Delta A)</span> at <span class="math inline">w</span> has exactly the transported images of its current members at every arrow. The same holds of <span class="math inline">Y=(E,\Delta E)</span>. A relation with this exact image property at every continuation is rigid: current members persist, and any tester holding necessarily of them must hold of all those images. The exact image property is hereditary by composition.</p>
-<p>At <span class="math inline">v</span> take <span class="math inline">F=(\mathrm{graph}(b),U,U)</span>. Its actual extension can be arbitrary. Its extensions at <span class="math inline">j_i</span> are the entire <span class="math inline">A</span>, the projections of that graph, and its extensions at <span class="math inline">fj_i</span> are <span class="math inline">\Delta A</span>. These are exactly the images under all the respective arrows. Hence <span class="math inline">F</span> is rigid. At <span class="math inline">j_0</span> the relation <span class="math inline">Y</span> is a rigid subrelation of <span class="math inline">j_0F=U</span>.</p>
-<p>If <span class="math inline">Z\le F</span> is weakly rigid at <span class="math inline">v</span>, write <span class="math inline">B&#39;</span> for its actual extension. For either projection <span class="math inline">j_i</span> we claim</p>
+<p>The group acts on each coordinate by its action on lower types. At
+<span class="math inline">v</span> the first coordinate is an
+unrestricted subset. Application reads the first coordinate at either
+object. On these carriers set</p>
+<p><span class="math display">f(S,U)=(U,(S,U),(S,U)),\qquad
+j_i(B,y_0,y_1)=y_i.</span></p>
+<p>The maps are equivariant and satisfy the category equations. A root
+pair gives its actual extension at <span class="math inline">1_w</span>
+and the extension <span class="math inline">U</span> at <span
+class="math inline">f</span>. A triple at <span
+class="math inline">v</span> supplies its actual extension and the
+extensions of each of its two <span
+class="math inline">w</span>-coordinates, giving its values at all five
+arrows out of <span class="math inline">v</span>. Thus distinct
+relational entities are distinguished at some continuation and
+tuple.</p>
+<p>For a lambda at <span class="math inline">w</span> take the actual
+extension of its body at <span class="math inline">w</span> and the
+extension at <span class="math inline">v</span> on the <span
+class="math inline">f</span>-images of the parameters. The ordinary
+group action commutes with evaluation: it preserves the arrow maps,
+equality, application, and permutes the entire domains of bound
+variables at each object. Hence the finite union of the parameters’ pins
+supports both complete extensions. For a lambda at <span
+class="math inline">v</span> take the actual extension of its body, and
+take the two whole <span class="math inline">w</span>-lambdas on the
+parameter lists transported by <span class="math inline">j_0,j_1</span>.
+The <span class="math inline">f</span>-image of a <span
+class="math inline">w</span>-lambda agrees with the corresponding <span
+class="math inline">v</span>-lambda even in its two return coordinates
+because <span class="math inline">j_i f=1_w</span>. These clauses give
+the term-and-transport induction at all types. No finite pin is imposed
+on the first extension at <span class="math inline">v</span>. All
+original relational names may denote top and any individual names may
+use a fixed individual at <span class="math inline">w</span> and its
+diagonal at <span class="math inline">v</span>.</p>
+<p>Every map out of <span class="math inline">w</span> is either the
+identity or <span class="math inline">f</span>, and <span
+class="math inline">f</span> has a left inverse at every type. This
+proves unboxed ND there. Its propositional algebra is <span
+class="math inline">2\times2</span>, so the identity-only proposition is
+a true atom. At each relation type the pair <span
+class="math inline">(S,\varnothing)</span> represents the actual
+extension <span class="math inline">S</span>. The current class of
+precisely those pairs is <span class="math inline">G</span>-invariant,
+so using it as a first extension with empty extension at <span
+class="math inline">v</span> gives an admitted predicate selecting
+exactly one representative of each actual coextension class. This is
+Transversal as defined on the map.</p>
+<h2 id="a-rigid-bound-and-its-two-projections">A rigid bound and its two
+projections</h2>
+<p>Let <span class="math inline">E\subset A</span> consist of both
+members of each even-indexed pair. It is <span
+class="math inline">G</span>-invariant. Choose a bijection <span
+class="math inline">b:A\to A</span> sending <span
+class="math inline">E</span> onto <span class="math inline">\mathbb
+N\times\{0\}</span>, which has no finite support. Write <span
+class="math inline">\Delta S=\{(a,a):a\in S\}</span>. The individual
+property <span class="math inline">U=(A,\Delta A)</span> at <span
+class="math inline">w</span> has exactly the transported images of its
+current members at every arrow. The same holds of <span
+class="math inline">Y=(E,\Delta E)</span>. A relation with this exact
+image property at every continuation is rigid: current members persist,
+and any tester holding necessarily of them must hold of all those
+images. The exact image property is hereditary by composition.</p>
+<p>At <span class="math inline">v</span> take <span
+class="math inline">F=(\mathrm{graph}(b),U,U)</span>. Its actual
+extension can be arbitrary. Its extensions at <span
+class="math inline">j_i</span> are the entire <span
+class="math inline">A</span>, the projections of that graph, and its
+extensions at <span class="math inline">fj_i</span> are <span
+class="math inline">\Delta A</span>. These are exactly the images under
+all the respective arrows. Hence <span class="math inline">F</span> is
+rigid. At <span class="math inline">j_0</span> the relation <span
+class="math inline">Y</span> is a rigid subrelation of <span
+class="math inline">j_0F=U</span>.</p>
+<p>If <span class="math inline">Z\le F</span> is weakly rigid at <span
+class="math inline">v</span>, write <span
+class="math inline">B&#39;</span> for its actual extension. For either
+projection <span class="math inline">j_i</span> we claim</p>
 <p><span class="math display">(j_iZ)_{1_w}=j_i[B&#39;].</span></p>
-<p>Persistence gives inclusion from right to left. If <span class="math inline">a\notin j_i[B&#39;]</span>, use the <span class="math inline">v</span>-tester with full actual extension, with top in its other <span class="math inline">w</span>-coordinate, and with <span class="math inline">(A\setminus\{a\},A^2)</span> in its <span class="math inline">i</span>th coordinate. This is an admitted tester, since one pair index supports the deletion. Among the five arrows out of <span class="math inline">v</span> it excludes <span class="math inline">a</span> only in the current observation at <span class="math inline">j_i</span>. Every member of <span class="math inline">B&#39;</span> necessarily passes. Weak inextensibility therefore excludes <span class="math inline">a</span> from <span class="math inline">(j_iZ)_{1_w}</span>, proving the equality.</p>
-<p>If <span class="math inline">j_0Z=Y</span>, this equality forces the first projection of <span class="math inline">B&#39;\subseteq\mathrm{graph}(b)</span> to be exactly <span class="math inline">E</span>. Hence its second projection is <span class="math inline">b[E]</span>, which by the same equality is the actual extension of <span class="math inline">j_1 Z</span>. Such an extension must be finitely supported at <span class="math inline">w</span>, a contradiction. Thus no weakly rigid subrelation of <span class="math inline">F</span> transports to <span class="math inline">Y</span> along <span class="math inline">j_0</span>.</p>
-<p>Finally use a tester on individual properties which is full at <span class="math inline">v</span>, top at <span class="math inline">j_1</span>, and at <span class="math inline">j_0</span> excludes only <span class="math inline">Y</span> in the actual extension at <span class="math inline">w</span>, with full extension at <span class="math inline">f</span>. This is admitted since <span class="math inline">Y</span> is itself invariant. It holds necessarily of every current rigid or weakly rigid subrelation of <span class="math inline">F</span>. At <span class="math inline">j_0</span>, however, <span class="math inline">Y</span> is a rigid subrelation of the transported bound and the tester excludes it. Thus both power properties of <span class="math inline">F</span> fail weak inextensibility at <span class="math inline">v</span>, giving the announced failures of the necessary principles at <span class="math inline">w</span>.</p>
-<h2 id="both-powers-hold-at-the-source">Both powers hold at the source</h2>
-<p>Let <span class="math inline">F=(S,U)</span> be any weakly rigid relation at <span class="math inline">w</span>, with arbitrary input types. The tester with full actual extension and extension at the successor <span class="math inline">f[S]</span> is admitted: <span class="math inline">f</span> commutes with the flips and <span class="math inline">S</span> has finite support. Every current member of <span class="math inline">F</span> necessarily satisfies this tester. Weak inextensibility gives <span class="math inline">U\subseteq f[S]</span>, and persistence gives the reverse inclusion. Thus <span class="math inline">F</span> has exact images and is fully rigid. This proves Tame Rigidity at <span class="math inline">w</span>.</p>
-<p>Consider a weakly rigid <span class="math inline">Z=(B&#39;,y_0,y_1)\le fF</span> at <span class="math inline">v</span>. Every tuple in <span class="math inline">B&#39;</span> belongs to <span class="math inline">f[S]</span>. As in the single-projection test above, the actual extension of <span class="math inline">y_i</span> must be <span class="math inline">j_i[B&#39;]</span>: each tuple at <span class="math inline">w</span> has finite support, so deleting one tuple on the selected return is admitted. The extension at the successor of <span class="math inline">y_i</span> must likewise be <span class="math inline">fj_i[B&#39;]</span>. To see the reverse inclusion to persistence, consider any extra tuple in that extension. Since <span class="math inline">Z\le fF</span>, the tuple belongs to <span class="math inline">f[S]</span> and has finite support, even though the whole domain at <span class="math inline">v</span> can contain unsupported tuples. Use a tester full at <span class="math inline">v</span> and on the other return, whose selected <span class="math inline">w</span>-coordinate has full actual extension and deletes just that tuple from its extension at the successor. It excludes the tuple at <span class="math inline">fj_i</span> alone, contradicting weak inextensibility.</p>
-<p>Both <span class="math inline">j_i</span> agree on <span class="math inline">f[S]</span>. Hence <span class="math inline">j_0[B&#39;]=j_1[B&#39;]=S&#39;</span> and <span class="math inline">f[S&#39;]=B&#39;</span>. The set <span class="math inline">S&#39;</span> is the actual extension of <span class="math inline">y_0</span>, so it is supported. The source relation <span class="math inline">Y=(S&#39;,f[S&#39;])</span> is rigid, lies below <span class="math inline">F</span>, and satisfies <span class="math inline">fY=Z</span> on all three coordinates. Every eligible successor subrelation is therefore the image of an eligible source subrelation, and every eligible source subrelation is itself rigid and stays eligible at <span class="math inline">f</span>. Both the rigid and the weakly rigid power of <span class="math inline">F</span> have exact images on all arrows out of <span class="math inline">w</span>, so are rigid there. This gives the two unboxed power principles at the very point where both necessary versions fail.</p>
-<p>Boolean Completeness also holds at <span class="math inline">w</span>. For any admitted family of source relations, its actual extension is invariant under the flips fixing a finite pin. Take the union of its members in each of their two extensions. Those same flips preserve the resulting pair, which is therefore a source entity. The order is inclusion in each extension, making this pair the least upper bound.</p>
+<p>Persistence gives inclusion from right to left. If <span
+class="math inline">a\notin j_i[B&#39;]</span>, use the <span
+class="math inline">v</span>-tester with full actual extension, with top
+in its other <span class="math inline">w</span>-coordinate, and with
+<span class="math inline">(A\setminus\{a\},A^2)</span> in its <span
+class="math inline">i</span>th coordinate. This is an admitted tester,
+since one pair index supports the deletion. Among the five arrows out of
+<span class="math inline">v</span> it excludes <span
+class="math inline">a</span> only in the current observation at <span
+class="math inline">j_i</span>. Every member of <span
+class="math inline">B&#39;</span> necessarily passes. Weak
+inextensibility therefore excludes <span class="math inline">a</span>
+from <span class="math inline">(j_iZ)_{1_w}</span>, proving the
+equality.</p>
+<p>If <span class="math inline">j_0Z=Y</span>, this equality forces the
+first projection of <span
+class="math inline">B&#39;\subseteq\mathrm{graph}(b)</span> to be
+exactly <span class="math inline">E</span>. Hence its second projection
+is <span class="math inline">b[E]</span>, which by the same equality is
+the actual extension of <span class="math inline">j_1 Z</span>. Such an
+extension must be finitely supported at <span
+class="math inline">w</span>, a contradiction. Thus no weakly rigid
+subrelation of <span class="math inline">F</span> transports to <span
+class="math inline">Y</span> along <span
+class="math inline">j_0</span>.</p>
+<p>Finally use a tester on individual properties which is full at <span
+class="math inline">v</span>, top at <span
+class="math inline">j_1</span>, and at <span
+class="math inline">j_0</span> excludes only <span
+class="math inline">Y</span> in the actual extension at <span
+class="math inline">w</span>, with full extension at <span
+class="math inline">f</span>. This is admitted since <span
+class="math inline">Y</span> is itself invariant. It holds necessarily
+of every current rigid or weakly rigid subrelation of <span
+class="math inline">F</span>. At <span class="math inline">j_0</span>,
+however, <span class="math inline">Y</span> is a rigid subrelation of
+the transported bound and the tester excludes it. Thus both power
+properties of <span class="math inline">F</span> fail weak
+inextensibility at <span class="math inline">v</span>, giving the
+announced failures of the necessary principles at <span
+class="math inline">w</span>.</p>
+<h2 id="both-powers-hold-at-the-source">Both powers hold at the
+source</h2>
+<p>Let <span class="math inline">F=(S,U)</span> be any weakly rigid
+relation at <span class="math inline">w</span>, with arbitrary input
+types. The tester with full actual extension and extension at the
+successor <span class="math inline">f[S]</span> is admitted: <span
+class="math inline">f</span> commutes with the flips and <span
+class="math inline">S</span> has finite support. Every current member of
+<span class="math inline">F</span> necessarily satisfies this tester.
+Weak inextensibility gives <span class="math inline">U\subseteq
+f[S]</span>, and persistence gives the reverse inclusion. Thus <span
+class="math inline">F</span> has exact images and is fully rigid. This
+proves Tame Rigidity at <span class="math inline">w</span>.</p>
+<p>Consider a weakly rigid <span
+class="math inline">Z=(B&#39;,y_0,y_1)\le fF</span> at <span
+class="math inline">v</span>. Every tuple in <span
+class="math inline">B&#39;</span> belongs to <span
+class="math inline">f[S]</span>. As in the single-projection test above,
+the actual extension of <span class="math inline">y_i</span> must be
+<span class="math inline">j_i[B&#39;]</span>: each tuple at <span
+class="math inline">w</span> has finite support, so deleting one tuple
+on the selected return is admitted. The extension at the successor of
+<span class="math inline">y_i</span> must likewise be <span
+class="math inline">fj_i[B&#39;]</span>. To see the reverse inclusion to
+persistence, consider any extra tuple in that extension. Since <span
+class="math inline">Z\le fF</span>, the tuple belongs to <span
+class="math inline">f[S]</span> and has finite support, even though the
+whole domain at <span class="math inline">v</span> can contain
+unsupported tuples. Use a tester full at <span
+class="math inline">v</span> and on the other return, whose selected
+<span class="math inline">w</span>-coordinate has full actual extension
+and deletes just that tuple from its extension at the successor. It
+excludes the tuple at <span class="math inline">fj_i</span> alone,
+contradicting weak inextensibility.</p>
+<p>Both <span class="math inline">j_i</span> agree on <span
+class="math inline">f[S]</span>. Hence <span
+class="math inline">j_0[B&#39;]=j_1[B&#39;]=S&#39;</span> and <span
+class="math inline">f[S&#39;]=B&#39;</span>. The set <span
+class="math inline">S&#39;</span> is the actual extension of <span
+class="math inline">y_0</span>, so it is supported. The source relation
+<span class="math inline">Y=(S&#39;,f[S&#39;])</span> is rigid, lies
+below <span class="math inline">F</span>, and satisfies <span
+class="math inline">fY=Z</span> on all three coordinates. Every eligible
+successor subrelation is therefore the image of an eligible source
+subrelation, and every eligible source subrelation is itself rigid and
+stays eligible at <span class="math inline">f</span>. Both the rigid and
+the weakly rigid power of <span class="math inline">F</span> have exact
+images on all arrows out of <span class="math inline">w</span>, so are
+rigid there. This gives the two unboxed power principles at the very
+point where both necessary versions fail.</p>
+<p>Boolean Completeness also holds at <span
+class="math inline">w</span>. For any admitted family of source
+relations, its actual extension is invariant under the flips fixing a
+finite pin. Take the union of its members in each of their two
+extensions. Those same flips preserve the resulting pair, which is
+therefore a source entity. The order is inclusion in each extension,
+making this pair the least upper bound.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, action models.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, action models.</li>
 </ul>
 </body></html>

@@ -326,34 +326,324 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Signature Possibility+, Mathematical Possibilism and failures of choice</h1></header><p>At an isolated fixed point, signature Possibility+ and revised Mathematical Possibilism can hold together while Relational Choice and Transversal Choice fail. At a different point of the same interpretation, signature Possibility+ holds while even Transversal fails. The construction combines the <a href="supported-diagonal-tail-permutations.html">diagonal-tail symmetry</a> with an exit into a <a href="coalesced-definable-root-signature.html">signature-definable Maximalist model</a>. A Boolean-valued component supplies intervals for internally complete algebras.</p>
-<h2 id="the-three-coordinates-of-a-relation">The three coordinates of a relation</h2>
-<p>Fix a set-sized admitted free signature and take its signature-definable point <span class="math inline">v</span>, satisfying signature Possibility+. Write <span class="math inline">I=D_e(v)</span>. The core sites are a copy of Cantor space <span class="math inline">C=2^\omega</span> and an isolated point <span class="math inline">\star</span>. The group <span class="math inline">\Gamma</span> of permutations of finite prefixes acts on <span class="math inline">C</span> in the usual way and fixes <span class="math inline">\star</span>. Its subgroup <span class="math inline">K_n</span> applies the same finite-prefix tail permutation after each prefix of length <span class="math inline">n</span>. The <span class="math inline">K_n</span> descend, and any <span class="math inline">g</span> acting only on prefixes of length <span class="math inline">r</span> commutes with <span class="math inline">K_m</span> for <span class="math inline">m\ge r</span>. Call an element of a <span class="math inline">\Gamma</span>-set smooth if some <span class="math inline">K_n</span> fixes it. A supported subset is a subset fixed as a set by some <span class="math inline">K_n</span>. The core has individuals <span class="math inline">I</span> with trivial group action, and the common absorbing exit to <span class="math inline">v</span> is the identity on these individuals.</p>
-<p>There is also a Boolean-valued component. Its individuals form a singleton, and each core individual maps to it. Its propositions are in a smooth Boolean <span class="math inline">\Gamma</span>-algebra <span class="math inline">L</span> with suprema of all supported subsets; the suprema here are actual least upper bounds in <span class="math inline">L</span>. Its higher relational types consist of all smooth maps from argument tuples to <span class="math inline">L</span> under the conjugation action. Equality of entities is crisp. At every type, a quantifier takes the meet or join over that component’s own domain. For fixed smooth parameters the values being joined form a supported subset, since replacing arguments by their translates under a common parameter stabilizer permutes the range. The resulting value is smooth. No designated two-valued evaluation of <span class="math inline">L</span> is needed.</p>
-<p>At relational type <span class="math inline">\tau</span> a core entity consists of three independent parts.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Signature Possibility+, Mathematical Possibilism and failures of choice</h1></header><p>At an isolated fixed point, signature Possibility+ and revised
+Mathematical Possibilism can hold together while Relational Choice and
+Transversal Choice fail. At a different point of the same
+interpretation, signature Possibility+ holds while even Transversal
+fails. The construction combines the <a
+href="supported-diagonal-tail-permutations.html">diagonal-tail
+symmetry</a> with an exit into a <a
+href="coalesced-definable-root-signature.html">signature-definable
+Maximalist model</a>. A Boolean-valued component supplies intervals for
+internally complete algebras.</p>
+<h2 id="the-three-coordinates-of-a-relation">The three coordinates of a
+relation</h2>
+<p>Fix a set-sized admitted free signature and take its
+signature-definable point <span class="math inline">v</span>, satisfying
+signature Possibility+. Write <span class="math inline">I=D_e(v)</span>.
+The core sites are a copy of Cantor space <span
+class="math inline">C=2^\omega</span> and an isolated point <span
+class="math inline">\star</span>. The group <span
+class="math inline">\Gamma</span> of permutations of finite prefixes
+acts on <span class="math inline">C</span> in the usual way and fixes
+<span class="math inline">\star</span>. Its subgroup <span
+class="math inline">K_n</span> applies the same finite-prefix tail
+permutation after each prefix of length <span
+class="math inline">n</span>. The <span class="math inline">K_n</span>
+descend, and any <span class="math inline">g</span> acting only on
+prefixes of length <span class="math inline">r</span> commutes with
+<span class="math inline">K_m</span> for <span class="math inline">m\ge
+r</span>. Call an element of a <span
+class="math inline">\Gamma</span>-set smooth if some <span
+class="math inline">K_n</span> fixes it. A supported subset is a subset
+fixed as a set by some <span class="math inline">K_n</span>. The core
+has individuals <span class="math inline">I</span> with trivial group
+action, and the common absorbing exit to <span
+class="math inline">v</span> is the identity on these individuals.</p>
+<p>There is also a Boolean-valued component. Its individuals form a
+singleton, and each core individual maps to it. Its propositions are in
+a smooth Boolean <span class="math inline">\Gamma</span>-algebra <span
+class="math inline">L</span> with suprema of all supported subsets; the
+suprema here are actual least upper bounds in <span
+class="math inline">L</span>. Its higher relational types consist of all
+smooth maps from argument tuples to <span class="math inline">L</span>
+under the conjugation action. Equality of entities is crisp. At every
+type, a quantifier takes the meet or join over that component’s own
+domain. For fixed smooth parameters the values being joined form a
+supported subset, since replacing arguments by their translates under a
+common parameter stabilizer permutes the range. The resulting value is
+smooth. No designated two-valued evaluation of <span
+class="math inline">L</span> is needed.</p>
+<p>At relational type <span class="math inline">\tau</span> a core
+entity consists of three independent parts.</p>
 <ul>
-<li>A table on the core sites and their argument tuples, supported by some <span class="math inline">K_n</span>, whose truth set in the site coordinate is clopen for each fixed tuple.</li>
-<li>An arbitrary whole value of type <span class="math inline">\tau</span> at <span class="math inline">v</span>. The group acts trivially on this coordinate.</li>
-<li>A whole value of type <span class="math inline">\tau</span> in the Boolean-valued component with its given group action.</li>
+<li>A table on the core sites and their argument tuples, supported by
+some <span class="math inline">K_n</span>, whose truth set in the site
+coordinate is clopen for each fixed tuple.</li>
+<li>An arbitrary whole value of type <span
+class="math inline">\tau</span> at <span class="math inline">v</span>.
+The group acts trivially on this coordinate.</li>
+<li>A whole value of type <span class="math inline">\tau</span> in the
+Boolean-valued component with its given group action.</li>
 </ul>
-<p>The core transports between sites are identities. Transport to the old component reads the second coordinate and then uses old transport. The third coordinate is interpreted by Boolean values as above. Application at a core site reads the core table, and application in either other coordinate uses the respective projected arguments. At intermediate relational types application produces the remaining table and both remaining values in the same way. Each relational constant receives its designated old value and, for example, constant top tables and sink values. Individual names have their old denotations in the core.</p>
-<p>For term closure the support of a finite tuple of core parameters suffices. In particular, an existential quantifier over core arguments takes a union of clopen sets. The union is open and invariant under a common <span class="math inline">K_n</span>. On <span class="math inline">C</span> every <span class="math inline">K_n</span>-orbit is dense in its length-<span class="math inline">n</span> cylinder, since any finite prefix of a tail can be permuted into any other of the same length. An invariant open subset is therefore a union of entire length-<span class="math inline">n</span> cylinders: its closed invariant complement contains the orbit closure of each of its points. Thus the union is clopen, also on the isolated point. Abstraction in the other two coordinates uses their own arguments, including any arguments which have no specified root preimage. Core equality of whole entities is detected by the supported singleton tester of the entity in question, with a constant extension at core arrows and arbitrary other coordinates. The box at a core site tests equality of the entire proposition to top, so its extension at core arrows is all sites or no sites according to this test. Its two other values are the boxes in their own interpretations. An H-theorem of equivalence gives identical core truth sets at all arguments, identical abstractions in the old interpretation and equal Boolean values at every sink tuple. Hence its abstractions are identical as full triples, as required for Logical Equivalence in C. The other H axioms and inference rules follow by the same componentwise evaluation, with Boolean value one for theorems in the sink. This uses the full-function Boolean semantics only for smooth maps and supported meets. <a href="full-boolean-valued-atom-and-atomless.html">Bacon’s Boolean-valued semantics</a></p>
-<p>At any core point, every eligible assignment for signature Possibility+ keeps the same individual values and named individuals in the old projection. The old possible witness still witnesses the required possibility at the core, since a proposition possible at <span class="math inline">v</span> has a nonbottom old coordinate. This includes signature Maximalism. The simple Cantor counterexample to Transversal below would already work with a trivial Boolean component.</p>
-<h2 id="a-uniform-bound-on-the-inexact-ordinals-at-the-fixed-point">A uniform bound on the inexact ordinals at the fixed point</h2>
-<p>Write <span class="math inline">\rho=(eet)(et)t</span>. The following class <span class="math inline">Z</span> has cardinality bounded independently of <span class="math inline">L</span>. A core <span class="math inline">\rho</span>-entity in <span class="math inline">Z</span> uses, at every core site, one common function of the current order and field extensions on <span class="math inline">I</span>. Its old value is arbitrary. Its sink value must be a Boolean polynomial in the two Boolean inputs consisting of the order at the unique pair and the field at the unique individual, using just the constants 0 and 1. There are at most sixteen such polynomial functions. Every member of <span class="math inline">Z</span> is fixed by the entire group, including in its core table: the action on individuals is trivial and the same function of the two extensions is used at every site. Thus <span class="math display">|Z|\ \le\ 2^{|\mathcal P(I^2)\times\mathcal P(I)|}\,|D_\rho(v)|\,16.</span> At <span class="math inline">\star</span> membership in <span class="math inline">Z</span> is an admitted current test by its constant extension at core arrows.</p>
-<p>Zero belongs to <span class="math inline">Z</span>. Every subset of <span class="math inline">I</span> is represented at every core site by a constant extension at core arrows, so well-orderhood there is the ordinary test on the order and field. At the one-individual sink, well-orderhood has the same finite truth table on the two input bits, interpreted as a Boolean polynomial. Indeed on each of the four Boolean pieces where those inputs have prescribed truth values in <span class="math inline">\{0,1\}</span>, every possible subfield of the singleton either excludes or includes its member, with the two crisp possibilities available. Successor restricts the order and field to an initial segment at a cut point. This operation is extensional in the core, and on the singleton its restriction and test are again Boolean polynomials in the two inputs.</p>
-<p>For a rigid family <span class="math inline">Y</span> whose actual members all belong to <span class="math inline">Z</span>, use a tester with the constant extension at core arrows <span class="math inline">Y_\star</span> and top at the other two coordinates. This tester is admitted because <span class="math inline">\star</span> is fixed. It necessarily accepts every actual member. Weak inextensibility bounds every extension at core arrows by <span class="math inline">Y_\star</span>, and persistence puts every actual member in every extension at core arrows. Thus the limit uses the same set of extensional tables at every site. The sink values of the actual members belong to a finite set <span class="math inline">S</span> of Boolean polynomial functions. Use a second tester with top core and old values, and the finite disjunction of crisp identities to members of <span class="math inline">S</span> at the sink. Persistence gives sink membership value one for each member of <span class="math inline">S</span>; weak inextensibility gives zero for each other sink entity. The sink limit therefore uses a finite meet of Boolean polynomial values together with well-orderhood and remains a polynomial of the required kind. This proves closure of <span class="math inline">Z</span> under limits of rigid families. The impredicative ordinal predicate at <span class="math inline">\star</span> consequently has its entire extension <span class="math inline">H</span> in <span class="math inline">Z</span>.</p>
-<h2 id="the-boolean-algebra-of-the-extra-component">The Boolean algebra of the extra component</h2>
-<p>Choose a strong limit cardinal <span class="math inline">\mu</span> of uncountable cofinality above this bound, for example by iterating the power-set cardinal operation for <span class="math inline">\omega_1</span> stages above the bound. For each <span class="math inline">n</span> and up to isomorphism take all nontrivial Boolean algebras <span class="math inline">B</span> of cardinality below <span class="math inline">\mu</span> with a <span class="math inline">K_n</span>-action by automorphisms for which the following hold.</p>
+<p>The core transports between sites are identities. Transport to the
+old component reads the second coordinate and then uses old transport.
+The third coordinate is interpreted by Boolean values as above.
+Application at a core site reads the core table, and application in
+either other coordinate uses the respective projected arguments. At
+intermediate relational types application produces the remaining table
+and both remaining values in the same way. Each relational constant
+receives its designated old value and, for example, constant top tables
+and sink values. Individual names have their old denotations in the
+core.</p>
+<p>For term closure the support of a finite tuple of core parameters
+suffices. In particular, an existential quantifier over core arguments
+takes a union of clopen sets. The union is open and invariant under a
+common <span class="math inline">K_n</span>. On <span
+class="math inline">C</span> every <span
+class="math inline">K_n</span>-orbit is dense in its length-<span
+class="math inline">n</span> cylinder, since any finite prefix of a tail
+can be permuted into any other of the same length. An invariant open
+subset is therefore a union of entire length-<span
+class="math inline">n</span> cylinders: its closed invariant complement
+contains the orbit closure of each of its points. Thus the union is
+clopen, also on the isolated point. Abstraction in the other two
+coordinates uses their own arguments, including any arguments which have
+no specified root preimage. Core equality of whole entities is detected
+by the supported singleton tester of the entity in question, with a
+constant extension at core arrows and arbitrary other coordinates. The
+box at a core site tests equality of the entire proposition to top, so
+its extension at core arrows is all sites or no sites according to this
+test. Its two other values are the boxes in their own interpretations.
+An H-theorem of equivalence gives identical core truth sets at all
+arguments, identical abstractions in the old interpretation and equal
+Boolean values at every sink tuple. Hence its abstractions are identical
+as full triples, as required for Logical Equivalence in C. The other H
+axioms and inference rules follow by the same componentwise evaluation,
+with Boolean value one for theorems in the sink. This uses the
+full-function Boolean semantics only for smooth maps and supported
+meets. <a href="full-boolean-valued-atom-and-atomless.html">Bacon’s
+Boolean-valued semantics</a></p>
+<p>At any core point, every eligible assignment for signature
+Possibility+ keeps the same individual values and named individuals in
+the old projection. The old possible witness still witnesses the
+required possibility at the core, since a proposition possible at <span
+class="math inline">v</span> has a nonbottom old coordinate. This
+includes signature Maximalism. The simple Cantor counterexample to
+Transversal below would already work with a trivial Boolean
+component.</p>
+<h2 id="a-uniform-bound-on-the-inexact-ordinals-at-the-fixed-point">A
+uniform bound on the inexact ordinals at the fixed point</h2>
+<p>Write <span class="math inline">\rho=(eet)(et)t</span>. The following
+class <span class="math inline">Z</span> has cardinality bounded
+independently of <span class="math inline">L</span>. A core <span
+class="math inline">\rho</span>-entity in <span
+class="math inline">Z</span> uses, at every core site, one common
+function of the current order and field extensions on <span
+class="math inline">I</span>. Its old value is arbitrary. Its sink value
+must be a Boolean polynomial in the two Boolean inputs consisting of the
+order at the unique pair and the field at the unique individual, using
+just the constants 0 and 1. There are at most sixteen such polynomial
+functions. Every member of <span class="math inline">Z</span> is fixed
+by the entire group, including in its core table: the action on
+individuals is trivial and the same function of the two extensions is
+used at every site. Thus <span class="math display">|Z|\ \le\
+2^{|\mathcal P(I^2)\times\mathcal P(I)|}\,|D_\rho(v)|\,16.</span> At
+<span class="math inline">\star</span> membership in <span
+class="math inline">Z</span> is an admitted current test by its constant
+extension at core arrows.</p>
+<p>Zero belongs to <span class="math inline">Z</span>. Every subset of
+<span class="math inline">I</span> is represented at every core site by
+a constant extension at core arrows, so well-orderhood there is the
+ordinary test on the order and field. At the one-individual sink,
+well-orderhood has the same finite truth table on the two input bits,
+interpreted as a Boolean polynomial. Indeed on each of the four Boolean
+pieces where those inputs have prescribed truth values in <span
+class="math inline">\{0,1\}</span>, every possible subfield of the
+singleton either excludes or includes its member, with the two crisp
+possibilities available. Successor restricts the order and field to an
+initial segment at a cut point. This operation is extensional in the
+core, and on the singleton its restriction and test are again Boolean
+polynomials in the two inputs.</p>
+<p>For a rigid family <span class="math inline">Y</span> whose actual
+members all belong to <span class="math inline">Z</span>, use a tester
+with the constant extension at core arrows <span
+class="math inline">Y_\star</span> and top at the other two coordinates.
+This tester is admitted because <span class="math inline">\star</span>
+is fixed. It necessarily accepts every actual member. Weak
+inextensibility bounds every extension at core arrows by <span
+class="math inline">Y_\star</span>, and persistence puts every actual
+member in every extension at core arrows. Thus the limit uses the same
+set of extensional tables at every site. The sink values of the actual
+members belong to a finite set <span class="math inline">S</span> of
+Boolean polynomial functions. Use a second tester with top core and old
+values, and the finite disjunction of crisp identities to members of
+<span class="math inline">S</span> at the sink. Persistence gives sink
+membership value one for each member of <span
+class="math inline">S</span>; weak inextensibility gives zero for each
+other sink entity. The sink limit therefore uses a finite meet of
+Boolean polynomial values together with well-orderhood and remains a
+polynomial of the required kind. This proves closure of <span
+class="math inline">Z</span> under limits of rigid families. The
+impredicative ordinal predicate at <span
+class="math inline">\star</span> consequently has its entire extension
+<span class="math inline">H</span> in <span
+class="math inline">Z</span>.</p>
+<h2 id="the-boolean-algebra-of-the-extra-component">The Boolean algebra
+of the extra component</h2>
+<p>Choose a strong limit cardinal <span class="math inline">\mu</span>
+of uncountable cofinality above this bound, for example by iterating the
+power-set cardinal operation for <span
+class="math inline">\omega_1</span> stages above the bound. For each
+<span class="math inline">n</span> and up to isomorphism take all
+nontrivial Boolean algebras <span class="math inline">B</span> of
+cardinality below <span class="math inline">\mu</span> with a <span
+class="math inline">K_n</span>-action by automorphisms for which the
+following hold.</p>
 <ol type="1">
-<li>Each element is fixed by some <span class="math inline">K_m</span> for <span class="math inline">m\ge n</span>.</li>
-<li>Every subset invariant under some such <span class="math inline">K_m</span> has a supremum in <span class="math inline">B</span>.</li>
+<li>Each element is fixed by some <span class="math inline">K_m</span>
+for <span class="math inline">m\ge n</span>.</li>
+<li>Every subset invariant under some such <span
+class="math inline">K_m</span> has a supremum in <span
+class="math inline">B</span>.</li>
 </ol>
-<p>These algebras and actions can be chosen from a set. Extend <span class="math inline">B</span> to an algebra over the coset set <span class="math inline">\Gamma/K_n</span> by taking sections of the copies of <span class="math inline">B</span> in <span class="math inline">\Gamma\times_{K_n}B</span> with pointwise Boolean operations and the induced action on sections. Use its smooth elements. For a smooth family of sections, meaning a family invariant as a set under a common <span class="math inline">K_j</span>, its projected value set in the coset <span class="math inline">gK_n</span> is invariant under a sufficiently deep <span class="math inline">K_l</span> after identification with <span class="math inline">B</span>: take <span class="math inline">l\ge n,j</span> and larger than the prefix level where <span class="math inline">g</span> acts. That subgroup fixes the coset and commutes with <span class="math inline">g</span>, and the second condition supplies a supremum. Coordinatewise suprema give a supremum section. It is fixed by <span class="math inline">K_j</span> by uniqueness, and is therefore smooth. The section equal to one just at <span class="math inline">K_n</span> and zero elsewhere is fixed by <span class="math inline">K_n</span>. Its entire lower interval consists of the sections on this one coset with arbitrary value in <span class="math inline">B</span>, and the identification with <span class="math inline">B</span> commutes with <span class="math inline">K_n</span>. Take <span class="math inline">L</span> to be the smooth elements in the product of all these section algebras, acting diagonally. The same coordinatewise proof gives the required suprema of all supported families in <span class="math inline">L</span>. Each distinguished interval remains an interval by using bottom in the other factors.</p>
-<p>Now consider a Boolean algebra admitted as complete and small at <span class="math inline">\star</span>. Its carrier and order in actual extension are invariant under some <span class="math inline">K_n</span>. Every <span class="math inline">K_m</span>-invariant subset of the carrier for <span class="math inline">m\ge n</span> has a constant core membership table, hence is an admitted family. Completeness supplies its actual supremum. All elements are smooth, so the carrier is the countable union of its sets of elements fixed by the <span class="math inline">K_m</span> for <span class="math inline">m\ge n</span>. If its size were at least <span class="math inline">\mu</span>, one of those sets would contain a set <span class="math inline">Y</span> of size <span class="math inline">\mu</span>, because <span class="math inline">\mu</span> has uncountable cofinality. All subsets of that <span class="math inline">Y</span> and all comparison graphs between <span class="math inline">Y</span> and <span class="math inline">H</span> are supported, since <span class="math inline">Y</span> is pointwise fixed by one <span class="math inline">K_m</span> and <span class="math inline">H</span> pointwise fixed by <span class="math inline">\Gamma</span>. The current comparison therefore puts <span class="math inline">H</span> strictly below <span class="math inline">Y</span>. Every <span class="math inline">A\subseteq Y</span> of smaller cardinality has <span class="math inline">2^{|A|}&lt;\mu</span>, and that many elements of <span class="math inline">Y</span> can code its subsets using a supported membership graph. These external cardinal comparisons also give the internal comparisons on subcollections of this pointwise fixed <span class="math inline">Y</span>. This contradicts smallness.</p>
-<p>The algebra thus has cardinality below <span class="math inline">\mu</span> and its transferred <span class="math inline">K_n</span>-action appears in the list defining <span class="math inline">L</span>. At the core take the proposition whose core and old values are bottom and whose sink value is the distinguished unit for this factor and coset. Propositional entailment below it is exactly the ground order on that sink interval, because the sink box tests equality with top. Its interval is the given algebra. The isomorphism graph in actual extension is <span class="math inline">K_n</span>-invariant and so is represented by a constant core table. Bottom covers the trivial algebra. This proves revised Mathematical Possibilism at <span class="math inline">\star</span>.</p>
+<p>These algebras and actions can be chosen from a set. Extend <span
+class="math inline">B</span> to an algebra over the coset set <span
+class="math inline">\Gamma/K_n</span> by taking sections of the copies
+of <span class="math inline">B</span> in <span
+class="math inline">\Gamma\times_{K_n}B</span> with pointwise Boolean
+operations and the induced action on sections. Use its smooth elements.
+For a smooth family of sections, meaning a family invariant as a set
+under a common <span class="math inline">K_j</span>, its projected value
+set in the coset <span class="math inline">gK_n</span> is invariant
+under a sufficiently deep <span class="math inline">K_l</span> after
+identification with <span class="math inline">B</span>: take <span
+class="math inline">l\ge n,j</span> and larger than the prefix level
+where <span class="math inline">g</span> acts. That subgroup fixes the
+coset and commutes with <span class="math inline">g</span>, and the
+second condition supplies a supremum. Coordinatewise suprema give a
+supremum section. It is fixed by <span class="math inline">K_j</span> by
+uniqueness, and is therefore smooth. The section equal to one just at
+<span class="math inline">K_n</span> and zero elsewhere is fixed by
+<span class="math inline">K_n</span>. Its entire lower interval consists
+of the sections on this one coset with arbitrary value in <span
+class="math inline">B</span>, and the identification with <span
+class="math inline">B</span> commutes with <span
+class="math inline">K_n</span>. Take <span class="math inline">L</span>
+to be the smooth elements in the product of all these section algebras,
+acting diagonally. The same coordinatewise proof gives the required
+suprema of all supported families in <span class="math inline">L</span>.
+Each distinguished interval remains an interval by using bottom in the
+other factors.</p>
+<p>Now consider a Boolean algebra admitted as complete and small at
+<span class="math inline">\star</span>. Its carrier and order in actual
+extension are invariant under some <span class="math inline">K_n</span>.
+Every <span class="math inline">K_m</span>-invariant subset of the
+carrier for <span class="math inline">m\ge n</span> has a constant core
+membership table, hence is an admitted family. Completeness supplies its
+actual supremum. All elements are smooth, so the carrier is the
+countable union of its sets of elements fixed by the <span
+class="math inline">K_m</span> for <span class="math inline">m\ge
+n</span>. If its size were at least <span
+class="math inline">\mu</span>, one of those sets would contain a set
+<span class="math inline">Y</span> of size <span
+class="math inline">\mu</span>, because <span
+class="math inline">\mu</span> has uncountable cofinality. All subsets
+of that <span class="math inline">Y</span> and all comparison graphs
+between <span class="math inline">Y</span> and <span
+class="math inline">H</span> are supported, since <span
+class="math inline">Y</span> is pointwise fixed by one <span
+class="math inline">K_m</span> and <span class="math inline">H</span>
+pointwise fixed by <span class="math inline">\Gamma</span>. The current
+comparison therefore puts <span class="math inline">H</span> strictly
+below <span class="math inline">Y</span>. Every <span
+class="math inline">A\subseteq Y</span> of smaller cardinality has <span
+class="math inline">2^{|A|}&lt;\mu</span>, and that many elements of
+<span class="math inline">Y</span> can code its subsets using a
+supported membership graph. These external cardinal comparisons also
+give the internal comparisons on subcollections of this pointwise fixed
+<span class="math inline">Y</span>. This contradicts smallness.</p>
+<p>The algebra thus has cardinality below <span
+class="math inline">\mu</span> and its transferred <span
+class="math inline">K_n</span>-action appears in the list defining <span
+class="math inline">L</span>. At the core take the proposition whose
+core and old values are bottom and whose sink value is the distinguished
+unit for this factor and coset. Propositional entailment below it is
+exactly the ground order on that sink interval, because the sink box
+tests equality with top. Its interval is the given algebra. The
+isomorphism graph in actual extension is <span
+class="math inline">K_n</span>-invariant and so is represented by a
+constant core table. Bottom covers the trivial algebra. This proves
+revised Mathematical Possibilism at <span
+class="math inline">\star</span>.</p>
 <h2 id="the-choice-failures">The choice failures</h2>
-<p>At <span class="math inline">\star</span> the proposition true only there and bottom in both other coordinates is a true strong atom. To refute Transversal Choice, take the core Cantor clopen propositions with bottom old and Boolean coordinates, and pair each with its complement relative to the Cantor component. All other propositions have singleton equivalence classes. This is an admitted invariant equivalence. A putative transversal has actual extension invariant under some <span class="math inline">K_n</span>. Flipping the next bit exchanges the two halves testing that bit, and hence the two members of one of the classes. It cannot select exactly one. Relational Choice also fails. For each unordered pair above take the property having that pair as a constant extension at core arrows, bottom elsewhere. Ask for a member of the pair on these inputs and allow all outputs on other inputs. The serial relation has an invariant constant core table. The same tail flip fixes its input and interchanges its only eligible outputs.</p>
-<p>At <span class="math inline">u=0^\omega</span> in <span class="math inline">C</span>, take the serial relation on propositions requiring a proper currently true subpart whenever such a subpart exists, allowing any output otherwise. Suppose a selector is supported by <span class="math inline">K_n</span>. Apply it at <span class="math inline">u</span> to the length-<span class="math inline">n</span> cylinder containing <span class="math inline">u</span>, with the other coordinates bottom. A deeper cylinder is a proper true subpart, so the selected <span class="math inline">q</span> is a proper true subpart. Its old and Boolean values must both be bottom. The group <span class="math inline">K_n\cap\operatorname{Stab}(u)</span> fixes the selector, <span class="math inline">u</span> and the input, so fixes <span class="math inline">q</span>. Within that cylinder, the orbit of every other point under this subgroup is dense, since any sufficiently long nonzero tail prefix can be permuted to any other while fixing the all-zero prefix. Consequently its only invariant clopen parts are the empty set and the whole cylinder. This contradicts the requirement on <span class="math inline">q</span>.</p>
-<p>Transversal itself fails at <span class="math inline">u</span>. For a finite-prefix permutation <span class="math inline">g</span>, let the property <span class="math inline">F_g</span> of propositions have core value at site <span class="math inline">x\in C</span> equal to the test that <span class="math inline">g(x)</span> belongs to the argument’s core clopen. Give it empty extension at <span class="math inline">\star</span> and bottom elsewhere. This is supported by every sufficiently deep tail group. If a selector of coextension classes is fixed by <span class="math inline">K_n</span>, take <span class="math inline">g</span> to flip bit <span class="math inline">n+1</span> and <span class="math inline">z=g(u)</span>. Its unique selected representative <span class="math inline">Y</span> for <span class="math inline">F_g</span> at <span class="math inline">u</span> satisfies <span class="math inline">Y(p)</span> there iff <span class="math inline">z</span> belongs to the core clopen of <span class="math inline">p</span>. Every element of <span class="math inline">K_n</span> fixing <span class="math inline">u</span> and <span class="math inline">z</span> fixes <span class="math inline">Y</span> as a whole entity, by uniqueness. Choose <span class="math inline">m&gt;n</span> with <span class="math inline">K_m</span> fixing <span class="math inline">Y</span>. Let <span class="math inline">k</span> flip bit <span class="math inline">m+1</span>, and let <span class="math inline">l\in K_n</span> exchange two sufficiently long tail prefixes, fixing <span class="math inline">u,z,k(u)</span> and moving <span class="math inline">k(z)</span>. These four tail prefixes can be distinguished using bits <span class="math inline">n+1,m+1</span>. Then <span class="math inline">k^{-1}lk</span> fixes <span class="math inline">u,Y</span> and moves <span class="math inline">z</span>, contrary to the characterization of <span class="math inline">Y</span> on Cantor clopens with bottom other coordinates. This is the conjugation argument of the <a href="supported-diagonal-tail-permutations.html">original diagonal-tail example</a>, applied to the enlarged typed domains.</p>
+<p>At <span class="math inline">\star</span> the proposition true only
+there and bottom in both other coordinates is a true strong atom. To
+refute Transversal Choice, take the core Cantor clopen propositions with
+bottom old and Boolean coordinates, and pair each with its complement
+relative to the Cantor component. All other propositions have singleton
+equivalence classes. This is an admitted invariant equivalence. A
+putative transversal has actual extension invariant under some <span
+class="math inline">K_n</span>. Flipping the next bit exchanges the two
+halves testing that bit, and hence the two members of one of the
+classes. It cannot select exactly one. Relational Choice also fails. For
+each unordered pair above take the property having that pair as a
+constant extension at core arrows, bottom elsewhere. Ask for a member of
+the pair on these inputs and allow all outputs on other inputs. The
+serial relation has an invariant constant core table. The same tail flip
+fixes its input and interchanges its only eligible outputs.</p>
+<p>At <span class="math inline">u=0^\omega</span> in <span
+class="math inline">C</span>, take the serial relation on propositions
+requiring a proper currently true subpart whenever such a subpart
+exists, allowing any output otherwise. Suppose a selector is supported
+by <span class="math inline">K_n</span>. Apply it at <span
+class="math inline">u</span> to the length-<span
+class="math inline">n</span> cylinder containing <span
+class="math inline">u</span>, with the other coordinates bottom. A
+deeper cylinder is a proper true subpart, so the selected <span
+class="math inline">q</span> is a proper true subpart. Its old and
+Boolean values must both be bottom. The group <span
+class="math inline">K_n\cap\operatorname{Stab}(u)</span> fixes the
+selector, <span class="math inline">u</span> and the input, so fixes
+<span class="math inline">q</span>. Within that cylinder, the orbit of
+every other point under this subgroup is dense, since any sufficiently
+long nonzero tail prefix can be permuted to any other while fixing the
+all-zero prefix. Consequently its only invariant clopen parts are the
+empty set and the whole cylinder. This contradicts the requirement on
+<span class="math inline">q</span>.</p>
+<p>Transversal itself fails at <span class="math inline">u</span>. For a
+finite-prefix permutation <span class="math inline">g</span>, let the
+property <span class="math inline">F_g</span> of propositions have core
+value at site <span class="math inline">x\in C</span> equal to the test
+that <span class="math inline">g(x)</span> belongs to the argument’s
+core clopen. Give it empty extension at <span
+class="math inline">\star</span> and bottom elsewhere. This is supported
+by every sufficiently deep tail group. If a selector of coextension
+classes is fixed by <span class="math inline">K_n</span>, take <span
+class="math inline">g</span> to flip bit <span
+class="math inline">n+1</span> and <span
+class="math inline">z=g(u)</span>. Its unique selected representative
+<span class="math inline">Y</span> for <span
+class="math inline">F_g</span> at <span class="math inline">u</span>
+satisfies <span class="math inline">Y(p)</span> there iff <span
+class="math inline">z</span> belongs to the core clopen of <span
+class="math inline">p</span>. Every element of <span
+class="math inline">K_n</span> fixing <span class="math inline">u</span>
+and <span class="math inline">z</span> fixes <span
+class="math inline">Y</span> as a whole entity, by uniqueness. Choose
+<span class="math inline">m&gt;n</span> with <span
+class="math inline">K_m</span> fixing <span
+class="math inline">Y</span>. Let <span class="math inline">k</span>
+flip bit <span class="math inline">m+1</span>, and let <span
+class="math inline">l\in K_n</span> exchange two sufficiently long tail
+prefixes, fixing <span class="math inline">u,z,k(u)</span> and moving
+<span class="math inline">k(z)</span>. These four tail prefixes can be
+distinguished using bits <span class="math inline">n+1,m+1</span>. Then
+<span class="math inline">k^{-1}lk</span> fixes <span
+class="math inline">u,Y</span> and moves <span
+class="math inline">z</span>, contrary to the characterization of <span
+class="math inline">Y</span> on Cantor clopens with bottom other
+coordinates. This is the conjugation argument of the <a
+href="supported-diagonal-tail-permutations.html">original diagonal-tail
+example</a>, applied to the enlarged typed domains.</p>
 </body></html>

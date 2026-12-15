@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026
   checked_by: []
   date: '2026-09-17'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix D, Proposition D.5, part 3, pp.
   74, 77; n. 96; p. 79 (No Pure Contingency).
@@ -28,6 +28,14 @@ settings:
       fixes $0$, pinned down by $\{0\}$; every other constant of Σ is relational and denotes the top element
       of its type.'
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, pinned down by finite sets, persistent since a later arrow keeps identified points identified; the monotone surjection merging $\{0,1,2\}$ is in $p\setminus q$, and the one merging $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    The constant map $c_0$ is monotone, and $c_0\circ h=c_0$ for every $h$.
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}$: after any arrow come the constants $c_0$ and $c_1$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -70,6 +78,14 @@ meets:
     that the arrow is constant on $\{0,\ldots,2m-1\}$ and first changes value at $2m$. The least superset
     of $\bigcup F$ pinned down by $\{0,\ldots,N\}$ consists of the arrows whose first change of value
     is at an even position or beyond $N$, and it strictly shrinks as $N$ grows.
+  recurrent-arrow-colouring: >-
+    Colour an arrow $k$ by $k(0)$. After $h$ comes $i\circ h$ for $i$ the constant map with value $n$,
+    which is monotone, so arrows of every colour. The colour depends only on the arrow's value at the
+    point $0$, so the entities carried by the colouring are pinned down by $\{0\}$ and are in the
+    ideally full domain.
+  individuals-settled-for-analysis: >-
+    (a): with the individuals $\mathbb N$, the model is ideally full, hence extensionally full, and the
+    individuals are countable; with one individual, every object has finitely many individuals.
 arguments:
 - holds:
   - atomlessness
@@ -241,8 +257,26 @@ history:
 lean:
   param: Classicism.Meta.Intensional.Monoids.mono
   meets:
+    split-by-a-point: Classicism.Meta.Intensional.Monoids.mono_split
+    crossing-persistent-propositions: Classicism.Meta.Intensional.Monoids.mono_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.mono_crossing
+    directed-arrows: Classicism.Meta.Intensional.Monoids.mono_directed
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.mono)
     positive-preserving: Classicism.Map.Meets.finite_support_monotone_maps.positive_preserving
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.mono)
+    infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.mono)'
+    infinitely-many-individuals: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.mono)'
+    infinitely-many-propositions: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.mono)'
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.mono_noLeastPinnedCover
+    evens-avoidable: Classicism.Meta.Intensional.Monoids.mono_evensAvoidable
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.mono_independentPair'
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _
   verdicts:
   - holds: atomlessness
     ref: Classicism.Map.Models.finite_support_monotone_maps.atomlessness

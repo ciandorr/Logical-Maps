@@ -16,6 +16,8 @@
 - **□Weakly Rigid Power.** Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.
 - **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
 - **Independence (signature Σ).** No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
+- **¬ .2.** The Geach axiom, or .2: whatever is possibly necessary is necessarily possible.
 - **¬ □Actuality.** Necessarily, there is a true proposition that entails every true proposition.
 - **¬ BF (type t).** If every proposition necessarily has a property, then necessarily every proposition has it.
 - **¬ Self-Atomicity (type t).** Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.
@@ -41,6 +43,12 @@ Interpretation of Σ, fixed for this record: Σ is two propositional constants $
 *A member of the group Symmetric ideally-full models, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Fails McKinsey, .2.
+
+A root proposition may take as its old value any proposition of $O$ fixed by every permutation, such as the arrows whose word ends in a letter $x$, or whose word has even length. The argument of [[symmetric-surjections-free-words-glued]] then applies to the worlds after the entrance: .2 and McKinsey fail.
+
+*Address: `fixed-traces-before-symmetric-surjections-sigma-independent-pair#visible-words`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-09.*
 
 ### Holds □Truths are ND-necessary, □Transversal.
 

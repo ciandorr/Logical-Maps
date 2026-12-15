@@ -10,7 +10,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Zachary Goodsell, 23 October 2026
   checked_by: []
   date: '2026-10-23'
-  lean: none
+  lean: stated
 sources:
 - Original connecting proof of 23 October 2026, in the record; the pattern is that of
   no-pure-contingency-implies-necessity-of-arithmetic, with Huntington's theorem supplying the disjunction.

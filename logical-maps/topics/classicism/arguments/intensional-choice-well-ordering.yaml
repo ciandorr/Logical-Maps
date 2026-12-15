@@ -14,3 +14,7 @@ text: >-
   at every arrow is the singleton of the least element of $F$'s. So Intensional Choice holds, and
   the same at every reachable object gives $\Box$Intensional Choice. Cian Dorr's observation that
   such models are qualitatively full, made precise.
+# Proved in Lean (Classicism/MapL6Arguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: necessary-intensional-choice-r
+  ref: Classicism.Map.Arguments.intensional_choice_well_ordering.necessary_intensional_choice_r

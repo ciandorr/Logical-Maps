@@ -4,6 +4,7 @@
 
 ## Package
 
+- **□Irrecoverability.** Necessarily, every truth could be true in such a way that, once it has been given up, it can be regained only at worlds from which everything then true is still possible.
 - **□BF.** Necessarily, the Barcan Formula holds at every type. The predicate formulation closes the formula schema using lambda abstraction.
 - **□Tame Rigidity.** Necessarily, every weakly rigid relation, including a proposition, is rigid.
 - **□Rigid Power.** Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.
@@ -19,6 +20,9 @@
 - **Non-contingency of the Continuum Hypothesis.** Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type $\sigma$.
 - **□Axiom of Infinity (type t).** Necessarily, there are not finitely many propositions.
 - **Mathematical Possibilism.** At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.
+- **.3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **□.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **¬ McKinsey.** The McKinsey axiom: whatever is necessarily possible is possibly necessary.
 - **¬ Weak Rigid Comprehension.** Every relation, including a proposition, is coextensive with a weakly rigid one, that is, with one that is weakly persistent and weakly inextensible.
 - **¬ Countable Boolean Completeness.** Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type $\sigma$ when it injects into the finite cardinalities of properties of type $\sigma$; one instance for each $\sigma$.
 - **¬ Possibly Witnessed Possibility.** For pure formulas P with free variables among a finite tuple x and distinct matching constants c, a possible witness to P entails that P at those constants is possible. Equivalently, P necessary at the constants is necessary universally.
@@ -40,6 +44,12 @@ The one-individual, group-action version of [[entrance-to-one-nonstandard-classi
 *A member of the group Roots over hierarchies built inside countable set models, which supplies this definition with the record's settings, and the arguments marked as shared.*
 
 ## Arguments
+
+### Holds □Irrecoverability. Fails McKinsey.
+
+The worlds after the root are the root and the composites $n\circ h$ of the entrance with the group elements, which form a cluster: each sees all the others, and none sees the root. The root proposition with any actual extension and whole value $\{0\}$, an internal subset of the group, is true at $h$ and false at $1\circ h$, and every world sees both, so McKinsey fails. Irrecoverability holds at the root: if $p$ holds somewhere in the cluster, such a world witnesses it, since every later world sees it back and so sees every proposition true there; otherwise the root does, since after it a $\neg p$-world lies in the cluster and is followed by no $p$-world. In the component, a group model, every world sees every other, so Irrecoverability holds there too, and it is necessary.
+
+*Address: `entrance-to-one-nonstandard-group-continuum-fixed#cluster-after-root`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
 
 ### Holds □BF, □Tame Rigidity, □Rigid Power, □Weakly Rigid Power, □Inextensible Comprehension.
 
@@ -76,6 +86,18 @@ The group supplies infinitely many scalar addresses, but individuals remain a si
 In the classical setting the existence of four propositions holds only at the root. In the group setting a truth can become permanently false only at the root. Conjoin this root-isolating pure sentence separately with equality of the argument to top and to bottom. Both actual witnesses exist, while the one root address cannot make a relational name equal to both. This excludes every re-interpretation meeting the standing signature condition.
 
 *Write-up: [witnessed-possibility-before-diagonal-ultrapowers](witnessed-possibility-before-diagonal-ultrapowers.html). From the group *Roots over hierarchies built inside countable set models*, shared argument `roots-over-internal-hierarchies#isolated-root-signature`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds .3.
+
+Suppose $\Box p\land\neg q$ holds at an arrow $h$ and $\Box q\land\neg p$ at $h^{\prime}$. They are comparable; if $h^{\prime}=m\circ h$, then $\Box p$ at $h$ gives $p$ at $h^{\prime}$, and if $h=m\circ h^{\prime}$, then $\Box q$ at $h^{\prime}$ gives $q$ at $h$. Either way a contradiction, so the no-branching form of .3 holds. No fullness is needed.
+
+*General argument `arguments/comparable-dot-three`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object are comparable: $h^{\prime}=m\circ h$ or $h=m\circ h^{\prime}$ for some arrow $m$. Here: The arrows out of the root are its identity and the composites $n\circ h$, with $m\circ h=(m-n)\circ(n\circ h)$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds □.3.
+
+The argument comparable-dot-three at the identity of every reachable object gives .3 there, so .3 is necessary.
+
+*General argument `arguments/comparable-necessary-dot-three`. It requires that At every object reachable from the evaluation point, any two arrows out of it are comparable, one a left multiple of the other. Here: Out of the root as in comparable-arrows; the component is a group. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
 
 
 ## Sources

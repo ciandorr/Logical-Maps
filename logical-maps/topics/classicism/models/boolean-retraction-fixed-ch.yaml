@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent mathematical reviews of the fixed-CH components, the base and ultrapower guards, and the transfer of the original arguments
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - The universal Boolean retraction and the reduced-power retraction, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.
 - The arithmetically disagreeing Henkin components of the infinite-individual Stone-terminal models, building on Cian Dorr's coalesced arithmetic and analysis models.
@@ -24,6 +24,7 @@ settings:
   bound:
     text: >-
       Fix a strong-limit $\mu>2^{2^{\aleph_0}}$ and form the product $L$ of all nontrivial complete Boolean algebras of size below $\mu$ up to isomorphism. Represent $L=\mathcal P(A)/K$ by Sikorski's theorem. The entrance indices are $A\sqcup B$ with $B$ disjoint and countably infinite, and $J=K\oplus\mathrm{Fin}(B)$.
+  loops: none
   entrances: all-ultrafilters
   return: deterministic
   excursion: none

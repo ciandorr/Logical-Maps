@@ -327,82 +327,321 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Retraction over the countable ideal on the first uncountable ordinal [sets of size at most the continuum]</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by Two additional OpenAI Codex (GPT-6) agents independently checked the typed domains, iterated generic ultrapowers, selection operation and both rigid-power failures..
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by Two additional OpenAI Codex (GPT-6) agents
+independently checked the typed domains, iterated generic ultrapowers,
+selection operation and both rigid-power failures..
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Functional Choice.</strong> Every serial binary relation admits a selecting operation. Its output type is relational, as required by the type system.</li>
-<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>□Weakly Inextensible Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with a weakly inextensible one.</li>
-<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>□Countable Boolean Completeness.</strong> Necessarily, every countable property of entities of a relational type has a least upper bound in that type, with countability relative to a type <span class="math inline">\sigma</span> as in Countable Boolean Completeness; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>Gallin Extensional Comprehension.</strong> Every relation is coextensive with one that is persistent and has a persistent pointwise negation. This is the source’s comparison with Gallin’s different rigidity convention.</li>
-<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a relation that is necessarily a well-order of it.</li>
-<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
-<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at <span class="math inline">\sigma</span> form a rigid property. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>Necessity of Second-Order Analysis.</strong> Every second-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each second-order analytical sentence.</li>
-<li><strong>□Self-atoms are strong atoms.</strong> Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.</li>
-<li><strong>□Truths are two-hat necessary.</strong> Necessarily, every truth is two-hat necessary. In C this is the identity <span class="math inline">\hat{\hat\Box}=\lambda p\, .\,p</span>.</li>
-<li><strong>Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>¬ Weak Rigid Comprehension.</strong> Every relation, including a proposition, is coextensive with a weakly rigid one, that is, with one that is weakly persistent and weakly inextensible.</li>
-<li><strong>¬ Inextensible Comprehension.</strong> Every relation, including a proposition, is coextensive with a inextensible one.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ Boolean Completeness (type t).</strong> Every property of propositions has a greatest lower bound.</li>
-<li><strong>¬ BF (type t).</strong> If every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>¬ Self-Atomicity (type t).</strong> Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.</li>
-<li><strong>¬ Two-hat necessities are ND-necessary.</strong> Whatever is two-hat necessary is ND-necessary: the distinctness-preserving modality agrees with its hat.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>¬ Second-Order Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to <span class="math inline">n</span>: rigid properties of rigid relations among the structure’s numbers and reals that necessarily represent every relation on them. One sentence for each type <span class="math inline">\sigma</span> and each <span class="math inline">n\ge1</span>.</li>
+<li><strong>Functional Choice.</strong> Every serial binary relation
+admits a selecting operation. Its output type is relational, as required
+by the type system.</li>
+<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid
+relation, including a proposition, is rigid.</li>
+<li><strong>□Weakly Inextensible Comprehension.</strong> Necessarily,
+every relation, including a proposition, is coextensive with a weakly
+inextensible one.</li>
+<li><strong>□Atoms are strong atoms.</strong> Necessarily, at each
+relational type, every atom is a strong atom: it necessarily entails
+every entity of the type or its negation.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>□Countable Boolean Completeness.</strong> Necessarily, every
+countable property of entities of a relational type has a least upper
+bound in that type, with countability relative to a type <span
+class="math inline">\sigma</span> as in Countable Boolean Completeness;
+one instance for each <span class="math inline">\sigma</span>.</li>
+<li><strong>Gallin Extensional Comprehension.</strong> Every relation is
+coextensive with one that is persistent and has a persistent pointwise
+negation. This is the source’s comparison with Gallin’s different
+rigidity convention.</li>
+<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a
+relation that is necessarily a well-order of it.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>□Axiom of Infinity (type t).</strong> Necessarily, there are
+not finitely many propositions.</li>
+<li><strong>Arithmetic Necessitism.</strong> Given that necessarily zero
+is not a successor and successor is injective on numbers, the numbers at
+<span class="math inline">\sigma</span> form a rigid property. One
+sentence for each type <span class="math inline">\sigma</span>.</li>
+<li><strong>Necessity of Second-Order Analysis.</strong> Every
+second-order analytical sentence is either true in every real number
+structure in every possible world or false in every real number
+structure in every possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each second-order analytical
+sentence.</li>
+<li><strong>□Self-atoms are strong atoms.</strong> Necessarily, at each
+relational type, every self-atom is a strong atom: it necessarily
+entails every entity of the type or its negation.</li>
+<li><strong>□Truths are two-hat necessary.</strong> Necessarily, every
+truth is two-hat necessary. In C this is the identity <span
+class="math inline">\hat{\hat\Box}=\lambda p\, .\,p</span>.</li>
+<li><strong>Independence (signature Σ).</strong> No constant of Sigma is
+a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the
+property of being a rigid relation that entails it.</li>
+<li><strong>¬ Weakly Rigid Power.</strong> If a relation is weakly
+rigid, so is the property of being a weakly rigid relation that entails
+it.</li>
+<li><strong>¬ Weak Rigid Comprehension.</strong> Every relation,
+including a proposition, is coextensive with a weakly rigid one, that
+is, with one that is weakly persistent and weakly inextensible.</li>
+<li><strong>¬ Inextensible Comprehension.</strong> Every relation,
+including a proposition, is coextensive with a inextensible one.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ Boolean Completeness (type t).</strong> Every property of
+propositions has a greatest lower bound.</li>
+<li><strong>¬ BF (type t).</strong> If every proposition necessarily has
+a property, then necessarily every proposition has it.</li>
+<li><strong>¬ Self-Atomicity (type t).</strong> Every possible
+proposition is entailed by a self-atom: a possible proposition that
+necessarily, if true, is an atom, that is, one that entails that it is
+the actual world.</li>
+<li><strong>¬ Two-hat necessities are ND-necessary.</strong> Whatever is
+two-hat necessary is ND-necessary: the distinctness-preserving modality
+agrees with its hat.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>¬ Second-Order Analytic Necessitism.</strong> If there could
+be a real number structure, there is a rigid one, necessarily a real
+number structure, together with represented powers of every arity up to
+<span class="math inline">n</span>: rigid properties of rigid relations
+among the structure’s numbers and reals that necessarily represent every
+relation on them. One sentence for each type <span
+class="math inline">\sigma</span> and each <span
+class="math inline">n\ge1</span>.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Start with a countable elementary substructure of <span class="math inline">H_{(\beth_\omega)^+}</span>. Two kinds of <a class="xref" data-xref="core-and-stages" href="../index.html#background/models/core-and-stages">stage</a> alternate, roots <span class="math inline">r</span> and sites <span class="math inline">s</span>: a step from a root to a site is an <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>, and a step from a site to a root is a <a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">return</a>. The entrance indices are <span class="math inline">\lambda^+</span> for <span class="math inline">\lambda=2^{\aleph_0}</span>, and <span class="math inline">J</span> is the ideal of sets of size at most <span class="math inline">\lambda</span>, both computed in the ground. At a root an entity of relational type consists of an arbitrary actual extension and the <a class="xref" data-xref="reduced-returns" href="../index.html#background/models/reduced-returns">germ</a> of a sequence, indexed by the entrance indices, of extensions at the entrances on site arguments, two sequences being identified when their whole extensions agree off a set in <span class="math inline">J</span>. For every generic ultrapower of the ground by the quotient of <span class="math inline">\mathcal P(\lambda^+)</span> by <span class="math inline">J</span> there is an entrance, which takes the extension at the generic index. Iterate along finite histories. At a site an entity of relational type consists of an arbitrary actual extension and a return coordinate, an entity of the corresponding root sort: an entrance gives it the image in the ultrapower of the entire root entity, and the return projects to that coordinate, a fresh root. There is no forcing entrance. No Cohen reals are added. There are no <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminals</a>. Both kinds of stage have the ground’s internal natural numbers as individuals. The designated point is the initial root. The sole propositional name has an entrance germ with both its support and its complement positive.</p>
-<p><em>A member of the group Reduced-power retractions, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Start with a countable elementary substructure of <span
+class="math inline">H_{(\beth_\omega)^+}</span>. Two kinds of
+<a class="xref" data-xref="core-and-stages" href="../index.html#background/models/core-and-stages">stage</a>
+alternate, roots and sites: an
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>
+leads from a root to a site, and a
+<a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">return</a>
+from a site to a root. The entrance indices are <span
+class="math inline">\lambda^+</span> for <span
+class="math inline">\lambda=2^{\aleph_0}</span>, and <span
+class="math inline">J</span> is the ideal of sets of size at most <span
+class="math inline">\lambda</span>, both computed in the ground. At a
+root an entity of relational type has two coordinates. One is its actual
+extension, an arbitrary set of tuples of root arguments. The other is
+the
+<a class="xref" data-xref="reduced-returns" href="../index.html#background/models/reduced-returns">germ</a>
+of a sequence of sets of tuples of site arguments, one set for each
+entrance index: two sequences have the same germ when their terms agree,
+as whole sets, off a set of indices in <span
+class="math inline">J</span>. No loops are added at the roots. At a site
+an entity of relational type also has two coordinates: its actual
+extension, an arbitrary set of tuples of site arguments, and a return
+coordinate, an entity of the corresponding root type. The two are
+independent, so a site has many entities with the same return
+coordinate. An entity that arrives by an entrance has as its return
+coordinate the image in the ultrapower of the entire root entity it came
+from. The return sends each site entity to its return coordinate, and
+leads to a fresh root, not back to the root that the entrance left. For
+every generic ultrapower of the ground by the quotient of <span
+class="math inline">\mathcal P(\lambda^+)</span> by <span
+class="math inline">J</span> there is an entrance, which takes the
+extension at the generic index. Iterate along finite histories. There is
+no forcing entrance. No Cohen reals are added. There are no entrances
+into
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">sinks</a>
+or old models. Both kinds of stage have the ground’s internal natural
+numbers as individuals. The designated point is the initial root. The
+sole propositional name has an entrance germ with both its support and
+its complement positive.</p>
+<p><em>A member of the group Reduced-power retractions, which supplies
+this definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
 <h3 id="holds-functional-choice.">Holds Functional Choice.</h3>
-<p>Choose an allowed whole output for each current input. At every index the virtual entrance records the whole input in its return coordinate, so the selection operation can give these distinct virtual images the current extensions of the corresponding virtual outputs. Application recovers the prescribed whole output modulo the null ideal.</p>
-<p><em>Write-up: <a href="countable-ideal-retraction.html">countable-ideal-retraction</a>. Address: <code>countable-ideal-retraction-bound-continuum#selection</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-rigid-power-weakly-rigid-power.">Fails Rigid Power, Weakly Rigid Power.</h3>
-<p>A labelled scalar family of size equal to the null bound has a rigid exact-image representative. An injection from the index cardinal into its power set makes the subset at the generic index different from every old subset of labels. A tester accepting all properties except those with this new extension at each entrance necessarily holds of every current weakly rigid subproperty. At the first entrance the omitted extension is represented by a rigid subproperty with its exact-image return.</p>
-<p><em>Write-up: <a href="countable-ideal-retraction.html">countable-ideal-retraction</a>. Address: <code>countable-ideal-retraction-bound-continuum#new-rigid-subset</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-tame-rigidity-weakly-inextensible-comprehension.-fails-weak-rigid-comprehension-inextensible-comprehension.">Holds □Tame Rigidity, □Weakly Inextensible Comprehension. Fails Weak Rigid Comprehension, Inextensible Comprehension.</h3>
-<p>A weakly rigid extension larger than the null bound would have positively many distinct members that persist at distinct virtual indices. Omitting exactly one chosen member there preserves each fixed member modulo the ideal and violates weak inextensibility at a generic entrance. Extensions of at most the null bound have exact-image representatives because generic embeddings map those sets onto their pointwise images. A weakly rigid relation at a return has a weakly rigid return coordinate, hence is rigid as well. For a fully inextensible relation the same size bound follows by choosing omitted tuples with distinct return projections. Empty entrance or extensions at the returns give weakly inextensible coextensions of all actual extensions.</p>
-<p><em>Write-up: <a href="countable-ideal-retraction.html">countable-ideal-retraction</a>. Address: <code>countable-ideal-retraction-bound-continuum#bounded-current-extensions</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-atoms-are-strong-atoms-strong-actuality.-fails-atomicity-type-t.">Holds □Atoms are strong atoms, □Strong Actuality. Fails Atomicity (type t).</h3>
-<p>Every positive scalar or relation germ splits on two positive sets of occupied indices. The root atoms are current singletons, each projecting to an atom of the return factor at entrances. The other atoms at an entrance are current singletons with bottom return. These computations are preserved along elementary embeddings. At either kind the singleton of the empty tuple in the actual extension is a true strong atom.</p>
-<p><em>Write-up: <a href="countable-ideal-retraction.html">countable-ideal-retraction</a>. Address: <code>countable-ideal-retraction-bound-continuum#strong-atoms</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-countable-boolean-completeness.-fails-boolean-completeness-type-t.">Holds □Countable Boolean Completeness. Fails Boolean Completeness (type t).</h3>
-<p>Native countability supplies an internal enumeration, and the ideal absorbs every internal countable union of exceptions. Rowwise union therefore gives a join for any such family at either kind. The scalar germs of a partition into a positive number of positive blocks have no join: removing one covered index per block strictly lowers any upper bound.</p>
-<p><em>Write-up: <a href="countable-ideal-retraction.html">countable-ideal-retraction</a>. Address: <code>countable-ideal-retraction-bound-continuum#countable-unions</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-gallin-extensional-comprehension-modal-well-ordering.-fails-bf-type-t.">Holds Gallin Extensional Comprehension, Modal Well-Ordering. Fails BF (type t).</h3>
-<p>Use the inverse image of an actual extension under the return projection for every virtual extension at the entrance. Both membership signs then persist, including on newly available tuples. Internal well-orders on the two entire current carriers give a necessary well-order. The tester for the virtual images of the source scalars misses at an entrance a scalar with a changed current bit and the same return.</p>
-<p><em>Write-up: <a href="countable-ideal-retraction.html">countable-ideal-retraction</a>. Address: <code>countable-ideal-retraction-bound-continuum#comprehension-and-orders</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t-arithmetic-necessitism-necessity-of-second-order-analysis.">Holds □Axiom of Infinity (type e), □Axiom of Infinity (type t), Arithmetic Necessitism, Necessity of Second-Order Analysis.</h3>
-<p>All stages have the standard naturals and full internal actual extensions. Thus the Frege number properties have exactly the standard numerals as members, and these transport bijectively. Every real-number structure computes the full internal analytic hierarchy of its ground, with the same theory on all branches by elementary equivalence.</p>
-<p><em>Write-up: <a href="countable-ideal-retraction.html">countable-ideal-retraction</a>. Address: <code>countable-ideal-retraction-bound-continuum#numbers-and-reals</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-self-atoms-are-strong-atoms-truths-are-two-hat-necessary.-fails-self-atomicity-type-t-two-hat-necessities-are-nd-necessary.">Holds □Self-atoms are strong atoms, □Truths are two-hat necessary. Fails Self-Atomicity (type t), Two-hat necessities are ND-necessary.</h3>
-<p>A root relation with a nonzero germ is instantiated at an entrance where its return is also nonzero, so its transport splits. The remaining root self-atoms are current singletons. At an entrance a self-atom is a current singleton or has a self-atom return alone and is strong. The current-only bit at each entrance disappears after its return, giving ND-necessity of all truths there. The root-only bit holds at every root revisit, where original truths persist by elementarity, and is not ND-possible at any entrance. It witnesses two-hat necessity for every root truth, while every true root guard recurs after the first entrance.</p>
-<p><em>Write-up: <a href="countable-ideal-retraction.html">countable-ideal-retraction</a>. Address: <code>countable-ideal-retraction-bound-continuum#self-atoms-and-hats</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-independence-signature-σ.-fails-mathematical-possibilism.">Holds Independence (signature Σ). Fails Mathematical Possibilism.</h3>
-<p>Give the sole propositional name an entrance support with both it and its complement positive. Closed pure scalar terms have constant entrance extension because their virtual entrance evaluation has no parameters. The four-element Boolean algebra is revised-small; any interval isomorphic to it would have two distinct global atoms, while the root scalar algebra has just one.</p>
-<p><em>Write-up: <a href="countable-ideal-retraction.html">countable-ideal-retraction</a>. Address: <code>countable-ideal-retraction-bound-continuum#one-name-and-finite-algebras</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-analytic-necessitism.-fails-second-order-analytic-necessitism.">Holds Analytic Necessitism. Fails Second-Order Analytic Necessitism.</h3>
-<p>Coherent labels carry the natural numbers and every internal real, all preserved bijectively by the generic embeddings. Their exact-image carriers and relations witness the analytic guard at each relational type. The individual sort is countable throughout. At propositional type a rigid representing power would require at least two to the continuum many members, exceeding the rigid-extension bound.</p>
-<p><em>Write-up: <a href="countable-ideal-retraction.html">countable-ideal-retraction</a>. Address: <code>countable-ideal-retraction-bound-continuum#real-carriers-at-the-continuum</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<p>Choose an allowed whole output for each current input. At every index
+the virtual entrance records the whole input in its return coordinate,
+so the selection operation can give these distinct virtual images the
+current extensions of the corresponding virtual outputs. Application
+recovers the prescribed whole output modulo the null ideal.</p>
+<p><em>Write-up: <a
+href="countable-ideal-retraction.html">countable-ideal-retraction</a>.
+Address:
+<code>countable-ideal-retraction-bound-continuum#selection</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-rigid-power-weakly-rigid-power.">Fails Rigid Power, Weakly
+Rigid Power.</h3>
+<p>A labelled scalar family of size equal to the null bound has a rigid
+exact-image representative. An injection from the index cardinal into
+its power set makes the subset at the generic index different from every
+old subset of labels. A tester accepting all properties except those
+with this new extension at each entrance necessarily holds of every
+current weakly rigid subproperty. At the first entrance the omitted
+extension is represented by a rigid subproperty with its exact-image
+return.</p>
+<p><em>Write-up: <a
+href="countable-ideal-retraction.html">countable-ideal-retraction</a>.
+Address:
+<code>countable-ideal-retraction-bound-continuum#new-rigid-subset</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-tame-rigidity-weakly-inextensible-comprehension.-fails-weak-rigid-comprehension-inextensible-comprehension.">Holds
+□Tame Rigidity, □Weakly Inextensible Comprehension. Fails Weak Rigid
+Comprehension, Inextensible Comprehension.</h3>
+<p>A weakly rigid extension larger than the null bound would have
+positively many distinct members that persist at distinct virtual
+indices. Omitting exactly one chosen member there preserves each fixed
+member modulo the ideal and violates weak inextensibility at a generic
+entrance. Extensions of at most the null bound have exact-image
+representatives because generic embeddings map those sets onto their
+pointwise images. A weakly rigid relation at a return has a weakly rigid
+return coordinate, hence is rigid as well. For a fully inextensible
+relation the same size bound follows by choosing omitted tuples with
+distinct return projections. Empty entrance or extensions at the returns
+give weakly inextensible coextensions of all actual extensions.</p>
+<p><em>Write-up: <a
+href="countable-ideal-retraction.html">countable-ideal-retraction</a>.
+Address:
+<code>countable-ideal-retraction-bound-continuum#bounded-current-extensions</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-atoms-are-strong-atoms-strong-actuality.-fails-atomicity-type-t.">Holds
+□Atoms are strong atoms, □Strong Actuality. Fails Atomicity (type
+t).</h3>
+<p>Every positive scalar or relation germ splits on two positive sets of
+occupied indices. The root atoms are current singletons, each projecting
+to an atom of the return factor at entrances. The other atoms at an
+entrance are current singletons with bottom return. These computations
+are preserved along elementary embeddings. At either kind the singleton
+of the empty tuple in the actual extension is a true strong atom.</p>
+<p><em>Write-up: <a
+href="countable-ideal-retraction.html">countable-ideal-retraction</a>.
+Address:
+<code>countable-ideal-retraction-bound-continuum#strong-atoms</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-countable-boolean-completeness.-fails-boolean-completeness-type-t.">Holds
+□Countable Boolean Completeness. Fails Boolean Completeness (type
+t).</h3>
+<p>Native countability supplies an internal enumeration, and the ideal
+absorbs every internal countable union of exceptions. Rowwise union
+therefore gives a join for any such family at either kind. The scalar
+germs of a partition into a positive number of positive blocks have no
+join: removing one covered index per block strictly lowers any upper
+bound.</p>
+<p><em>Write-up: <a
+href="countable-ideal-retraction.html">countable-ideal-retraction</a>.
+Address:
+<code>countable-ideal-retraction-bound-continuum#countable-unions</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-gallin-extensional-comprehension-modal-well-ordering.-fails-bf-type-t.">Holds
+Gallin Extensional Comprehension, Modal Well-Ordering. Fails BF (type
+t).</h3>
+<p>Use the inverse image of an actual extension under the return
+projection for every virtual extension at the entrance. Both membership
+signs then persist, including on newly available tuples. Internal
+well-orders on the two entire current carriers give a necessary
+well-order. The tester for the virtual images of the source scalars
+misses at an entrance a scalar with a changed current bit and the same
+return.</p>
+<p><em>Write-up: <a
+href="countable-ideal-retraction.html">countable-ideal-retraction</a>.
+Address:
+<code>countable-ideal-retraction-bound-continuum#comprehension-and-orders</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t-arithmetic-necessitism-necessity-of-second-order-analysis.">Holds
+□Axiom of Infinity (type e), □Axiom of Infinity (type t), Arithmetic
+Necessitism, Necessity of Second-Order Analysis.</h3>
+<p>All stages have the standard naturals and full internal actual
+extensions. Thus the Frege number properties have exactly the standard
+numerals as members, and these transport bijectively. Every real-number
+structure computes the full internal analytic hierarchy of its ground,
+with the same theory on all branches by elementary equivalence.</p>
+<p><em>Write-up: <a
+href="countable-ideal-retraction.html">countable-ideal-retraction</a>.
+Address:
+<code>countable-ideal-retraction-bound-continuum#numbers-and-reals</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-self-atoms-are-strong-atoms-truths-are-two-hat-necessary.-fails-self-atomicity-type-t-two-hat-necessities-are-nd-necessary.">Holds
+□Self-atoms are strong atoms, □Truths are two-hat necessary. Fails
+Self-Atomicity (type t), Two-hat necessities are ND-necessary.</h3>
+<p>A root relation with a nonzero germ is instantiated at an entrance
+where its return is also nonzero, so its transport splits. The remaining
+root self-atoms are current singletons. At an entrance a self-atom is a
+current singleton or has a self-atom return alone and is strong. The
+current-only bit at each entrance disappears after its return, giving
+ND-necessity of all truths there. The root-only bit holds at every root
+revisit, where original truths persist by elementarity, and is not
+ND-possible at any entrance. It witnesses two-hat necessity for every
+root truth, while every true root guard recurs after the first
+entrance.</p>
+<p><em>Write-up: <a
+href="countable-ideal-retraction.html">countable-ideal-retraction</a>.
+Address:
+<code>countable-ideal-retraction-bound-continuum#self-atoms-and-hats</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-independence-signature-σ.-fails-mathematical-possibilism.">Holds
+Independence (signature Σ). Fails Mathematical Possibilism.</h3>
+<p>Give the sole propositional name an entrance support with both it and
+its complement positive. Closed pure scalar terms have constant entrance
+extension because their virtual entrance evaluation has no parameters.
+The four-element Boolean algebra is revised-small; any interval
+isomorphic to it would have two distinct global atoms, while the root
+scalar algebra has just one.</p>
+<p><em>Write-up: <a
+href="countable-ideal-retraction.html">countable-ideal-retraction</a>.
+Address:
+<code>countable-ideal-retraction-bound-continuum#one-name-and-finite-algebras</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-analytic-necessitism.-fails-second-order-analytic-necessitism.">Holds
+Analytic Necessitism. Fails Second-Order Analytic Necessitism.</h3>
+<p>Coherent labels carry the natural numbers and every internal real,
+all preserved bijectively by the generic embeddings. Their exact-image
+carriers and relations witness the analytic guard at each relational
+type. The individual sort is countable throughout. At propositional type
+a rigid representing power would require at least two to the continuum
+many members, exceeding the rigid-extension bound.</p>
+<p><em>Write-up: <a
+href="countable-ideal-retraction.html">countable-ideal-retraction</a>.
+Address:
+<code>countable-ideal-retraction-bound-continuum#real-carriers-at-the-continuum</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.</li>
-<li><strong>Reduced-power retraction</strong> — The reduced-power retraction and its typed entrance and return construction.</li>
+<li><strong>Codex via Kodsi, 27 Nov</strong> — OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 27 November 2026.</li>
+<li><strong>Reduced-power retraction</strong> — The reduced-power
+retraction and its typed entrance and return construction.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/countable-ideal-retraction.yaml</code>
+Record:
+<code>topics/classicism/models/countable-ideal-retraction.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §§3.4–3.5, pp. 55–61, typed intensional action models</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+§§3.4–3.5, pp. 55–61, typed intensional action models</li>
 </ul>
 </body></html>

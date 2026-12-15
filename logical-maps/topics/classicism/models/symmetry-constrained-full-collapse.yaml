@@ -8,7 +8,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 4 October 2026
   checked_by: []
   date: '2026-10-04'
-  lean: none
+  lean: stated
 sources:
 - >-
   Cian Dorr, suggestion of 3 and 4 October 2026, in conversation with Claude Fable 5.1 (Anthropic):
@@ -53,6 +53,24 @@ purpose: >-
   $e$) while Actuality, Atomicity, Boolean Completeness, Rigid Comprehension and the choice
   principles witnessed at the identity hold.
 meets:
+  comparable-arrows: >-
+    A permutation $g$ comes after the identity and every arrow after it ($h=hg^{-1}\circ g$), and $c_j=c_j\circ c_i$.
+  comparable-arrows-everywhere: >-
+    There is one object, as in comparable-arrows.
+  maximal-preorder-up-to-symmetry: >-
+    Of two arrows each later than the other, both are permutations, or both collapses, and so images
+    under a symmetry; a symmetric set containing a collapse has it as the member required, and
+    otherwise contains only permutations, all images of each other.
+  maximal-preorder-up-to-symmetry-everywhere: >-
+    There is one object.
+  directed-arrows: >-
+    $c_0\circ h=c_0$ for every arrow $h$.
+  directed-arrows-everywhere: >-
+    There is one object, and every arrow leads to $c_0$.
+  symmetric-dead-end: >-
+    $c_0$: every later arrow is a collapse $c_j=g\circ c_0$ for a permutation $g$ with $g(0)=j$.
+  symmetric-dead-end-everywhere: >-
+    There is one object, with $c_0$.
   sigma-apart: The construction does not mention Σ.
   absorbed-arrow: A collapse $c_i$ is absorbed by itself, $c_i\circ c_i=c_i$, and is not a permutation.
 
@@ -77,7 +95,25 @@ lean:
   model: Classicism.Meta.Intensional.SymFull.model Classicism.Meta.Intensional.SymFull.permsCollapses
   is_model: Classicism.Meta.Intensional.SymFull.model_isModel Classicism.Meta.Intensional.SymFull.permsCollapses
   meets:
+    symmetric-dead-end: Classicism.Meta.Intensional.SymFull.permsCollapses_symmetricDeadEnd
+    symmetric-dead-end-everywhere: Classicism.Meta.Intensional.SymFull.permsCollapses_symmetricDeadEnd_everywhere
+    maximal-preorder-up-to-symmetry: Classicism.Meta.Intensional.SymFull.permsCollapses_maxPreorderSym
+    maximal-preorder-up-to-symmetry-everywhere: Classicism.Meta.Intensional.SymFull.permsCollapses_maxPreorderSym_everywhere
+    directed-arrows: Classicism.Meta.Intensional.SymFull.permsCollapses_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.SymFull.permsCollapses_directed_everywhere
+    comparable-arrows: Classicism.Meta.Intensional.SymFull.permsCollapses_comparable
+    comparable-arrows-everywhere: Classicism.Meta.Intensional.SymFull.permsCollapses_comparable_everywhere
     one-object-action-model: Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _
     finitely-many-propositions: Classicism.Meta.Intensional.SymFull.finitely_many_propositions (M := Classicism.Meta.Intensional.SymFull.permsCollapses)
     extensionally-full: Classicism.Meta.Intensional.SymFull.extFull (M := Classicism.Meta.Intensional.SymFull.permsCollapses)
     actual-world-isolated: Classicism.Meta.Intensional.SymFull.actualWorldIsolated (M := Classicism.Meta.Intensional.SymFull.permsCollapses)
+    # cloud/r6-result-models (12 December 2026)
+    rigid-haecceity-disjunctions: Classicism.Meta.Intensional.SymFull.r6_rhd Classicism.Meta.Intensional.SymFull.permsCollapses
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _'
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyIndividualsEverywhere _'
+    boundedly-many-individuals: 'Classicism.Meta.Intensional.R2Meets.symFull_boundedlyManyIndividuals _'
+    boundedly-many-propositions: 'Classicism.Meta.Intensional.Premodel.boundedlyManyPropositions_of_finitelyManyArrows _ (Classicism.Meta.Intensional.R2Meets.symFull_finitelyManyArrowsEverywhere _)'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.permsCollapses_actualityContingent'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.permsCollapses_irreversibleArrow'

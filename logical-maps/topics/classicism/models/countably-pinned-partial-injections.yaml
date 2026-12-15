@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two other OpenAI Codex (GPT-6) researchers independently checked the countable-support extension, the ordinal threshold, the represented finite intervals and the obstruction to a transversal.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, countable pins and the singleton-individual ordinal test on the partial-injection model, 27 November 2026.
 source_names:
@@ -40,7 +40,7 @@ arguments:
     zero-tag atoms. The pointwise graph of the isomorphism has a common pin.
 - id: class-and-word-tests
   holds: [necessary-axiom-of-infinity-t, arithmetic-necessitism, second-order-analytic-necessitism]
-  fails: [infinity-e, transversal-r, transversal-choice-r, relational-choice-r, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [infinity-e, transversal-r, transversal-choice-r, relational-choice-r, boolean-completeness-t, countable-boolean-completeness-t]
   choice: uses
   writeup: bounded-partial-injections
   text: >-

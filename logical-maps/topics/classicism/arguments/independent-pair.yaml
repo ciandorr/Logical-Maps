@@ -19,3 +19,11 @@ text: >-
   since $p\cap q=\varnothing$. No Contingency (signature Σ) fails: if $p$ is true, $c$ is true and
   not necessary, since $q$ is nonempty and disjoint from $p$; if $p$ is false, $\neg c$ is true and
   not necessary, since $p$ is nonempty.
+# cloud/r3-sigma-interpretations (12 December 2026): proved in Lean (Classicism/MapR3Arguments.lean),
+# for every intensional action model meeting the conditions. The failure of No Contingency
+# (signature Σ) follows on the map from that of Modal Freedom (signature Σ).
+lean:
+- holds: independence-signature-r
+  ref: Classicism.Map.Arguments.independent_pair.independence_signature_r
+- fails: modal-freedom-signature-r
+  ref: Classicism.Map.Arguments.independent_pair.modal_freedom_signature_r

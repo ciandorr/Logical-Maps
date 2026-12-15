@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two further GPT-6 researchers independently checked the missing countable join, the analytical sentence, and the two CH signs.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
 - The cardinal-ideal retraction with a continuum-collapse return.
@@ -17,7 +17,7 @@ references:
   role: background
   locator: Appendix D, intensional action models.
 group: reduced-power-retractions
-settings: {ground: constructible, bound: continuum, entrances: generic, return: deterministic, excursion: cohen, columns: one, terminals: none, individuals: internal-naturals, names: zero-top}
+settings: {ground: constructible, bound: continuum, loops: none, entrances: generic, return: deterministic, excursion: cohen, columns: one, terminals: none, individuals: internal-naturals, names: zero-top}
 purpose: >-
   Replaces the collapse excursion of [[cardinal-ideal-retraction-with-continuum-collapse]] by Cohen
   forcing over a constructible ground: Functional Choice, Countable Boolean Completeness and

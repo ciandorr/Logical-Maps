@@ -1,0 +1,21 @@
+id: finite-rigidity-codomain-constants-individuals
+requires: [codomain-intensions, infinitely-many-individuals]
+fails: [finite-rigidity-r]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-07'
+text: >-
+  Call an intension *codomain-constant* if its value at an arrow depends only on the arrow's
+  codomain. Transport keeps such an entity codomain-constant, with the same value at each codomain.
+  Let $C$ be the codomain-constant entity of type $(et)t$ whose value at each arrow is the set of
+  codomain-constant properties of individuals at the arrow's codomain. $C$ is rigid. It is
+  persistent, since transport keeps a property codomain-constant. For inextensibility at a world $k$
+  into $U$: every codomain-constant property $B$ at $U$ is $k\cdot Y$ for the codomain-constant $Y$ at
+  the evaluation object whose value at an arrow is $B$'s value at that arrow's codomain (empty at
+  codomains not reachable from $U$), and $Y$ is a current member of $C$; so a tester necessarily true
+  of the members of $C$ is true at $k$ of every member of $C$ there, and likewise at every world. The
+  actual extension of $C$ is infinite, since each set of the infinitely many individuals is the value
+  at the identity of a codomain-constant property. Nor is $C$ [[finite-relations|finite]] in the
+  model: the codomain-constant property of cardinalities true, at each arrow, of those that hold at
+  the identity of its codomain only of relations with finite extension there holds of $\mathbf 0$ and
+  is closed under successor, so a finite cardinality holding of $C$ would give it a finite extension.
+  So Finite Rigidity fails at type $(et)t$.

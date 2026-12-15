@@ -326,10 +326,87 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Transversals from intersections of supports</h1></header><p>Transversal holds necessarily in the <a href="symmetric-integer-paired-stages.html">symmetric integer stages</a> and in all four <a href="symmetric-surjection-products.html">symmetric surjection products</a>. The same construction selects a representative at every relation type. It works with infinite pins because it uses only intersections of two supports at a time.</p>
-<p>Fix a stage <span class="math inline">n</span> and write <span class="math inline">G</span> for its automorphism group. For the paired stages a pin is a countable union of complete blocks, enlarged to contain all distinguished singleton blocks. For the surjection products it is any subset of the auxiliary base of size at most <span class="math inline">\kappa</span>. Each coordinate has more interchangeable ordinary blocks than fit in a pin. Write <span class="math inline">G_P</span> for the pointwise stabilizer of a pin <span class="math inline">P</span>. For an actual extension <span class="math inline">E</span> of a relation, call <span class="math inline">P</span> a support if <span class="math inline">G_P</span> preserves <span class="math inline">E</span> as a set of typed tuples. A pin for any relation with that extension is a support, after closing under partners in the paired case.</p>
-<p><strong>Intersection.</strong> If <span class="math inline">P,S</span> support <span class="math inline">E</span>, so does <span class="math inline">R=P\cap S</span>. Let <span class="math inline">g</span> fix <span class="math inline">R</span> pointwise. Choose <span class="math inline">\theta\in G_P</span> moving all blocks of <span class="math inline">g[P]</span> outside <span class="math inline">P</span> to fresh blocks outside <span class="math inline">P\cup S</span>, in their respective coordinates. Then <span class="math inline">\theta g[P\setminus R]</span> misses <span class="math inline">S</span>: a block of <span class="math inline">P</span> that stays in <span class="math inline">P</span> cannot land in <span class="math inline">R</span>, which <span class="math inline">g</span> fixes. The map equal to <span class="math inline">\theta g</span> on <span class="math inline">P</span> and the identity on <span class="math inline">S</span> therefore extends to an automorphism <span class="math inline">\beta\in G_S</span>. Indeed it is an injective block map on the specified sets, preserves coordinates and the indicated orientations, and leaves enough unused blocks for a bijective extension. The same argument with one-point blocks works for the full symmetric group of the surjection product. Since <span class="math inline">\beta^{-1}\theta g</span> fixes <span class="math inline">P</span>, the two stabilizers <span class="math inline">G_P,G_S</span> generate <span class="math inline">G_R</span>. Both preserve <span class="math inline">E</span>.</p>
-<p><strong>Representative.</strong> At an empty-word arrow with target <span class="math inline">n</span> and coefficient <span class="math inline">f</span>, give <span class="math inline">Y_E</span> the extension <span class="math display">\bigcup\{\,\pi[E]:\pi\in G,\quad
-         f|_S=\pi|_S\text{ for some support }S\text{ of }E\,\}.</span> Use empty extensions at all other targets or words. For the product with an idempotent use only the identity monoid coordinate. If <span class="math inline">P</span> is any support of <span class="math inline">E</span>, two coefficients agreeing on <span class="math inline">P</span> yield the same extension. For every witness <span class="math inline">\pi,S</span> for the first coefficient, the support <span class="math inline">P\cap S</span> gives the same witness for the second. The reverse inclusion is identical. Thus <span class="math inline">P</span> pins <span class="math inline">Y_E</span>. Target equivariance follows by postcomposing the witnessing permutations. At the identity every witness fixes a support of <span class="math inline">E</span> pointwise, so the extension is exactly <span class="math inline">E</span>.</p>
-<p>For <span class="math inline">h\in G</span> the transported entity <span class="math inline">hY_E</span> is <span class="math inline">Y_{h[E]}</span>. A witness <span class="math inline">\pi</span> for <span class="math inline">fh</span> on <span class="math inline">S</span> corresponds to the witness <span class="math inline">\pi h^{-1}</span> for <span class="math inline">f</span> on <span class="math inline">h[S]</span>, and these witnesses contribute the same tuple set. Consequently the family of all <span class="math inline">Y_E</span> is invariant under <span class="math inline">G</span>. Use that family as the extension of a higher-type predicate on every identity-monoid-coordinate arrow to the current stage, and use empty extensions elsewhere. This predicate is equivariant and has empty pin. It selects precisely one entity for each actual extension: every extension occurs and different ones give different actual extensions. The construction applies at every stage.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Transversals from intersections of supports</h1></header><p>Transversal holds necessarily in the <a
+href="symmetric-integer-paired-stages.html">symmetric integer stages</a>
+and in all four <a href="symmetric-surjection-products.html">symmetric
+surjection products</a>. The same construction selects a representative
+at every relation type. It works with infinite pins because it uses only
+intersections of two supports at a time.</p>
+<p>Fix a stage <span class="math inline">n</span> and write <span
+class="math inline">G</span> for its automorphism group. For the paired
+stages a pin is a countable union of complete blocks, enlarged to
+contain all distinguished singleton blocks. For the surjection products
+it is any subset of the auxiliary base of size at most <span
+class="math inline">\kappa</span>. Each coordinate has more
+interchangeable ordinary blocks than fit in a pin. Write <span
+class="math inline">G_P</span> for the pointwise stabilizer of a pin
+<span class="math inline">P</span>. For an actual extension <span
+class="math inline">E</span> of a relation, call <span
+class="math inline">P</span> a support if <span
+class="math inline">G_P</span> preserves <span
+class="math inline">E</span> as a set of typed tuples. A pin for any
+relation with that extension is a support, after closing under partners
+in the paired case.</p>
+<p><strong>Intersection.</strong> If <span
+class="math inline">P,S</span> support <span
+class="math inline">E</span>, so does <span class="math inline">R=P\cap
+S</span>. Let <span class="math inline">g</span> fix <span
+class="math inline">R</span> pointwise. Choose <span
+class="math inline">\theta\in G_P</span> moving all blocks of <span
+class="math inline">g[P]</span> outside <span
+class="math inline">P</span> to fresh blocks outside <span
+class="math inline">P\cup S</span>, in their respective coordinates.
+Then <span class="math inline">\theta g[P\setminus R]</span> misses
+<span class="math inline">S</span>: a block of <span
+class="math inline">P</span> that stays in <span
+class="math inline">P</span> cannot land in <span
+class="math inline">R</span>, which <span class="math inline">g</span>
+fixes. The map equal to <span class="math inline">\theta g</span> on
+<span class="math inline">P</span> and the identity on <span
+class="math inline">S</span> therefore extends to an automorphism <span
+class="math inline">\beta\in G_S</span>. Indeed it is an injective block
+map on the specified sets, preserves coordinates and the indicated
+orientations, and leaves enough unused blocks for a bijective extension.
+The same argument with one-point blocks works for the full symmetric
+group of the surjection product. Since <span
+class="math inline">\beta^{-1}\theta g</span> fixes <span
+class="math inline">P</span>, the two stabilizers <span
+class="math inline">G_P,G_S</span> generate <span
+class="math inline">G_R</span>. Both preserve <span
+class="math inline">E</span>.</p>
+<p><strong>Representative.</strong> At an empty-word arrow with target
+<span class="math inline">n</span> and coefficient <span
+class="math inline">f</span>, give <span class="math inline">Y_E</span>
+the extension <span class="math display">\bigcup\{\,\pi[E]:\pi\in
+G,\quad
+         f|_S=\pi|_S\text{ for some support }S\text{ of }E\,\}.</span>
+Use empty extensions at all other targets or words. For the product with
+an idempotent use only the identity monoid coordinate. If <span
+class="math inline">P</span> is any support of <span
+class="math inline">E</span>, two coefficients agreeing on <span
+class="math inline">P</span> yield the same extension. For every witness
+<span class="math inline">\pi,S</span> for the first coefficient, the
+support <span class="math inline">P\cap S</span> gives the same witness
+for the second. The reverse inclusion is identical. Thus <span
+class="math inline">P</span> pins <span class="math inline">Y_E</span>.
+Target equivariance follows by postcomposing the witnessing
+permutations. At the identity every witness fixes a support of <span
+class="math inline">E</span> pointwise, so the extension is exactly
+<span class="math inline">E</span>.</p>
+<p>For <span class="math inline">h\in G</span> the transported entity
+<span class="math inline">hY_E</span> is <span
+class="math inline">Y_{h[E]}</span>. A witness <span
+class="math inline">\pi</span> for <span class="math inline">fh</span>
+on <span class="math inline">S</span> corresponds to the witness <span
+class="math inline">\pi h^{-1}</span> for <span
+class="math inline">f</span> on <span class="math inline">h[S]</span>,
+and these witnesses contribute the same tuple set. Consequently the
+family of all <span class="math inline">Y_E</span> is invariant under
+<span class="math inline">G</span>. Use that family as the extension of
+a higher-type predicate on every identity-monoid-coordinate arrow to the
+current stage, and use empty extensions elsewhere. This predicate is
+equivariant and has empty pin. It selects precisely one entity for each
+actual extension: every extension occurs and different ones give
+different actual extensions. The construction applies at every
+stage.</p>
 </body></html>

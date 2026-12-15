@@ -8,7 +8,7 @@ certificate:
   - A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, checked the shifted component semantics, new and old Frege numbers, rigid lifts and power failures, and the Boolean and ordinal arguments on 27 November 2026.
   - 'For the single-individual version (formerly the model free-words-over-infinite-arithmetic-shifts-one-individual): A second OpenAI Codex (GPT-6) agent, prompted by Daniel Kodsi, checked the singleton ordinal bound and revised Mathematical Possibilism, the scalar arithmetic and CH witnesses, and the rigid lifting and power arguments on 27 November 2026.'
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr's coalesced arithmetics and the four arithmetic and CH components of the free-word construction.
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, replacing each classical component by its internal action on the additive monoid of natural numbers, 27 November 2026.
@@ -42,6 +42,21 @@ purpose: >-
   the accessible components still disagree on arithmetic and CH; the larger supply of propositions makes a
   countable family of scalar atoms at the root lack a join, so Countable Boolean Completeness fails. With a
   single individual, Mathematical Possibilism holds.
+meets:
+  disjoint-persistent-propositions: >-
+    The root propositions false at every word, with component value top at the empty word and one component and bottom elsewhere, and likewise for another component: after such an entrance come only that component's shifts of it.
+  disjoint-persistent-propositions-somewhere: >-
+    At the root, as in disjoint-persistent-propositions.
+  crossing-persistent-propositions: >-
+    The two propositions of disjoint-persistent-propositions.
+  crossing-persistent-propositions-somewhere: >-
+    At the root, as in crossing-persistent-propositions.
+  recurrent-proposition: >-
+    The root proposition true at the words of even length and false at every entrance: after any word come words of odd and then of even length.
+  split-proposition: >-
+    The root proposition true at the words of even length, with component value at every word the internal set of even shifts: a word is followed by words of either parity, a component world by shifts of either parity.
+  split-proposition-somewhere: >-
+    At the root, as in split-proposition.
 arguments:
 - id: named-possibilities
   when: {individuals: arrays}
@@ -100,7 +115,7 @@ arguments:
     admitted. Thus the rigidity predicates also have exact image extensions.
 - id: missing-subfamilies
   when: {individuals: arrays}
-  fails: [rigid-power-r, weakly-rigid-power-r, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [rigid-power-r, weakly-rigid-power-r, boolean-completeness-t, countable-boolean-completeness-t]
   choice: uses
   writeup: free-words-over-infinite-arithmetic-shifts
   text: >-
@@ -144,7 +159,7 @@ arguments:
     number which no property can ever realize.
 - id: missing-subfamilies-one-individual
   when: {individuals: singleton}
-  fails: [rigid-power-r, weakly-rigid-power-r, boolean-completeness-t, countable-boolean-completeness-r]
+  fails: [rigid-power-r, weakly-rigid-power-r, boolean-completeness-t, countable-boolean-completeness-t]
   choice: uses
   writeup: free-words-over-infinite-arithmetic-shifts
   text: >-

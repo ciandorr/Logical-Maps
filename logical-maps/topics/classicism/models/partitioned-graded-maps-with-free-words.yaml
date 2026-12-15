@@ -8,7 +8,7 @@ certificate:
   - An independent GPT-6 researcher checked signature gluing, the Barcan lifts, the small-or-full extension test and the interval obstruction.
   - 'For the single-individual version (formerly the model partitioned-graded-maps-with-a-single-individual): An independent GPT-6 researcher checked scalar site codes, the Barcan lifts, both power failures, the finite benchmark and the represented powers of the reals.'
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - The graded maps construction and simultaneous signature gluing in [[graded-maps-free-words-glued-constants]].
 - The pair-image witness to failure of Tame Rigidity in [[graded-maps-with-a-preserved-pair]].

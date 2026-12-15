@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5 (Anthropic), prompted by Cian Dorr, 19 September 2026
   checked_by: []
   date: '2026-09-19'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, draft of 30 July 2026, §8, pp. 23–26;
   Definition 47 and Lemma 48, p. 24; Proposition 49, p. 25; Proposition 50, p. 26.
@@ -346,3 +346,13 @@ lean:
     separable-collapses: Classicism.Meta.Intensional.QualitativeLinks.separable
     symmetry-group-pinned: Classicism.Meta.Intensional.QualitativeLinks.symmetryGroupPinned
     actual-world-isolated: Classicism.Meta.Intensional.QualitativeLinks.actualWorldIsolated
+    # cloud/l6-topic-arguments (12 December 2026)
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.QualitativeLinks.base)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.QualitativeLinks.oneObject) (Classicism.Meta.Intensional.QualitativeLinks.infinitelyManyIndividuals)
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.QualitativeLinks.base)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.links_actualityContingent'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.links_irreversibleArrow'
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.R5SymMeets.qualitativeLinks_infinitelyManyPropositionsEverywhere

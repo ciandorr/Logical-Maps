@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two additional GPT-6 agents independently reviewed the quotient representation, ordinal estimate and countable-factor arguments.
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, universal Boolean factor in a reduced-power retraction, 26 November 2026.
 - Roman Sikorski, homomorphism extension theorem, Annales de la Société Polonaise de Mathématique 21 (1948), 332–335.
@@ -24,6 +24,7 @@ settings:
   bound:
     text: >-
       Fix a strong-limit $\mu>2^{2^{\aleph_0}}$ and form the product $L$ of all nontrivial complete Boolean algebras of size below $\mu$ up to isomorphism. Represent $L=\mathcal P(A)/K$ by Sikorski's theorem. The entrance indices are $A\sqcup B$ with $B$ disjoint and countably infinite, and $J=K\oplus\mathrm{Fin}(B)$.
+  loops: none
   entrances: all-ultrafilters
   return: deterministic
   excursion: none
@@ -40,7 +41,7 @@ purpose: >-
 arguments:
 - id: small-algebras
   holds: [forcing-possibilism]
-  fails: [countable-boolean-completeness-r, boolean-completeness-t, atomicity-t]
+  fails: [countable-boolean-completeness-t, boolean-completeness-t, atomicity-t]
   choice: uses
   writeup: universal-boolean-retraction
   text: >-

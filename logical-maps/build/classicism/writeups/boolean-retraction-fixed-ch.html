@@ -327,82 +327,419 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Universal Boolean retraction with standard and nonstandard terminals sharing the sign of CH</h1></header><p class="cert">
-Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel Kodsi; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two independent mathematical reviews of the fixed-CH components, the base and ultrapower guards, and the transfer of the original arguments.
+Model — Source: Misc.; produced by OpenAI Codex (GPT-6), prompted by
+Daniel Kodsi; recorded by OpenAI Codex (GPT-6), prompted by Daniel
+Kodsi; checked by OpenAI Codex (GPT-6), prompted by Daniel Kodsi, two
+independent mathematical reviews of the fixed-CH components, the base
+and ultrapower guards, and the transfer of the original arguments.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>□Weakly Rigid Power.</strong> Necessarily, if a relation is weakly rigid, so is the property of being a weakly rigid relation that entails it.</li>
-<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid relation, including a proposition, is rigid.</li>
-<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a relation that is necessarily a well-order of it.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>Independence (signature Σ).</strong> No constant of Sigma is a pure operation applied to other constants: for a closed pure term A and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied to the d’s. With n = 0, no constant denotes a pure entity.</li>
-<li><strong>□Truths are two-hat necessary.</strong> Necessarily, every truth is two-hat necessary. In C this is the identity <span class="math inline">\hat{\hat\Box}=\lambda p\, .\,p</span>.</li>
-<li><strong>Non-contingency of the Continuum Hypothesis.</strong> Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Necessity of Arithmetic.</strong> Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type <span class="math inline">\sigma</span>. One sentence for each type <span class="math inline">\sigma</span> and each arithmetical sentence at <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Necessity of Analysis.</strong> Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each first-order analytical sentence.</li>
-<li><strong>¬ Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Countable Boolean Completeness.</strong> Every countable property of entities of a relational type has a least upper bound in that type, where a property is countable relative to a type <span class="math inline">\sigma</span> when it injects into the finite cardinalities of properties of type <span class="math inline">\sigma</span>; one instance for each <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ Rigid Comprehension.</strong> Every relation, including a proposition, is coextensive with a rigid one.</li>
-<li><strong>¬ Truths are ND-necessary.</strong> Every truth is ND-necessary, that is, necessary under the distinctness-preserving modality.</li>
-<li><strong>¬ B for pure sentences.</strong> The B instance for every closed sentence in the pure language.</li>
-<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for every natural number there could be at least that many propositions.</li>
-<li><strong>¬ BF (type t).</strong> If every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>¬ Inextensible Comprehension.</strong> Every relation, including a proposition, is coextensive with a inextensible one.</li>
-<li><strong>¬ Gallin Extensional Comprehension.</strong> Every relation is coextensive with one that is persistent and has a persistent pointwise negation. This is the source’s comparison with Gallin’s different rigidity convention.</li>
-<li><strong>¬ Rigid Rigidity.</strong> Being rigid is a rigid property of relations, including propositions.</li>
-<li><strong>¬ Weakly Rigid Weak Rigidity.</strong> Being weakly rigid is a weakly rigid property of relations, including propositions.</li>
-<li><strong>¬ Boolean Completeness (type t).</strong> Every property of propositions has a greatest lower bound.</li>
-<li><strong>¬ Self-Atomicity (type t).</strong> Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.</li>
-<li><strong>¬ Atoms are self-atoms (type t).</strong> Every atom is a self-atom: necessarily, if it is true, it is an atom.</li>
-<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is an atom.</li>
-<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with free variables among a finite tuple x, and distinct matching nonlogical constants c, a witness to P entails that P at those constants is possible.</li>
-<li><strong>¬ Separated Structure.</strong> For each typed nonlogical constant c and closed same-typed terms F,G not containing c, equality after application to c implies equality of F and G.</li>
+<li><strong>□Rigid Power.</strong> Necessarily, if a relation is rigid,
+so is the property of being a rigid relation that entails it.</li>
+<li><strong>□Weakly Rigid Power.</strong> Necessarily, if a relation is
+weakly rigid, so is the property of being a weakly rigid relation that
+entails it.</li>
+<li><strong>□Tame Rigidity.</strong> Necessarily, every weakly rigid
+relation, including a proposition, is rigid.</li>
+<li><strong>□Axiom of Infinity (type e).</strong> Necessarily, there are
+not finitely many individuals.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>Modal Well-Ordering.</strong> Every type, including e, has a
+relation that is necessarily a well-order of it.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>Independence (signature Σ).</strong> No constant of Sigma is
+a pure operation applied to other constants: for a closed pure term A
+and distinct constants c, d_1,…,d_n with n ≥ 0, c differs from A applied
+to the d’s. With n = 0, no constant denotes a pure entity.</li>
+<li><strong>□Truths are two-hat necessary.</strong> Necessarily, every
+truth is two-hat necessary. In C this is the identity <span
+class="math inline">\hat{\hat\Box}=\lambda p\, .\,p</span>.</li>
+<li><strong>Non-contingency of the Continuum Hypothesis.</strong> Either
+necessarily every real number structure satisfies the continuum
+hypothesis, or necessarily every real number structure falsifies it:
+that every subproperty of the continuum either injects into the natural
+numbers or is in bijection with the continuum. One sentence for each
+type <span class="math inline">\sigma</span>.</li>
+<li><strong>Finite Inextensibility.</strong> Every inextensible
+relation, including a proposition, is finite.</li>
+<li><strong>Finite Weak Rigidity.</strong> Every weakly rigid relation,
+including a proposition, is finite.</li>
+<li><strong>¬ Necessity of Arithmetic.</strong> Every arithmetical
+sentence is either necessarily true or necessarily false, given that
+possibly zero is not a successor and successor is injective on numbers,
+where the numbers are the finite cardinalities of properties of a type
+<span class="math inline">\sigma</span>. One sentence for each type
+<span class="math inline">\sigma</span> and each arithmetical sentence
+at <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Necessity of Analysis.</strong> Every first-order
+analytical sentence is either true in every real number structure in
+every possible world or false in every real number structure in every
+possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each first-order analytical
+sentence.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Countable Boolean Completeness (type t).</strong> Every
+countable property of propositions has a least upper bound, where a
+property is countable relative to a type <span
+class="math inline">\sigma</span> when it injects into the finite
+cardinalities of properties of type <span
+class="math inline">\sigma</span>; one instance for each <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ Rigid Comprehension.</strong> Every relation, including a
+proposition, is coextensive with a rigid one.</li>
+<li><strong>¬ Truths are ND-necessary.</strong> Every truth is
+ND-necessary, that is, necessary under the distinctness-preserving
+modality.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
+<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
+every natural number there could be at least that many
+propositions.</li>
+<li><strong>¬ BF (type t).</strong> If every proposition necessarily has
+a property, then necessarily every proposition has it.</li>
+<li><strong>¬ Inextensible Comprehension.</strong> Every relation,
+including a proposition, is coextensive with a inextensible one.</li>
+<li><strong>¬ Gallin Extensional Comprehension.</strong> Every relation
+is coextensive with one that is persistent and has a persistent
+pointwise negation. This is the source’s comparison with Gallin’s
+different rigidity convention.</li>
+<li><strong>¬ Rigid Rigidity.</strong> Being rigid is a rigid property
+of relations, including propositions.</li>
+<li><strong>¬ Weakly Rigid Weak Rigidity.</strong> Being weakly rigid is
+a weakly rigid property of relations, including propositions.</li>
+<li><strong>¬ Boolean Completeness (type t).</strong> Every property of
+propositions has a greatest lower bound.</li>
+<li><strong>¬ Self-Atomicity (type t).</strong> Every possible
+proposition is entailed by a self-atom: a possible proposition that
+necessarily, if true, is an atom, that is, one that entails that it is
+the actual world.</li>
+<li><strong>¬ Atoms are self-atoms (type t).</strong> Every atom is a
+self-atom: necessarily, if it is true, it is an atom.</li>
+<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
+<li><strong>¬ Witnessed Possibility.</strong> For pure-formulas P with
+free variables among a finite tuple x, and distinct matching nonlogical
+constants c, a witness to P entails that P at those constants is
+possible.</li>
+<li><strong>¬ Separated Structure.</strong> For each typed nonlogical
+constant c and closed same-typed terms F,G not containing c, equality
+after application to c implies equality of F and G.</li>
+<li><strong>¬ □Finite Rigidity.</strong> Necessarily, every rigid
+relation, including a proposition, is finite.</li>
+<li><strong>¬ □Irrecoverability.</strong> Necessarily, every truth could
+be true in such a way that, once it has been given up, it can be
+regained only at worlds from which everything then true is still
+possible.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Work in the universe of sets. Two kinds of <a class="xref" data-xref="core-and-stages" href="../index.html#background/models/core-and-stages">stage</a> alternate, roots <span class="math inline">r</span> and sites <span class="math inline">s</span>: a step from a root to a site is an <a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>, and a step from a site to a root is a <a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">return</a>. Fix a strong-limit <span class="math inline">\mu&gt;2^{2^{\aleph_0}}</span> and form the product <span class="math inline">L</span> of all nontrivial complete Boolean algebras of size below <span class="math inline">\mu</span> up to isomorphism. Represent <span class="math inline">L=\mathcal P(A)/K</span> by Sikorski’s theorem. The entrance indices are <span class="math inline">A\sqcup B</span> with <span class="math inline">B</span> disjoint and countably infinite, and <span class="math inline">J=K\oplus\mathrm{Fin}(B)</span>. At a root an entity of relational type consists of an arbitrary actual extension and the <a class="xref" data-xref="reduced-returns" href="../index.html#background/models/reduced-returns">germ</a> of a sequence, indexed by the entrance indices, of extensions at the entrances on site arguments, two sequences being identified when their whole extensions agree off a set in <span class="math inline">J</span>. A step from a root evaluates the sequence after an ultrafilter extension, for each ultrafilter on the entrance indices disjoint from <span class="math inline">J</span>, chosen per current index; the later stages are the iterated ultrapowers. At a site an entity of relational type consists of an arbitrary actual extension and a return coordinate, an entity of the corresponding root sort: an entrance gives it the image in the ultrapower of the entire root entity, and the return projects to that coordinate, a fresh root. There is no forcing entrance. No Cohen reals are added. At a root a relational entity also has four independent coordinates in one-world classical hierarchies, the <a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminals</a>: with T Zermelo set theory with Choice plus the actual sign of CH, two copies of the full hierarchy on the naturals and two copies of the internal full hierarchy on the naturals of a countable model of T + ¬Con(T). A root indexed by an ultrafilter <span class="math inline">D</span> may enter the corresponding <span class="math inline">D</span>-ultrapower of each terminal by coordinate projection; a site keeps its single return. The propositional name is top at all four terminals. Individuals are <span class="math inline">\mathbb N</span> at a root and <span class="math inline">\mathbb N\sqcup\{\star\}</span> at a site, with inclusion at each entrance and a return sending <span class="math inline">\star</span> to zero. The designated point is the initial root. The signature has one propositional name whose root denotation differs from that of every closed pure term.</p>
-<p><em>A member of the group Reduced-power retractions, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Work in the universe of sets. Two kinds of
+<a class="xref" data-xref="core-and-stages" href="../index.html#background/models/core-and-stages">stage</a>
+alternate, roots and sites: an
+<a class="xref" data-xref="roots-and-entrances" href="../index.html#background/models/roots-and-entrances">entrance</a>
+leads from a root to a site, and a
+<a class="xref" data-xref="loops-and-returns" href="../index.html#background/models/loops-and-returns">return</a>
+from a site to a root. Fix a strong-limit <span
+class="math inline">\mu&gt;2^{2^{\aleph_0}}</span> and form the product
+<span class="math inline">L</span> of all nontrivial complete Boolean
+algebras of size below <span class="math inline">\mu</span> up to
+isomorphism. Represent <span class="math inline">L=\mathcal
+P(A)/K</span> by Sikorski’s theorem. The entrance indices are <span
+class="math inline">A\sqcup B</span> with <span
+class="math inline">B</span> disjoint and countably infinite, and <span
+class="math inline">J=K\oplus\mathrm{Fin}(B)</span>. At a root an entity
+of relational type has two coordinates. One is its actual extension, an
+arbitrary set of tuples of root arguments. The other is the
+<a class="xref" data-xref="reduced-returns" href="../index.html#background/models/reduced-returns">germ</a>
+of a sequence of sets of tuples of site arguments, one set for each
+entrance index: two sequences have the same germ when their terms agree,
+as whole sets, off a set of indices in <span
+class="math inline">J</span>. No loops are added at the roots. At a site
+an entity of relational type also has two coordinates: its actual
+extension, an arbitrary set of tuples of site arguments, and a return
+coordinate, an entity of the corresponding root type. The two are
+independent, so a site has many entities with the same return
+coordinate. An entity that arrives by an entrance has as its return
+coordinate the image in the ultrapower of the entire root entity it came
+from. The return sends each site entity to its return coordinate, and
+leads to a fresh root, not back to the root that the entrance left. The
+initial root has an entrance for each ultrafilter <span
+class="math inline">U</span> on the entrance indices that is disjoint
+from <span class="math inline">J</span>. The site it leads to has as its
+domains the ultrapowers by <span class="math inline">U</span> of the
+site domains. The entrance sends a root entity to the class of the
+sequence of site entities whose term at index <span
+class="math inline">i</span> has for its actual extension the <span
+class="math inline">i</span>th set of a sequence representing the
+entity’s germ. The fresh root after the return has the ultrapowers by
+<span class="math inline">U</span> of the root domains, and the round
+trip sends each root entity to its constant sequence. Later stages
+repeat this. A root whose domains are ultrapowers over an index set
+<span class="math inline">I</span> has an entrance for each choice of
+such an ultrafilter at every index in <span
+class="math inline">I</span>, into a site whose indices are the pairs of
+an index in <span class="math inline">I</span> and an entrance index; a
+set of pairs is large when, for almost every <span
+class="math inline">l</span> in <span class="math inline">I</span>, its
+slice at <span class="math inline">l</span> belongs to the ultrafilter
+chosen at <span class="math inline">l</span>. Every arrow acts index by
+index, and application at a stage is computed index by index, modulo the
+stage’s ultrafilter. There is no forcing entrance. No Cohen reals are
+added. At a root a relational entity also has four independent
+coordinates in one-world classical hierarchies, the
+<a class="xref" data-xref="terminals" href="../index.html#background/models/terminals">terminals</a>:
+with T Zermelo set theory with Choice plus the actual sign of CH, two
+copies of the full hierarchy on the naturals and two copies of the
+internal full hierarchy on the naturals of a countable model of T +
+¬Con(T). A root indexed by an ultrafilter <span
+class="math inline">D</span> may enter the corresponding <span
+class="math inline">D</span>-ultrapower of each terminal by coordinate
+projection; a site keeps its single return. The propositional name is
+top at all four terminals. Individuals are <span
+class="math inline">\mathbb N</span> at a root and <span
+class="math inline">\mathbb N\sqcup\{\star\}</span> at a site, with
+inclusion at each entrance and a return sending <span
+class="math inline">\star</span> to zero. The designated point is the
+initial root. The signature has one propositional name whose root
+denotation differs from that of every closed pure term.</p>
+<p><em>A member of the group Reduced-power retractions, which supplies
+this definition with the record’s settings, and the arguments marked as
+shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-rigid-power-weakly-rigid-power-tame-rigidity.">Holds □Rigid Power, □Weakly Rigid Power, □Tame Rigidity.</h3>
-<p>The mod-finite part still forces each weakly rigid bound at the base <span class="math inline">r</span> to have finitely many current tuples. The separating tester is full on the four terminal coordinates. At <span class="math inline">s</span> a weakly rigid bound has rigid return with actual extension the projected current tuples. A finite subcollection at a later stage lifts by taking the inverse image of its chosen finite list at the return. Both powers follow at the base kinds and throughout the iterated stages by Łoś.</p>
-<p><em>Write-up: <a href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#necessary-powers</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e.-fails-necessity-of-arithmetic-necessity-of-analysis-analytic-necessitism.">Holds □Axiom of Infinity (type e). Fails Necessity of Arithmetic, Necessity of Analysis, Analytic Necessitism.</h3>
-<p>All base and terminal individual domains are infinite in their local hierarchy. The classical terminals disagree on a fixed arithmetic consistency sentence in their Frege numbers and their real number structures. There is a current real structure on propositions, while each terminal has only two propositions.</p>
-<p><em>Write-up: <a href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#arithmetic-and-analysis</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-mathematical-possibilism.">Holds Mathematical Possibilism.</h3>
-<p>The two extension-invariant order/field tables and the four fixed terminal coordinates bound all current ordinal codes independently of the universal Boolean factor. Rigid limit families are finite. Each revised-small complete algebra occurs in its own factor of the proposition order.</p>
-<p><em>Write-up: <a href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#representing-algebras</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-modal-well-ordering-strong-actuality-independence-signature-σ.-fails-countable-boolean-completeness-atomicity-type-t-rigid-comprehension.">Holds Modal Well-Ordering, □Strong Actuality, Independence (signature Σ). Fails Countable Boolean Completeness, Atomicity (type t), Rigid Comprehension.</h3>
-<p>Choose the component well-orders in their respective hierarchies and use the current-only true atoms at the two retraction modes. The mod-finite proposition factor is atomless and has a countable family without a join. No finite weakly rigid actual extension is coextensive with the infinite individual domain. The propositional name avoids all pure closed terms.</p>
-<p><em>Write-up: <a href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#local-tests</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-truths-are-two-hat-necessary.-fails-truths-are-nd-necessary-b-for-pure-sentences-potential-infinity-type-t.">Holds □Truths are two-hat necessary. Fails Truths are ND-necessary, B for pure sentences, □Potential Infinity (type t).</h3>
-<p>The current-only root truth is two-hat necessary by the odd-stage current guard; it becomes bottom at the new terminals. Its ND-necessity fails on the old entrance-return pair. A classical terminal lacks contingent truths and cannot possibly realize the third propositional numeral.</p>
-<p><em>Write-up: <a href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#return-guards</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-bf-type-t-inextensible-comprehension-gallin-extensional-comprehension-rigid-rigidity-weakly-rigid-weak-rigidity-boolean-completeness-type-t.">Fails BF (type t), Inextensible Comprehension, Gallin Extensional Comprehension, Rigid Rigidity, Weakly Rigid Weak Rigidity, Boolean Completeness (type t).</h3>
-<p>Take the old diagonal testers full at the new terminals. The constant individual projection also identifies two distinct current individuals. Every current rigid or weakly rigid property has finite image in the standard terminal and misses the infinite rigid universal property there.</p>
-<p><em>Write-up: <a href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#old-and-new-tests</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-self-atomicity-type-t-atoms-are-self-atoms-type-t-self-atoms-are-atoms-type-t.">Fails Self-Atomicity (type t), Atoms are self-atoms (type t), Self-atoms are atoms (type t).</h3>
-<p>Every nonzero element of the mod-finite factor splits as soon as its entrance extension is true, since its nonzero return is also visible. The same splitting applies to a scalar atom in the universal Boolean factor. Two isolated terminal units together are a self-atom with a proper nonzero part.</p>
-<p><em>Write-up: <a href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#three-kinds-of-propositional-part</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="fails-witnessed-possibility-separated-structure.">Fails Witnessed Possibility, Separated Structure.</h3>
-<p>The named proposition has top terminal coordinates and cannot possibly equal bottom. Its meet with the Fregean Axiom agrees with that axiom everywhere, although the corresponding pure operations differ at bottom.</p>
-<p><em>Write-up: <a href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#one-independent-name</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
-<h3 id="holds-non-contingency-of-the-continuum-hypothesis.">Holds Non-contingency of the Continuum Hypothesis.</h3>
-<p>The base modes have full actual extensions, so each real structure there has the ambient continuum and CH sign. All four classical terminals have the same sign by construction. Each fixed guarded CH sentence passes to all iterated stages by Łoś. The standard and nonstandard terminals still disagree about the arithmetical sentence Con(T).</p>
-<p><em>Write-up: <a href="fixed-ch-and-disagreeing-arithmetic.html">fixed-ch-and-disagreeing-arithmetic</a>. From the group </em>Reduced-power retractions<em>, shared argument <code>reduced-power-retractions#agreement-on-ch</code>. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-rigid-power-weakly-rigid-power-tame-rigidity.">Holds
+□Rigid Power, □Weakly Rigid Power, □Tame Rigidity.</h3>
+<p>The mod-finite part still forces each weakly rigid bound at the base
+<span class="math inline">r</span> to have finitely many current tuples.
+The separating tester is full on the four terminal coordinates. At <span
+class="math inline">s</span> a weakly rigid bound has rigid return with
+actual extension the projected current tuples. A finite subcollection at
+a later stage lifts by taking the inverse image of its chosen finite
+list at the return. Both powers follow at the base kinds and throughout
+the iterated stages by Łoś.</p>
+<p><em>Write-up: <a
+href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#necessary-powers</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-axiom-of-infinity-type-e.-fails-necessity-of-arithmetic-necessity-of-analysis-analytic-necessitism.">Holds
+□Axiom of Infinity (type e). Fails Necessity of Arithmetic, Necessity of
+Analysis, Analytic Necessitism.</h3>
+<p>All base and terminal individual domains are infinite in their local
+hierarchy. The classical terminals disagree on a fixed arithmetic
+consistency sentence in their Frege numbers and their real number
+structures. There is a current real structure on propositions, while
+each terminal has only two propositions.</p>
+<p><em>Write-up: <a
+href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#arithmetic-and-analysis</code>. By
+OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-mathematical-possibilism.">Holds Mathematical
+Possibilism.</h3>
+<p>The two extension-invariant order/field tables and the four fixed
+terminal coordinates bound all current ordinal codes independently of
+the universal Boolean factor. Rigid limit families are finite. Each
+revised-small complete algebra occurs in its own factor of the
+proposition order.</p>
+<p><em>Write-up: <a
+href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#representing-algebras</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-modal-well-ordering-strong-actuality-independence-signature-σ.-fails-countable-boolean-completeness-type-t-atomicity-type-t-rigid-comprehension.">Holds
+Modal Well-Ordering, □Strong Actuality, Independence (signature Σ).
+Fails Countable Boolean Completeness (type t), Atomicity (type t), Rigid
+Comprehension.</h3>
+<p>Choose the component well-orders in their respective hierarchies and
+use the current-only true atoms at the two retraction modes. The
+mod-finite proposition factor is atomless and has a countable family
+without a join. No finite weakly rigid actual extension is coextensive
+with the infinite individual domain. The propositional name avoids all
+pure closed terms.</p>
+<p><em>Write-up: <a
+href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#local-tests</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="holds-truths-are-two-hat-necessary.-fails-truths-are-nd-necessary-b-for-pure-sentences-potential-infinity-type-t.">Holds
+□Truths are two-hat necessary. Fails Truths are ND-necessary, B for pure
+sentences, □Potential Infinity (type t).</h3>
+<p>The current-only root truth is two-hat necessary by the odd-stage
+current guard; it becomes bottom at the new terminals. Its ND-necessity
+fails on the old entrance-return pair. A classical terminal lacks
+contingent truths and cannot possibly realize the third propositional
+numeral.</p>
+<p><em>Write-up: <a
+href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#return-guards</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="fails-bf-type-t-inextensible-comprehension-gallin-extensional-comprehension-rigid-rigidity-weakly-rigid-weak-rigidity-boolean-completeness-type-t.">Fails
+BF (type t), Inextensible Comprehension, Gallin Extensional
+Comprehension, Rigid Rigidity, Weakly Rigid Weak Rigidity, Boolean
+Completeness (type t).</h3>
+<p>Take the old diagonal testers full at the new terminals. The constant
+individual projection also identifies two distinct current individuals.
+Every current rigid or weakly rigid property has finite image in the
+standard terminal and misses the infinite rigid universal property
+there.</p>
+<p><em>Write-up: <a
+href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#old-and-new-tests</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3
+id="fails-self-atomicity-type-t-atoms-are-self-atoms-type-t-self-atoms-are-atoms-type-t.">Fails
+Self-Atomicity (type t), Atoms are self-atoms (type t), Self-atoms are
+atoms (type t).</h3>
+<p>Every nonzero element of the mod-finite factor splits as soon as its
+entrance extension is true, since its nonzero return is also visible.
+The same splitting applies to a scalar atom in the universal Boolean
+factor. Two isolated terminal units together are a self-atom with a
+proper nonzero part.</p>
+<p><em>Write-up: <a
+href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#three-kinds-of-propositional-part</code>.
+By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="fails-witnessed-possibility-separated-structure.">Fails
+Witnessed Possibility, Separated Structure.</h3>
+<p>The named proposition has top terminal coordinates and cannot
+possibly equal bottom. Its meet with the Fregean Axiom agrees with that
+axiom everywhere, although the corresponding pure operations differ at
+bottom.</p>
+<p><em>Write-up: <a
+href="boolean-retraction-disagreeing-arithmetic.html">boolean-retraction-disagreeing-arithmetic</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#one-independent-name</code>. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-non-contingency-of-the-continuum-hypothesis.">Holds
+Non-contingency of the Continuum Hypothesis.</h3>
+<p>The base modes have full actual extensions, so each real structure
+there has the ambient continuum and CH sign. All four classical
+terminals have the same sign by construction. Each fixed guarded CH
+sentence passes to all iterated stages by Łoś. The standard and
+nonstandard terminals still disagree about the arithmetical sentence
+Con(T).</p>
+<p><em>Write-up: <a
+href="fixed-ch-and-disagreeing-arithmetic.html">fixed-ch-and-disagreeing-arithmetic</a>.
+From the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#agreement-on-ch</code>. By OpenAI Codex
+(GPT-6), prompted by Daniel Kodsi, 2026-11-27.</em></p>
+<h3 id="holds-finite-inextensibility-finite-weak-rigidity.">Holds Finite
+Inextensibility, Finite Weak Rigidity.</h3>
+<p>At the root every inextensible relation and every weakly rigid
+relation has a finite actual extension: these are the arguments of the
+write-up’s sections “Inextensible comprehension” and “Finite weakly
+rigid bounds at the root”, which the mixed and universal models and the
+models with terminals repeat with their testers full on the new
+coordinates. The root’s actual extensions are arbitrary sets of tuples,
+so a finite one of size <span class="math inline">n</span> is counted by
+<span class="math inline">\operatorname{Suc}^n\mathbf 0</span>, and
+these relations are
+<a class="xref" data-xref="finite-relations" href="../index.html#background/arithmetic/finite-relations">finite</a>.</p>
+<p><em>Write-up: <a
+href="reduced-power-retraction.html">reduced-power-retraction</a>. From
+the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#finite-root-bounds</code>. By Claude
+Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-07.</em></p>
+<h3 id="fails-finite-rigidity.">Fails □Finite Rigidity.</h3>
+<p>At a site of kind <span class="math inline">s</span> an entity of
+relational type is a pair of an actual extension and a return
+coordinate, and by the write-up’s section “Weak rigidity at a return and
+both necessary powers” <span class="math inline">G=(S,H)</span> is rigid
+whenever <span class="math inline">H</span> is rigid at <span
+class="math inline">r</span> with actual extension <span
+class="math inline">j[S]</span>, every proper continuation going through
+the return. At the type <span class="math inline">\sigma=tt</span>,
+whose site carrier is infinite, fix <span class="math inline">x</span>
+at the root and let <span class="math inline">S</span> be all the site
+entities with return coordinate <span class="math inline">x</span>: one
+for each set of site propositions, infinitely many. With <span
+class="math inline">H</span> the haecceity of <span
+class="math inline">x</span>, <span class="math inline">G</span> is
+rigid with an infinite extension, and since the site’s actual extensions
+are arbitrary sets, it is not
+<a class="xref" data-xref="finite-relations" href="../index.html#background/arithmetic/finite-relations">finite</a>
+there. The first entrance is a Łoś ultrapower of such a site, so Finite
+Rigidity fails at a world the root sees.</p>
+<p><em>Write-up: <a
+href="reduced-power-retraction.html">reduced-power-retraction</a>. From
+the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#infinite-rigid-relations-at-sites</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-12-07.</em></p>
+<h3 id="fails-irrecoverability.">Fails □Irrecoverability.</h3>
+<p>Irrecoverability fails at every site. At a site let <span
+class="math inline">x</span> be the root proposition that is false at
+every loop, if there are loops, whose germ at every loop has every set
+of indices full, and whose further coordinates, if there are any, are
+bottom; and let <span class="math inline">p</span> be the site
+proposition with actual value <span class="math inline">1</span> and
+return coordinate <span class="math inline">x</span>. A return and the
+loops that follow send <span class="math inline">x</span> to an entity
+of the same description, and the diagonal round trips do too, so <span
+class="math inline">x</span> is false at every root after the site, and
+so is <span class="math inline">p</span>; and at every site entered from
+such a root the actual value of the image of <span
+class="math inline">p</span> is a term of a full germ, so <span
+class="math inline">p</span> is true there. Terminals and old models see
+<span class="math inline">x</span> as bottom. So the worlds the site
+sees where <span class="math inline">p</span> is true are sites. At any
+such site <span class="math inline">w</span> let <span
+class="math inline">q</span> be the proposition with actual value <span
+class="math inline">1</span> and bottom return coordinate: it is true at
+<span class="math inline">w</span> and bottom from the return on. From
+<span class="math inline">w</span> the return leads to a root where
+<span class="math inline">p</span> is false, and an entrance from there
+to a site where <span class="math inline">p</span> is true and <span
+class="math inline">q</span> is not possible. So no world that the site
+sees witnesses Irrecoverability for <span class="math inline">p</span>.
+The first entrance leads to a site, so □Irrecoverability fails at the
+root.</p>
+<p><em>Write-up: <a
+href="reduced-power-retraction.html">reduced-power-retraction</a>. From
+the group </em>Reduced-power retractions<em>, shared argument
+<code>reduced-power-retractions#site-current-truths</code>. By Claude
+Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-12.</em></p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Boolean retraction</strong> — The universal Boolean retraction and the reduced-power retraction, OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026.</li>
-<li><strong>Coalesced arithmetic models</strong> — The arithmetically disagreeing Henkin components of the infinite-individual Stone-terminal models, building on Cian Dorr’s coalesced arithmetic and analysis models.</li>
+<li><strong>Boolean retraction</strong> — The universal Boolean
+retraction and the reduced-power retraction, OpenAI Codex (GPT-6),
+prompted by Daniel Kodsi, 26 November 2026.</li>
+<li><strong>Coalesced arithmetic models</strong> — The arithmetically
+disagreeing Henkin components of the infinite-individual Stone-terminal
+models, building on Cian Dorr’s coalesced arithmetic and analysis
+models.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/boolean-retraction-fixed-ch.yaml</code>
+Record:
+<code>topics/classicism/models/boolean-retraction-fixed-ch.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendices D and E, action models and coalesced components</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendices D and E, action models and coalesced components</li>
 </ul>
 </body></html>

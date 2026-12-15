@@ -1,0 +1,11 @@
+id: common-final-types-dot-two
+requires: [common-final-types]
+choice: free
+holds: [modal-dot-two]
+by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+date: '2026-12-09'
+text: >-
+  Let $p$ be pinned down by $N$, and suppose $\Box p$ holds at some world $h$. For each $r\in R$, $h$
+  sees a world agreeing on $N$ with some $g\circ r$, so by pinning and symmetry $r$ is in $p$: $R\subseteq
+  p$. Every world sees a world in $R$, so $\Box\Diamond p$ holds: .2. The frame itself need not be
+  convergent.

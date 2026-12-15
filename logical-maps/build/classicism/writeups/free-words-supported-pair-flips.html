@@ -326,36 +326,234 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Free words with supported flips of individual pairs</h1></header><p><strong>Theorem.</strong> Logical Necessity, necessary Rigid Comprehension, necessary Rigid Power, ordinary Barcan at every type and necessary Strong Actuality can hold together while Relational Choice and Transversal Choice fail. The same witness refutes ordinary and Modal Well-Ordering. A signature with one propositional constant suffices.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Free words with supported flips of individual pairs</h1></header><p><strong>Theorem.</strong> Logical Necessity, necessary Rigid
+Comprehension, necessary Rigid Power, ordinary Barcan at every type and
+necessary Strong Actuality can hold together while Relational Choice and
+Transversal Choice fail. The same witness refutes ordinary and Modal
+Well-Ordering. A signature with one propositional constant suffices.</p>
 <h2 id="the-action-model">The action model</h2>
-<p>Take one object with arrows the free monoid <span class="math inline">M</span> on an infinite alphabet. Write <span class="math inline">vh</span> for the composite that first follows <span class="math inline">h</span>. Its individuals are <span class="math inline">A=\omega_1\times\{0,1\}</span>, with pairs <span class="math inline">\{(i,0),(i,1)\}</span>. Every arrow acts as the identity on individuals. A separate group <span class="math inline">G</span> acts by all independent flips within the pairs. This group fixes the words. A countable atom support for an entity is a set of individuals whose pointwise stabilizer in <span class="math inline">G</span> fixes the entity.</p>
-<p>Recursively, for a relational type <span class="math inline">\tau=\alpha_1\ldots\alpha_k t</span>, let <span class="math inline">T_\tau=D_{\alpha_1}\times\cdots\times D_{\alpha_k}</span>. An entity is a profile of arbitrary subsets <span class="math inline">F_v\subseteq T_\tau</span>, one for each word, which as a whole has countable atom support. Put <span class="math inline">(gF)_v=g[F_v]</span> for <span class="math inline">g\in G</span> using its componentwise action on tuples. Arrow transport is <span class="math inline">(h\cdot F)_v=F_{vh}</span>. It commutes with the group action. In particular <span class="math inline">D_t=\mathcal P(M)</span>, all its members having empty atom support. Denotations of terms belong to these domains: <span class="math inline">G</span> preserves application, equality, truth, quantification over the indicated invariant domains and arrow composition; the union of the finitely many parameter supports therefore supports the full profile of a lambda. The current extension of a relational entity has its support too. Conversely any supported subset of the local tuple domain occurs as an actual extension, for instance in a constant profile. This gives a C action interpretation.</p>
-<p>The free monoid uses the usual <a href="full-free-monoid-glued-constants.html">gluing of constants</a>. The group action on individuals is a symmetry imposed on admitted profiles; the words themselves carry no atom movement.</p>
-<h2 id="logical-necessity-and-the-signature">Logical Necessity and the signature</h2>
-<p>A pure sentence has the same truth value at every word since there is one object. For each realizable pure matrix and ordered list of variable types choose one witnessing tuple at that object. There are countably many such choices. Use an alphabet of size at least <span class="math inline">\max(\aleph_0,|\Sigma|)</span>, supplying a separate last letter for each instance with distinct matching constant names. Interpret a participating relational constant on a word <span class="math inline">v j</span> by the extension at <span class="math inline">v</span> of its witness for that matrix, where <span class="math inline">j</span> labels the instance; take unused extensions empty. Each constant uses at most countably many different witness supports, so their union supports its interpretation. Transport along <span class="math inline">j</span> gives the whole witness entity. Thus every existential pure instance true at the object is possible at the named tuple. Any instance realized at an arrow conversely gives a witness at the same object. These are the required directions of Logical Necessity. If global assignments of constants are used, take the rooted unfolding and interpret a constant at a history by transport of its designated root value.</p>
-<p>This covers every purely relational signature. One individual name can also be interpreted by a fixed atom <span class="math inline">a</span>. Permuting the labels of pairs and flipping within pairs acts transitively on atoms, normalizes <span class="math inline">G</span>, and preserves the supported hierarchy. A realizing tuple involving an individual can therefore be chosen with that individual’s value <span class="math inline">a</span> before gluing the relational witnesses. Two individual names cannot be handled here: their equality is fixed by every word, whereas the two matrices <span class="math inline">x=y</span> and <span class="math inline">x\ne y</span> both have witnesses.</p>
-<p>For a signature with only propositional constants the construction already works with countably many pairs and finite atom supports: propositional witnesses themselves all have empty support.</p>
-<h2 id="rigid-comprehension-and-rigid-power">Rigid comprehension and rigid power</h2>
-<p>Let <span class="math inline">E</span> be the actual extension of an admitted relation of type <span class="math inline">\tau</span>. Define <span class="math inline">R_E</span> by</p>
+<p>Take one object with arrows the free monoid <span
+class="math inline">M</span> on an infinite alphabet. Write <span
+class="math inline">vh</span> for the composite that first follows <span
+class="math inline">h</span>. Its individuals are <span
+class="math inline">A=\omega_1\times\{0,1\}</span>, with pairs <span
+class="math inline">\{(i,0),(i,1)\}</span>. Every arrow acts as the
+identity on individuals. A separate group <span
+class="math inline">G</span> acts by all independent flips within the
+pairs. This group fixes the words. A countable atom support for an
+entity is a set of individuals whose pointwise stabilizer in <span
+class="math inline">G</span> fixes the entity.</p>
+<p>Recursively, for a relational type <span
+class="math inline">\tau=\alpha_1\ldots\alpha_k t</span>, let <span
+class="math inline">T_\tau=D_{\alpha_1}\times\cdots\times
+D_{\alpha_k}</span>. An entity is a profile of arbitrary subsets <span
+class="math inline">F_v\subseteq T_\tau</span>, one for each word, which
+as a whole has countable atom support. Put <span
+class="math inline">(gF)_v=g[F_v]</span> for <span
+class="math inline">g\in G</span> using its componentwise action on
+tuples. Arrow transport is <span class="math inline">(h\cdot
+F)_v=F_{vh}</span>. It commutes with the group action. In particular
+<span class="math inline">D_t=\mathcal P(M)</span>, all its members
+having empty atom support. Denotations of terms belong to these domains:
+<span class="math inline">G</span> preserves application, equality,
+truth, quantification over the indicated invariant domains and arrow
+composition; the union of the finitely many parameter supports therefore
+supports the full profile of a lambda. The current extension of a
+relational entity has its support too. Conversely any supported subset
+of the local tuple domain occurs as an actual extension, for instance in
+a constant profile. This gives a C action interpretation.</p>
+<p>The free monoid uses the usual <a
+href="full-free-monoid-glued-constants.html">gluing of constants</a>.
+The group action on individuals is a symmetry imposed on admitted
+profiles; the words themselves carry no atom movement.</p>
+<h2 id="logical-necessity-and-the-signature">Logical Necessity and the
+signature</h2>
+<p>A pure sentence has the same truth value at every word since there is
+one object. For each realizable pure matrix and ordered list of variable
+types choose one witnessing tuple at that object. There are countably
+many such choices. Use an alphabet of size at least <span
+class="math inline">\max(\aleph_0,|\Sigma|)</span>, supplying a separate
+last letter for each instance with distinct matching constant names.
+Interpret a participating relational constant on a word <span
+class="math inline">v j</span> by the extension at <span
+class="math inline">v</span> of its witness for that matrix, where <span
+class="math inline">j</span> labels the instance; take unused extensions
+empty. Each constant uses at most countably many different witness
+supports, so their union supports its interpretation. Transport along
+<span class="math inline">j</span> gives the whole witness entity. Thus
+every existential pure instance true at the object is possible at the
+named tuple. Any instance realized at an arrow conversely gives a
+witness at the same object. These are the required directions of Logical
+Necessity. If global assignments of constants are used, take the rooted
+unfolding and interpret a constant at a history by transport of its
+designated root value.</p>
+<p>This covers every purely relational signature. One individual name
+can also be interpreted by a fixed atom <span
+class="math inline">a</span>. Permuting the labels of pairs and flipping
+within pairs acts transitively on atoms, normalizes <span
+class="math inline">G</span>, and preserves the supported hierarchy. A
+realizing tuple involving an individual can therefore be chosen with
+that individual’s value <span class="math inline">a</span> before gluing
+the relational witnesses. Two individual names cannot be handled here:
+their equality is fixed by every word, whereas the two matrices <span
+class="math inline">x=y</span> and <span class="math inline">x\ne
+y</span> both have witnesses.</p>
+<p>For a signature with only propositional constants the construction
+already works with countably many pairs and finite atom supports:
+propositional witnesses themselves all have empty support.</p>
+<h2 id="rigid-comprehension-and-rigid-power">Rigid comprehension and
+rigid power</h2>
+<p>Let <span class="math inline">E</span> be the actual extension of an
+admitted relation of type <span class="math inline">\tau</span>. Define
+<span class="math inline">R_E</span> by</p>
 <p><span class="math display">(R_E)_w=w[E],</span></p>
-<p>where <span class="math inline">w</span> transports each component of an argument tuple. The set <span class="math inline">E</span> has a countable support; the same set supports <span class="math inline">R_E</span> since arrow transport commutes with <span class="math inline">G</span>. The actual extension is <span class="math inline">E</span>. At every history <span class="math inline">h</span>, the future extension at <span class="math inline">v</span> is <span class="math inline">v[h[E]]</span>. Thus current members persist. If a tester <span class="math inline">Y</span> is necessarily true of each current member of <span class="math inline">h[E]</span>, every member of the extension at <span class="math inline">v</span> is the <span class="math inline">v</span>-image of such a member and satisfies <span class="math inline">Y</span> there. This is weak inextensibility at every history. Hence <span class="math inline">R_E</span> is rigid. Applying this construction to the actual extension of every relation gives necessary Rigid Comprehension.</p>
-<p>Conversely a rigid relation with actual extension <span class="math inline">E</span> is <span class="math inline">R_E</span>, by uniqueness of rigid coextensions (mutual inclusion from persistence and inextensibility). If <span class="math inline">F=R_E</span> and a rigid <span class="math inline">R_U</span> at history <span class="math inline">h</span> lies below <span class="math inline">h\cdot F</span>, then <span class="math inline">U\subseteq h[E]</span>. The set <span class="math inline">E&#39;=E\cap h^{-1}[U]</span> is supported since <span class="math inline">h</span> commutes with <span class="math inline">G</span>, and <span class="math inline">h[E&#39;]=U</span>. Hence <span class="math inline">R_{E&#39;}</span> is a rigid subrelation of <span class="math inline">F</span> and <span class="math inline">h\cdot R_{E&#39;}=R_U</span> as entire profiles. In the other direction every image of a current rigid subrelation of <span class="math inline">F</span> is a rigid subrelation of <span class="math inline">h\cdot F</span>. The property of being a rigid subrelation of <span class="math inline">F</span> therefore has at every history exactly the images of its actual extension. It is rigid by the same characterization, giving necessary Rigid Power.</p>
+<p>where <span class="math inline">w</span> transports each component of
+an argument tuple. The set <span class="math inline">E</span> has a
+countable support; the same set supports <span
+class="math inline">R_E</span> since arrow transport commutes with <span
+class="math inline">G</span>. The actual extension is <span
+class="math inline">E</span>. At every history <span
+class="math inline">h</span>, the future extension at <span
+class="math inline">v</span> is <span
+class="math inline">v[h[E]]</span>. Thus current members persist. If a
+tester <span class="math inline">Y</span> is necessarily true of each
+current member of <span class="math inline">h[E]</span>, every member of
+the extension at <span class="math inline">v</span> is the <span
+class="math inline">v</span>-image of such a member and satisfies <span
+class="math inline">Y</span> there. This is weak inextensibility at
+every history. Hence <span class="math inline">R_E</span> is rigid.
+Applying this construction to the actual extension of every relation
+gives necessary Rigid Comprehension.</p>
+<p>Conversely a rigid relation with actual extension <span
+class="math inline">E</span> is <span class="math inline">R_E</span>, by
+uniqueness of rigid coextensions (mutual inclusion from persistence and
+inextensibility). If <span class="math inline">F=R_E</span> and a rigid
+<span class="math inline">R_U</span> at history <span
+class="math inline">h</span> lies below <span class="math inline">h\cdot
+F</span>, then <span class="math inline">U\subseteq h[E]</span>. The set
+<span class="math inline">E&#39;=E\cap h^{-1}[U]</span> is supported
+since <span class="math inline">h</span> commutes with <span
+class="math inline">G</span>, and <span
+class="math inline">h[E&#39;]=U</span>. Hence <span
+class="math inline">R_{E&#39;}</span> is a rigid subrelation of <span
+class="math inline">F</span> and <span class="math inline">h\cdot
+R_{E&#39;}=R_U</span> as entire profiles. In the other direction every
+image of a current rigid subrelation of <span
+class="math inline">F</span> is a rigid subrelation of <span
+class="math inline">h\cdot F</span>. The property of being a rigid
+subrelation of <span class="math inline">F</span> therefore has at every
+history exactly the images of its actual extension. It is rigid by the
+same characterization, giving necessary Rigid Power.</p>
 <h2 id="barcan-atoms-and-infinity">Barcan, atoms and infinity</h2>
-<p>Every arrow transport is onto at every type. It is identity on individuals. Given a relational entity <span class="math inline">F</span> and a word <span class="math inline">h</span>, prescribe <span class="math inline">H_{vh}=F_v</span>, using the empty extension at words outside that suffix. Right cancellation makes the extensions consistent, and <span class="math inline">H</span> retains an atom support of <span class="math inline">F</span>. Then <span class="math inline">h\cdot H=F</span>. Quantifier surjectivity gives ordinary BF necessarily.</p>
-<p>A profile with one tuple at one word <span class="math inline">w</span> and empty extensions elsewhere is admitted: the tuple has countable support. Under any transport it has one tuple at one word or is bottom, by right cancellation. Thus it is a strong atom, deciding each local relation or its complement at every arrow. Every nonzero relation contains such an atom; this gives necessary Strong Atomicity at every relational type. The singleton proposition <span class="math inline">\{\varepsilon\}</span> is true and is a strong atom at the evaluation point. The same construction can be used at each stage, giving necessary Strong Actuality.</p>
-<p>At any counting type, the external set of standard Frege numeral denotations is invariant under <span class="math inline">G</span> because the numerals are closed terms. Its constant profile is an admitted current inductive predicate. Current numbers therefore consist exactly of standard numeral denotations. The infinite individual and proposition domains have no finite Frege count at any stage.</p>
+<p>Every arrow transport is onto at every type. It is identity on
+individuals. Given a relational entity <span
+class="math inline">F</span> and a word <span
+class="math inline">h</span>, prescribe <span
+class="math inline">H_{vh}=F_v</span>, using the empty extension at
+words outside that suffix. Right cancellation makes the extensions
+consistent, and <span class="math inline">H</span> retains an atom
+support of <span class="math inline">F</span>. Then <span
+class="math inline">h\cdot H=F</span>. Quantifier surjectivity gives
+ordinary BF necessarily.</p>
+<p>A profile with one tuple at one word <span
+class="math inline">w</span> and empty extensions elsewhere is admitted:
+the tuple has countable support. Under any transport it has one tuple at
+one word or is bottom, by right cancellation. Thus it is a strong atom,
+deciding each local relation or its complement at every arrow. Every
+nonzero relation contains such an atom; this gives necessary Strong
+Atomicity at every relational type. The singleton proposition <span
+class="math inline">\{\varepsilon\}</span> is true and is a strong atom
+at the evaluation point. The same construction can be used at each
+stage, giving necessary Strong Actuality.</p>
+<p>At any counting type, the external set of standard Frege numeral
+denotations is invariant under <span class="math inline">G</span>
+because the numerals are closed terms. Its constant profile is an
+admitted current inductive predicate. Current numbers therefore consist
+exactly of standard numeral denotations. The infinite individual and
+proposition domains have no finite Frege count at any stage.</p>
 <h2 id="failure-of-choice">Failure of choice</h2>
-<p>Let two individuals be equivalent just when they are in the same pair. Its constant-profile graph is equivariant with empty support. For any proposed transversal, take its countable support and flip a pair disjoint from that support. The flip preserves the actual extension and interchanges the two members of that pair, so the extension cannot contain exactly one. Thus Transversal Choice fails.</p>
-<p>For Relational Choice consider the serial membership relation from individual properties to individuals, permitting every output on an empty property. If a functional subrelation selected from it, its current extension would be fixed by the flip of some unsupported pair. The constant profile of that pair as an individual property is itself fixed by the flip. The selected output must belong to the pair and be fixed by the flip, which is impossible. Likewise no supported linear ordering of the individuals can compare the two elements of a fresh pair antisymmetrically. These failures hold at every stage.</p>
-<h2 id="intensional-choice-and-the-number-of-words">Intensional Choice and the number of words</h2>
-<p>Use the countable-support hierarchy on <span class="math inline">\omega_1</span> pairs described above. With a countably infinite alphabet, Intensional Choice holds necessarily at every type. With an uncountable alphabet, it already fails for a property of individuals. One propositional constant suffices for Logical Necessity in both cases.</p>
-<p>Suppose first that the alphabet is countable. Its set of finite words is countable. If <span class="math inline">F</span> is necessarily instantiated, use countable choice in the metatheory to select <span class="math inline">a_w\in F_w</span> at every word <span class="math inline">w</span>. At each word give <span class="math inline">Y</span> the extension <span class="math inline">\{a_w\}</span>. The union of countably many countable supports of the <span class="math inline">a_w</span> supports this entire profile, since the flips fix the words. Thus <span class="math inline">Y\le F</span> and <span class="math inline">Y</span> is necessarily uniquely instantiated. This works also for tuples, taking the union of the finitely many component supports. The argument applies at the unique object under every assignment.</p>
-<p>For an uncountable alphabet, index the pairs by <span class="math inline">i&lt;\omega_1</span>, write them as <span class="math inline">C_i</span>, and fix distinct letters <span class="math inline">j_i</span>. Define an individual property <span class="math inline">F</span> by <span class="math inline">F_{j_i}=C_i</span> and <span class="math inline">F_w=A</span> at every other word. Every flip fixes <span class="math inline">F</span>, and all its extensions are nonempty. If <span class="math inline">Y\le F</span> were necessarily uniquely instantiated, a countable support of <span class="math inline">Y</span> would miss both members of some <span class="math inline">C_i</span>. The transposition of those two members fixes <span class="math inline">Y</span> and fixes the word <span class="math inline">j_i</span>. It exchanges the two elements of <span class="math inline">C_i</span>, although it must preserve the singleton <span class="math inline">Y_{j_i}\subseteq C_i</span>. This refutes Intensional Choice at the individual input type.</p>
-<h2 id="boolean-completeness-at-every-type">Boolean completeness at every type</h2>
-<p>Let <span class="math inline">E</span> be the actual extension of an admitted family of relations. The pointwise stabilizer of the family’s countable support preserves <span class="math inline">E</span> as a set of entities. Define <span class="math inline">L_w=\bigcup_{F\in E} F_w</span> at every word. Each permutation in this stabilizer fixes <span class="math inline">w</span> and permutes the relations in <span class="math inline">E</span>, so it preserves <span class="math inline">L_w</span>. The common support therefore admits the entire profile <span class="math inline">L</span>. Entailment compares relations by inclusion at every word, which makes <span class="math inline">L</span> the least upper bound of <span class="math inline">E</span>. This proves necessary Boolean Completeness at all relational types for either alphabet size.</p>
+<p>Let two individuals be equivalent just when they are in the same
+pair. Its constant-profile graph is equivariant with empty support. For
+any proposed transversal, take its countable support and flip a pair
+disjoint from that support. The flip preserves the actual extension and
+interchanges the two members of that pair, so the extension cannot
+contain exactly one. Thus Transversal Choice fails.</p>
+<p>For Relational Choice consider the serial membership relation from
+individual properties to individuals, permitting every output on an
+empty property. If a functional subrelation selected from it, its
+current extension would be fixed by the flip of some unsupported pair.
+The constant profile of that pair as an individual property is itself
+fixed by the flip. The selected output must belong to the pair and be
+fixed by the flip, which is impossible. Likewise no supported linear
+ordering of the individuals can compare the two elements of a fresh pair
+antisymmetrically. These failures hold at every stage.</p>
+<h2 id="intensional-choice-and-the-number-of-words">Intensional Choice
+and the number of words</h2>
+<p>Use the countable-support hierarchy on <span
+class="math inline">\omega_1</span> pairs described above. With a
+countably infinite alphabet, Intensional Choice holds necessarily at
+every type. With an uncountable alphabet, it already fails for a
+property of individuals. One propositional constant suffices for Logical
+Necessity in both cases.</p>
+<p>Suppose first that the alphabet is countable. Its set of finite words
+is countable. If <span class="math inline">F</span> is necessarily
+instantiated, use countable choice in the metatheory to select <span
+class="math inline">a_w\in F_w</span> at every word <span
+class="math inline">w</span>. At each word give <span
+class="math inline">Y</span> the extension <span
+class="math inline">\{a_w\}</span>. The union of countably many
+countable supports of the <span class="math inline">a_w</span> supports
+this entire profile, since the flips fix the words. Thus <span
+class="math inline">Y\le F</span> and <span class="math inline">Y</span>
+is necessarily uniquely instantiated. This works also for tuples, taking
+the union of the finitely many component supports. The argument applies
+at the unique object under every assignment.</p>
+<p>For an uncountable alphabet, index the pairs by <span
+class="math inline">i&lt;\omega_1</span>, write them as <span
+class="math inline">C_i</span>, and fix distinct letters <span
+class="math inline">j_i</span>. Define an individual property <span
+class="math inline">F</span> by <span
+class="math inline">F_{j_i}=C_i</span> and <span
+class="math inline">F_w=A</span> at every other word. Every flip fixes
+<span class="math inline">F</span>, and all its extensions are nonempty.
+If <span class="math inline">Y\le F</span> were necessarily uniquely
+instantiated, a countable support of <span class="math inline">Y</span>
+would miss both members of some <span class="math inline">C_i</span>.
+The transposition of those two members fixes <span
+class="math inline">Y</span> and fixes the word <span
+class="math inline">j_i</span>. It exchanges the two elements of <span
+class="math inline">C_i</span>, although it must preserve the singleton
+<span class="math inline">Y_{j_i}\subseteq C_i</span>. This refutes
+Intensional Choice at the individual input type.</p>
+<h2 id="boolean-completeness-at-every-type">Boolean completeness at
+every type</h2>
+<p>Let <span class="math inline">E</span> be the actual extension of an
+admitted family of relations. The pointwise stabilizer of the family’s
+countable support preserves <span class="math inline">E</span> as a set
+of entities. Define <span class="math inline">L_w=\bigcup_{F\in E}
+F_w</span> at every word. Each permutation in this stabilizer fixes
+<span class="math inline">w</span> and permutes the relations in <span
+class="math inline">E</span>, so it preserves <span
+class="math inline">L_w</span>. The common support therefore admits the
+entire profile <span class="math inline">L</span>. Entailment compares
+relations by inclusion at every word, which makes <span
+class="math inline">L</span> the least upper bound of <span
+class="math inline">E</span>. This proves necessary Boolean Completeness
+at all relational types for either alphabet size.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §§3.4–3.5, pp. 55–61</li>
-<li><strong>Background: Logical Combinatorialism.</strong> Bacon, Andrew (2020). Logical Combinatorialism. Philosophical Review 129(4), 537–589. As cited in Classicism, §§2.5 and 3.5. Read directly for the import of 22 September 2026; section, footnote and page locators refer to the published pagination. — Appendix A.3. Gluing interpretations of constants.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+§§3.4–3.5, pp. 55–61</li>
+<li><strong>Background: Logical Combinatorialism.</strong> Bacon, Andrew
+(2020). Logical Combinatorialism. Philosophical Review 129(4), 537–589.
+As cited in Classicism, §§2.5 and 3.5. Read directly for the import of
+22 September 2026; section, footnote and page locators refer to the
+published pagination. — Appendix A.3. Gluing interpretations of
+constants.</li>
 </ul>
 </body></html>

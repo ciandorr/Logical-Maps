@@ -9,7 +9,7 @@ certificate:
   recorded_by: Claude Fable 5.2 (Anthropic), prompted by Cian Dorr, 22 November 2026
   checked_by: []
   date: '2026-11-22'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, construction of 20 October 2026 (coalesced-definable-root), adapted to a signature interpreted
   in the components by GPT-6 Astra (OpenAI), prompted by Cian Dorr, 1 November 2026, and written out

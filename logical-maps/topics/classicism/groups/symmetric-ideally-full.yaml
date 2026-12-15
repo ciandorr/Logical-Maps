@@ -242,6 +242,14 @@ parameters:
 # Conditions of the topic that every member meets (4 October 2026, Claude Fable 5.1, at Cian Dorr's
 # direction, when the collapse lemma for Intensional Choice became a general argument).
 meets:
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6), for the general
+  # argument finite-rigidity-invariant-proposition-classes.
+  invariant-codomain-intensions: >-
+    Every pinning ideal contains $\varnothing$, and an intension whose value at an arrow depends only on
+    the arrow's codomain is pinned down by $\varnothing$; if its value at each arrow into $U$ is closed
+    under transport by $G_U$ it is symmetric, so it is in the domain at every object. The haecceity
+    $j\mapsto\{j\cdot x\}$ of an entity of any type is symmetric and pinned down by the set pinning $x$,
+    and two entities are identical at an identity arrow only if equal, so identity is literal there.
   # Added 25 October 2026 (Claude Opus 5.5, prompted by Cian Dorr), for the general argument
   # second-order-analysis-full-continuum.
   full-continuum-everywhere:

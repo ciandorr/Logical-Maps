@@ -326,28 +326,152 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Local Strong Atomicity with higher-type Atomicity failing at a later point</h1></header><p>There is a point where every nonzero relation contains a strong atom and every type satisfies Barcan. Scalars are strongly atomic at every accessible point. At one accessible point, however, a property of individuals contains neither an atom nor a self-atom.</p>
-<p>Take the <a href="periodic-integer-entrance.html">periodic integer entrance</a>, with old objects <span class="math inline">s,t</span> and entrance <span class="math inline">h:s\to t</span>. Each old object has the integer translations as loops, with <span class="math inline">gh=hg</span>. At <span class="math inline">s</span> there is one individual. At <span class="math inline">t</span> the individual domain is <span class="math inline">\mathbb Z\sqcup\{*\}</span>, with translations fixing <span class="math inline">*</span>, and the type hierarchy is functionally full. A relation at <span class="math inline">s</span> has an actual extension and an extension at the sink, each fixed by some finite-index subgroup of the translations. The entrance projects to the extension at the sink. In particular every whole entity at <span class="math inline">s</span>, and every finite tuple of such entities, has finite orbit.</p>
-<p>Adjoin <span class="math inline">r</span> with only its identity entering it. Freely add an arrow <span class="math inline">a:r\to s</span> and, for each natural number <span class="math inline">n</span>, a separate arrow <span class="math inline">b_n:r\to t</span>, together with their old postcomposites. In particular <span class="math inline">ha</span> and the <span class="math inline">b_n</span> are distinct. An individual at <span class="math inline">r</span> consists of the individual at <span class="math inline">s</span> and a sequence of individuals at <span class="math inline">t</span> equal to <span class="math inline">*</span> except at finitely many indices. Its projections are its values under <span class="math inline">a</span> and <span class="math inline">b_n</span>. Each relational type at <span class="math inline">r</span> consists of triples</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Local Strong Atomicity with higher-type Atomicity failing at a later point</h1></header><p>There is a point where every nonzero relation contains a strong atom
+and every type satisfies Barcan. Scalars are strongly atomic at every
+accessible point. At one accessible point, however, a property of
+individuals contains neither an atom nor a self-atom.</p>
+<p>Take the <a href="periodic-integer-entrance.html">periodic integer
+entrance</a>, with old objects <span class="math inline">s,t</span> and
+entrance <span class="math inline">h:s\to t</span>. Each old object has
+the integer translations as loops, with <span
+class="math inline">gh=hg</span>. At <span class="math inline">s</span>
+there is one individual. At <span class="math inline">t</span> the
+individual domain is <span class="math inline">\mathbb
+Z\sqcup\{*\}</span>, with translations fixing <span
+class="math inline">*</span>, and the type hierarchy is functionally
+full. A relation at <span class="math inline">s</span> has an actual
+extension and an extension at the sink, each fixed by some finite-index
+subgroup of the translations. The entrance projects to the extension at
+the sink. In particular every whole entity at <span
+class="math inline">s</span>, and every finite tuple of such entities,
+has finite orbit.</p>
+<p>Adjoin <span class="math inline">r</span> with only its identity
+entering it. Freely add an arrow <span class="math inline">a:r\to
+s</span> and, for each natural number <span
+class="math inline">n</span>, a separate arrow <span
+class="math inline">b_n:r\to t</span>, together with their old
+postcomposites. In particular <span class="math inline">ha</span> and
+the <span class="math inline">b_n</span> are distinct. An individual at
+<span class="math inline">r</span> consists of the individual at <span
+class="math inline">s</span> and a sequence of individuals at <span
+class="math inline">t</span> equal to <span class="math inline">*</span>
+except at finitely many indices. Its projections are its values under
+<span class="math inline">a</span> and <span
+class="math inline">b_n</span>. Each relational type at <span
+class="math inline">r</span> consists of triples</p>
 <p><span class="math display">(R,X,(Y_n)_{n\in\mathbb N}),\qquad
     X\in D(s),\quad Y_n\in D(t),\quad Y_n=hX
     \text{ for all but finitely many }n .</span></p>
-<p>Here <span class="math inline">R</span> is an arbitrary set of current argument tuples of the appropriate types. The old components are whole entities. Transport along <span class="math inline">a</span> gives <span class="math inline">X</span>, and transport along <span class="math inline">b_n</span> gives <span class="math inline">Y_n</span>. Interpret individual names by the sequence constantly <span class="math inline">*</span> and relational names by top.</p>
-<p>The extension at the root of a lambda abstract is the set of current tuples satisfying its matrix. At each entrance use the old abstract on the transported parameters. Outside the union of the finite exception sets of its parameters, the assignments at <span class="math inline">b_n</span> and <span class="math inline">ha</span> agree as whole entities at the same old object. The old abstract therefore agrees there on every tuple, including newly quantified arguments, with one exception set for the whole abstract. Old term transport determines its other extensions. This verifies closure and naturality. Distinct entities differ in their actual extension or an old projection and hence are distinguishable. The order on relations is inclusion in the actual extension and in every old coordinate.</p>
+<p>Here <span class="math inline">R</span> is an arbitrary set of
+current argument tuples of the appropriate types. The old components are
+whole entities. Transport along <span class="math inline">a</span> gives
+<span class="math inline">X</span>, and transport along <span
+class="math inline">b_n</span> gives <span
+class="math inline">Y_n</span>. Interpret individual names by the
+sequence constantly <span class="math inline">*</span> and relational
+names by top.</p>
+<p>The extension at the root of a lambda abstract is the set of current
+tuples satisfying its matrix. At each entrance use the old abstract on
+the transported parameters. Outside the union of the finite exception
+sets of its parameters, the assignments at <span
+class="math inline">b_n</span> and <span class="math inline">ha</span>
+agree as whole entities at the same old object. The old abstract
+therefore agrees there on every tuple, including newly quantified
+arguments, with one exception set for the whole abstract. Old term
+transport determines its other extensions. This verifies closure and
+naturality. Distinct entities differ in their actual extension or an old
+projection and hence are distinguishable. The order on relations is
+inclusion in the actual extension and in every old coordinate.</p>
 <h2 id="strong-atoms-at-the-new-root">Strong atoms at the new root</h2>
-<p>Let <span class="math inline">F=(R,X,(Y_n))</span> be nonzero. There are three ways to find a strong atom below it.</p>
+<p>Let <span class="math inline">F=(R,X,(Y_n))</span> be nonzero. There
+are three ways to find a strong atom below it.</p>
 <ul>
-<li>A tuple in <span class="math inline">R</span> gives the singleton actual extension with every old coordinate bottom. It is an atom at <span class="math inline">r</span> and disappears under every proper arrow.</li>
-<li>If <span class="math inline">X</span> has a tuple in its actual extension, let <span class="math inline">C</span> at <span class="math inline">s</span> have just that tuple in its actual extension and empty extension at the sink. Its tuple has finite orbit, so <span class="math inline">C</span> is admitted. Then <span class="math inline">(\varnothing,C,(0)_n)</span> lies below <span class="math inline">F</span>. It is a root atom by coordinate order. Its translates at <span class="math inline">s</span> are singletons in the current coordinate, and it is bottom at <span class="math inline">t</span>.</li>
-<li>If some <span class="math inline">Y_n</span> is inhabited, take a singleton subrow there and bottom elsewhere, including at <span class="math inline">s</span>. This is a root atom, as well as a singleton or bottom after every proper arrow. If <span class="math inline">X</span> is nonzero solely in its extension at the sink, the eventual equality supplies an inhabited <span class="math inline">Y_n</span>.</li>
+<li>A tuple in <span class="math inline">R</span> gives the singleton
+actual extension with every old coordinate bottom. It is an atom at
+<span class="math inline">r</span> and disappears under every proper
+arrow.</li>
+<li>If <span class="math inline">X</span> has a tuple in its actual
+extension, let <span class="math inline">C</span> at <span
+class="math inline">s</span> have just that tuple in its actual
+extension and empty extension at the sink. Its tuple has finite orbit,
+so <span class="math inline">C</span> is admitted. Then <span
+class="math inline">(\varnothing,C,(0)_n)</span> lies below <span
+class="math inline">F</span>. It is a root atom by coordinate order. Its
+translates at <span class="math inline">s</span> are singletons in the
+current coordinate, and it is bottom at <span
+class="math inline">t</span>.</li>
+<li>If some <span class="math inline">Y_n</span> is inhabited, take a
+singleton subrow there and bottom elsewhere, including at <span
+class="math inline">s</span>. This is a root atom, as well as a
+singleton or bottom after every proper arrow. If <span
+class="math inline">X</span> is nonzero solely in its extension at the
+sink, the eventual equality supplies an inhabited <span
+class="math inline">Y_n</span>.</li>
 </ul>
-<p>Thus every nonzero relation at <span class="math inline">r</span> contains a strong atom. The scalar algebra at <span class="math inline">s</span> is the algebra of two bits with both atoms strong, and the sink scalar algebra is the two-element algebra. This proves necessary Strong Atomicity at propositional type. All atoms at <span class="math inline">r</span> are strong by the density just proved, and all old atoms are strong by the periodic model’s orbit calculation.</p>
-<p>At <span class="math inline">s</span> take the property with empty actual extension and extension at the sink <span class="math inline">\mathbb Z</span>. Every nonzero relation below it has a nonempty periodic subset of <span class="math inline">\mathbb Z</span> as its extension at the sink. A residue class in this extension splits under passage to a subgroup of twice the index, so the relation cannot be an atom at <span class="math inline">s</span>. Its extension at the sink contains infinitely many integers and hence is instantiated without being an atom at <span class="math inline">t</span>. This rules out a self-atom below the same property. Both higher-type density failures are therefore accessible from <span class="math inline">r</span>.</p>
-<h2 id="barcan-and-scalar-completeness">Barcan and scalar completeness</h2>
-<p>At every type each entity at <span class="math inline">s</span> lifts along <span class="math inline">a</span>, by a sequence constantly equal to its sink projection. Each entity at <span class="math inline">t</span> lifts along any specified <span class="math inline">b_n</span>, by a one-entry modification. For a possible witness to a root predicate at <span class="math inline">gha</span>, where <span class="math inline">g</span> is a translation, choose <span class="math inline">n</span> outside the exception set of the predicate. Its value at <span class="math inline">gb_n</span> is then its value at <span class="math inline">gha</span>, and every witness lifts along <span class="math inline">gb_n</span>. At <span class="math inline">ga</span> and <span class="math inline">gb_n</span> use surjectivity directly. The identity case is immediate. This proves the dual Barcan Formula at every type at <span class="math inline">r</span>. Both old objects satisfy propositional Barcan. At <span class="math inline">s</span> the singleton sink property <span class="math inline">\{0\}</span> has infinite translation orbit and escapes the source tester for periodic properties, giving the old failure of relational Barcan.</p>
-<p>For each <span class="math inline">n</span> write <span class="math inline">p_n</span> for the isolated root scalar supported at <span class="math inline">b_n</span> and its translates. The family of the <span class="math inline">p_{2n}</span> and its injection into the standard Frege numerals at propositional type are admitted by full actual extensions. All these numerals exist and are distinct because the root scalar domain contains finite sets of every standard size. A join of this family would include every even coordinate and exclude every odd coordinate, since the complement of any odd singleton is an upper bound. That pattern fails eventual constancy. Thus Countable Boolean Completeness fails already for a family of propositions, as does propositional Boolean Completeness. Finally <span class="math inline">p_0\lor p_1</span> is a self-atom, since wherever it holds its transport is sink top. It splits at the root into two nonzero atoms.</p>
+<p>Thus every nonzero relation at <span class="math inline">r</span>
+contains a strong atom. The scalar algebra at <span
+class="math inline">s</span> is the algebra of two bits with both atoms
+strong, and the sink scalar algebra is the two-element algebra. This
+proves necessary Strong Atomicity at propositional type. All atoms at
+<span class="math inline">r</span> are strong by the density just
+proved, and all old atoms are strong by the periodic model’s orbit
+calculation.</p>
+<p>At <span class="math inline">s</span> take the property with empty
+actual extension and extension at the sink <span
+class="math inline">\mathbb Z</span>. Every nonzero relation below it
+has a nonempty periodic subset of <span class="math inline">\mathbb
+Z</span> as its extension at the sink. A residue class in this extension
+splits under passage to a subgroup of twice the index, so the relation
+cannot be an atom at <span class="math inline">s</span>. Its extension
+at the sink contains infinitely many integers and hence is instantiated
+without being an atom at <span class="math inline">t</span>. This rules
+out a self-atom below the same property. Both higher-type density
+failures are therefore accessible from <span
+class="math inline">r</span>.</p>
+<h2 id="barcan-and-scalar-completeness">Barcan and scalar
+completeness</h2>
+<p>At every type each entity at <span class="math inline">s</span> lifts
+along <span class="math inline">a</span>, by a sequence constantly equal
+to its sink projection. Each entity at <span
+class="math inline">t</span> lifts along any specified <span
+class="math inline">b_n</span>, by a one-entry modification. For a
+possible witness to a root predicate at <span
+class="math inline">gha</span>, where <span class="math inline">g</span>
+is a translation, choose <span class="math inline">n</span> outside the
+exception set of the predicate. Its value at <span
+class="math inline">gb_n</span> is then its value at <span
+class="math inline">gha</span>, and every witness lifts along <span
+class="math inline">gb_n</span>. At <span class="math inline">ga</span>
+and <span class="math inline">gb_n</span> use surjectivity directly. The
+identity case is immediate. This proves the dual Barcan Formula at every
+type at <span class="math inline">r</span>. Both old objects satisfy
+propositional Barcan. At <span class="math inline">s</span> the
+singleton sink property <span class="math inline">\{0\}</span> has
+infinite translation orbit and escapes the source tester for periodic
+properties, giving the old failure of relational Barcan.</p>
+<p>For each <span class="math inline">n</span> write <span
+class="math inline">p_n</span> for the isolated root scalar supported at
+<span class="math inline">b_n</span> and its translates. The family of
+the <span class="math inline">p_{2n}</span> and its injection into the
+standard Frege numerals at propositional type are admitted by full
+actual extensions. All these numerals exist and are distinct because the
+root scalar domain contains finite sets of every standard size. A join
+of this family would include every even coordinate and exclude every odd
+coordinate, since the complement of any odd singleton is an upper bound.
+That pattern fails eventual constancy. Thus Countable Boolean
+Completeness fails already for a family of propositions, as does
+propositional Boolean Completeness. Finally <span
+class="math inline">p_0\lor p_1</span> is a self-atom, since wherever it
+holds its transport is sink top. It splits at the root into two nonzero
+atoms.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, intensional action models.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, intensional action models.</li>
 </ul>
 </body></html>

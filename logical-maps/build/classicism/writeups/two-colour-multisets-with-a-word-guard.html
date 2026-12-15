@@ -326,21 +326,159 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Strong Atomicity and Logical Necessity without propositional Barcan</h1></header><p>For every set-sized free signature, there is a point satisfying Logical Necessity, necessary Strong Atomicity at every relational type and revised Mathematical Possibilism where the propositional Barcan formula fails. The failure concerns one specific proposition that becomes available after a single letter.</p>
-<h2 id="arrows-observations-and-terms">Arrows, observations and terms</h2>
-<p>There is one object and one individual. Partition a set of labels into two uncountable sets <span class="math inline">J</span> and <span class="math inline">I\setminus J</span>. An arrow <span class="math inline">(s,w)</span> consists of a finite multiset <span class="math inline">s</span> on <span class="math inline">I</span> and a word <span class="math inline">w</span> in a free monoid with a distinguished letter <span class="math inline">h</span>. Composition adds multisets and concatenates words, with <span class="math inline">vu</span> meaning that <span class="math inline">v</span> follows <span class="math inline">u</span>. For a countable set of labels <span class="math inline">P</span>, the observations of an arrow are its word, its total multiplicity <span class="math inline">|s|</span>, and the multiplicities <span class="math inline">s|P</span>. If the word contains no <span class="math inline">h</span>, include one more observation, the total multiplicity of labels in <span class="math inline">J</span>. A relation at any type has an extension of current tuples at each arrow. It is admitted when one countable <span class="math inline">P</span> makes the extensions equal at arrows with the same observations. This modifies the <a href="finite-multisets-free-words.html">finite-multiset word model</a>.</p>
-<p>Precomposing by a fixed arrow preserves agreement: multiplicities add, and the additional colour count at the composite is needed only if both words omit <span class="math inline">h</span>. Thus restriction by any suffix transports an admitted profile to an admitted profile on the same pin. Postcomposition also preserves agreement by the same calculation. Consequently arrows agreeing on a parameter’s observations transport its <em>entire</em> profile to the same entity, since all corresponding later extensions coincide. Apply this to the finite list of parameters in a term. Evaluation of the body on each current tuple then gives equal extensions at the compared arrows, including when the body quantifies over the full admitted domains. This proves closure under abstraction, application and quantifiers and the required compatibility with transport. The extension at the identity is unrestricted. Distinct profiles differ on some arrow and tuple, giving intensional identity in the action model.</p>
-<p>To interpret a signature, use one non-<span class="math inline">h</span> letter for each named instance of a realized pure matrix. For each pure matrix, type tuple and pattern of repeated names, choose a tuple of witnesses once. For each participating relational constant prescribe its entire chosen witness on the suffix of that instance. Appending the letter preserves exactly the condition that <span class="math inline">h</span> is absent; thus the witness’s pin still compares the required extensions. At unused letters take empty extensions. Only countably many distinct matrix, type and repetition patterns occur, so the pins for any one constant have countable union even for an uncountable signature. Individual names all have the sole available value. The pure theory is the same at every arrow and each required instance obtains a named witness on its own suffix. This is Logical Necessity.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Strong Atomicity and Logical Necessity without propositional Barcan</h1></header><p>For every set-sized free signature, there is a point satisfying
+Logical Necessity, necessary Strong Atomicity at every relational type
+and revised Mathematical Possibilism where the propositional Barcan
+formula fails. The failure concerns one specific proposition that
+becomes available after a single letter.</p>
+<h2 id="arrows-observations-and-terms">Arrows, observations and
+terms</h2>
+<p>There is one object and one individual. Partition a set of labels
+into two uncountable sets <span class="math inline">J</span> and <span
+class="math inline">I\setminus J</span>. An arrow <span
+class="math inline">(s,w)</span> consists of a finite multiset <span
+class="math inline">s</span> on <span class="math inline">I</span> and a
+word <span class="math inline">w</span> in a free monoid with a
+distinguished letter <span class="math inline">h</span>. Composition
+adds multisets and concatenates words, with <span
+class="math inline">vu</span> meaning that <span
+class="math inline">v</span> follows <span class="math inline">u</span>.
+For a countable set of labels <span class="math inline">P</span>, the
+observations of an arrow are its word, its total multiplicity <span
+class="math inline">|s|</span>, and the multiplicities <span
+class="math inline">s|P</span>. If the word contains no <span
+class="math inline">h</span>, include one more observation, the total
+multiplicity of labels in <span class="math inline">J</span>. A relation
+at any type has an extension of current tuples at each arrow. It is
+admitted when one countable <span class="math inline">P</span> makes the
+extensions equal at arrows with the same observations. This modifies the
+<a href="finite-multisets-free-words.html">finite-multiset word
+model</a>.</p>
+<p>Precomposing by a fixed arrow preserves agreement: multiplicities
+add, and the additional colour count at the composite is needed only if
+both words omit <span class="math inline">h</span>. Thus restriction by
+any suffix transports an admitted profile to an admitted profile on the
+same pin. Postcomposition also preserves agreement by the same
+calculation. Consequently arrows agreeing on a parameter’s observations
+transport its <em>entire</em> profile to the same entity, since all
+corresponding later extensions coincide. Apply this to the finite list
+of parameters in a term. Evaluation of the body on each current tuple
+then gives equal extensions at the compared arrows, including when the
+body quantifies over the full admitted domains. This proves closure
+under abstraction, application and quantifiers and the required
+compatibility with transport. The extension at the identity is
+unrestricted. Distinct profiles differ on some arrow and tuple, giving
+intensional identity in the action model.</p>
+<p>To interpret a signature, use one non-<span
+class="math inline">h</span> letter for each named instance of a
+realized pure matrix. For each pure matrix, type tuple and pattern of
+repeated names, choose a tuple of witnesses once. For each participating
+relational constant prescribe its entire chosen witness on the suffix of
+that instance. Appending the letter preserves exactly the condition that
+<span class="math inline">h</span> is absent; thus the witness’s pin
+still compares the required extensions. At unused letters take empty
+extensions. Only countably many distinct matrix, type and repetition
+patterns occur, so the pins for any one constant have countable union
+even for an uncountable signature. Individual names all have the sole
+available value. The pure theory is the same at every arrow and each
+required instance obtains a named witness on its own suffix. This is
+Logical Necessity.</p>
 <h2 id="the-missing-proposition">The missing proposition</h2>
-<p>A single arrow can be isolated by its word, total multiplicity and the finitely many labels of its multiset. Agreement on these labels and on total multiplicity leaves no room for an additional label. Thus an occupied tuple at any arrow supplies an admitted subrelation supported at exactly that arrow and tuple. It is an atom. Since the monoid is right cancellative, its transport has just a single occupied arrow and tuple or has no occupied extension. This proves necessary Strong Atomicity at all types. The identity-only proposition is a true strong atom. It is impossible after every proper arrow since the only left-invertible arrow is the identity. It therefore also witnesses distinctness-preserving necessity for every current truth.</p>
-<p>Write <span class="math inline">d=(0,h)</span>. Let <span class="math inline">p</span> hold precisely when the word is empty and the multiset consists of one label in <span class="math inline">J</span>. The colour observation admits <span class="math inline">p</span> with empty pin. It is outside the image of transport along <span class="math inline">d</span>. Indeed, for any old proposition <span class="math inline">q</span> with countable pin <span class="math inline">P</span>, choose <span class="math inline">i\in J\setminus P</span> and <span class="math inline">j\in(I\setminus J)\setminus P</span>. At <span class="math inline">([i],h)</span> and <span class="math inline">([j],h)</span> the word, degree and multiplicities on <span class="math inline">P</span> agree. Hence the <span class="math inline">d</span>-image of <span class="math inline">q</span> gives the same value at <span class="math inline">([i],\varepsilon)</span> and <span class="math inline">([j],\varepsilon)</span>, whereas <span class="math inline">p</span> distinguishes them. Use a tester whose extension at <span class="math inline">d</span> omits precisely the current proposition <span class="math inline">p</span> and whose extensions are full at every other arrow. It is admitted because <span class="math inline">d</span> is isolated. Every current proposition satisfies it necessarily, while at <span class="math inline">d</span> its extension omits <span class="math inline">p</span>. This refutes Barcan at <span class="math inline">t</span>.</p>
-<h2 id="joins-and-mathematical-possibilism">Joins and Mathematical Possibilism</h2>
-<p>At any type the standard Frege numeral values form an admitted inductive actual extension, so there are at most countably many current numbers. Any internally countable family is therefore externally at most countable. Its pointwise union is represented on the union of the countably many pins, and is its least upper bound. This gives necessary Countable Boolean Completeness. The proposition sort is infinite, all its finite subcollections are admitted in actual extension, and the current number extension consists just of the standard numeral values. Hence the universal property of propositions has no finite count. The Axiom of Infinity at <span class="math inline">t</span> holds necessarily.</p>
-<p>For failure of full Boolean Completeness, take the current family of the single-arrow atoms at <span class="math inline">([i],h)</span> for <span class="math inline">i\in J</span>. Any join must contain precisely their union: the complement of each other single-arrow atom is an upper bound. That union is not admitted, since at the word <span class="math inline">h</span> degree-one labels in both colour classes outside any candidate countable pin have identical observations.</p>
-<p>For revised Mathematical Possibilism consider the inexact ordinal type <span class="math inline">(eet)(et)t</span>. Let <span class="math inline">Z</span> consist of the entities using a single extensional truth table on the current order and field of the sole individual, the same table at every arrow. This is a finite collection, and membership in it is admitted as a current predicate. Ordinal zero tests well-orderhood, and successor tests well-orderhood and an initial segment. Both operations preserve the uniform-table condition since the current individual set is a singleton throughout and its subsets are represented. A rigid family whose current members lie in <span class="math inline">Z</span> has a finite actual extension. It equals the disjunction of the haecceities of those members: persistence includes this disjunction in the family and weak inextensibility gives the reverse inclusion. Each member of <span class="math inline">Z</span> is unchanged by every shift of its extension table. The limit thus tests well-orderhood and the same finite list of tables throughout. The ordinal predicate is consequently contained in <span class="math inline">Z</span>. <a href="stone-terminal-maximalist.html">Ordinal constructors and small algebras</a></p>
-<p>If a Boolean algebra had an infinite carrier, take a countably infinite subset <span class="math inline">Y</span> of it. All needed current subsets and graphs are admitted. The set <span class="math inline">Y</span> strictly exceeds the finite ordinal benchmark, and every strictly smaller <span class="math inline">A\subset Y</span> is finite, so the subsets of <span class="math inline">A</span> can be coded on a finite subset of <span class="math inline">Y</span>. This violates revised smallness. Finally a finite Boolean algebra with <span class="math inline">k</span> atoms is represented by the interval below the union of <span class="math inline">k</span> single-arrow atoms, using bottom for <span class="math inline">k=0</span>. The isomorphism is an admitted current graph.</p>
+<p>A single arrow can be isolated by its word, total multiplicity and
+the finitely many labels of its multiset. Agreement on these labels and
+on total multiplicity leaves no room for an additional label. Thus an
+occupied tuple at any arrow supplies an admitted subrelation supported
+at exactly that arrow and tuple. It is an atom. Since the monoid is
+right cancellative, its transport has just a single occupied arrow and
+tuple or has no occupied extension. This proves necessary Strong
+Atomicity at all types. The identity-only proposition is a true strong
+atom. It is impossible after every proper arrow since the only
+left-invertible arrow is the identity. It therefore also witnesses
+distinctness-preserving necessity for every current truth.</p>
+<p>Write <span class="math inline">d=(0,h)</span>. Let <span
+class="math inline">p</span> hold precisely when the word is empty and
+the multiset consists of one label in <span
+class="math inline">J</span>. The colour observation admits <span
+class="math inline">p</span> with empty pin. It is outside the image of
+transport along <span class="math inline">d</span>. Indeed, for any old
+proposition <span class="math inline">q</span> with countable pin <span
+class="math inline">P</span>, choose <span class="math inline">i\in
+J\setminus P</span> and <span class="math inline">j\in(I\setminus
+J)\setminus P</span>. At <span class="math inline">([i],h)</span> and
+<span class="math inline">([j],h)</span> the word, degree and
+multiplicities on <span class="math inline">P</span> agree. Hence the
+<span class="math inline">d</span>-image of <span
+class="math inline">q</span> gives the same value at <span
+class="math inline">([i],\varepsilon)</span> and <span
+class="math inline">([j],\varepsilon)</span>, whereas <span
+class="math inline">p</span> distinguishes them. Use a tester whose
+extension at <span class="math inline">d</span> omits precisely the
+current proposition <span class="math inline">p</span> and whose
+extensions are full at every other arrow. It is admitted because <span
+class="math inline">d</span> is isolated. Every current proposition
+satisfies it necessarily, while at <span class="math inline">d</span>
+its extension omits <span class="math inline">p</span>. This refutes
+Barcan at <span class="math inline">t</span>.</p>
+<h2 id="joins-and-mathematical-possibilism">Joins and Mathematical
+Possibilism</h2>
+<p>At any type the standard Frege numeral values form an admitted
+inductive actual extension, so there are at most countably many current
+numbers. Any internally countable family is therefore externally at most
+countable. Its pointwise union is represented on the union of the
+countably many pins, and is its least upper bound. This gives necessary
+Countable Boolean Completeness. The proposition sort is infinite, all
+its finite subcollections are admitted in actual extension, and the
+current number extension consists just of the standard numeral values.
+Hence the universal property of propositions has no finite count. The
+Axiom of Infinity at <span class="math inline">t</span> holds
+necessarily.</p>
+<p>For failure of full Boolean Completeness, take the current family of
+the single-arrow atoms at <span class="math inline">([i],h)</span> for
+<span class="math inline">i\in J</span>. Any join must contain precisely
+their union: the complement of each other single-arrow atom is an upper
+bound. That union is not admitted, since at the word <span
+class="math inline">h</span> degree-one labels in both colour classes
+outside any candidate countable pin have identical observations.</p>
+<p>For revised Mathematical Possibilism consider the inexact ordinal
+type <span class="math inline">(eet)(et)t</span>. Let <span
+class="math inline">Z</span> consist of the entities using a single
+extensional truth table on the current order and field of the sole
+individual, the same table at every arrow. This is a finite collection,
+and membership in it is admitted as a current predicate. Ordinal zero
+tests well-orderhood, and successor tests well-orderhood and an initial
+segment. Both operations preserve the uniform-table condition since the
+current individual set is a singleton throughout and its subsets are
+represented. A rigid family whose current members lie in <span
+class="math inline">Z</span> has a finite actual extension. It equals
+the disjunction of the haecceities of those members: persistence
+includes this disjunction in the family and weak inextensibility gives
+the reverse inclusion. Each member of <span class="math inline">Z</span>
+is unchanged by every shift of its extension table. The limit thus tests
+well-orderhood and the same finite list of tables throughout. The
+ordinal predicate is consequently contained in <span
+class="math inline">Z</span>. <a
+href="stone-terminal-maximalist.html">Ordinal constructors and small
+algebras</a></p>
+<p>If a Boolean algebra had an infinite carrier, take a countably
+infinite subset <span class="math inline">Y</span> of it. All needed
+current subsets and graphs are admitted. The set <span
+class="math inline">Y</span> strictly exceeds the finite ordinal
+benchmark, and every strictly smaller <span class="math inline">A\subset
+Y</span> is finite, so the subsets of <span class="math inline">A</span>
+can be coded on a finite subset of <span class="math inline">Y</span>.
+This violates revised smallness. Finally a finite Boolean algebra with
+<span class="math inline">k</span> atoms is represented by the interval
+below the union of <span class="math inline">k</span> single-arrow
+atoms, using bottom for <span class="math inline">k=0</span>. The
+isomorphism is an admitted current graph.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, action models.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, action models.</li>
 </ul>
 </body></html>

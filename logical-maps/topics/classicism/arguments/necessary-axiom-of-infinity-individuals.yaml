@@ -24,3 +24,7 @@ text: >-
   properties of cardinalities, which need not include one that excludes the universal property. No
   choice is used: "finite" means in bijection with a natural number, and an infinite set need not be
   Dedekind infinite.
+# Proved in Lean (Classicism/MapL6Arguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: necessary-axiom-of-infinity-e
+  ref: Classicism.Map.Arguments.necessary_axiom_of_infinity_individuals.necessary_axiom_of_infinity_e

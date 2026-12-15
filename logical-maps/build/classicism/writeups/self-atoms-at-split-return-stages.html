@@ -326,17 +326,96 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Self-atoms at the split return stages</h1></header><p>In both <a href="functional-choice-over-supported-stages.html">the supported-stage Functional Choice model</a> and <a href="split-root-before-integer-stages.html">the split root before the integer stages</a>, every self-atom of every relational type is strong, necessarily. Here a self-atom is a possible relation which is an atom whenever instantiated. A strong atom has an atom or bottom as its transport at <em>every</em> arrow.</p>
-<h2 id="separating-the-return-coordinate">Separating the return coordinate</h2>
-<p>Write a root relation as <span class="math inline">Y=(E,(V_b)_b)</span>, with <span class="math inline">E</span> its actual extension and <span class="math inline">V_b</span> its extension at the entrance <span class="math inline">h_b</span>. At a nonroot object <span class="math inline">b</span> every relation has two independent parts <span class="math inline">(A,Y)</span>, its ordinary profile and its whole return coordinate. The Boolean order, intersection and complement are componentwise. In particular an entity with two nonzero parts is split by its ordinary part alone.</p>
-<p>If some <span class="math inline">V_b</span> of a root self-atom were occupied, <span class="math inline">h_bY</span> would be instantiated and have two nonzero parts: the ordinary part contains that tuple, and its return coordinate is <span class="math inline">Y</span>. Hence all <span class="math inline">V_b</span> are empty. The only remaining nonempty extension <span class="math inline">E</span> must be a singleton because the self-atom is instantiated at <span class="math inline">r</span>, where arbitrary current subrows are available. Conversely, such a root-only singleton is a strong atom. Every direct entrance transports it to a pure return coordinate <span class="math inline">(0,Y)</span>, an atom in the product order. An ordinary continuation retains this form, and a return recovers <span class="math inline">Y</span>.</p>
-<p>Now let <span class="math inline">(A,Y)</span> be a self-atom at a nonroot object with <span class="math inline">Y\ne0</span>. If <span class="math inline">A\ne0</span>, some ordinary arrow makes its ordinary part inhabited. Its return coordinate there is still <span class="math inline">Y</span>, giving the same split at an instantiation. Therefore <span class="math inline">A=0</span>. After the return <span class="math inline">Y</span> is itself a self-atom because it is nonzero and inherits the boxed condition. Its classification at <span class="math inline">r</span> now makes <span class="math inline">(0,Y)</span> strong. If <span class="math inline">Y=0</span>, all resets and returns give bottom. It suffices to consider the ordinary parts on ordinary arrows.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Self-atoms at the split return stages</h1></header><p>In both <a href="functional-choice-over-supported-stages.html">the
+supported-stage Functional Choice model</a> and <a
+href="split-root-before-integer-stages.html">the split root before the
+integer stages</a>, every self-atom of every relational type is strong,
+necessarily. Here a self-atom is a possible relation which is an atom
+whenever instantiated. A strong atom has an atom or bottom as its
+transport at <em>every</em> arrow.</p>
+<h2 id="separating-the-return-coordinate">Separating the return
+coordinate</h2>
+<p>Write a root relation as <span
+class="math inline">Y=(E,(V_b)_b)</span>, with <span
+class="math inline">E</span> its actual extension and <span
+class="math inline">V_b</span> its extension at the entrance <span
+class="math inline">h_b</span>. At a nonroot object <span
+class="math inline">b</span> every relation has two independent parts
+<span class="math inline">(A,Y)</span>, its ordinary profile and its
+whole return coordinate. The Boolean order, intersection and complement
+are componentwise. In particular an entity with two nonzero parts is
+split by its ordinary part alone.</p>
+<p>If some <span class="math inline">V_b</span> of a root self-atom were
+occupied, <span class="math inline">h_bY</span> would be instantiated
+and have two nonzero parts: the ordinary part contains that tuple, and
+its return coordinate is <span class="math inline">Y</span>. Hence all
+<span class="math inline">V_b</span> are empty. The only remaining
+nonempty extension <span class="math inline">E</span> must be a
+singleton because the self-atom is instantiated at <span
+class="math inline">r</span>, where arbitrary current subrows are
+available. Conversely, such a root-only singleton is a strong atom.
+Every direct entrance transports it to a pure return coordinate <span
+class="math inline">(0,Y)</span>, an atom in the product order. An
+ordinary continuation retains this form, and a return recovers <span
+class="math inline">Y</span>.</p>
+<p>Now let <span class="math inline">(A,Y)</span> be a self-atom at a
+nonroot object with <span class="math inline">Y\ne0</span>. If <span
+class="math inline">A\ne0</span>, some ordinary arrow makes its ordinary
+part inhabited. Its return coordinate there is still <span
+class="math inline">Y</span>, giving the same split at an instantiation.
+Therefore <span class="math inline">A=0</span>. After the return <span
+class="math inline">Y</span> is itself a self-atom because it is nonzero
+and inherits the boxed condition. Its classification at <span
+class="math inline">r</span> now makes <span
+class="math inline">(0,Y)</span> strong. If <span
+class="math inline">Y=0</span>, all resets and returns give bottom. It
+suffices to consider the ordinary parts on ordinary arrows.</p>
 <h2 id="the-ordinary-components">The ordinary components</h2>
 <ul>
-<li>At a bounded partial-injection stage, no relation with an occupied actual extension is an atom. Given its pin <span class="math inline">P</span> and tag cutoff <span class="math inline">b</span>, use a partial identity on <span class="math inline">P</span> at two different finite tags at least <span class="math inline">\max(b,|P|)</span>, with empty word. Its extension at each equals its actual extension, including the same chosen tuple. An admitted scalar testing equality to the first tag splits the relation. The tag test is invariant under target permutations and has a finite cutoff. A nonzero ordinary self-atom would transport to an occupied actual extension somewhere in this same ordinary component, which is impossible.</li>
-<li>At an old paired-integer stage, choose an ordinary doublet disjoint from the countable pin of a relation with occupied actual extension. Compare the identity with the empty-word map that collapses just this doublet. The two extensions contain the same tuple. The scalar test that the two images coincide is pinned by the two chosen coefficient points and is target-equivariant. It splits the putative atom. The same proof applies after any ordinary arrow because it lands at another integer stage.</li>
-<li>At the unrestricted permutation stage <span class="math inline">v</span>, all ordinary arrows are invertible. Any nonzero self-atom is an atom after an instantiating arrow, so it is an atom already, and every ordinary transport preserves atomhood.</li>
-<li>At the finite-support stage <span class="math inline">u</span>, suppose the ordinary part has an occupied extension at <span class="math inline">ig:u\to v</span>. At <span class="math inline">v</span> its transport along this arrow is instantiated. Choose a nonidentity permutation fixing <span class="math inline">g[P]</span> pointwise for a finite pin <span class="math inline">P</span>. The identity and this permutation give two different <span class="math inline">v</span>-addresses with the same occupied extension. At <span class="math inline">v</span> arbitrary single-address tests are admitted, so this transport splits. A nonzero ordinary self-atom at <span class="math inline">u</span> must therefore have only <span class="math inline">u</span>-loop extensions. Invertibility and target equivariance make it inhabited already at the identity. It is then an atom; the ordinary <span class="math inline">u</span>-loops preserve it as an atom, and arrows to <span class="math inline">v</span> give bottom.</li>
+<li>At a bounded partial-injection stage, no relation with an occupied
+actual extension is an atom. Given its pin <span
+class="math inline">P</span> and tag cutoff <span
+class="math inline">b</span>, use a partial identity on <span
+class="math inline">P</span> at two different finite tags at least <span
+class="math inline">\max(b,|P|)</span>, with empty word. Its extension
+at each equals its actual extension, including the same chosen tuple. An
+admitted scalar testing equality to the first tag splits the relation.
+The tag test is invariant under target permutations and has a finite
+cutoff. A nonzero ordinary self-atom would transport to an occupied
+actual extension somewhere in this same ordinary component, which is
+impossible.</li>
+<li>At an old paired-integer stage, choose an ordinary doublet disjoint
+from the countable pin of a relation with occupied actual extension.
+Compare the identity with the empty-word map that collapses just this
+doublet. The two extensions contain the same tuple. The scalar test that
+the two images coincide is pinned by the two chosen coefficient points
+and is target-equivariant. It splits the putative atom. The same proof
+applies after any ordinary arrow because it lands at another integer
+stage.</li>
+<li>At the unrestricted permutation stage <span
+class="math inline">v</span>, all ordinary arrows are invertible. Any
+nonzero self-atom is an atom after an instantiating arrow, so it is an
+atom already, and every ordinary transport preserves atomhood.</li>
+<li>At the finite-support stage <span class="math inline">u</span>,
+suppose the ordinary part has an occupied extension at <span
+class="math inline">ig:u\to v</span>. At <span
+class="math inline">v</span> its transport along this arrow is
+instantiated. Choose a nonidentity permutation fixing <span
+class="math inline">g[P]</span> pointwise for a finite pin <span
+class="math inline">P</span>. The identity and this permutation give two
+different <span class="math inline">v</span>-addresses with the same
+occupied extension. At <span class="math inline">v</span> arbitrary
+single-address tests are admitted, so this transport splits. A nonzero
+ordinary self-atom at <span class="math inline">u</span> must therefore
+have only <span class="math inline">u</span>-loop extensions.
+Invertibility and target equivariance make it inhabited already at the
+identity. It is then an atom; the ordinary <span
+class="math inline">u</span>-loops preserve it as an atom, and arrows to
+<span class="math inline">v</span> give bottom.</li>
 </ul>
-<p>All arguments concern arbitrary extensions, including empty tuples at propositional type. They exhaust the path types and prove the boxed claim. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. Two further GPT-6 researchers checked both model calculations independently.</p>
+<p>All arguments concern arbitrary extensions, including empty tuples at
+propositional type. They exhaust the path types and prove the boxed
+claim. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026.
+Two further GPT-6 researchers checked both model calculations
+independently.</p>
 </body></html>

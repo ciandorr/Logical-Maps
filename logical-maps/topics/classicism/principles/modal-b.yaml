@@ -1,7 +1,7 @@
 id: modal-b
 name: B
 category: coarse
-statement: Every true proposition is necessarily possible.
+statement: "Brouwer's axiom: Every true proposition is necessarily possible."
 formal: $\forall p\, .\,p\to\Box\Diamond p$
 date: '2026-09-17'
 sources:

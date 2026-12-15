@@ -93,3 +93,16 @@ arguments:
     Closing these preimages under source symmetries fixing the pulled-back
     target pin still maps into the subrelation, by its persistence under
     target surjections. This proves the power assertion at every stage.
+# Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (agent M6), for the general
+# argument finite-rigidity-invariant-proposition-classes.
+meets:
+  invariant-codomain-intensions: >-
+    A profile is admitted when it is pinned by at most $\kappa$ source points (two arrows with common word
+    and target agreeing on the pin have the same extension) and equivariant under the target symmetries.
+    An intension whose value depends only on the target stage, and is there closed under the target
+    symmetries, is pinned by the empty set and equivariant, so it is admitted at every stage. The haecceity
+    of an entity is pinned where the entity is and equivariant, so identity is literal at the identity.
+  infinitely-many-propositions: >-
+    For each letter $a$ of the infinite alphabet, the profile true at the arrows whose word begins with $a$
+    is pinned by the empty set and equivariant (the target symmetries bear the empty word); these are
+    pairwise distinct, an arrow whose word is $a$ separating the one for $a$ from every other.

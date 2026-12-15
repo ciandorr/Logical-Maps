@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 29 October 2026
   checked_by: []
   date: '2026-10-29'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, construction of 29 October 2026, in conversation with Claude Opus 5.5 (Anthropic).
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix D, Definitions D.1–D.3 and Proposition
@@ -39,6 +39,17 @@ purpose: >-
   at $t$), replacing GPT-6 Astra's Ω-valued model with current distinctness, which witnessed the
   same separations.
 meets:
+  crossing-persistent-propositions-somewhere: >-
+    At $W_1$, $p=\{k:k(0,0)=k(0,1)\}$ and $q=\{k:k(1,0)=k(1,1)\}$, persistent since a later arrow keeps identified points identified; the maps $f$ with $\pi_0\circ f=\pi_0$ identifying $(0,0),(0,1)$ but not $(1,0),(1,1)$, and the other way round, separate them.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every world sees the identity; out of $W_1$ every arrow leads to $\pi_0$, since
+    $g^{-1}\circ(g\circ\pi_0)=\pi_0$ and an arrow into $W_1$ followed by $\pi_0$ is a permutation
+    times $\pi_0$.
+  directed-arrows: >-
+    Every world sees the identity of $W_0$: an arrow into $W_1$ followed by $\pi_0$ is a
+    permutation, which its inverse undoes.
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}\subseteq W_0$: after any arrow come a permutation fixing $0$ and one moving it.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -92,6 +103,16 @@ meets:
       A permutation $\sigma$ has the left inverse $\sigma^{-1}$, and an arrow $h:W_0\to W_1$ with $\pi_0\circ h=\sigma$
       the left inverse $\sigma^{-1}\circ\pi_0$; on a finite set $P$ of points it depends only on $\sigma^{-1}$ on the
       finitely many first coordinates of $P$, so only on $u$ on their $\sigma$-preimages.
+  recurrent-arrow-colouring: >-
+    Colour an arrow $k$ out of $W_0$ by the natural-number coordinate of $k(0)$: $k(0)$ itself when the
+    target is $W_0$, its first coordinate when the target is $W_1$. After $h$ comes $i\circ h$ for $i$
+    an arrow from the target of $h$ into $W_0$ given by a permutation $g$ ($g$ itself, or $g\circ\pi_0$)
+    that sends the natural-number coordinate of $h(0)$ to $n$. The colour depends only on the arrow's
+    value at the point $0$, so the entities carried by the colouring are pinned down by $\{0\}$ and are
+    in the ideally full domain.
+  individuals-settled-for-analysis: >-
+    (a): the model is ideally full and holds every intension depending only on the codomain, so it is
+    extensionally full at every object, and the individuals at each object are countable (one, in the variant with one individual).
 arguments:
 - when: {individuals: own}
   id: distinctness-at-root

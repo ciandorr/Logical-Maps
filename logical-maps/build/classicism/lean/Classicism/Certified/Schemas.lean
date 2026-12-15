@@ -70,6 +70,14 @@ Ty-parameter, also its list form: `P.listQuoted`, the instance at a list of type
   Classicism.P.NecBarcanRelational Classicism.P.WellOrdering Classicism.P.NecWellOrdering
   Classicism.P.ModalWellOrdering Classicism.P.Zorn Classicism.P.ModalizedRelationalChoice
   Classicism.P.NecModalizedRelationalChoice Classicism.P.ArithmeticNecessitism
+  Classicism.P.CountableBooleanCompletenessT Classicism.P.NecCountableBooleanCompletenessT
+  Classicism.P.VanishingActuality Classicism.P.NecVanishingActuality
+  Classicism.P.FiniteRigidity Classicism.P.NecFiniteRigidity
+  Classicism.P.FiniteWeakRigidity Classicism.P.NecFiniteWeakRigidity
+  Classicism.P.FiniteInextensibility Classicism.P.NecFiniteInextensibility
+  Classicism.P.FiniteWeakInextensibility Classicism.P.NecFiniteWeakInextensibility
+  Classicism.P.Grz Classicism.P.NecGrz Classicism.P.Irrecoverability
+  Classicism.P.NecIrrecoverability Classicism.P.EverythingEntailsItsNDNecessity
   -- the equivalent forms (`Principles/`)
   Classicism.P.ModalKDual Classicism.P.ModalTDual Classicism.P.ModalFourDual
   Classicism.P.ConverseBarcanDual Classicism.P.ModalBDual Classicism.P.NecModalBDual
@@ -84,6 +92,8 @@ Ty-parameter, also its list form: `P.listQuoted`, the instance at a list of type
   Classicism.P.NecBarcanTDual Classicism.P.AtomicityTDual
   Classicism.P.BooleanCompletenessTLUB Classicism.P.StrongAtomicityTDual
   Classicism.P.NecStrongAtomicityTDual Classicism.P.TruthsAreNDNecessaryDual
+  Classicism.P.GrzStandard Classicism.P.GrzSelfRecurrence
+  Classicism.P.IrrecoverabilityNeighbourhood
   -- the form of Arithmetic Necessitism (`Principles/Arithmetic.lean`)
   Classicism.P.ArithmeticNecessitismDistinctness
   -- the forms of Potential Infinity (`Principles/Infinity.lean`)
@@ -92,6 +102,15 @@ Ty-parameter, also its list form: `P.listQuoted`, the instance at a list of type
   Classicism.P.PotentialInfinityTPossiblePeano Classicism.P.PotentialInfinityTAtLeast
   Classicism.P.NecPotentialInfinityEPeano Classicism.P.NecPotentialInfinityEAtLeast
   Classicism.P.NecPotentialInfinityTPeano Classicism.P.NecPotentialInfinityTAtLeast
+
+-- cloud/l1-principles (11 December 2026)
+#classicism_schema
+  Classicism.P.McKinsey Classicism.P.NecMcKinsey Classicism.P.DotTwo Classicism.P.NecDotTwo
+  Classicism.P.DotThree Classicism.P.NecDotThree Classicism.P.Finitude
+  Classicism.P.McKinseySettled Classicism.P.DotTwoConvergence
+  Classicism.P.DotThreeNoBranching Classicism.P.FinitudeNecessitated
+  Classicism.P.NecAtomicityTDual Classicism.P.NecBooleanCompletenessTLUB
+  Classicism.P.NecTruthsAreNDNecessaryDual
 
 /-! ### Every principle's schema is in the paper's language
 

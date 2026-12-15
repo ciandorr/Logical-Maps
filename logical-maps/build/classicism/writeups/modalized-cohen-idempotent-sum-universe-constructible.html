@@ -327,106 +327,429 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Modalized domains: Cohen–idempotent rooted sum [built in L]</h1></header><p class="cert">
-Model — Source: Modalized Domains (2026); produced by Andrew Bacon and Claude Opus 5.5 (Anthropic); recorded by OpenAI Codex, prompted by Andrew Bacon, 21 October 2026.
+Model — Source: Modalized Domains (2026); produced by Andrew Bacon and
+Claude Opus 5.5 (Anthropic); recorded by OpenAI Codex, prompted by
+Andrew Bacon, 21 October 2026.
 </p>
 <h2 id="package">Package</h2>
 <ul>
-<li><strong>Strong Actuality.</strong> There is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>□Strong Actuality.</strong> Necessarily, there is a true strong atom: a true proposition that necessarily entails every proposition or its negation.</li>
-<li><strong>□Rigid Comprehension.</strong> Necessarily, every relation, including a proposition, is coextensive with a rigid one.</li>
-<li><strong>□Intensional Choice.</strong> Necessarily, if a property is necessarily instantiated, then some property entailing it is necessarily uniquely instantiated.</li>
-<li><strong>Axiom of Infinity (type e).</strong> There are not finitely many individuals. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>Axiom of Infinity (type t).</strong> There are not finitely many propositions. No finite cardinality holds of the universal property, so the domain of the type cannot be exhausted by finitely many steps from the empty property.</li>
-<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth is ND-necessary. In C this is the identity <span class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
-<li><strong>□Relational Choice.</strong> Necessarily, every serial binary relation has a functional subrelation.</li>
-<li><strong>Non-contingency of the Continuum Hypothesis.</strong> Either necessarily every real number structure satisfies the continuum hypothesis, or necessarily every real number structure falsifies it: that every subproperty of the continuum either injects into the natural numbers or is in bijection with the continuum. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Self-Atomicity (type t).</strong> Every possible proposition is entailed by a self-atom: a possible proposition that necessarily, if true, is an atom, that is, one that entails that it is the actual world.</li>
-<li><strong>¬ Atoms are self-atoms (type t).</strong> Every atom is a self-atom: necessarily, if it is true, it is an atom.</li>
-<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is an atom.</li>
-<li><strong>¬ BF (type t).</strong> If every proposition necessarily has a property, then necessarily every proposition has it.</li>
-<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition has an atom below it.</li>
-<li><strong>¬ ND (type t).</strong> Distinct propositions are necessarily distinct.</li>
-<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the property of being a rigid relation that entails it.</li>
-<li><strong>¬ Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
-<li><strong>¬ B for pure sentences.</strong> The B instance for every closed sentence in the pure language.</li>
-<li><strong>¬ Analytic Necessitism.</strong> If there could be a real number structure, there is a rigid one that is necessarily a real number structure: rigid numbers and reals, necessarily distinct, with rigid successor and membership. One sentence for each type <span class="math inline">\sigma</span>.</li>
-<li><strong>¬ Necessity of Analysis.</strong> Every first-order analytical sentence is either true in every real number structure in every possible world or false in every real number structure in every possible world. One sentence for each type <span class="math inline">\sigma</span> and each first-order analytical sentence.</li>
-<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for every natural number there could be at least that many individuals.</li>
-<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for every natural number there could be at least that many propositions.</li>
-<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there are not finitely many individuals.</li>
-<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there are not finitely many propositions.</li>
+<li><strong>Strong Actuality.</strong> There is a true strong atom: a
+true proposition that necessarily entails every proposition or its
+negation.</li>
+<li><strong>□Strong Actuality.</strong> Necessarily, there is a true
+strong atom: a true proposition that necessarily entails every
+proposition or its negation.</li>
+<li><strong>□Rigid Comprehension.</strong> Necessarily, every relation,
+including a proposition, is coextensive with a rigid one.</li>
+<li><strong>□Intensional Choice.</strong> Necessarily, if a property is
+necessarily instantiated, then some property entailing it is necessarily
+uniquely instantiated.</li>
+<li><strong>Axiom of Infinity (type e).</strong> There are not finitely
+many individuals. No finite cardinality holds of the universal property,
+so the domain of the type cannot be exhausted by finitely many steps
+from the empty property.</li>
+<li><strong>Axiom of Infinity (type t).</strong> There are not finitely
+many propositions. No finite cardinality holds of the universal
+property, so the domain of the type cannot be exhausted by finitely many
+steps from the empty property.</li>
+<li><strong>□Truths are ND-necessary.</strong> Necessarily, every truth
+is ND-necessary. In C this is the identity <span
+class="math inline">\Box_{\ne}=\lambda p\, .\,p</span>.</li>
+<li><strong>□Relational Choice.</strong> Necessarily, every serial
+binary relation has a functional subrelation.</li>
+<li><strong>Non-contingency of the Continuum Hypothesis.</strong> Either
+necessarily every real number structure satisfies the continuum
+hypothesis, or necessarily every real number structure falsifies it:
+that every subproperty of the continuum either injects into the natural
+numbers or is in bijection with the continuum. One sentence for each
+type <span class="math inline">\sigma</span>.</li>
+<li><strong>¬ Self-Atomicity (type t).</strong> Every possible
+proposition is entailed by a self-atom: a possible proposition that
+necessarily, if true, is an atom, that is, one that entails that it is
+the actual world.</li>
+<li><strong>¬ Atoms are self-atoms (type t).</strong> Every atom is a
+self-atom: necessarily, if it is true, it is an atom.</li>
+<li><strong>¬ Self-atoms are atoms (type t).</strong> Every self-atom is
+an atom.</li>
+<li><strong>¬ BF (type t).</strong> If every proposition necessarily has
+a property, then necessarily every proposition has it.</li>
+<li><strong>¬ Atomicity (type t).</strong> Every non-bottom proposition
+has an atom below it.</li>
+<li><strong>¬ ND (type t).</strong> Distinct propositions are
+necessarily distinct.</li>
+<li><strong>¬ Rigid Power.</strong> If a relation is rigid, so is the
+property of being a rigid relation that entails it.</li>
+<li><strong>¬ Mathematical Possibilism.</strong> At each admitted
+carrier type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
+<li><strong>¬ B for pure sentences.</strong> The B instance for every
+closed sentence in the pure language.</li>
+<li><strong>¬ Analytic Necessitism.</strong> If there could be a real
+number structure, there is a rigid one that is necessarily a real number
+structure: rigid numbers and reals, necessarily distinct, with rigid
+successor and membership. One sentence for each type <span
+class="math inline">\sigma</span>.</li>
+<li><strong>¬ Necessity of Analysis.</strong> Every first-order
+analytical sentence is either true in every real number structure in
+every possible world or false in every real number structure in every
+possible world. One sentence for each type <span
+class="math inline">\sigma</span> and each first-order analytical
+sentence.</li>
+<li><strong>¬ □Potential Infinity (type e).</strong> Necessarily, for
+every natural number there could be at least that many individuals.</li>
+<li><strong>¬ □Potential Infinity (type t).</strong> Necessarily, for
+every natural number there could be at least that many
+propositions.</li>
+<li><strong>¬ □Axiom of Infinity (type e).</strong> Necessarily, there
+are not finitely many individuals.</li>
+<li><strong>¬ □Axiom of Infinity (type t).</strong> Necessarily, there
+are not finitely many propositions.</li>
 </ul>
 <h2 id="definition">Definition</h2>
-<p>Carry out the entire construction inside Gödel’s constructible universe L. The algebras, domains and evaluations are those formed in L. Use the one-element family consisting of the Cohen algebra RO(Fn(ω,2)). Form M_C ⊕ M_k by Definition 5.2. M_C is the full modalized-domain model on the forcing frame of the Cohen algebra, with constant individuals ω. M_k is the rooted Kripke modalized-domain model obtained by unravelling the full one-object action model on the monoid {1,k}, k²=k, with a single individual (<a class="xref" data-xref="full-idempotent-monoid" data-default="1" href="full-idempotent-monoid.html">Full action model: idempotent two-arrow monoid</a>), as in §5.3. The new refinement-isolated root sees both components and itself. Actual individuals are a disjoint copy of ω, mapping identically into M_C and constantly to the sole individual of M_k. Underlying domains, component projections and root partial identities are those of Definition 5.2, not the full function-space construction. Evaluate at the new root. Interpret any relational signature constants as top; no signature verdict is recorded.</p>
-<p><em>A member of the group Modalized domains on possibility frames, which supplies this definition with the record’s settings, and the arguments marked as shared.</em></p>
+<p>Carry out the entire construction inside Gödel’s constructible
+universe L. The algebras, domains and evaluations are those formed in L.
+Use the one-element family consisting of the Cohen algebra RO(Fn(ω,2)).
+Form M_C ⊕ M_k by Definition 5.2. M_C is the full modalized-domain model
+on the forcing frame of the Cohen algebra, with constant individuals ω.
+M_k is the rooted Kripke modalized-domain model obtained by unravelling
+the full one-object action model on the monoid {1,k}, k²=k, with a
+single individual
+(<a class="xref" data-xref="full-idempotent-monoid" data-default="1" href="full-idempotent-monoid.html">Full
+action model: idempotent two-arrow monoid</a>), as in §5.3. The new
+refinement-isolated root sees both components and itself. Actual
+individuals are a disjoint copy of ω, mapping identically into M_C and
+constantly to the sole individual of M_k. Underlying domains, component
+projections and root partial identities are those of Definition 5.2, not
+the full function-space construction. Evaluate at the new root.
+Interpret any relational signature constants as top; no signature
+verdict is recorded.</p>
+<p><em>A member of the group Modalized domains on possibility frames,
+which supplies this definition with the record’s settings, and the
+arguments marked as shared.</em></p>
 <h2 id="arguments">Arguments</h2>
-<h3 id="holds-strong-actuality-strong-actuality.-fails-self-atomicity-type-t-atoms-are-self-atoms-type-t-self-atoms-are-atoms-type-t.">Holds Strong Actuality, □Strong Actuality. Fails Self-Atomicity (type t), Atoms are self-atoms (type t), Self-atoms are atoms (type t).</h3>
-<p>In the chain component <span class="math inline">M_k</span>, the unravelling of the idempotent monoid, the proposition <span class="math inline">q</span> true at <span class="math inline">a_1,a_2,\ldots</span> and false at <span class="math inline">a_0</span> exists at <span class="math inline">a_0</span> and is an atom there, its only parts existing at <span class="math inline">a_0</span> being itself and bottom; but at <span class="math inline">a_1</span> it is identical to <span class="math inline">\top</span>, which has the strict nonzero part <span class="math inline">\{a_1\}</span> there, so <span class="math inline">q</span> is not an atom at <span class="math inline">a_1</span> and not a self-atom. The root proposition with chain component <span class="math inline">q</span> and the other components bottom is therefore an atom at the root that is not a self-atom, with no self-atom below it: Atoms are self-atoms (type t) and Self-Atomicity (type t) fail. The root proposition with the Cohen component the whole cloud and the rest bottom is a self-atom (the argument self-atoms of the cloud models) with no atom below it, so Self-atoms are atoms (type t) fails. Strong Actuality holds at the root, whose singleton is the true atom and is seen by no other point, so transports to bottom everywhere; at the chain points the singleton of the point is the true atom and is likewise unseen from later points; and at the cloud points every proposition is <span class="math inline">\top</span> or <span class="math inline">\bot</span>, so the true atom decides everything. Hence □Strong Actuality holds.</p>
-<p><em>By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25 October 2026.</em></p>
-<h3 id="holds-rigid-comprehension-intensional-choice.">Holds □Rigid Comprehension, □Intensional Choice.</h3>
-<p>The Cohen component is rigidifiable and admits global choice by Lemma 5.5(a). The idempotent action model validates □RC, is extensionally full at its root, and validates □IC by the natural selector constructed in Lemma 5.7. Its unravelled modalized-domain model therefore satisfies Lemma 5.5(b). The transfer theorem 5.6(b,c) gives RC and IC at the new root and throughout both components, hence □RC and □IC.</p>
-<p><em>Source: Modalized Domains on Possibility Frames, Lemmas 5.5 and 5.7; Theorems 5.6(b,c) and 5.8, pp. 24–27. <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a> By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
+<h3
+id="holds-strong-actuality-strong-actuality.-fails-self-atomicity-type-t-atoms-are-self-atoms-type-t-self-atoms-are-atoms-type-t.">Holds
+Strong Actuality, □Strong Actuality. Fails Self-Atomicity (type t),
+Atoms are self-atoms (type t), Self-atoms are atoms (type t).</h3>
+<p>In the chain component <span class="math inline">M_k</span>, the
+unravelling of the idempotent monoid, the proposition <span
+class="math inline">q</span> true at <span
+class="math inline">a_1,a_2,\ldots</span> and false at <span
+class="math inline">a_0</span> exists at <span
+class="math inline">a_0</span> and is an atom there, its only parts
+existing at <span class="math inline">a_0</span> being itself and
+bottom; but at <span class="math inline">a_1</span> it is identical to
+<span class="math inline">\top</span>, which has the strict nonzero part
+<span class="math inline">\{a_1\}</span> there, so <span
+class="math inline">q</span> is not an atom at <span
+class="math inline">a_1</span> and not a self-atom. The root proposition
+with chain component <span class="math inline">q</span> and the other
+components bottom is therefore an atom at the root that is not a
+self-atom, with no self-atom below it: Atoms are self-atoms (type t) and
+Self-Atomicity (type t) fail. The root proposition with the Cohen
+component the whole cloud and the rest bottom is a self-atom (the
+argument self-atoms of the cloud models) with no atom below it, so
+Self-atoms are atoms (type t) fails. Strong Actuality holds at the root,
+whose singleton is the true atom and is seen by no other point, so
+transports to bottom everywhere; at the chain points the singleton of
+the point is the true atom and is likewise unseen from later points; and
+at the cloud points every proposition is <span
+class="math inline">\top</span> or <span
+class="math inline">\bot</span>, so the true atom decides everything.
+Hence □Strong Actuality holds.</p>
+<p><em>By Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 25
+October 2026.</em></p>
+<h3 id="holds-rigid-comprehension-intensional-choice.">Holds □Rigid
+Comprehension, □Intensional Choice.</h3>
+<p>The Cohen component is rigidifiable and admits global choice by Lemma
+5.5(a). The idempotent action model validates □RC, is extensionally full
+at its root, and validates □IC by the natural selector constructed in
+Lemma 5.7. Its unravelled modalized-domain model therefore satisfies
+Lemma 5.5(b). The transfer theorem 5.6(b,c) gives RC and IC at the new
+root and throughout both components, hence □RC and □IC.</p>
+<p><em>Source: Modalized Domains on Possibility Frames, Lemmas 5.5 and
+5.7; Theorems 5.6(b,c) and 5.8, pp. 24–27. <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a>
+By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
 <h3 id="fails-bf-type-t.">Fails BF (type t).</h3>
-<p>In the full action model on {1,k}, k sends every proposition to top or bottom while four propositions remain available at the target. Thus its action at t is not surjective and BF_t fails (Lemma 5.7(c)). Unravelling preserves the relevant truth at its minimal root. Theorem 5.6(d) lifts a witnessing predicate to the rooted sum, using top in the other component and an everywhere-true root extension. All actual propositions satisfy it necessarily, while universal instantiation fails in the idempotent component.</p>
-<p><em>Source: Modalized Domains on Possibility Frames, Theorem 5.6(d), Lemma 5.7(c), and Theorem 5.8, pp. 25–27. <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a> By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
+<p>In the full action model on {1,k}, k sends every proposition to top
+or bottom while four propositions remain available at the target. Thus
+its action at t is not surjective and BF_t fails (Lemma 5.7(c)).
+Unravelling preserves the relevant truth at its minimal root. Theorem
+5.6(d) lifts a witnessing predicate to the rooted sum, using top in the
+other component and an everywhere-true root extension. All actual
+propositions satisfy it necessarily, while universal instantiation fails
+in the idempotent component.</p>
+<p><em>Source: Modalized Domains on Possibility Frames, Theorem 5.6(d),
+Lemma 5.7(c), and Theorem 5.8, pp. 25–27. <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a>
+By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
 <h3 id="fails-atomicity-type-t.">Fails Atomicity (type t).</h3>
-<p>The everywhere-existing propositions of the Cohen component form its atomless complete Boolean algebra. Extend its top to be false at the new root and in the other component. It is a nonzero actual proposition with no atom below it, by Theorem 5.6(f).</p>
-<p><em>Source: Modalized Domains on Possibility Frames, Theorems 5.6(f) and 5.8, pp. 25–27. <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a> By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
+<p>The everywhere-existing propositions of the Cohen component form its
+atomless complete Boolean algebra. Extend its top to be false at the new
+root and in the other component. It is a nonzero actual proposition with
+no atom below it, by Theorem 5.6(f).</p>
+<p><em>Source: Modalized Domains on Possibility Frames, Theorems 5.6(f)
+and 5.8, pp. 25–27. <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a>
+By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
 <h3 id="fails-nd-type-t.">Fails ND (type t).</h3>
-<p>S and S minus the new root exist there and are distinct, but have identical component projections and hence are identical throughout both components. Theorem 5.6(e) gives failure of ND_t.</p>
-<p><em>Source: Modalized Domains on Possibility Frames, Theorems 5.6(e) and 5.8, pp. 25–27. <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a> By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
-<h3 id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t.">Holds Axiom of Infinity (type e), Axiom of Infinity (type t).</h3>
-<p>As for the cloud models: identity at the root is literal for individuals and propositions, there are infinitely many of each, and every <span class="math inline">\sim_r</span>-closed set of root tuples is the root extension of a relation existing there, with bottom components.</p>
-<p><em>Address: <code>modalized-cohen-idempotent-sum-universe-constructible#infinity</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="holds-truths-are-nd-necessary.">Holds □Truths are ND-necessary.</h3>
-<p>At the root <span class="math inline">\{r\}</span> is true and possible only at the root; at the Cohen points the box is idle; and full-idempotent-monoid satisfies the boxed principle, so it holds at every point of <span class="math inline">M_k</span>, closed sentences holding there as in that model (Lemma 5.3).</p>
-<p><em>Address: <code>modalized-cohen-idempotent-sum-universe-constructible#truth-implies-nd-necessity</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
+<p>S and S minus the new root exist there and are distinct, but have
+identical component projections and hence are identical throughout both
+components. Theorem 5.6(e) gives failure of ND_t.</p>
+<p><em>Source: Modalized Domains on Possibility Frames, Theorems 5.6(e)
+and 5.8, pp. 25–27. <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Paper</a>
+By Andrew Bacon and Claude Opus 5.5 (Anthropic), 2026-10-21.</em></p>
+<h3 id="holds-axiom-of-infinity-type-e-axiom-of-infinity-type-t.">Holds
+Axiom of Infinity (type e), Axiom of Infinity (type t).</h3>
+<p>As for the cloud models: identity at the root is literal for
+individuals and propositions, there are infinitely many of each, and
+every <span class="math inline">\sim_r</span>-closed set of root tuples
+is the root extension of a relation existing there, with bottom
+components.</p>
+<p><em>Address:
+<code>modalized-cohen-idempotent-sum-universe-constructible#infinity</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
+<h3 id="holds-truths-are-nd-necessary.">Holds □Truths are
+ND-necessary.</h3>
+<p>At the root <span class="math inline">\{r\}</span> is true and
+possible only at the root; at the Cohen points the box is idle; and
+full-idempotent-monoid satisfies the boxed principle, so it holds at
+every point of <span class="math inline">M_k</span>, closed sentences
+holding there as in that model (Lemma 5.3).</p>
+<p><em>Address:
+<code>modalized-cohen-idempotent-sum-universe-constructible#truth-implies-nd-necessity</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
 <h3 id="holds-relational-choice.">Holds □Relational Choice.</h3>
-<p>At the root, choose for each <span class="math inline">\sim_r</span>-class of inputs of a relation serial there a related class of outputs; the pairs from chosen classes, with bottom components, form a functional subrelation existing at the root. At the Cohen points the model is the full Boolean-valued model, whose type hierarchy is that of <span class="math inline">V^B</span>, a model of ZFC. In <span class="math inline">M_k</span> it holds by □Relational Choice in full- idempotent-monoid.</p>
-<p><em>Address: <code>modalized-cohen-idempotent-sum-universe-constructible#relational-choice</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="holds-non-contingency-of-the-continuum-hypothesis.">Holds Non-contingency of the Continuum Hypothesis.</h3>
-<p>At the root and the Cohen points as in modalized-cohen-cloud; the points of <span class="math inline">M_k</span> have finitely many entities of every type, so no real number structure.</p>
-<p><em>Address: <code>modalized-cohen-idempotent-sum-universe-constructible#ch-non-contingent</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
+<p>At the root, choose for each <span
+class="math inline">\sim_r</span>-class of inputs of a relation serial
+there a related class of outputs; the pairs from chosen classes, with
+bottom components, form a functional subrelation existing at the root.
+At the Cohen points the model is the full Boolean-valued model, whose
+type hierarchy is that of <span class="math inline">V^B</span>, a model
+of ZFC. In <span class="math inline">M_k</span> it holds by □Relational
+Choice in full- idempotent-monoid.</p>
+<p><em>Address:
+<code>modalized-cohen-idempotent-sum-universe-constructible#relational-choice</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
+<h3 id="holds-non-contingency-of-the-continuum-hypothesis.">Holds
+Non-contingency of the Continuum Hypothesis.</h3>
+<p>At the root and the Cohen points as in modalized-cohen-cloud; the
+points of <span class="math inline">M_k</span> have finitely many
+entities of every type, so no real number structure.</p>
+<p><em>Address:
+<code>modalized-cohen-idempotent-sum-universe-constructible#ch-non-contingent</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
 <h3 id="fails-rigid-power.">Fails Rigid Power.</h3>
-<p>As the group’s argument in modalized-atomless-cloud, at type <span class="math inline">e\to t</span> on the Cohen component, with the rigidifier of Theorem 5.6(b) in place of the check-closure.</p>
-<p><em>Address: <code>modalized-cohen-idempotent-sum-universe-constructible#rigid-power</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
-<h3 id="fails-mathematical-possibilism.">Fails Mathematical Possibilism.</h3>
-<p>The root algebra has three atoms, <span class="math inline">\{r\}</span> and the two atoms of the four propositions of <span class="math inline">M_k</span>, and an atomless Cohen part. These four disjoint parts generate a complete sixteen-element algebra, while the propositions below one other than <span class="math inline">\top</span> form a sixteen-element algebra only if it is a join of four atoms.</p>
-<p><em>Address: <code>modalized-cohen-idempotent-sum-universe-constructible#forcing-possibilism</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
+<p>As the group’s argument in modalized-atomless-cloud, at type <span
+class="math inline">e\to t</span> on the Cohen component, with the
+rigidifier of Theorem 5.6(b) in place of the check-closure.</p>
+<p><em>Address:
+<code>modalized-cohen-idempotent-sum-universe-constructible#rigid-power</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
+<h3 id="fails-mathematical-possibilism.">Fails Mathematical
+Possibilism.</h3>
+<p>The root algebra has three atoms, <span
+class="math inline">\{r\}</span> and the two atoms of the four
+propositions of <span class="math inline">M_k</span>, and an atomless
+Cohen part. These four disjoint parts generate a complete
+sixteen-element algebra, while the propositions below one other than
+<span class="math inline">\top</span> form a sixteen-element algebra
+only if it is a join of four atoms.</p>
+<p><em>Address:
+<code>modalized-cohen-idempotent-sum-universe-constructible#forcing-possibilism</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
 <h3 id="fails-b-for-pure-sentences.">Fails B for pure sentences.</h3>
-<p>As for the clouds: the negation of Extensionality at <span class="math inline">t</span> is true at the root and impossible at every Cohen point.</p>
-<p><em>Address: <code>modalized-cohen-idempotent-sum-universe-constructible#pure-b</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-29.</em></p>
+<p>As for the clouds: the negation of Extensionality at <span
+class="math inline">t</span> is true at the root and impossible at every
+Cohen point.</p>
+<p><em>Address:
+<code>modalized-cohen-idempotent-sum-universe-constructible#pure-b</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, in a trawl for
+cheaply settled verdicts; checked by Claude Opus 5.5 (Anthropic),
+prompted by Cian Dorr, 2026-10-29.</em></p>
 <h3 id="fails-analytic-necessitism.">Fails Analytic Necessitism.</h3>
-<p>At type <span class="math inline">e</span>: at the points of <span class="math inline">M_C</span>, which the root sees, the individuals are <span class="math inline">\omega</span> with full Boolean-valued domains, so a real number structure is possible. The root also sees the points of <span class="math inline">M_k</span>, each with one individual and finitely many entities of every type, where nothing is a real number structure, whose numbers are infinitely many. So no structure is necessarily a real number structure.</p>
-<p><em>Address: <code>modalized-cohen-idempotent-sum-universe-constructible#finite-idempotent-points</code>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a proposal made in a survey of filling-in verdicts the same day, 2026-12-03.</em></p>
+<p>At type <span class="math inline">e</span>: at the points of <span
+class="math inline">M_C</span>, which the root sees, the individuals are
+<span class="math inline">\omega</span> with full Boolean-valued
+domains, so a real number structure is possible. The root also sees the
+points of <span class="math inline">M_k</span>, each with one individual
+and finitely many entities of every type, where nothing is a real number
+structure, whose numbers are infinitely many. So no structure is
+necessarily a real number structure.</p>
+<p><em>Address:
+<code>modalized-cohen-idempotent-sum-universe-constructible#finite-idempotent-points</code>.
+By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, checking a
+proposal made in a survey of filling-in verdicts the same day,
+2026-12-03.</em></p>
 <h3 id="fails-necessity-of-analysis.">Fails Necessity of Analysis.</h3>
-<p>The Cohen algebra occurs as a factor (in the lottery it has size below the strong limit <span class="math inline">\mu</span>). The parameter-free analytical sentence that every real is constructible holds at the isolated root built in <span class="math inline">L</span>. The Cohen factor forces a nonconstructible real. At type <span class="math inline">et</span> there is a real number structure at the root and a forced one in that factor, so neither necessity disjunct holds. In an arbitrary ground universe the verdict depends on its analytical theory.</p>
-<p><em>Write-up: <a href="modalized-cloud-analysis.html">modalized-cloud-analysis</a>. From the group </em>Modalized domains on possibility frames<em>, shared argument <code>modalized-atomless-cloud#necessity-of-analysis-constructible</code>. It requires that The family contains the Cohen algebra <span class="math inline">\mathrm{RO}(\mathrm{Fn}(\omega,2))</span>. Here: The family’s one algebra is the Cohen algebra, the component M_C. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a second GPT-6 agent, 2026-11-26.</em></p>
-<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:</em> Merged from the members’ own arguments of the same id, whose texts differed only in their first sentence (“Its one factor is the Cohen algebra.” for modalized-cohen-cloud; “The Cohen algebra has size below the strong limit <span class="math inline">\mu</span> and occurs as a factor.” for modalized-lottery-cloud).</p>
-<p><em>Revised 2026-12-02 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr:</em> Now also applies to the variant of modalized-cohen-idempotent-sum built in <span class="math inline">L</span>: its Cohen component is the full modalized-domain model on the Cohen algebra, and its refinement-isolated root has every <span class="math inline">\sim_r</span>-closed set of root tuples as a root extension (its argument infinity), so the same two real number structures exist and the same sentence separates them. Text unchanged.</p>
-<h3 id="fails-potential-infinity-type-e.">Fails □Potential Infinity (type e).</h3>
-<p>Let <span class="math inline">v</span> and <span class="math inline">n</span> be as the condition says. By the argument boundedly-many-individuals, with <span class="math inline">v</span> in place of the evaluation object, Potential Infinity (type <span class="math inline">e</span>) fails at the identity arrow of <span class="math inline">v</span>: the numeral <span class="math inline">\operatorname{Suc}^{n+1}_e\mathbf 0_e</span> is a finite cardinality there and holds of no property at the identity arrow of any object reachable from <span class="math inline">v</span>. A closed sentence holds at an arrow out of the evaluation object exactly when it holds at the identity arrow of the arrow’s target (at the world seen, in a Kripke-style model), so the arrow into <span class="math inline">v</span> is a world at which Potential Infinity fails, and its necessitation fails at the evaluation point. No choice is used.</p>
-<p><em>General argument <code>arguments/boundedly-many-individuals-somewhere</code>. It requires that There are an object <span class="math inline">v</span> reachable from the evaluation point and a natural number <span class="math inline">n</span> such that every object reachable from <span class="math inline">v</span> has at most <span class="math inline">n</span> individuals. Here: The points of <span class="math inline">M_k</span>, which the root sees, see only points of <span class="math inline">M_k</span>, each with the single individual of <span class="math inline">M_k</span>. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
-<h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity (type t).</h3>
-<p>As for individuals (the argument boundedly-many-individuals-somewhere), at type <span class="math inline">t</span>. With <span class="math inline">v</span> and <span class="math inline">n</span> as the condition says, the numeral <span class="math inline">\operatorname{Suc}^{n+1}_t\mathbf 0_t</span> is a finite cardinality at <span class="math inline">v</span> and holds of no property of propositions at the identity arrow of any object reachable from <span class="math inline">v</span>, so Potential Infinity (type <span class="math inline">t</span>) fails at the identity arrow of <span class="math inline">v</span>, and at the arrow into <span class="math inline">v</span>; its necessitation fails at the evaluation point. No choice is used.</p>
-<p><em>General argument <code>arguments/boundedly-many-propositions-somewhere</code>. It requires that There are an object <span class="math inline">v</span> reachable from the evaluation point and a natural number <span class="math inline">n</span> such that every object reachable from <span class="math inline">v</span> has at most <span class="math inline">n</span> propositions. Here: The points of <span class="math inline">M_k</span>, which the root sees, see only points of <span class="math inline">M_k</span>; <span class="math inline">M_k</span> unravels the full one-object action model on <span class="math inline">\{1,k\}</span>, so all of them have the same finitely many propositions, those of that model’s one object. By Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell, 2026-11-24.</em></p>
-<h3 id="fails-axiom-of-infinity-type-e.">Fails □Axiom of Infinity (type e).</h3>
-<p>At the identity arrow of a reachable object <span class="math inline">v</span> with <span class="math inline">n</span> individuals there are not <span class="math inline">n+1</span> individuals any two of which are distinct, distinctness implying literal distinctness, identity being reflexive. So the Infinity schema at type <span class="math inline">e</span> fails there, and with it the Axiom of Infinity at type <span class="math inline">e</span>, which implies it in C (axiom-of-infinity-e-implies-infinity-e). A closed sentence holds at an arrow out of the evaluation object exactly when it holds at the identity arrow of the arrow’s target (at the world seen, in a Kripke-style model), so the arrow into <span class="math inline">v</span> is a world at which the Axiom fails, and its necessitation fails at the evaluation point.</p>
-<p><em>General argument <code>arguments/finitely-many-individuals-somewhere</code>. It requires that Some object reachable from the evaluation point has finitely many individuals. Here: The points of <span class="math inline">M_k</span>, which the root sees, have the single individual of <span class="math inline">M_k</span>. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
-<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type t).</h3>
-<p>As for individuals (finitely-many-individuals-somewhere), at type <span class="math inline">t</span>: at the identity arrow of a reachable object with <span class="math inline">n</span> propositions the Infinity schema at type <span class="math inline">t</span> fails, and so does the Axiom of Infinity at type <span class="math inline">t</span>, which implies it in C (axiom-of-infinity-t-implies-infinity-t); so its necessitation fails at the evaluation point.</p>
-<p><em>General argument <code>arguments/finitely-many-propositions-somewhere</code>. It requires that Some object reachable from the evaluation point has finitely many propositions. Here: <span class="math inline">M_k</span>, which the root sees, unravels the full one-object action model on <span class="math inline">\{1,k\}</span>, so its points have finitely many propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-10-31.</em></p>
+<p>The Cohen algebra occurs as a factor (in the lottery it has size
+below the strong limit <span class="math inline">\mu</span>). The
+parameter-free analytical sentence that every real is constructible
+holds at the isolated root built in <span class="math inline">L</span>.
+The Cohen factor forces a nonconstructible real. At type <span
+class="math inline">et</span> there is a real number structure at the
+root and a forced one in that factor, so neither necessity disjunct
+holds. In an arbitrary ground universe the verdict depends on its
+analytical theory.</p>
+<p><em>Write-up: <a
+href="modalized-cloud-analysis.html">modalized-cloud-analysis</a>. From
+the group </em>Modalized domains on possibility frames<em>, shared
+argument
+<code>modalized-atomless-cloud#necessity-of-analysis-constructible</code>.
+It requires that The family contains the Cohen algebra <span
+class="math inline">\mathrm{RO}(\mathrm{Fn}(\omega,2))</span>. Here: The
+family’s one algebra is the Cohen algebra, the component M_C. By OpenAI
+Codex (GPT-6), prompted by Daniel Kodsi, independently checked by a
+second GPT-6 agent, 2026-11-26.</em></p>
+<p><em>Revised 2026-12-01 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> Merged from the members’ own arguments of the same id,
+whose texts differed only in their first sentence (“Its one factor is
+the Cohen algebra.” for modalized-cohen-cloud; “The Cohen algebra has
+size below the strong limit <span class="math inline">\mu</span> and
+occurs as a factor.” for modalized-lottery-cloud).</p>
+<p><em>Revised 2026-12-02 by Claude Opus 5.5 (Anthropic), prompted by
+Cian Dorr:</em> Now also applies to the variant of
+modalized-cohen-idempotent-sum built in <span
+class="math inline">L</span>: its Cohen component is the full
+modalized-domain model on the Cohen algebra, and its refinement-isolated
+root has every <span class="math inline">\sim_r</span>-closed set of
+root tuples as a root extension (its argument infinity), so the same two
+real number structures exist and the same sentence separates them. Text
+unchanged.</p>
+<h3 id="fails-potential-infinity-type-e.">Fails □Potential Infinity
+(type e).</h3>
+<p>Let <span class="math inline">v</span> and <span
+class="math inline">n</span> be as the condition says. By the argument
+boundedly-many-individuals, with <span class="math inline">v</span> in
+place of the evaluation object, Potential Infinity (type <span
+class="math inline">e</span>) fails at the identity arrow of <span
+class="math inline">v</span>: the numeral <span
+class="math inline">\operatorname{Suc}^{n+1}_e\mathbf 0_e</span> is a
+finite cardinality there and holds of no property at the identity arrow
+of any object reachable from <span class="math inline">v</span>. A
+closed sentence holds at an arrow out of the evaluation object exactly
+when it holds at the identity arrow of the arrow’s target (at the world
+seen, in a Kripke-style model), so the arrow into <span
+class="math inline">v</span> is a world at which Potential Infinity
+fails, and its necessitation fails at the evaluation point. No choice is
+used.</p>
+<p><em>General argument
+<code>arguments/boundedly-many-individuals-somewhere</code>. It requires
+that There are an object <span class="math inline">v</span> reachable
+from the evaluation point and a natural number <span
+class="math inline">n</span> such that every object reachable from <span
+class="math inline">v</span> has at most <span
+class="math inline">n</span> individuals. Here: The points of <span
+class="math inline">M_k</span>, which the root sees, see only points of
+<span class="math inline">M_k</span>, each with the single individual of
+<span class="math inline">M_k</span>. By Claude Fable 5.2 (Anthropic),
+prompted by Zachary Goodsell, 2026-11-24.</em></p>
+<h3 id="fails-potential-infinity-type-t.">Fails □Potential Infinity
+(type t).</h3>
+<p>As for individuals (the argument
+boundedly-many-individuals-somewhere), at type <span
+class="math inline">t</span>. With <span class="math inline">v</span>
+and <span class="math inline">n</span> as the condition says, the
+numeral <span class="math inline">\operatorname{Suc}^{n+1}_t\mathbf
+0_t</span> is a finite cardinality at <span class="math inline">v</span>
+and holds of no property of propositions at the identity arrow of any
+object reachable from <span class="math inline">v</span>, so Potential
+Infinity (type <span class="math inline">t</span>) fails at the identity
+arrow of <span class="math inline">v</span>, and at the arrow into <span
+class="math inline">v</span>; its necessitation fails at the evaluation
+point. No choice is used.</p>
+<p><em>General argument
+<code>arguments/boundedly-many-propositions-somewhere</code>. It
+requires that There are an object <span class="math inline">v</span>
+reachable from the evaluation point and a natural number <span
+class="math inline">n</span> such that every object reachable from <span
+class="math inline">v</span> has at most <span
+class="math inline">n</span> propositions. Here: The points of <span
+class="math inline">M_k</span>, which the root sees, see only points of
+<span class="math inline">M_k</span>; <span
+class="math inline">M_k</span> unravels the full one-object action model
+on <span class="math inline">\{1,k\}</span>, so all of them have the
+same finitely many propositions, those of that model’s one object. By
+Claude Fable 5.2 (Anthropic), prompted by Zachary Goodsell,
+2026-11-24.</em></p>
+<h3 id="fails-axiom-of-infinity-type-e.">Fails □Axiom of Infinity (type
+e).</h3>
+<p>At the identity arrow of a reachable object <span
+class="math inline">v</span> with <span class="math inline">n</span>
+individuals there are not <span class="math inline">n+1</span>
+individuals any two of which are distinct, distinctness implying literal
+distinctness, identity being reflexive. So the Infinity schema at type
+<span class="math inline">e</span> fails there, and with it the Axiom of
+Infinity at type <span class="math inline">e</span>, which implies it in
+C (axiom-of-infinity-e-implies-infinity-e). A closed sentence holds at
+an arrow out of the evaluation object exactly when it holds at the
+identity arrow of the arrow’s target (at the world seen, in a
+Kripke-style model), so the arrow into <span
+class="math inline">v</span> is a world at which the Axiom fails, and
+its necessitation fails at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/finitely-many-individuals-somewhere</code>. It requires
+that Some object reachable from the evaluation point has finitely many
+individuals. Here: The points of <span class="math inline">M_k</span>,
+which the root sees, have the single individual of <span
+class="math inline">M_k</span>. By Claude Opus 5.5 (Anthropic), prompted
+by Cian Dorr, 2026-10-31.</em></p>
+<h3 id="fails-axiom-of-infinity-type-t.">Fails □Axiom of Infinity (type
+t).</h3>
+<p>As for individuals (finitely-many-individuals-somewhere), at type
+<span class="math inline">t</span>: at the identity arrow of a reachable
+object with <span class="math inline">n</span> propositions the Infinity
+schema at type <span class="math inline">t</span> fails, and so does the
+Axiom of Infinity at type <span class="math inline">t</span>, which
+implies it in C (axiom-of-infinity-t-implies-infinity-t); so its
+necessitation fails at the evaluation point.</p>
+<p><em>General argument
+<code>arguments/finitely-many-propositions-somewhere</code>. It requires
+that Some object reachable from the evaluation point has finitely many
+propositions. Here: <span class="math inline">M_k</span>, which the root
+sees, unravels the full one-object action model on <span
+class="math inline">\{1,k\}</span>, so its points have finitely many
+propositions. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr,
+2026-10-31.</em></p>
 <h2 id="notes">Notes</h2>
-<p>Theorem B. The chain description in §5.3 is intuition for the unravelling, not a replacement for the source’s action-model construction. No propositionally full world–cloud model is claimed here: Proposition 5.1 explains why that simpler construction cannot refute BF_t. Mathematical evidence is supplied by the cited paper; no independent checker or Lean certificate is asserted.</p>
+<p>Theorem B. The chain description in §5.3 is intuition for the
+unravelling, not a replacement for the source’s action-model
+construction. No propositionally full world–cloud model is claimed here:
+Proposition 5.1 explains why that simpler construction cannot refute
+BF_t. Mathematical evidence is supplied by the cited paper; no
+independent checker or Lean certificate is asserted.</p>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Modalized Domains (2026)</strong> — Andrew Bacon and Claude Opus 5.5 (Anthropic), Modalized Domains on Possibility Frames, draft of 20 October 2026, Theorem B; Theorem 5.8, p. 27.</li>
+<li><strong>Modalized Domains (2026)</strong> — Andrew Bacon and Claude
+Opus 5.5 (Anthropic), Modalized Domains on Possibility Frames, draft of
+20 October 2026, Theorem B; Theorem 5.8, p. 27.</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/models/modalized-cohen-idempotent-sum.yaml</code>
+Record:
+<code>topics/classicism/models/modalized-cohen-idempotent-sum.yaml</code>
 </p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Proof: <a href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Modalized Domains on Possibility Frames</a>.</strong> Andrew Bacon and Claude Opus 5.5 (Anthropic), Modalized Domains on Possibility Frames, draft of 20 October 2026. — Theorem B; Theorem 5.8, p. 27</li>
+<li><strong>Proof: <a
+href="https://andrew-bacon.github.io/techdoc/modalized-domains.pdf">Modalized
+Domains on Possibility Frames</a>.</strong> Andrew Bacon and Claude Opus
+5.5 (Anthropic), Modalized Domains on Possibility Frames, draft of 20
+October 2026. — Theorem B; Theorem 5.8, p. 27</li>
 </ul>
 </body></html>

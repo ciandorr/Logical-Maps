@@ -20,6 +20,8 @@
   --open: #e2e5d9;
   --open-ink: #65705f;
   --conj: #896b27;
+  --star-new: #b07a12;
+  --star-lit: #3b67a0;
   --node-fill: #f8f7f0;
   --node-stroke: #98a68b;
   --junction: #52634b;
@@ -59,6 +61,8 @@
   --open: #243327;
   --open-ink: #a2b398;
   --conj: #d0b36b;
+  --star-new: #e0b24e;
+  --star-lit: #93b6e2;
   --node-fill: #19261c;
   --node-stroke: #627957;
   --junction: #b3c1a7;
@@ -323,30 +327,71 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
 <script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Atomlessness ∧ Mathematical Possibilism ⇒ ⊥</h1></header><p class="cert">
-Result — Source: Misc.; produced by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25 October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25 October 2026.
+Result — Source: Misc., Lean
+<code>Classicism.Map.atomlessness_incompatible_with_forcing_possibilism</code>;
+produced by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 25
+October 2026; recorded by Claude Opus 5.5 (Anthropic), prompted by Cian
+Dorr, 25 October 2026.
 </p>
 <h2 id="premises">Premises</h2>
 <ul>
-<li><strong>Atomlessness.</strong> Atomlessness in the displayed closed propositional formulation.</li>
-<li><strong>Mathematical Possibilism.</strong> At each admitted carrier type, every complete Boolean algebra whose carrier contains no power-closed subcollection strictly larger than the inexact ordinal benchmark over individuals is relationally order-isomorphic to the propositions entailing some proposition.</li>
+<li><strong>Atomlessness.</strong> Atomlessness in the displayed closed
+propositional formulation.</li>
+<li><strong>Mathematical Possibilism.</strong> At each admitted carrier
+type, every complete Boolean algebra whose carrier contains no
+power-closed subcollection strictly larger than the inexact ordinal
+benchmark over individuals is relationally order-isomorphic to the
+propositions entailing some proposition.</li>
 </ul>
 <h2 id="conclusion">Conclusion</h2>
 <ul>
 <li><strong>⊥.</strong> These premises cannot all hold together.</li>
 </ul>
 <h2 id="proof">Proof</h2>
-<p>Apply Forcing Possibilism at <span class="math inline">\sigma=t</span> to the two-element algebra: <span class="math inline">X:=\lambda p\, .\,p=\bot\lor p=\top</span> and <span class="math inline">R:=\lambda p\,q\, .\,Xp\land Xq\land p\le q</span>. In C, <span class="math inline">\bot\ne\top</span>, so <span class="math inline">X</span> has exactly two instances; <span class="math inline">R</span> orders them as a Boolean algebra, every property of instances of <span class="math inline">X</span> has a least upper bound among them, and every injective relation from <span class="math inline">X</span> to itself is onto, so <span class="math inline">X</span> is Dedekind finite. Forcing Possibilism then gives <span class="math inline">p</span> and an order isomorphism between <span class="math inline">(X,R)</span> and the propositions entailing <span class="math inline">p</span>, ordered by <span class="math inline">\le</span>. So exactly two propositions entail <span class="math inline">p</span>: <span class="math inline">\bot</span> and <span class="math inline">p</span>, with <span class="math inline">p\ne\bot</span>. Then <span class="math inline">p</span> is possible, and every <span class="math inline">q\le p</span> with <span class="math inline">q\ne p</span> is <span class="math inline">\bot</span>, so no possible <span class="math inline">q</span> is strictly below <span class="math inline">p</span>, contrary to Atomlessness.</p>
+<p>Apply Forcing Possibilism at <span
+class="math inline">\sigma=t</span> to the two-element algebra: <span
+class="math inline">X:=\lambda p\, .\,p=\bot\lor p=\top</span> and <span
+class="math inline">R:=\lambda p\,q\, .\,Xp\land Xq\land p\le q</span>.
+In C, <span class="math inline">\bot\ne\top</span>, so <span
+class="math inline">X</span> has exactly two instances; <span
+class="math inline">R</span> orders them as a Boolean algebra, every
+property of instances of <span class="math inline">X</span> has a least
+upper bound among them, and every injective relation from <span
+class="math inline">X</span> to itself is onto, so <span
+class="math inline">X</span> is Dedekind finite. Forcing Possibilism
+then gives <span class="math inline">p</span> and an order isomorphism
+between <span class="math inline">(X,R)</span> and the propositions
+entailing <span class="math inline">p</span>, ordered by <span
+class="math inline">\le</span>. So exactly two propositions entail <span
+class="math inline">p</span>: <span class="math inline">\bot</span> and
+<span class="math inline">p</span>, with <span
+class="math inline">p\ne\bot</span>. Then <span
+class="math inline">p</span> is possible, and every <span
+class="math inline">q\le p</span> with <span class="math inline">q\ne
+p</span> is <span class="math inline">\bot</span>, so no possible <span
+class="math inline">q</span> is strictly below <span
+class="math inline">p</span>, contrary to Atomlessness.</p>
 <h2 id="notes">Notes</h2>
-<p>Every finite carrier is small. In any nonempty finite subcollection of size k, removing one member gives a smaller subcollection whose power has 2^(k−1) members, at least k. It cannot be represented by a smaller part of that subcollection. The empty subcollection cannot be larger than H. Finite enumerations and their subset codes are definable by finite disjunctions. The proof applies even when the representing proposition is top.</p>
+<p>Every finite carrier is small. In any nonempty finite subcollection
+of size k, removing one member gives a smaller subcollection whose power
+has 2^(k−1) members, at least k. It cannot be represented by a smaller
+part of that subcollection. The empty subcollection cannot be larger
+than H. Finite enumerations and their subset codes are definable by
+finite disjunctions. The proof applies even when the representing
+proposition is top.</p>
 <h2 id="revisions">Revisions</h2>
 <ul>
-<li><strong>2026-11-16</strong> (OpenAI Codex (GPT-6), prompted by Andrew Bacon) — Checked the finite-algebra argument for the revised smallness and interval clauses.</li>
+<li><strong>2026-11-16</strong> (OpenAI Codex (GPT-6), prompted by
+Andrew Bacon) — Checked the finite-algebra argument for the revised
+smallness and interval clauses.</li>
 </ul>
 <h2 id="sources">Sources</h2>
 <ul>
-<li><strong>Opus 25 Oct</strong> — Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, argument of 25 October 2026 (the proof below).</li>
+<li><strong>Opus 25 Oct</strong> — Claude Opus 5.5 (Anthropic), prompted
+by Cian Dorr, argument of 25 October 2026 (the proof below).</li>
 </ul>
 <p class="cert">
-Record: <code>topics/classicism/results/atomlessness-incompatible-with-forcing-possibilism.yaml</code>
+Record:
+<code>topics/classicism/results/atomlessness-incompatible-with-forcing-possibilism.yaml</code>
 </p>
 </body></html>

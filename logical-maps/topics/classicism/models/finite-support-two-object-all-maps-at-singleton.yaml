@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 16 October 2026
   checked_by: []
   date: '2026-10-16'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, suggestion of 16 October 2026, re-rooting the model of Classicism, Appendix D, p. 79.
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix D, p. 79, paragraph beginning
@@ -36,6 +36,14 @@ purpose: >-
   Atomicity holds at every type at the singleton object, and fails at type $t$ at the worlds into
   $W_0$.
 meets:
+  crossing-persistent-propositions-somewhere: >-
+    At $W_0$, $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, persistent since a later arrow keeps identified points identified; the maps of $\mathbb N$ merging $0,1$ but not $1,2$, and the other way round, separate them.
+  directed-arrows: >-
+    Every world sees the identity of $W_1$: $u\circ c_n=1_{W_1}$.
+  directed-arrows-everywhere: >-
+    Out of $W_1$ every arrow leads back to its identity; out of $W_0$ every arrow leads to $u$.
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}\subseteq W_0$: after any arrow come $c_0$ and $c_1$.
   infinitely-many-propositions-everywhere:
     when: {individuals: own}
     text: >-
@@ -52,6 +60,14 @@ meets:
   actual-world-pinned: >-
     The identity is the only arrow from $W_1$ to itself, so its singleton is pinned down by
     $\varnothing$: pinning compares only arrows with the same codomain.
+  recurrent-arrow-colouring: >-
+    Colour the arrow $c_n$ by $n$ and the identity by $0$. After $c_m$ comes $k\circ c_m=c_{k(m)}$ for
+    every map $k$ of $\mathbb N$, and after the identity come the $c_n$: arrows of every colour. An
+    arrow out of $W_1$ is determined by its value at the one point $0$, so the entities carried by the
+    colouring are pinned down by $\{0\}$ and are in the ideally full domain.
+  individuals-settled-for-analysis: >-
+    (a): the model is ideally full and holds every intension depending only on the codomain, so it is
+    extensionally full at every object, and the individuals at each object are countable (one, in the variant with one individual).
 arguments:
 - when: {individuals: own}
   holds:

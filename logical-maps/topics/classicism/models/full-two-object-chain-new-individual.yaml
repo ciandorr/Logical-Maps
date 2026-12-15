@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 11 October 2026
   checked_by: []
   date: '2026-10-11'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, suggestion of 11 October 2026, in conversation with Claude Opus 5.5 (Anthropic).
 source_names:
@@ -36,6 +36,18 @@ purpose: >-
 # the full-model conditions are the group's; sigma-apart and irreversible-arrow added, opening the
 # Σ-true-atom variant.
 meets:
+  comparable-arrows: >-
+    The arrows out of $W_0$ are $1$ and $f=f\circ1$.
+  comparable-arrows-everywhere: >-
+    Out of $W_0$ the arrows are $1$ and $f$; out of $W_1$ only $1$.
+  dead-end-arrow: >-
+    $f$, since $W_1$ has only its identity.
+  dead-end-arrows-everywhere: >-
+    $f$ out of $W_0$, and the identity of $W_1$, its only arrow.
+  directed-arrows: >-
+    The identity of $W_0$ leads to $f$.
+  directed-arrows-everywhere: >-
+    Out of $W_0$ every arrow leads to $f$; $W_1$ has one arrow.
   sigma-apart: The construction does not mention Σ.
   irreversible-arrow: The world $f$ sees only itself, at which the actual-world proposition is false.
   boundedly-many-individuals: >-
@@ -65,6 +77,16 @@ meets:
   retracted-arrows-invertible-everywhere: 'No non-identity arrow has a retraction: nothing returns from
     $W_1$.'
 arguments:
+- id: grz-two-worlds
+  holds: [grz]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    At $W_0$ the worlds are the identity and $f$, and $f$ sees only itself. Let $p$ be true at the
+    identity. If $f\in p$, at $f$ the proposition $p$ is true and cannot be lost. Otherwise $p$ is false
+    only at $f$, from which it is never regained, so $p\land\Box(\neg p\to\Box\neg p)$ holds at the
+    identity.
+
 - id: barcan-e
   fails:
   - barcan-r
@@ -86,3 +108,40 @@ arguments:
     at $W_0$.
 notes: 'BF holds, necessarily, at every relational type (full-epic-barcan-relational), while BF at type
   e fails: BF (relational types) does not imply BF.'
+
+# Lean model added 11 December 2026 by Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+# (Classicism/Models/SmallFull/).
+lean:
+  model: Classicism.Meta.Intensional.SmallFull.chainNewModel
+  is_model: Classicism.Meta.Intensional.SmallFull.chainNew_isModel
+  meets:
+    full-model: Classicism.Meta.Intensional.SmallFull.chainNew_full
+    full-action-model: Classicism.Meta.Intensional.SmallFull.chainNew_full
+    extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ Classicism.Meta.Intensional.SmallFull.chainNew_full
+    identity-singletons: Classicism.Meta.Intensional.Premodel.Full.identitySingletons _ Classicism.Meta.Intensional.SmallFull.chainNew_full
+    nonidentity-arrow: Classicism.Meta.Intensional.SmallFull.chainNew_nonidentity
+    unretracted-arrow: Classicism.Meta.Intensional.SmallFull.chainNew_unretracted
+    actual-world-isolated: Classicism.Meta.Intensional.SmallFull.chainNew_isolated
+    fewer-propositions-after: Classicism.Meta.Intensional.SmallFull.chainNew_fewer_after
+    finitely-many-propositions-everywhere: Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many_everywhere
+    finitely-many-propositions: Classicism.Meta.Intensional.SmallFull.chainNew_finitely_many
+    # integration 12 December 2026: frame conditions (L2) and L6 conditions
+    comparable-arrows: 'Classicism.Meta.Intensional.SmallFull.chainNew_comparable'
+    comparable-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.chainNew_comparable_everywhere'
+    dead-end-arrow: 'Classicism.Meta.Intensional.SmallFull.chainNew_dead_end'
+    dead-end-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.chainNew_dead_end_everywhere'
+    directed-arrows: 'Classicism.Meta.Intensional.SmallFull.chainNew_directed'
+    directed-arrows-everywhere: 'Classicism.Meta.Intensional.SmallFull.chainNew_directed_everywhere'
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.SmallFull.chainNew_full)'
+    rigid-haecceity-disjunctions: 'Classicism.Meta.Intensional.Premodel.Full.rigidHaecceityDisjunctions (Classicism.Meta.Intensional.SmallFull.chainNew_full)'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.SmallFull.chainNew_full))'
+    # cloud/r2-finite-counting (12 December 2026)
+    finitely-many-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.fin_finitelyManyArrowsEverywhere _ _'
+    finitely-many-individuals-everywhere: 'Classicism.Meta.Intensional.R2Meets.chainNew_finitelyManyIndividualsEverywhere'
+    boundedly-many-individuals: 'Classicism.Meta.Intensional.R2Meets.chainNew_boundedlyManyIndividuals'
+    relationally-epic-arrows: 'Classicism.Meta.Intensional.R2Meets.preorder_relationallyEpicArrows _'
+    comparable-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.linear_comparableFreeArrowsEverywhere _'
+    uniquely-factored-free-arrows-everywhere: 'Classicism.Meta.Intensional.R2Meets.preorder_uniquelyFactoredFreeArrowsEverywhere _'
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.actualityContingent_of_full (A := Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_nonidentity)'
+    irreversible-arrow: 'Classicism.Meta.Intensional.R3.irreversibleArrow_of_full (A := Classicism.Meta.Intensional.SmallFull.chainNewModel) (Classicism.Meta.Intensional.SmallFull.chainNew_full) (Classicism.Meta.Intensional.SmallFull.chainNew_unretracted)'

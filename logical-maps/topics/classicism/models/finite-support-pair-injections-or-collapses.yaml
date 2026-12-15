@@ -8,7 +8,7 @@ certificate:
   recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 8 October 2026
   checked_by: []
   date: '2026-10-07'
-  lean: none
+  lean: stated
 sources:
 - >-
   Cian Dorr, suggestion of 7 October 2026, in conversation with Claude Opus 5.5 (Anthropic): the
@@ -44,6 +44,14 @@ purpose: >-
   refutes [[rigid-power-r]] while [[tame-rigidity-r]] holds, separating the two.
 
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:k(1)=k(2)\}$ and $q=\{k:k(2)=k(3)\}$, pinned down by finite sets, persistent since a later arrow keeps identified points identified; the collapse merging $\{0,1,2\}$ and fixing the rest is in $p\setminus q$, and the one merging $\{0,1\}$ and $\{2,3\}$ in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    The constant map $c_0$ is a collapse, and $c_0\circ h=c_0$ for every $h$.
+  split-by-a-point: >-
+    $a=0$, $E=\{0\}$: after any arrow come the constants $c_0$ and $c_1$.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -84,6 +92,14 @@ meets:
     $(2\ N{+}1\ N{+}2)$, which fixes $0$ and $1$, satisfies the second clause for $S$ but neither
     for $\{0,\ldots,N+1\}$, so these supersets strictly shrink.
 
+  recurrent-arrow-colouring: >-
+    Colour an arrow $k$ by $k(0)$. After $h$ comes $i\circ h$ for $i$ the constant map with value $n$, a
+    collapse, so arrows of every colour. The colour depends only on the arrow's value at the point $0$,
+    so the entities carried by the colouring are pinned down by $\{0\}$ and are in the ideally full
+    domain.
+  individuals-settled-for-analysis: >-
+    (a): with the individuals $\mathbb N$, the model is ideally full, hence extensionally full, and the
+    individuals are countable; with one individual, every object has finitely many individuals.
 arguments:
 
 - holds: [vicinity]
@@ -224,7 +240,24 @@ notes: >-
 lean:
   param: Classicism.Meta.Intensional.Monoids.pairInjCol
   meets:
+    split-by-a-point: Classicism.Meta.Intensional.Monoids.pairInjCol_split
+    crossing-persistent-propositions: Classicism.Meta.Intensional.Monoids.pairInjCol_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.Monoids.pairInjCol_crossing
+    directed-arrows: Classicism.Meta.Intensional.Monoids.pairInjCol_directed
     one-object-action-model: Classicism.Meta.Intensional.MonoidModel.oneObject (Classicism.Meta.Intensional.Monoids.pairInjCol)
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: Classicism.Meta.Intensional.Premodel.ideal_codomainIntensions _ _ _ _
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.ideal_extFull _ _ _ _)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividualsEverywhere (Classicism.Meta.Intensional.Monoids.pairInjCol)
+    infinitely-many-propositions-everywhere: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositionsEverywhere (Classicism.Meta.Intensional.Monoids.pairInjCol)'
+    infinitely-many-individuals: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyIndividuals (Classicism.Meta.Intensional.Monoids.pairInjCol)'
+    infinitely-many-propositions: 'Classicism.Meta.Intensional.MonoidModel.infinitelyManyPropositions_of_infinite (Classicism.Meta.Intensional.Monoids.pairInjCol)'
+    # cloud/l7-finite-support-group (12 December 2026)
+    no-least-pinned-cover: Classicism.Meta.Intensional.Monoids.pairInjCol_noLeastPinnedCover
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.pairInjCol_independentPair'
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.Premodel.ideal_finitelyPinnedDomains _ _ _ _
   verdicts:
   - holds: vicinity
     ref: Classicism.Map.Models.finite_support_pair_injections_or_collapses.vicinity

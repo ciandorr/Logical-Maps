@@ -326,12 +326,54 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Arithmetic Necessitism and pure B imply Necessity of Arithmetic</h1></header><p>Fix a type <span class="math inline">\sigma</span>. Write <span class="math inline">N</span> for its Frege numbers, <span class="math inline">I^*</span> for their Peano condition, and <span class="math inline">I</span> for <span class="math inline">\Diamond I^*</span>. B is used only for the closed pure sentence <span class="math inline">I</span>.</p>
-<p>By the <a href="../index.html#background/arithmetic">equivalent forms of Potential Infinity</a>, C proves <span class="math inline">I\leftrightarrow I^*</span>. Since <span class="math inline">I</span> is <span class="math inline">\Diamond I^*</span>, C also proves <span class="math inline">\Diamond I\leftrightarrow I</span>, by T and 4. So the B instance <span class="math inline">I\to\Box\Diamond I</span> gives <span class="math inline">I\to\Box I</span>, hence <span class="math inline">I\to\Box I^*</span>. If <span class="math inline">I</span> is impossible, <span class="math inline">\Box(I\to A)</span> for every sentence <span class="math inline">A</span>. Otherwise <span class="math inline">I</span> is true, and so <span class="math inline">\Box I^*</span>.</p>
-<p>In that case Arithmetic Necessitism makes <span class="math inline">N</span> rigid. In particular, if every number necessarily has a property <span class="math inline">X</span>, then necessarily every number has <span class="math inline">X</span>. This is the conclusion of Goodsell’s Lemma 8, the only place his argument uses Countable Boolean Completeness, so his proof of Theorem 9 gives <span class="math inline">\Box(I\to A)\lor\Box(I\to\neg A)</span> for each arithmetical sentence <span class="math inline">A</span>. <a href="countable-boolean-completeness-implies-necessity-of-arithmetic.html">Goodsell’s Lemma 8 and Theorem 9</a></p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained this combination of the pure B instance with Arithmetic Necessitism’s restricted quantification on 26 November 2026, using Zachary Goodsell’s arithmetic persistence and formula induction. Two additional GPT-6 research agents independently reviewed the argument.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Arithmetic Necessitism and pure B imply Necessity of Arithmetic</h1></header><p>Fix a type <span class="math inline">\sigma</span>. Write <span
+class="math inline">N</span> for its Frege numbers, <span
+class="math inline">I^*</span> for their Peano condition, and <span
+class="math inline">I</span> for <span class="math inline">\Diamond
+I^*</span>. B is used only for the closed pure sentence <span
+class="math inline">I</span>.</p>
+<p>By the <a href="../index.html#background/arithmetic">equivalent forms
+of Potential Infinity</a>, C proves <span
+class="math inline">I\leftrightarrow I^*</span>. Since <span
+class="math inline">I</span> is <span class="math inline">\Diamond
+I^*</span>, C also proves <span class="math inline">\Diamond
+I\leftrightarrow I</span>, by T and 4. So the B instance <span
+class="math inline">I\to\Box\Diamond I</span> gives <span
+class="math inline">I\to\Box I</span>, hence <span
+class="math inline">I\to\Box I^*</span>. If <span
+class="math inline">I</span> is impossible, <span
+class="math inline">\Box(I\to A)</span> for every sentence <span
+class="math inline">A</span>. Otherwise <span
+class="math inline">I</span> is true, and so <span
+class="math inline">\Box I^*</span>.</p>
+<p>In that case Arithmetic Necessitism makes <span
+class="math inline">N</span> rigid. In particular, if every number
+necessarily has a property <span class="math inline">X</span>, then
+necessarily every number has <span class="math inline">X</span>. This is
+the conclusion of Goodsell’s Lemma 8, the only place his argument uses
+Countable Boolean Completeness, so his proof of Theorem 9 gives <span
+class="math inline">\Box(I\to A)\lor\Box(I\to\neg A)</span> for each
+arithmetical sentence <span class="math inline">A</span>. <a
+href="countable-boolean-completeness-implies-necessity-of-arithmetic.html">Goodsell’s
+Lemma 8 and Theorem 9</a></p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, obtained this
+combination of the pure B instance with Arithmetic Necessitism’s
+restricted quantification on 26 November 2026, using Zachary Goodsell’s
+arithmetic persistence and formula induction. Two additional GPT-6
+research agents independently reviewed the argument.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: <a href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI 10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024, 28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K plus Countable Boolean Completeness) and shows that Boolean Completeness is inconsistent with the maximalization of any recursively enumerable extension of HK consistent with I, answering the question of Classicism, §2.6. Locators still refer to the draft’s pages and numbering, pending a check against the published version. — Lemmas 3–7 and Theorem 9, pp. 19–21</li>
+<li><strong>Background: <a
+href="https://doi.org/10.1007/s10992-024-09760-9">Arithmetic is
+Necessary</a>.</strong> Goodsell, Zachary (2024). Arithmetic is
+Necessary. Journal of Philosophical Logic 53(4), pp. 1145–1159. DOI
+10.1007/s10992-024-09760-9. Imported from the draft dated 5 June 2024,
+28 pages. Derives the necessity of arithmetic in the logic HKC (H plus K
+plus Countable Boolean Completeness) and shows that Boolean Completeness
+is inconsistent with the maximalization of any recursively enumerable
+extension of HK consistent with I, answering the question of Classicism,
+§2.6. Locators still refer to the draft’s pages and numbering, pending a
+check against the published version. — Lemmas 3–7 and Theorem 9,
+pp. 19–21</li>
 </ul>
 </body></html>

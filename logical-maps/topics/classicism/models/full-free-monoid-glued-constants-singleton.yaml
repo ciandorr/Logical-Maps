@@ -7,7 +7,7 @@ certificate:
   recorded_by: Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 22 September 2026
   checked_by: []
   date: '2026-09-22'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon, Logical Combinatorialism, Philosophical Review 129 (2020), Appendix A.2–A.3, pp. 580–587;
   §2, n. 15, p. 547; §4, n. 48, p. 566.
@@ -56,6 +56,20 @@ purpose: >-
   Varies [[full-free-monoid-glued-constants]] by a single individual, to show that Logical Necessity is
   consistent with there being exactly one individual, necessarily.
 meets:
+  undirected-arrows: >-
+    The sequences $\langle0\rangle$ and $\langle1\rangle$: the worlds after each extend it, and no sequence extends both.
+  undirected-arrows-somewhere: >-
+    At the sole object, as in undirected-arrows.
+  incomparable-arrows: >-
+    The sequences $\langle0\rangle$ and $\langle1\rangle$: neither extends the other.
+  incomparable-arrows-somewhere: >-
+    At the sole object, as in incomparable-arrows.
+  split-proposition: >-
+    The set of sequences of even length, a proposition since the model is full: every sequence is extended by sequences of either parity.
+  split-proposition-somewhere: >-
+    At the sole object, as in split-proposition.
+  recurrent-proposition: >-
+    The set of sequences of even length, which contains the empty sequence: every sequence is extended by one of odd length and that by one of even length.
   countably-many-arrows: >-
     The arrows are the finite sequences of natural numbers.
   unretracted-arrow: >-
@@ -75,6 +89,12 @@ meets:
     back to the root.
   irreversible-arrow: Any non-identity arrow, since no arrow leads back to the root.
 
+  recurrent-arrow-colouring: >-
+    Colour a nonempty sequence by its last term, the generator applied last, and the empty sequence by
+    $0$. After a sequence $h$ come its extensions by one term, of every colour. The model is full, so
+    the entities carried by the colouring are in the domain.
+  individuals-settled-for-analysis: >-
+    (a): there is one individual at every object.
 arguments:
 
 # Restructured on 2 October 2026 (Claude Opus 5.5, at Cian Dorr's direction): every argument this
@@ -126,11 +146,20 @@ history:
 lean:
   param: Classicism.Meta.Intensional.freeMonoidSingleton
   meets:
+    recurrent-proposition: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_recurrent
+    undirected-arrows: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_undirected
+    undirected-arrows-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_undirected_somewhere
+    incomparable-arrows: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_incomparable
+    incomparable-arrows-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_incomparable_somewhere
+    split-proposition: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_split
+    split-proposition-somewhere: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_split_somewhere
     one-object-action-model: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_oneObject
     unretracted-arrow: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_unretracted
     infinitely-many-propositions: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_infinitely_many_propositions
     actual-world-isolated: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_actual_world_isolated
     one-individual: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_one_individual
+    # cloud/l6-topic-arguments (12 December 2026)
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.FreeMonoidMembers.singleton_infinitely_many_propositions_everywhere
   verdicts:
   - holds: logical-necessity-r
     ref: Classicism.Map.Models.full_free_monoid_glued_constants_singleton.logical_necessity_r

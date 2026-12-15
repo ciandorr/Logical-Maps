@@ -4,6 +4,8 @@
 
 ## Package
 
+- **□Grz.** Necessarily, every truth could be true and necessarily impossible if false.
+- **□McKinsey.** Necessarily, whatever is necessarily possible is possibly necessary.
 - **□Atoms are strong atoms.** Necessarily, at each relational type, every atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **□Self-atoms are strong atoms.** Necessarily, at each relational type, every self-atom is a strong atom: it necessarily entails every entity of the type or its negation.
 - **□Strong Atomicity (type t).** Necessarily, every possible proposition is entailed by a strong atom, one that is possible and necessarily entails every proposition or its negation.
@@ -18,6 +20,8 @@
 - **Second-Order Analytic Necessitism.** If there could be a real number structure, there is a rigid one, necessarily a real number structure, together with represented powers of every arity up to $n$: rigid properties of rigid relations among the structure's numbers and reals that necessarily represent every relation on them. One sentence for each type $\sigma$ and each $n\ge1$.
 - **Arithmetic Necessitism.** Given that necessarily zero is not a successor and successor is injective on numbers, the numbers at $\sigma$ form a rigid property. One sentence for each type $\sigma$.
 - **Necessity of Arithmetic.** Every arithmetical sentence is either necessarily true or necessarily false, given that possibly zero is not a successor and successor is injective on numbers, where the numbers are the finite cardinalities of properties of a type $\sigma$. One sentence for each type $\sigma$ and each arithmetical sentence at $\sigma$.
+- **.3.** The axiom .3: of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
+- **□.3.** Necessarily, of any two propositions, necessarily the first is false unless settled true, or necessarily the second is.
 - **¬ Self-Atomicity.** At each relational type, every possible entity (one distinct from bottom) is entailed by a self-atom: a possible entity that necessarily, if instantiated, is an atom.
 - **¬ Atomicity.** Every non-bottom entity of each relational type has an atom below it.
 - **¬ Rigid Power.** If a relation is rigid, so is the property of being a rigid relation that entails it.
@@ -37,6 +41,12 @@ There are two objects $r$ and $s$, with an [[roots-and-entrances|entrance]] $h:r
 
 ## Arguments
 
+### Holds □Grz, □McKinsey.
+
+A proposition at $r$ is a pair $(R,Y)$ of truth values, which translation leaves alone, so it is constant on each of the two clusters of worlds: the loops $n$, which see each other and the entrances $n\circ h$, and those entrances, which see only each other. At $s$ there is one cluster and so only the two trivial propositions. Given $p$ true at $r$, the entrance $h$ witnesses Grz if $p$ holds at the entrances; otherwise the identity does, since every $\neg p$-world is then an entrance, after which only entrances come. At $h$, $\Box p$ or $\Box\neg p$ holds, so McKinsey holds. Both hold trivially at $s$, so both are necessary.
+
+*Address: `periodic-entrance-over-finite-cycles#two-clusters-grz-mckinsey`. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
 ### Holds □Atoms are strong atoms, □Self-atoms are strong atoms, □Strong Atomicity (type t), □Strong Actuality, □Truths are ND-necessary, □Boolean Completeness, □Rigid Comprehension, □Tame Rigidity, □BF (type t), □Transversal. Fails Self-Atomicity, Atomicity, Rigid Power, Weakly Rigid Power, Rigid Rigidity, Weakly Rigid Weak Rigidity, BF (relational types), Transversal Choice, Relational Choice.
 
 Both extensions have finite orbit. Every nonsingleton orbit splits under a smaller finite-index subgroup, so the atoms remain strong. The subset choosing the zero element of every terminal cycle has an infinite orbit. That orbit admits no self-atom, and the subset itself is a new rigid subproperty of the transported universal individual property. Families have periodic unions and exact image extensions give rigid comprehension.
@@ -48,6 +58,18 @@ Both extensions have finite orbit. Every nonsingleton orbit splits under a small
 Unions of whole cycles give continuum many distinct fixed labels, which pass up the relational types. Their source copies project to the corresponding labels and every relation on them has exact rigid extensions. These provide an ordinary continuum with all its represented powers. Both countable individual domains are infinite and their current Frege numbers are standard. The finite scalar algebra still omits a small finite Boolean algebra.
 
 *Write-up: [periodic-integer-entrance](periodic-integer-entrance.html). Address: `periodic-entrance-over-finite-cycles#fixed-labels`. By OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 2026-11-27.*
+
+### Holds .3.
+
+Suppose $\Box p\land\neg q$ holds at an arrow $h$ and $\Box q\land\neg p$ at $h^{\prime}$. They are comparable; if $h^{\prime}=m\circ h$, then $\Box p$ at $h$ gives $p$ at $h^{\prime}$, and if $h=m\circ h^{\prime}$, then $\Box q$ at $h^{\prime}$ gives $q$ at $h$. Either way a contradiction, so the no-branching form of .3 holds. No fullness is needed.
+
+*General argument `arguments/comparable-dot-three`. It requires that Any two arrows $h,h^{\prime}$ out of the evaluation object are comparable: $h^{\prime}=m\circ h$ or $h=m\circ h^{\prime}$ for some arrow $m$. Here: Out of $r$, $m=(m-n)\circ n$ for loops, and $k\circ h=(k\circ h\circ(-n))\circ n$ for an entrance and a loop; two entrances differ by a loop at $s$. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
+
+### Holds □.3.
+
+The argument comparable-dot-three at the identity of every reachable object gives .3 there, so .3 is necessary.
+
+*General argument `arguments/comparable-necessary-dot-three`. It requires that At every object reachable from the evaluation point, any two arrows out of it are comparable, one a left multiple of the other. Here: Out of $r$ as in comparable-arrows; out of $s$ the arrows are the loops, a group. By Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2026-12-11.*
 
 
 ## Sources

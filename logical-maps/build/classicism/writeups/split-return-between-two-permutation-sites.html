@@ -326,24 +326,206 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Both rigid powers can fail after a return-compatible entrance</h1></header><p>A Functional Choice point can have both rigid powers and necessary Rigid Comprehension, while at one accessible point both powers fail. In particular, even necessary Tame Rigidity together with either local power does not imply necessary Weakly Rigid Power.</p>
-<p>Use the <a href="functional-choice-over-supported-stages.html">Functional Choice construction with supported stages</a>. Retain its root <span class="math inline">r</span>, its finite-support permutation stage <span class="math inline">u</span>, and its unrestricted permutation stage <span class="math inline">v</span>. Replace the bounded partial-injection stages by countably many separate sites <span class="math inline">d_n</span> whose only ordinary arrow is their identity and whose symmetry groups are trivial. The following description specifies the replacement and its consequences.</p>
-<h2 id="profiles-and-their-direct-images">Profiles and their direct images</h2>
-<p>Let <span class="math inline">G</span> be the full permutation group of a countably infinite set <span class="math inline">A</span> of auxiliary labels. The ordinary loops at <span class="math inline">u,v</span> are copies of <span class="math inline">G</span>; the ordinary arrows <span class="math inline">u\to v</span> are <span class="math inline">ig</span> with <span class="math inline">gi=ig</span>. The designated group at <span class="math inline">u</span> is <span class="math inline">G</span>, and at <span class="math inline">v</span> it is trivial. There are no further ordinary arrows. At every nonroot object <span class="math inline">b</span> give the root an entrance <span class="math inline">h_b:r\to b</span> and a return <span class="math inline">j_b:b\to r</span> satisfying <span class="math inline">j_bh_b=1_r</span>. An ordinary <span class="math inline">m:b\to c</span> satisfies <span class="math inline">mh_b=h_c</span> and <span class="math inline">j_cm=j_b</span>. There is also the reset <span class="math inline">h_cj_b</span>, distinct from every ordinary arrow. The individual sort is a singleton everywhere; give the relational names their top values.</p>
-<p>At every relational type a root entity has an arbitrary actual extension and one extension at each nonroot object, invariant under that object’s designated group. At each nonroot point the entity is an ordinary profile together with a whole root entity as an independent return coordinate. At <span class="math inline">u</span> the ordinary extension at a fixed endpoint depends on a permutation only through its restriction to one uniform finite pin. The extensions with target <span class="math inline">u</span> respect left <span class="math inline">G</span>-equivariance. All ordinary extensions at <span class="math inline">v</span> are unrestricted. At <span class="math inline">d_n</span> one arbitrary ordinary extension suffices. Ordinary transport is precomposition on the ordinary profiles and leaves the return coordinate fixed. The map <span class="math inline">j_b</span> projects to the return coordinate, and <span class="math inline">h_bY</span> has return <span class="math inline">Y</span> and its specified root extension at the entrance at every ordinary arrow to the given endpoint. Composition follows directly. The term-closure calculation in the cited model applies: at <span class="math inline">u</span> agreement on the pins transports all finitely many parameters equally through every continuation, and the designated permutations transport the satisfaction extension equivariantly. The unrestricted and single-identity stages accept all required extensions.</p>
-<p>At <span class="math inline">r</span>, for every tuple set <span class="math inline">E</span> let <span class="math inline">H_E</span> have actual extension <span class="math inline">E</span> and extensions at the entrances <span class="math inline">h_b[E]</span>. The latter are pointwise fixed by the designated groups. These are exactly the images of <span class="math inline">E</span> at every root arrow. Such a profile is rigid because exact image extensions persist through composition, and every tester necessarily containing the current members contains their entire image at each arrow.</p>
-<p>We now obtain the same conclusion for every admitted actual extension at <strong>each nonroot object</strong>. At <span class="math inline">u</span> an actual extension <span class="math inline">E</span> is invariant under the stabilizer of a finite pin <span class="math inline">P</span>: pinning equates the extensions at the identity and at a permutation fixing <span class="math inline">P</span>, and equivariance identifies the second extension with its image of <span class="math inline">E</span>. Set the ordinary extensions to <span class="math inline">g[E]</span> at <span class="math inline">u</span> and <span class="math inline">(ig)[E]</span> at <span class="math inline">v</span>. Two permutations agreeing on <span class="math inline">P</span> give the same image, so the new profile has pin <span class="math inline">P</span>. Left equivariance at <span class="math inline">u</span> holds by composition. For the return coordinate use the whole root relation <span class="math inline">H_{j_u[E]}</span>. On every reset it therefore has exactly the image <span class="math inline">h_c j_u[E]</span>. These formulas include continuations of ordinary arrows since <span class="math inline">j_c m=j_u</span>. At <span class="math inline">v</span> and at each <span class="math inline">d_n</span> set every ordinary extension to the corresponding image and use <span class="math inline">H_{j_b[E]}</span> for the return; all these profiles are admitted. Thus every actual extension has a rigid direct-image coextension, necessarily. Furthermore a weakly rigid relation with extension <span class="math inline">E</span> must equal <span class="math inline">H_E</span>. It lies below <span class="math inline">H_E</span> by testing weak inextensibility with this rigid coextension, and contains <span class="math inline">H_E</span> by the same test in the reverse direction. This proves necessary Tame Rigidity as well.</p>
-<h2 id="the-root-powers-and-the-missing-power-at-the-next-site">The root powers and the missing power at the next site</h2>
-<p>At the root every input transport <span class="math inline">h_b</span> is injective. For a serial relation choose one output per source input. Prescribe the selector on that input in the actual extension, and on its <span class="math inline">h_b</span>-image in the extension at the entrance use the <span class="math inline">h_b</span>-image of the chosen whole output. Set the selector empty elsewhere. All the specified entrance inputs and output entities are fixed by the designated symmetries. Their output extensions transform equivariantly even on new target arguments, so this defines a selecting operation. This gives Functional Choice.</p>
-<p>For a rigid root bound <span class="math inline">H_E</span>, consider an eligible rigid or weakly rigid subrelation at <span class="math inline">b</span> with actual extension <span class="math inline">T\subseteq h_b[E]</span>. Put <span class="math inline">D=E\cap h_b^{-1}(T)</span>. The root rigid subrelation <span class="math inline">H_D</span> has transport with exactly that extension, and two weakly rigid coextensions are identical. All eligible subrelations at an entrance therefore lift from the root, and all root eligible subrelations persist. Both power predicates have exact image extensions on every root arrow, hence are rigid at <span class="math inline">r</span>.</p>
-<p>Fix an auxiliary label <span class="math inline">d\in A</span>. At <span class="math inline">u</span> take the scalar <span class="math inline">p_a</span> which has bottom return, is false on <span class="math inline">u</span> loops, and has bit <span class="math inline">g(a)=d</span> at <span class="math inline">ig</span>. These are distinct and singly pinned. The <span class="math inline">ip_a</span> are likewise distinct, and the loops permute the codes by their action on <span class="math inline">a</span>. Let <span class="math inline">F</span> be the rigid exact-image relation of the set of all <span class="math inline">p_a</span> at <span class="math inline">u</span>. At <span class="math inline">v</span> take the exact-image relation of <span class="math inline">\{ip_a:a\in C\}</span> for an infinite coinfinite subset <span class="math inline">C\subset A</span>. This rigid subrelation of <span class="math inline">iF</span> is available there, but no stabilizer of a finite set fixes it: a suitable transposition exchanges a member of <span class="math inline">C</span> with a nonmember. The set is nonempty, so its return image is the same singleton bottom scalar as for the full bound.</p>
-<p>Every whole property transported from <span class="math inline">u</span> along <span class="math inline">ig</span> has a finite support as a <span class="math inline">v</span>-entity, by the finite pin on all its ordinary extensions at the exits and the unchanged return coordinate. At <span class="math inline">u</span> use the tester with full ordinary extensions at the loops and full return coordinate, assigning at every ordinary exit the set of <span class="math inline">v</span> properties fixed by some finite-set stabilizer. It necessarily accepts every current property. It misses the displayed rigid subrelation at <span class="math inline">i</span>. Hence the power of <span class="math inline">F</span> is not weakly inextensible at <span class="math inline">u</span>, for either the rigid or the weakly rigid membership test.</p>
-<h2 id="mathematical-possibilism-and-analytical-structures">Mathematical Possibilism and analytical structures</h2>
-<p>Countably many <span class="math inline">d_n</span> preserve the <a href="functional-choice-over-supported-stages.html">finite ordinal calculation and the continuum of rigid labels</a>. On one individual there are finitely many current tables for an order and its field. The uniform profiles for these tables are closed under ordinal zero and successor and under the limits of rigid subfamilies: the finite disjunction of their haecceities gives exact images at every arrow and the resulting extensional limit table is again uniform. The root ordinal benchmark is therefore finite. Every infinite root carrier has a countably infinite subset, power-closed since each smaller subset is finite, with its power comparisons all admitted by the unrestricted actual extensions. Every revised-small Boolean algebra at the root is consequently finite. Finitely many distinct scalar atoms at the <span class="math inline">d_n</span> generate an interval representing each such algebra, giving revised Mathematical Possibilism.</p>
-<p>At every relational type the independent <span class="math inline">d_n</span> extensions give continuum many root labels. The returns keep them distinct, and all ordinary arrows between targets preserve their corresponding labels. Every set of tuples of these labels has the rigid relation containing precisely the corresponding tuples at each object. The same construction applies a type higher to any family of such relations. Place the ordinary naturals, their powerset, successor and membership on disjoint labels. Every target property induces an ordinary subset of the labelled numbers, and the labelled family includes its real representative. For each arity take the rigid family of all displayed relations on tuples of numbers and reals. Each target predicate’s restriction is represented. The singleton individual type cannot carry a real structure. This gives Second-Order Analytic Necessitism.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. The split-return construction and its original accessible power witness are due to the coordinating research team. Independent GPT-6 researchers checked the necessary rigid coextensions and the two local-to-necessary separations in this specialization.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Both rigid powers can fail after a return-compatible entrance</h1></header><p>A Functional Choice point can have both rigid powers and necessary
+Rigid Comprehension, while at one accessible point both powers fail. In
+particular, even necessary Tame Rigidity together with either local
+power does not imply necessary Weakly Rigid Power.</p>
+<p>Use the <a
+href="functional-choice-over-supported-stages.html">Functional Choice
+construction with supported stages</a>. Retain its root <span
+class="math inline">r</span>, its finite-support permutation stage <span
+class="math inline">u</span>, and its unrestricted permutation stage
+<span class="math inline">v</span>. Replace the bounded
+partial-injection stages by countably many separate sites <span
+class="math inline">d_n</span> whose only ordinary arrow is their
+identity and whose symmetry groups are trivial. The following
+description specifies the replacement and its consequences.</p>
+<h2 id="profiles-and-their-direct-images">Profiles and their direct
+images</h2>
+<p>Let <span class="math inline">G</span> be the full permutation group
+of a countably infinite set <span class="math inline">A</span> of
+auxiliary labels. The ordinary loops at <span
+class="math inline">u,v</span> are copies of <span
+class="math inline">G</span>; the ordinary arrows <span
+class="math inline">u\to v</span> are <span
+class="math inline">ig</span> with <span
+class="math inline">gi=ig</span>. The designated group at <span
+class="math inline">u</span> is <span class="math inline">G</span>, and
+at <span class="math inline">v</span> it is trivial. There are no
+further ordinary arrows. At every nonroot object <span
+class="math inline">b</span> give the root an entrance <span
+class="math inline">h_b:r\to b</span> and a return <span
+class="math inline">j_b:b\to r</span> satisfying <span
+class="math inline">j_bh_b=1_r</span>. An ordinary <span
+class="math inline">m:b\to c</span> satisfies <span
+class="math inline">mh_b=h_c</span> and <span
+class="math inline">j_cm=j_b</span>. There is also the reset <span
+class="math inline">h_cj_b</span>, distinct from every ordinary arrow.
+The individual sort is a singleton everywhere; give the relational names
+their top values.</p>
+<p>At every relational type a root entity has an arbitrary actual
+extension and one extension at each nonroot object, invariant under that
+object’s designated group. At each nonroot point the entity is an
+ordinary profile together with a whole root entity as an independent
+return coordinate. At <span class="math inline">u</span> the ordinary
+extension at a fixed endpoint depends on a permutation only through its
+restriction to one uniform finite pin. The extensions with target <span
+class="math inline">u</span> respect left <span
+class="math inline">G</span>-equivariance. All ordinary extensions at
+<span class="math inline">v</span> are unrestricted. At <span
+class="math inline">d_n</span> one arbitrary ordinary extension
+suffices. Ordinary transport is precomposition on the ordinary profiles
+and leaves the return coordinate fixed. The map <span
+class="math inline">j_b</span> projects to the return coordinate, and
+<span class="math inline">h_bY</span> has return <span
+class="math inline">Y</span> and its specified root extension at the
+entrance at every ordinary arrow to the given endpoint. Composition
+follows directly. The term-closure calculation in the cited model
+applies: at <span class="math inline">u</span> agreement on the pins
+transports all finitely many parameters equally through every
+continuation, and the designated permutations transport the satisfaction
+extension equivariantly. The unrestricted and single-identity stages
+accept all required extensions.</p>
+<p>At <span class="math inline">r</span>, for every tuple set <span
+class="math inline">E</span> let <span class="math inline">H_E</span>
+have actual extension <span class="math inline">E</span> and extensions
+at the entrances <span class="math inline">h_b[E]</span>. The latter are
+pointwise fixed by the designated groups. These are exactly the images
+of <span class="math inline">E</span> at every root arrow. Such a
+profile is rigid because exact image extensions persist through
+composition, and every tester necessarily containing the current members
+contains their entire image at each arrow.</p>
+<p>We now obtain the same conclusion for every admitted actual extension
+at <strong>each nonroot object</strong>. At <span
+class="math inline">u</span> an actual extension <span
+class="math inline">E</span> is invariant under the stabilizer of a
+finite pin <span class="math inline">P</span>: pinning equates the
+extensions at the identity and at a permutation fixing <span
+class="math inline">P</span>, and equivariance identifies the second
+extension with its image of <span class="math inline">E</span>. Set the
+ordinary extensions to <span class="math inline">g[E]</span> at <span
+class="math inline">u</span> and <span
+class="math inline">(ig)[E]</span> at <span
+class="math inline">v</span>. Two permutations agreeing on <span
+class="math inline">P</span> give the same image, so the new profile has
+pin <span class="math inline">P</span>. Left equivariance at <span
+class="math inline">u</span> holds by composition. For the return
+coordinate use the whole root relation <span
+class="math inline">H_{j_u[E]}</span>. On every reset it therefore has
+exactly the image <span class="math inline">h_c j_u[E]</span>. These
+formulas include continuations of ordinary arrows since <span
+class="math inline">j_c m=j_u</span>. At <span
+class="math inline">v</span> and at each <span
+class="math inline">d_n</span> set every ordinary extension to the
+corresponding image and use <span class="math inline">H_{j_b[E]}</span>
+for the return; all these profiles are admitted. Thus every actual
+extension has a rigid direct-image coextension, necessarily. Furthermore
+a weakly rigid relation with extension <span
+class="math inline">E</span> must equal <span
+class="math inline">H_E</span>. It lies below <span
+class="math inline">H_E</span> by testing weak inextensibility with this
+rigid coextension, and contains <span class="math inline">H_E</span> by
+the same test in the reverse direction. This proves necessary Tame
+Rigidity as well.</p>
+<h2 id="the-root-powers-and-the-missing-power-at-the-next-site">The root
+powers and the missing power at the next site</h2>
+<p>At the root every input transport <span
+class="math inline">h_b</span> is injective. For a serial relation
+choose one output per source input. Prescribe the selector on that input
+in the actual extension, and on its <span
+class="math inline">h_b</span>-image in the extension at the entrance
+use the <span class="math inline">h_b</span>-image of the chosen whole
+output. Set the selector empty elsewhere. All the specified entrance
+inputs and output entities are fixed by the designated symmetries. Their
+output extensions transform equivariantly even on new target arguments,
+so this defines a selecting operation. This gives Functional Choice.</p>
+<p>For a rigid root bound <span class="math inline">H_E</span>, consider
+an eligible rigid or weakly rigid subrelation at <span
+class="math inline">b</span> with actual extension <span
+class="math inline">T\subseteq h_b[E]</span>. Put <span
+class="math inline">D=E\cap h_b^{-1}(T)</span>. The root rigid
+subrelation <span class="math inline">H_D</span> has transport with
+exactly that extension, and two weakly rigid coextensions are identical.
+All eligible subrelations at an entrance therefore lift from the root,
+and all root eligible subrelations persist. Both power predicates have
+exact image extensions on every root arrow, hence are rigid at <span
+class="math inline">r</span>.</p>
+<p>Fix an auxiliary label <span class="math inline">d\in A</span>. At
+<span class="math inline">u</span> take the scalar <span
+class="math inline">p_a</span> which has bottom return, is false on
+<span class="math inline">u</span> loops, and has bit <span
+class="math inline">g(a)=d</span> at <span
+class="math inline">ig</span>. These are distinct and singly pinned. The
+<span class="math inline">ip_a</span> are likewise distinct, and the
+loops permute the codes by their action on <span
+class="math inline">a</span>. Let <span class="math inline">F</span> be
+the rigid exact-image relation of the set of all <span
+class="math inline">p_a</span> at <span class="math inline">u</span>. At
+<span class="math inline">v</span> take the exact-image relation of
+<span class="math inline">\{ip_a:a\in C\}</span> for an infinite
+coinfinite subset <span class="math inline">C\subset A</span>. This
+rigid subrelation of <span class="math inline">iF</span> is available
+there, but no stabilizer of a finite set fixes it: a suitable
+transposition exchanges a member of <span class="math inline">C</span>
+with a nonmember. The set is nonempty, so its return image is the same
+singleton bottom scalar as for the full bound.</p>
+<p>Every whole property transported from <span
+class="math inline">u</span> along <span class="math inline">ig</span>
+has a finite support as a <span class="math inline">v</span>-entity, by
+the finite pin on all its ordinary extensions at the exits and the
+unchanged return coordinate. At <span class="math inline">u</span> use
+the tester with full ordinary extensions at the loops and full return
+coordinate, assigning at every ordinary exit the set of <span
+class="math inline">v</span> properties fixed by some finite-set
+stabilizer. It necessarily accepts every current property. It misses the
+displayed rigid subrelation at <span class="math inline">i</span>. Hence
+the power of <span class="math inline">F</span> is not weakly
+inextensible at <span class="math inline">u</span>, for either the rigid
+or the weakly rigid membership test.</p>
+<h2 id="mathematical-possibilism-and-analytical-structures">Mathematical
+Possibilism and analytical structures</h2>
+<p>Countably many <span class="math inline">d_n</span> preserve the <a
+href="functional-choice-over-supported-stages.html">finite ordinal
+calculation and the continuum of rigid labels</a>. On one individual
+there are finitely many current tables for an order and its field. The
+uniform profiles for these tables are closed under ordinal zero and
+successor and under the limits of rigid subfamilies: the finite
+disjunction of their haecceities gives exact images at every arrow and
+the resulting extensional limit table is again uniform. The root ordinal
+benchmark is therefore finite. Every infinite root carrier has a
+countably infinite subset, power-closed since each smaller subset is
+finite, with its power comparisons all admitted by the unrestricted
+actual extensions. Every revised-small Boolean algebra at the root is
+consequently finite. Finitely many distinct scalar atoms at the <span
+class="math inline">d_n</span> generate an interval representing each
+such algebra, giving revised Mathematical Possibilism.</p>
+<p>At every relational type the independent <span
+class="math inline">d_n</span> extensions give continuum many root
+labels. The returns keep them distinct, and all ordinary arrows between
+targets preserve their corresponding labels. Every set of tuples of
+these labels has the rigid relation containing precisely the
+corresponding tuples at each object. The same construction applies a
+type higher to any family of such relations. Place the ordinary
+naturals, their powerset, successor and membership on disjoint labels.
+Every target property induces an ordinary subset of the labelled
+numbers, and the labelled family includes its real representative. For
+each arity take the rigid family of all displayed relations on tuples of
+numbers and reals. Each target predicate’s restriction is represented.
+The singleton individual type cannot carry a real structure. This gives
+Second-Order Analytic Necessitism.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 27 November 2026. The
+split-return construction and its original accessible power witness are
+due to the coordinating research team. Independent GPT-6 researchers
+checked the necessary rigid coextensions and the two local-to-necessary
+separations in this specialization.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §2.3 and Appendix E</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. — §2.3
+and Appendix E</li>
 </ul>
 </body></html>

@@ -92,6 +92,9 @@ import Classicism.Strict.Audit
 import Classicism.Strict.Tests
 import Classicism.Statements
 import Classicism.Map
+-- The earlier unary proof of the Strong Possibility exports, kept compiling
+import Classicism.StrongPossibility.UnaryInconsistent
+import Classicism.StrongPossibility.ParameterFreeLicences
 import Classicism.MapAtoms
 import Classicism.Results.Research.SelfAtomsUnderNecessity
 import Classicism.Results.Research.MixedAtomicity
@@ -110,3 +113,18 @@ import Classicism.Background.RigidityClosure
 -- Completeness of intensional action models, and coalesced sums
 import Classicism.Completeness.Completeness
 import Classicism.Coalesced
+-- cloud/l1-principles (11 December 2026)
+import Classicism.MapAdvancedModal
+-- cloud/l4-older-results (11 December 2026)
+import Classicism.MapL4
+import Classicism.MapL4Analysis
+-- cloud/l5-arithmetic-analysis (12 December 2026)
+import Classicism.MapL5
+-- cloud/r7-arithmetic-induction (12 December 2026)
+import Classicism.MapR7
+-- cloud/r6-result-models (12 December 2026)
+import Classicism.MapR6
+-- cloud/r3-sigma-interpretations (12 December 2026)
+import Classicism.MapR3
+-- cloud/r4-external-stone (12 December 2026)
+import Classicism.MapR4Models

@@ -6,7 +6,7 @@ certificate:
   recorded_by: OpenAI Codex (GPT-6), prompted by Zachary Goodsell, 17 September 2026
   checked_by: []
   date: '2026-09-17'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon and Cian Dorr, Classicism, draft of 16 May 2023, Appendix D, p. 79, final construction
   (two copies of N).
@@ -95,6 +95,26 @@ meets:
     argument; at every world an arrow into $W_1$ leads outside it, and such an arrow carries it to
     the empty set.
 
+  recurrent-arrow-colouring: >-
+    Colour an arrow $k:W_0\to W_1$ by $k(0)$ and every arrow $W_0\to W_0$ by $0$. After an arrow $h$
+    into $W_0$ comes $i\circ h$ for a permutation $i:W_0\to W_1$ with $i(h(0))=n$, and after an arrow
+    $h$ into $W_1$ comes $i\circ h$ for a permutation $i:W_1\to W_1$ with $i(h(0))=n$; both are arrows
+    into $W_1$ of colour $n$. The propositions $d_A$ are symmetric, the symmetry condition constraining
+    only arrows into $W_0$, which have one colour, and pinned down by $\{0\}$; the relations and
+    properties carried by them are pinned down by $\{0\}$, since $h\cdot d_A$ depends only on the target
+    of $h$ and on $h(0)$, and are symmetric, the tuple $(h\cdot d_{A_1},\dots)$ at $h$ going to
+    $((g\circ h)\cdot d_{A_1},\dots)$ at $g\circ h$. So they are in the domain.
+  individuals-settled-for-analysis: >-
+    (a). With the individuals $\mathbb N$: at $W_1$, whose symmetry group is trivial, every set of
+    tuples of individuals is the extension at the identity of a relation in the domain (the intension
+    with that value at every arrow into $W_1$ and empty at the arrows into $W_0$, pinned down by
+    $\varnothing$), and the individuals are countable, so there is no real number structure of
+    individuals there. At $W_0$ a successor relation among individuals is pinned down by a finite set
+    $F$ and symmetric, so its extension at the identity is invariant under the permutations fixing $F$
+    pointwise; the successor of an individual fixed by all of them is then fixed by all of them (write-
+    up analytic-necessitism-instance-by-instance, Lemma 6), and only the members of $F$ are, so there is
+    no real number structure of individuals there either. With one individual, every object has finitely
+    many.
 arguments:
 - id: transversal-at-both-objects
   holds: [necessary-transversal-r]
@@ -274,3 +294,12 @@ lean:
   meets:
     transposable: Classicism.Meta.Intensional.SymIdeal.contrast_transposable
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.contrast_infinitelyManyIndividuals
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.contrastBase)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    actuality-contingent: 'Classicism.Meta.Intensional.R3.contrast_actualityContingent'
+    independent-pair: 'Classicism.Meta.Intensional.R3.contrast_independentPair'
+    # cloud/r5-coalesced-symmetric (12 December 2026)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.R5SymMeets.Contrast.infinitelyManyIndividualsEverywhere
+    infinitely-many-propositions-everywhere: Classicism.Meta.Intensional.R5SymMeets.Contrast.infinitelyManyPropositionsEverywhere
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5SymMeets.Contrast.finiteExtensionPropertiesEverywhere

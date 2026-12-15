@@ -326,25 +326,195 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Transversal and Analytic Necessitism imply Arithmetic Necessitism</h1></header><p><strong>Theorem.</strong> Assume Transversal and Analytic Necessitism. Then at every type <span class="math inline">\sigma</span>, <span class="math inline">\Box I^*_\sigma</span> implies that the Frege numbers <span class="math inline">N=\mathbb N_\sigma</span> are rigid: Arithmetic Necessitism holds at <span class="math inline">\sigma</span>.</p>
-<p>The proof has two steps. Transversal yields a real number structure at the type <span class="math inline">\tau=\nu t</span>, where <span class="math inline">\nu=(\sigma t)t</span>. Analytic Necessitism then yields a rigid one, and the natural-number part of <a href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/background/arithmetic.md#L447">the map’s isomorphism proof for real number structures</a> matches its numbers with <span class="math inline">N</span> necessarily, so that its rigidity carries over to <span class="math inline">N</span>.</p>
-<h2 id="a-real-number-structure-from-a-transversal">A real number structure from a transversal</h2>
-<p>Fix <span class="math inline">\sigma</span>, assume <span class="math inline">\Box I^*_\sigma</span>, and write <span class="math inline">0,S</span> for Frege zero and successor. Let <span class="math inline">T</span> be a transversal for properties of <span class="math inline">\nu</span>: it holds of exactly one property from each class of coextensive properties of <span class="math inline">\nu</span>. We build a real number structure at <span class="math inline">\tau</span>.</p>
-<p><em>Numbers.</em> For <span class="math inline">n\in N</span> put <span class="math inline">h_n=\lambda m.\,m=n</span>. Distinct numbers have distinct haecceities, as applying them to <span class="math inline">n</span> shows. Take as numbers the <span class="math inline">h_n</span> for <span class="math inline">n\in N</span>, with zero <span class="math inline">h_0</span> and successor <span class="math inline">h_n\mapsto h_{Sn}</span>; the number property and successor relation are defined by quantifying over <span class="math inline">N</span>. Since <span class="math inline">I^*_\sigma</span> holds, the Peano axioms carry over along <span class="math inline">n\mapsto h_n</span>. For leastness, if <span class="math inline">Y</span> holds of <span class="math inline">h_0</span> and is closed under this successor, then <span class="math inline">\lambda n.\,Y(h_n)</span> is inductive for <span class="math inline">N</span>.</p>
-<p><em>Reals.</em> Take as reals the <span class="math inline">x</span> with <span class="math inline">Tx</span> and <span class="math inline">\forall n.\,xn\to Nn</span>, and let <span class="math inline">h_n</span> be a member of a real <span class="math inline">x</span> just when <span class="math inline">n\in N</span> and <span class="math inline">xn</span>. Two reals with the same members agree on <span class="math inline">N</span> and hold of nothing else, so they are coextensive, and <span class="math inline">T</span> makes them identical. For fullness, given a property <span class="math inline">Y</span> of type <span class="math inline">\tau t</span>, the representative under <span class="math inline">T</span> of <span class="math inline">\lambda n.\,Nn\land Y(h_n)</span> is a real whose members are just the <span class="math inline">h_n</span> with <span class="math inline">Y(h_n)</span>. (The definition allows a number to be a real.)</p>
-<p>So Transversal for properties of <span class="math inline">\nu</span> gives a real number structure at <span class="math inline">\tau</span>, and hence makes one possible. The lemma below completes the proof.</p>
-<h2 id="matching-numbers">Matching the numbers with a rigid structure</h2>
-<p><strong>Lemma.</strong> Suppose Analytic Necessitism holds at a type <span class="math inline">\tau</span> and there could be a real number structure at <span class="math inline">\tau</span>. Then Arithmetic Necessitism and the Necessity of Arithmetic hold at every type <span class="math inline">\sigma</span>.</p>
-<p><strong>Proof.</strong> Analytic Necessitism gives a rigid structure <span class="math inline">\mathfrak B</span> at <span class="math inline">\tau</span> that is necessarily a real number structure. Write <span class="math inline">D,o,A</span> for its number property, zero and successor relation. So <span class="math inline">D</span> and <span class="math inline">A</span> are rigid, distinct <span class="math inline">\mathfrak B</span>-numbers are necessarily distinct, and necessarily <span class="math inline">(D,o,A)</span> is a Peano system. Fix a type <span class="math inline">\sigma</span> with <span class="math inline">\Box I^*_\sigma</span> and put <span class="math inline">\nu=(\sigma t)t</span>; <span class="math inline">\tau</span> and <span class="math inline">\nu</span> may differ.</p>
-<p>Let <span class="math inline">J(a,n)</span>, for <span class="math inline">a</span> of type <span class="math inline">\tau</span> and <span class="math inline">n</span> of type <span class="math inline">\nu</span>, say that <span class="math inline">Da</span>, <span class="math inline">Nn</span>, and <span class="math inline">(a,n)</span> belongs to every relation that contains <span class="math inline">(o,0)</span> and contains <span class="math inline">(a&#39;,Sn&#39;)</span> whenever it contains <span class="math inline">(a&#39;&#39;,n&#39;)</span> and <span class="math inline">Aa&#39;&#39;a&#39;</span>. This is one relation, defined from the fixed <span class="math inline">D</span>, <span class="math inline">o</span> and <span class="math inline">A</span>. Whenever <span class="math inline">I^*_\sigma</span> holds, both systems are Peano, and <span class="math inline">J</span> is a bijection between <span class="math inline">D</span> and <span class="math inline">N</span> that sends <span class="math inline">o</span> to <span class="math inline">0</span> and successors to successors: this is the first half of the isomorphism proof cited above, which uses only the two Peano systems. So, given <span class="math inline">\Box I^*_\sigma</span>, necessarily <span class="math inline">J</span> is such a bijection.</p>
-<p><strong>Matched pairs are necessarily matched.</strong> We show <span class="math display">\forall n\in N.\,\forall a.\,J(a,n)\to\Box J(a,n)</span> by induction on <span class="math inline">N</span>, which applies to this modal predicate like any other. For <span class="math inline">0</span>: its match is <span class="math inline">o</span>, and <span class="math inline">J(o,0)</span> is necessary. For <span class="math inline">Sn</span>: let <span class="math inline">a</span> be its match and <span class="math inline">a_0</span> the match of <span class="math inline">n</span>. Then <span class="math inline">Aa_0a</span>, since <span class="math inline">J</span> preserves successor and <span class="math inline">Sn</span> has only one match. By the induction hypothesis <span class="math inline">\Box J(a_0,n)</span>, and <span class="math inline">\Box Aa_0a</span> since <span class="math inline">A</span> is persistent; so the closure condition gives <span class="math inline">\Box J(a,Sn)</span>. The premises of this argument are all necessary, so its conclusion holds necessarily too.</p>
-<p><strong>Weak inextensibility transfers.</strong> Suppose every <span class="math inline">n\in N</span> necessarily satisfies <span class="math inline">X</span>. Let <span class="math inline">a\in D</span> and let <span class="math inline">n</span> be its match. Then <span class="math inline">\Box J(a,n)</span> and <span class="math inline">\Box Xn</span>, and <span class="math inline">J</span> is necessarily single-valued, so <span class="math display">\Box\forall m.\,J(a,m)\to Xm.</span> Weak inextensibility of <span class="math inline">D</span>, applied to <span class="math inline">\lambda a.\,\forall m.\,J(a,m)\to Xm</span>, gives <span class="math inline">\Box\forall a.\,Da\to\forall m.\,J(a,m)\to Xm</span>. Necessarily every member of <span class="math inline">N</span> is matched with a member of <span class="math inline">D</span>, so <span class="math inline">\Box\forall m.\,Nm\to Xm</span>. Thus <span class="math inline">N</span> is weakly inextensible. The premises are again necessary, so necessarily <span class="math inline">N</span> is weakly inextensible; that is, <span class="math inline">N</span> is inextensible. It is persistent by <a href="pure-possibility-implies-axiom-of-infinity-t.html">the Frege-number persistence lemma</a>, so it is rigid. This is Arithmetic Necessitism at <span class="math inline">\sigma</span>.</p>
-<p>The matching also shows directly that distinct numbers are necessarily distinct, the extra conjunct in Barton and Goodsell’s form, though in C <span class="math inline">\Box I^*_\sigma</span> already gives this by Goodsell’s Lemma 4. Distinct <span class="math inline">m,n\in N</span> have distinct matches <span class="math inline">a,b</span>. Necessarily <span class="math inline">a\ne b</span>, since <span class="math inline">\mathfrak B</span> is rigid, and necessarily <span class="math inline">J(a,m)</span> and <span class="math inline">J(b,n)</span>. Since <span class="math inline">J</span> is necessarily injective, necessarily <span class="math inline">m\ne n</span>.</p>
-<p>For the Necessity of Arithmetic, let <span class="math inline">P</span> be an arithmetical sentence at <span class="math inline">\sigma</span>, and assume only the guard <span class="math inline">I_\sigma</span> where it holds, not <span class="math inline">\Box I^*_\sigma</span>. Wherever <span class="math inline">I_\sigma</span> holds, so does <span class="math inline">I^*_\sigma</span> (<a href="../index.html#background/arithmetic">equivalent forms of Potential Infinity</a>), and the Peano isomorphism <span class="math inline">J</span> makes <span class="math inline">P</span> equivalent to its reading in the numbers of <span class="math inline">\mathfrak B</span>. Analytic Necessitism implies <a href="analytic-necessitism-implies-necessity-of-analysis.html">the Necessity of Analysis</a>, and <span class="math inline">\mathfrak B</span> is necessarily a real number structure, so that reading is necessarily true or necessarily false. Hence <span class="math inline">\Box(I_\sigma\to P)\lor\Box(I_\sigma\to\neg P)</span>. <a href="analysis-with-disagreeing-arithmetic.html">Application to models with disagreeing arithmetic</a></p>
-<h2 id="possible-transversal-suffices">Possible Transversal suffices</h2>
-<p>Transversal is used only to build a real number structure at some accessible point, and Analytic Necessitism asks only that one be possible. So the theorem holds with the weaker premise that Transversal is <em>possible</em>, and indeed only its instance for properties of <span class="math inline">\nu</span>.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Transversal and Analytic Necessitism imply Arithmetic Necessitism</h1></header><p><strong>Theorem.</strong> Assume Transversal and Analytic
+Necessitism. Then at every type <span class="math inline">\sigma</span>,
+<span class="math inline">\Box I^*_\sigma</span> implies that the Frege
+numbers <span class="math inline">N=\mathbb N_\sigma</span> are rigid:
+Arithmetic Necessitism holds at <span
+class="math inline">\sigma</span>.</p>
+<p>The proof has two steps. Transversal yields a real number structure
+at the type <span class="math inline">\tau=\nu t</span>, where <span
+class="math inline">\nu=(\sigma t)t</span>. Analytic Necessitism then
+yields a rigid one, and the natural-number part of <a
+href="https://github.com/zwlgzwlg/Logical-Maps/blob/4bb9287187ed7cb09567eb3a6302cb896c986ec4/logical-maps/topics/classicism/background/arithmetic.md#L447">the
+map’s isomorphism proof for real number structures</a> matches its
+numbers with <span class="math inline">N</span> necessarily, so that its
+rigidity carries over to <span class="math inline">N</span>.</p>
+<h2 id="a-real-number-structure-from-a-transversal">A real number
+structure from a transversal</h2>
+<p>Fix <span class="math inline">\sigma</span>, assume <span
+class="math inline">\Box I^*_\sigma</span>, and write <span
+class="math inline">0,S</span> for Frege zero and successor. Let <span
+class="math inline">T</span> be a transversal for properties of <span
+class="math inline">\nu</span>: it holds of exactly one property from
+each class of coextensive properties of <span
+class="math inline">\nu</span>. We build a real number structure at
+<span class="math inline">\tau</span>.</p>
+<p><em>Numbers.</em> For <span class="math inline">n\in N</span> put
+<span class="math inline">h_n=\lambda m.\,m=n</span>. Distinct numbers
+have distinct haecceities, as applying them to <span
+class="math inline">n</span> shows. Take as numbers the <span
+class="math inline">h_n</span> for <span class="math inline">n\in
+N</span>, with zero <span class="math inline">h_0</span> and successor
+<span class="math inline">h_n\mapsto h_{Sn}</span>; the number property
+and successor relation are defined by quantifying over <span
+class="math inline">N</span>. Since <span
+class="math inline">I^*_\sigma</span> holds, the Peano axioms carry over
+along <span class="math inline">n\mapsto h_n</span>. For leastness, if
+<span class="math inline">Y</span> holds of <span
+class="math inline">h_0</span> and is closed under this successor, then
+<span class="math inline">\lambda n.\,Y(h_n)</span> is inductive for
+<span class="math inline">N</span>.</p>
+<p><em>Reals.</em> Take as reals the <span class="math inline">x</span>
+with <span class="math inline">Tx</span> and <span
+class="math inline">\forall n.\,xn\to Nn</span>, and let <span
+class="math inline">h_n</span> be a member of a real <span
+class="math inline">x</span> just when <span class="math inline">n\in
+N</span> and <span class="math inline">xn</span>. Two reals with the
+same members agree on <span class="math inline">N</span> and hold of
+nothing else, so they are coextensive, and <span
+class="math inline">T</span> makes them identical. For fullness, given a
+property <span class="math inline">Y</span> of type <span
+class="math inline">\tau t</span>, the representative under <span
+class="math inline">T</span> of <span class="math inline">\lambda
+n.\,Nn\land Y(h_n)</span> is a real whose members are just the <span
+class="math inline">h_n</span> with <span
+class="math inline">Y(h_n)</span>. (The definition allows a number to be
+a real.)</p>
+<p>So Transversal for properties of <span class="math inline">\nu</span>
+gives a real number structure at <span class="math inline">\tau</span>,
+and hence makes one possible. The lemma below completes the proof.</p>
+<h2 id="matching-numbers">Matching the numbers with a rigid
+structure</h2>
+<p><strong>Lemma.</strong> Suppose Analytic Necessitism holds at a type
+<span class="math inline">\tau</span> and there could be a real number
+structure at <span class="math inline">\tau</span>. Then Arithmetic
+Necessitism and the Necessity of Arithmetic hold at every type <span
+class="math inline">\sigma</span>.</p>
+<p><strong>Proof.</strong> Analytic Necessitism gives a rigid structure
+<span class="math inline">\mathfrak B</span> at <span
+class="math inline">\tau</span> that is necessarily a real number
+structure. Write <span class="math inline">D,o,A</span> for its number
+property, zero and successor relation. So <span
+class="math inline">D</span> and <span class="math inline">A</span> are
+rigid, distinct <span class="math inline">\mathfrak B</span>-numbers are
+necessarily distinct, and necessarily <span
+class="math inline">(D,o,A)</span> is a Peano system. Fix a type <span
+class="math inline">\sigma</span> with <span class="math inline">\Box
+I^*_\sigma</span> and put <span class="math inline">\nu=(\sigma
+t)t</span>; <span class="math inline">\tau</span> and <span
+class="math inline">\nu</span> may differ.</p>
+<p>Let <span class="math inline">J(a,n)</span>, for <span
+class="math inline">a</span> of type <span
+class="math inline">\tau</span> and <span class="math inline">n</span>
+of type <span class="math inline">\nu</span>, say that <span
+class="math inline">Da</span>, <span class="math inline">Nn</span>, and
+<span class="math inline">(a,n)</span> belongs to every relation that
+contains <span class="math inline">(o,0)</span> and contains <span
+class="math inline">(a&#39;,Sn&#39;)</span> whenever it contains <span
+class="math inline">(a&#39;&#39;,n&#39;)</span> and <span
+class="math inline">Aa&#39;&#39;a&#39;</span>. This is one relation,
+defined from the fixed <span class="math inline">D</span>, <span
+class="math inline">o</span> and <span class="math inline">A</span>.
+Whenever <span class="math inline">I^*_\sigma</span> holds, both systems
+are Peano, and <span class="math inline">J</span> is a bijection between
+<span class="math inline">D</span> and <span
+class="math inline">N</span> that sends <span
+class="math inline">o</span> to <span class="math inline">0</span> and
+successors to successors: this is the first half of the isomorphism
+proof cited above, which uses only the two Peano systems. So, given
+<span class="math inline">\Box I^*_\sigma</span>, necessarily <span
+class="math inline">J</span> is such a bijection.</p>
+<p><strong>Matched pairs are necessarily matched.</strong> We show <span
+class="math display">\forall n\in N.\,\forall a.\,J(a,n)\to\Box
+J(a,n)</span> by induction on <span class="math inline">N</span>, which
+applies to this modal predicate like any other. For <span
+class="math inline">0</span>: its match is <span
+class="math inline">o</span>, and <span
+class="math inline">J(o,0)</span> is necessary. For <span
+class="math inline">Sn</span>: let <span class="math inline">a</span> be
+its match and <span class="math inline">a_0</span> the match of <span
+class="math inline">n</span>. Then <span
+class="math inline">Aa_0a</span>, since <span
+class="math inline">J</span> preserves successor and <span
+class="math inline">Sn</span> has only one match. By the induction
+hypothesis <span class="math inline">\Box J(a_0,n)</span>, and <span
+class="math inline">\Box Aa_0a</span> since <span
+class="math inline">A</span> is persistent; so the closure condition
+gives <span class="math inline">\Box J(a,Sn)</span>. The premises of
+this argument are all necessary, so its conclusion holds necessarily
+too.</p>
+<p><strong>Weak inextensibility transfers.</strong> Suppose every <span
+class="math inline">n\in N</span> necessarily satisfies <span
+class="math inline">X</span>. Let <span class="math inline">a\in
+D</span> and let <span class="math inline">n</span> be its match. Then
+<span class="math inline">\Box J(a,n)</span> and <span
+class="math inline">\Box Xn</span>, and <span
+class="math inline">J</span> is necessarily single-valued, so <span
+class="math display">\Box\forall m.\,J(a,m)\to Xm.</span> Weak
+inextensibility of <span class="math inline">D</span>, applied to <span
+class="math inline">\lambda a.\,\forall m.\,J(a,m)\to Xm</span>, gives
+<span class="math inline">\Box\forall a.\,Da\to\forall m.\,J(a,m)\to
+Xm</span>. Necessarily every member of <span
+class="math inline">N</span> is matched with a member of <span
+class="math inline">D</span>, so <span class="math inline">\Box\forall
+m.\,Nm\to Xm</span>. Thus <span class="math inline">N</span> is weakly
+inextensible. The premises are again necessary, so necessarily <span
+class="math inline">N</span> is weakly inextensible; that is, <span
+class="math inline">N</span> is inextensible. It is persistent by <a
+href="pure-possibility-implies-axiom-of-infinity-t.html">the
+Frege-number persistence lemma</a>, so it is rigid. This is Arithmetic
+Necessitism at <span class="math inline">\sigma</span>.</p>
+<p>The matching also shows directly that distinct numbers are
+necessarily distinct, the extra conjunct in Barton and Goodsell’s form,
+though in C <span class="math inline">\Box I^*_\sigma</span> already
+gives this by Goodsell’s Lemma 4. Distinct <span
+class="math inline">m,n\in N</span> have distinct matches <span
+class="math inline">a,b</span>. Necessarily <span
+class="math inline">a\ne b</span>, since <span
+class="math inline">\mathfrak B</span> is rigid, and necessarily <span
+class="math inline">J(a,m)</span> and <span
+class="math inline">J(b,n)</span>. Since <span
+class="math inline">J</span> is necessarily injective, necessarily <span
+class="math inline">m\ne n</span>.</p>
+<p>For the Necessity of Arithmetic, let <span
+class="math inline">P</span> be an arithmetical sentence at <span
+class="math inline">\sigma</span>, and assume only the guard <span
+class="math inline">I_\sigma</span> where it holds, not <span
+class="math inline">\Box I^*_\sigma</span>. Wherever <span
+class="math inline">I_\sigma</span> holds, so does <span
+class="math inline">I^*_\sigma</span> (<a
+href="../index.html#background/arithmetic">equivalent forms of Potential
+Infinity</a>), and the Peano isomorphism <span
+class="math inline">J</span> makes <span class="math inline">P</span>
+equivalent to its reading in the numbers of <span
+class="math inline">\mathfrak B</span>. Analytic Necessitism implies <a
+href="analytic-necessitism-implies-necessity-of-analysis.html">the
+Necessity of Analysis</a>, and <span class="math inline">\mathfrak
+B</span> is necessarily a real number structure, so that reading is
+necessarily true or necessarily false. Hence <span
+class="math inline">\Box(I_\sigma\to P)\lor\Box(I_\sigma\to\neg
+P)</span>. <a
+href="analysis-with-disagreeing-arithmetic.html">Application to models
+with disagreeing arithmetic</a></p>
+<h2 id="possible-transversal-suffices">Possible Transversal
+suffices</h2>
+<p>Transversal is used only to build a real number structure at some
+accessible point, and Analytic Necessitism asks only that one be
+possible. So the theorem holds with the weaker premise that Transversal
+is <em>possible</em>, and indeed only its instance for properties of
+<span class="math inline">\nu</span>.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Formulation: Continuum Contingency.</strong> Barton, Neil, and Zachary Goodsell. Continuum Contingency. Draft dated 14 October 2026, 47 pages. Stitches a ground model of set theory to the canonical model of a forcing extension to show that Classicism with □Rigid Comprehension, □Relational Choice and an axiom of infinity is consistent with first- and second-order continuum contingency, together with □Atomicity at type t (Theorem 21) or with Recombination (Theorem 22, which refutes Atomicity at type t, Corollary 23); formalizes the coin-toss argument (Theorem 9). Read directly on 19 October 2026; locators refer to this draft. — §5.8, eqs. (29)–(32)</li>
+<li><strong>Formulation: Continuum Contingency.</strong> Barton, Neil,
+and Zachary Goodsell. Continuum Contingency. Draft dated 14 October
+2026, 47 pages. Stitches a ground model of set theory to the canonical
+model of a forcing extension to show that Classicism with □Rigid
+Comprehension, □Relational Choice and an axiom of infinity is consistent
+with first- and second-order continuum contingency, together with
+□Atomicity at type t (Theorem 21) or with Recombination (Theorem 22,
+which refutes Atomicity at type t, Corollary 23); formalizes the
+coin-toss argument (Theorem 9). Read directly on 19 October 2026;
+locators refer to this draft. — §5.8, eqs. (29)–(32)</li>
 </ul>
 </body></html>

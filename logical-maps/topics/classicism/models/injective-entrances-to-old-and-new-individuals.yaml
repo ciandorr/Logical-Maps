@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Independently reviewed by two further OpenAI Codex (GPT-6) agents, 26 November 2026
   date: '2026-11-26'
-  lean: none
+  lean: stated
 sources:
 - "Claude Fable 5.1 (Anthropic), prompted by Cian Dorr, 6 October 2026: the symmetric old-and-new model and obstruction to Inextensible Comprehension, with later verification by Claude Opus 5.5."
 - OpenAI Codex (GPT-6), prompted by Daniel Kodsi, 26 November 2026, the single new individual and the independent root with unrestricted injective entrances.
@@ -43,6 +43,18 @@ purpose: >-
   holds at every type, yet a successor fails Inextensible Comprehension, so Strong Atomicity and
   local BF do not give necessary Inextensible Comprehension.
 meets:
+  crossing-persistent-propositions: >-
+    $p=\{k:\operatorname{cod}k\ne R,\ k(y)\ne*\}$ and $q=\{k:\operatorname{cod}k\ne R,\ k(x)\ne*\}$ for distinct individuals $x,y$ of $R$: symmetric, pinned down by $\{y\}$ and $\{x\}$, and persistent, since no arrow out of $E$ or $O$ sends a point other than $*$ to $*$ (the root's identity is left out, since some injection into $O$ after it sends $y$ to $*$); an injection into $O$ sending $x$ to $*$ is in $p\setminus q$, one sending $y$ to $*$ in $q\setminus p$.
+  # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026: the root's identity left out of
+  # p and q, which were not persistent with it (found by the Lean proof R5OldNew.entrances_crossing).
+  crossing-persistent-propositions-somewhere: >-
+    At $R$, as in crossing-persistent-propositions.
+  directed-arrows: >-
+    Every arrow leads to an injection into $E$, and two injections into $E$ have a common later
+    world, as in [[symmetric-old-new-individuals]].
+  directed-arrows-everywhere: >-
+    At each of $R$, $E$ and $O$, every arrow leads to an injection into $E$, and two such have a
+    common later world.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -102,7 +114,7 @@ arguments:
     model therefore fails propositional BF.
 - id: countable-completeness
   when: {individuals: base}
-  fails: [countable-boolean-completeness-r, boolean-completeness-t]
+  fails: [countable-boolean-completeness-t, boolean-completeness-t]
   choice: free
   writeup: injective-entrances-to-old-and-new-individuals
   text: >-
@@ -193,3 +205,17 @@ arguments:
   text: >-
     A marked-preimage name moves under a permutation of root individuals fixing all pure
     denotations.
+# cloud/r5-coalesced-symmetric (12 December 2026): the Lean model, a member of the group's Lean family,
+# and its proofs of the conditions it meets.
+lean:
+  param: Classicism.Meta.Intensional.R5OldNew.entrancesBase
+  meets:
+    infinitely-many-individuals: Classicism.Meta.Intensional.R5OldNew.entrances_infinitelyManyIndividuals
+    crossing-persistent-propositions: Classicism.Meta.Intensional.R5OldNew.entrances_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.R5OldNew.entrances_crossing_somewhere
+    directed-arrows: Classicism.Meta.Intensional.R5OldNew.entrances_directed
+    directed-arrows-everywhere: Classicism.Meta.Intensional.R5OldNew.entrances_directed_everywhere
+    finite-pinning: Classicism.Meta.Intensional.R5OldNew.entrances_finitePinning
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.R5OldNew.entrances_finiteExtensionPropertiesEverywhere
+    # integration round 3 (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains Classicism.Meta.Intensional.R5OldNew.entrancesBase

@@ -1,32 +1,58 @@
 # Cardinality, arithmetic and analysis
 
-The Axiom of Infinity is stated with Frege's cardinality apparatus. At a type
-$\sigma$, a *cardinality* is an entity of type $(\sigma t)t$, and:
+The Axiom of Infinity is stated with Frege's cardinality apparatus. At a tuple
+of types $\bar\sigma$, a *cardinality* is an entity of type $(\bar\sigma t)t$, and:
 
 $$
 \begin{aligned}
-\mathbf{0}_\sigma&:=\lambda X^{\sigma t}\, .\,\forall u^\sigma\, .\,\neg Xu,\\
-\operatorname{Suc}_\sigma(Z)&:=\lambda X^{\sigma t}\, .\,\exists y^\sigma\, .\,
-  Xy\land Z(\lambda u^\sigma\, .\,Xu\land u\ne y),\\
-\operatorname{FiniteCardinality}_\sigma(Z)&:=\forall W^{((\sigma t)t)t}\, .\,
-  \bigl(W\mathbf{0}_\sigma\land\forall Y\, .\,WY\to W(\operatorname{Suc}_\sigma Y)\bigr)\to WZ.
+\mathbf{0}_{\bar\sigma}&:=\lambda X^{\bar\sigma t}\, .\,\forall\bar u\, .\,\neg X\bar u,\\
+\operatorname{Suc}_{\bar\sigma}(Z)&:=\lambda X^{\bar\sigma t}\, .\,\exists\bar y\, .\,
+  X\bar y\land Z(\lambda\bar u\, .\,X\bar u\land\bar u\ne\bar y),\\
+\operatorname{FiniteCardinality}_{\bar\sigma}(Z)&:=\forall W^{((\bar\sigma t)t)t}\, .\,
+  \bigl(W\mathbf{0}_{\bar\sigma}\land\forall Y\, .\,WY\to W(\operatorname{Suc}_{\bar\sigma} Y)\bigr)\to WZ,
 \end{aligned}
 $$
 
-So $\mathbf{0}_\sigma$ is the cardinality of the empty property,
-$\operatorname{Suc}_\sigma$ adds one to a cardinality, and
-$\operatorname{FiniteCardinality}_\sigma$ collects the cardinalities reached from
-$\mathbf{0}_\sigma$ by finitely many successors, in the impredicative sense
+where $\bar u\ne\bar y$ abbreviates $\neg\bigwedge_i u_i=y_i$. Mostly $\bar\sigma$ is a single
+type $\sigma$, and then cardinalities count properties; the tuple form counts relations, as in
+[[finite-relations]].
+
+So $\mathbf{0}_{\bar\sigma}$ is the cardinality of the empty relation,
+$\operatorname{Suc}_{\bar\sigma}$ adds one to a cardinality, and
+$\operatorname{FiniteCardinality}_{\bar\sigma}$ collects the cardinalities reached from
+$\mathbf{0}_{\bar\sigma}$ by finitely many successors, in the impredicative sense
 that they fall under every property of cardinalities that holds of
-$\mathbf{0}_\sigma$ and of a successor whenever it holds of the cardinality
-succeeded. In C, $\mathbf{0}_\sigma$ and the successor of a finite cardinality are
-finite cardinalities, and a finite cardinality that holds of a property holds of every
-property coextensive with it
-{lean: Classicism.finiteCardinality_zero, Classicism.finiteCardinality_suc, Classicism.finiteCardinality_coext}.
+$\mathbf{0}_{\bar\sigma}$ and of a successor whenever it holds of the cardinality
+succeeded. In C, $\mathbf{0}_{\bar\sigma}$ and the successor of a finite cardinality are
+finite cardinalities, and a finite cardinality that holds of a relation holds of every
+relation coextensive with it
+{lean: Classicism.finiteCardinality_zero, Classicism.finiteCardinality_suc, Classicism.finiteCardinality_coext}
+(the Lean library has the case of a single type).
 Every type used here ends
 in $t$, so all of them are admitted, and no type $\sigma\sigma$ is needed;
 that is why the axiom is not put in the Dedekind form, which would ask for an
 injective non-surjective operation from $\sigma$ to $\sigma$.
+
+::: definition {#finite-relations}
+title: finite relations
+---
+A relation $X^{\bar\sigma t}$, including a property or a proposition, is *finite* if some
+finite cardinality holds of it:
+
+$$
+\operatorname{Finite}(X):=\exists Z^{(\bar\sigma t)t}\, .\,
+\operatorname{FiniteCardinality}_{\bar\sigma}(Z)\land ZX.
+$$
+
+At a single type $\sigma$, the Axiom of Infinity at $\sigma$ says that
+$\lambda x^\sigma\, .\,\top$ is not finite. For a relation, $\operatorname{Finite}(X)$ agrees
+with $\operatorname{Fin}(X)$ in [[internally-finite-rigid-power]], which counts the relation's
+tuple codes instead: the coding is a bijection, so a count of either transfers to the other, by
+induction on the count. Every proposition is finite, counted by $\mathbf 0_{()}$ or
+$\operatorname{Suc}_{()}\mathbf 0_{()}$. A finite relation need not be rigid; but a weakly rigid
+finite relation is rigid, since it equals its rigid representative
+([[internally-finite-rigid-power]]).
+:::
 
 Countable Boolean Completeness and the Necessity of Arithmetic follow
 Goodsell, *Arithmetic is Necessary*, which leaves the type $\nu$ of numbers,
@@ -239,7 +265,8 @@ type $\sigma$:
    then $X\subseteq X^\prime$.
 
 Part 1 is the second fact, and parts 2 and 3 the third, in the proof of
-[[necessary-infinity-injective-successor]].
+[[necessary-infinity-injective-successor]]. The same proofs work at a tuple of types $\bar\sigma$,
+with relations, tuples and $\bar u\ne\bar y$ in place of properties, entities and $u\ne y$.
 
 *Proof.* Throughout, a finite cardinality that holds of a property holds of every property
 coextensive with it.
@@ -257,6 +284,38 @@ coextensive with it.
    let $X^\prime y$ and $Y(X^\prime-y)$. Then $Xy$, so $Y(X-y)$ by part 2, and
    $X^\prime-y\subseteq X-y$; by the induction hypothesis $X-y\subseteq X^\prime-y$. So an instance
    of $X$ is $y$ or an instance of $X^\prime-y$, and in either case an instance of $X^\prime$. $\square$
+:::
+
+::: lemma {#finite-subrelations-and-minimal-instances}
+title: subrelations, injections and minimal instances of finite relations
+credit: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 9 December 2026
+---
+In C, at a tuple of types $\bar\sigma$:
+
+1. *Subrelations.* Every subrelation of a [[finite-relations|finite]] relation is finite.
+2. *Dedekind finiteness.* No finite relation $X$ is in bijection with a subrelation $X^\prime$ of
+   itself that omits one of its instances.
+3. *Minimal instances.* If $X$ is finite and has an instance, and $R$ is transitive and
+   antisymmetric on $X$, then some instance $\bar x$ of $X$ is $R$-minimal:
+   $\forall\bar y\, .\,X\bar y\land R\bar y\bar x\to\bar y=\bar x$.
+
+*Proof.* 1. By induction on the finite cardinality $Z$, for every $X$ with $ZX$. If
+$\mathbf 0_{\bar\sigma}X$ and $Y\subseteq X$, then $Y$ has no instances and $\mathbf 0_{\bar\sigma}Y$.
+If $\operatorname{Suc}_{\bar\sigma}(Z)$ holds of $X$, some $\bar y$ has $X\bar y$ and $Z(X-\bar y)$.
+Given $Y\subseteq X$: if $\neg Y\bar y$, then $Y\subseteq X-\bar y$, which is finite by the induction
+hypothesis; if $Y\bar y$, then $Y-\bar y\subseteq X-\bar y$ is counted by some finite cardinality $V$,
+and $\operatorname{Suc}_{\bar\sigma}(V)$ holds of $Y$ by definition.
+
+2. A finite cardinality holding of a relation holds of its image under a bijection, by induction on
+the count as in [[finite-relations]]. So the cardinality of $X$ holds of $X^\prime$, and part 4 of
+[[finite-cardinality-arithmetic]] gives $X\subseteq X^\prime$, contrary to the omitted instance.
+
+3. By induction on the finite cardinality of $X$. A relation counted by $\mathbf 0_{\bar\sigma}$
+has no instance. Let $X\bar y$ and $Z(X-\bar y)$. If $X-\bar y$ has no instance, $\bar y$ is
+minimal. Otherwise $X-\bar y$ has a minimal instance $\bar m$. If $R\bar y\bar m$, then $\bar y$ is
+minimal in $X$: an instance $\bar z\ne\bar y$ with $R\bar z\bar y$ has $R\bar z\bar m$ by
+transitivity, so $\bar z=\bar m$, and then $R\bar m\bar y$ and $R\bar y\bar m$ give $\bar m=\bar y$
+by antisymmetry, which is absurd. If not $R\bar y\bar m$, then $\bar m$ stays minimal in $X$. $\square$
 :::
 
 ::: lemma {#numbers-with-a-common-instance}

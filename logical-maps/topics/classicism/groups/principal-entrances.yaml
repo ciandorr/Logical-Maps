@@ -359,3 +359,21 @@ arguments:
   choice: uses
   writeup: principal-entrances-over-cardinal-ideals
   text: The atomless forcing changes the cardinality of the reals. Ground and extension both have real structures at scalar type.
+- id: finite-inextensible-root-relations
+  when: {return: [finite-ideal, ultrafilter]}
+  holds: [finite-inextensibility-r]
+  fails: [necessary-finite-inextensibility-r]
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr
+  date: '2026-12-07'
+  text: >-
+    Every inextensible root relation has internally finite extension, as the arguments for the
+    root's comprehension verdicts show (write-ups [[principal-entrances-with-generic-returns]],
+    "Local completeness, selection and weak rigidity", and
+    [[principal-entrances-with-an-ultrafilter-return]], "Rigid bounds and Gallin comprehension"); so
+    every inextensible relation is [[finite-relations|finite]] at the root. At a site, by contrast,
+    a relation with any internal actual extension and bottom return is inextensible, its proper
+    transports being bottom. Take an internally infinite actual extension, such as all the site's
+    propositions: the site's domains hold a relation with each internal actual extension, among them
+    a property of cardinalities true of just those that hold only of relations with finite
+    extension, which refutes every finite count of the relation there. A site is an entrance from the root, so Finite Inextensibility is
+    not necessary.

@@ -115,6 +115,9 @@ lean:
     full-action-model: Classicism.Meta.Intensional.GluedData.full {param}
     extensionally-full: Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full
       {param})
+    # cloud/l6-topic-arguments (12 December 2026)
+    codomain-intensions: 'Classicism.Meta.Intensional.Premodel.Full.codomainIntensions (Classicism.Meta.Intensional.GluedData.full {param})'
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Premodel.ExtFull.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.Premodel.Full.extFull _ (Classicism.Meta.Intensional.GluedData.full {param}))'
 
 order:
 - full-free-monoid-glued-constants

@@ -326,20 +326,184 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>ND, two-hat and 5-necessity at two symmetric paired sites</h1></header><p>At <span class="math inline">W</span>, ND-necessity and two-hat necessity coincide. Every truth is 5-necessary, and one truth fails two-hat necessity. At <span class="math inline">V</span>, every truth is two-hat necessary, and some truth fails ND-necessity. Since the two objects reach each other, Truths are 5-necessary holds necessarily at both.</p>
-<p>Use the block maps in <a href="../index.html#model/paired-individuals-two-object">Dorr’s paired-individuals model</a> and impose full target block-permutation symmetry, as in the <a href="symmetric-integer-paired-stages.html">symmetric integer-stage construction</a>. There is just one coordinate. <span class="math inline">W</span> has countably many two-element blocks. <span class="math inline">V</span> adds one singleton <span class="math inline">\{\star\}</span>. All maps that send each block into a block are arrows, with ordinary composition. The symmetries at each object are the permutations of blocks and their elements that preserve block sizes. A relational entity is an equivariant table of extensions on the outgoing arrows, pinned by finitely many source sites. Transport is precomposition. These are symmetric ideally-full domains. Take the original sites as individuals or use a singleton individual at both stages. Purely relational names can be interpreted by the top elements. The modal calculations apply to both individual conventions.</p>
-<p>Write <span class="math inline">\Box_d=\Box_{\ne}</span> and <span class="math inline">\Box_h=\hat{\hat\Box}</span>. The two guards used below are <span class="math display">\Box_d p\ \leftrightarrow\ \exists q\,(q\land\Box(\Diamond q\to p)),
- \qquad
- \Box_h p\ \leftrightarrow\ \exists q\,(q\land\Box(\Diamond_d q\to p)).</span> At an arrow <span class="math inline">h</span>, <span class="math inline">\Diamond_d q</span> says that for each target truth <span class="math inline">t</span> there is a continuation <span class="math inline">k</span> with <span class="math inline">q</span> true at <span class="math inline">kh</span> and <span class="math inline">t</span> possible after <span class="math inline">k</span>. Pins may be enlarged to unions of entire blocks, and may include <span class="math inline">\star</span> at <span class="math inline">V</span>. A true proposition is true at every target symmetry of its own object by equivariance. <a href="../index.html#background/varieties">Modal definitions and comparisons</a></p>
-<h2 id="at-the-object-with-ordinary-doublets">At the object with ordinary doublets</h2>
-<p>For every true <span class="math inline">q</span> at <span class="math inline">W</span> we construct a true <span class="math inline">r</span> there with <span class="math inline">\Box(\Diamond r\to\Diamond_d q)</span>. Take a finite block-closed pin <span class="math inline">N</span> for <span class="math inline">q</span>, and let <span class="math inline">r</span> pick out endomorphisms of <span class="math inline">W</span> injective on <span class="math inline">N</span>. It is a true equivariant scalar. If <span class="math inline">\Diamond r</span> at <span class="math inline">h:W\to B</span>, then <span class="math inline">h|_N</span> is injective. Its source blocks therefore map bijectively onto distinct ordinary doublets at <span class="math inline">B</span>.</p>
-<p>Given any true <span class="math inline">t</span> at <span class="math inline">B</span>, take a finite block-closed pin <span class="math inline">T</span>, including <span class="math inline">\star</span> if present. Choose <span class="math inline">k:B\to W</span> inverse to <span class="math inline">h</span> on <span class="math inline">h[N]</span>. Map the other ordinary blocks of <span class="math inline">T</span> bijectively onto fresh disjoint doublets outside <span class="math inline">N</span>; send the target singleton, if present, to a member of a further fresh doublet. Extend to an arrow on the remaining sites. Then <span class="math inline">kh|_N=1|_N</span>, so <span class="math inline">q</span> is true at <span class="math inline">kh</span>. There is also an arrow <span class="math inline">v:W\to B</span> with <span class="math inline">vk|_T=1|_T</span>. Use the inverse on the chosen ordinary blocks and collapse the separate doublet onto <span class="math inline">\star</span> when needed. Hence <span class="math inline">t</span> is possible after <span class="math inline">k</span>. This gives <span class="math inline">\Diamond_d q</span> at <span class="math inline">h</span> and proves the guard assertion. Applied to a witness for <span class="math inline">\Box_h p</span>, it yields <span class="math inline">\Box_d p</span>. The converse is a theorem of C.</p>
-<p>Let <span class="math inline">P</span> hold at exactly the arrows ending at <span class="math inline">W</span>. It is true at <span class="math inline">W</span>. The inclusion <span class="math inline">u:W\to V</span> has a retraction to <span class="math inline">W</span>, so it sees the true guard <span class="math inline">r</span> just used, for <strong>every</strong> finite <span class="math inline">N</span>. The doublet argument therefore gives <span class="math inline">\Diamond_d q</span> at <span class="math inline">u</span> for every true <span class="math inline">q</span> at <span class="math inline">W</span>. But <span class="math inline">P</span> is false there. This proves <span class="math inline">\neg\Box_h P</span>.</p>
-<p>To prove <span class="math inline">\Box_5P</span>, use the property <span class="math inline">Y</span> of propositions accepting everything at <span class="math inline">W</span>-targets and accepting at <span class="math inline">V</span>-targets exactly those propositions with a pin omitting <span class="math inline">\star</span>. This condition is equivariant under the target symmetries. At <span class="math inline">V</span> the proposition of endomorphisms that send <span class="math inline">\star</span> to <span class="math inline">\star</span> has no such pin: moving only <span class="math inline">\star</span> changes its truth. Thus <span class="math inline">\forall z\,Yz=P</span> as a whole proposition.</p>
-<p>For <span class="math inline">z</span> at <span class="math inline">W</span> take its finite saturated pin <span class="math inline">N</span> and the true guard <span class="math inline">r</span> above. If <span class="math inline">\Diamond r</span> at <span class="math inline">h</span>, then <span class="math inline">h</span> is injective on <span class="math inline">N</span>. Each doublet in <span class="math inline">N</span> maps to an ordinary doublet, so <span class="math inline">h[N]</span> is a pin for the transport of <span class="math inline">z</span> omitting <span class="math inline">\star</span>. Hence <span class="math inline">\Box_d(Yz)</span> and therefore <span class="math inline">\Box_5(Yz)</span> at <span class="math inline">W</span>. The general Barcan theorem for <span class="math inline">\Box_5</span> gives <span class="math inline">\Box_5\forall z\,Yz</span>, or <span class="math inline">\Box_5P</span>. This adapts the single-coordinate pin test of the <a href="../index.html#model/paired-individuals-two-object-surjective">paired model</a>.</p>
-<p>Now take any true <span class="math inline">p</span> at <span class="math inline">W</span> and use the same guard for a saturated pin of <span class="math inline">p</span>. An endomorphism seeing that guard agrees on the pin with a block permutation, since the two-element blocks there go bijectively onto distinct two-element blocks. Hence <span class="math inline">p</span> is true at that endomorphism by equivariance. At every other target <span class="math inline">P</span> is false. This gives <span class="math inline">\Box_d(P\to p)</span>, and thus <span class="math inline">\Box_5(P\to p)</span>. Normality of <span class="math inline">\Box_5</span> and <span class="math inline">\Box_5P</span> yield <span class="math inline">\Box_5p</span>.</p>
-<h2 id="at-the-object-with-a-singleton">At the object with a singleton</h2>
-<p>For a true <span class="math inline">p</span> at <span class="math inline">V</span> choose a finite block-closed pin <span class="math inline">N</span> containing <span class="math inline">\star</span>. Let <span class="math inline">q</span> pick out endomorphisms of <span class="math inline">V</span> that are injective on <span class="math inline">N</span> and fix <span class="math inline">\star</span>. It is true, pinned, and target-equivariant. If <span class="math inline">\Diamond_d q</span> at <span class="math inline">h</span>, then <span class="math inline">\Diamond q</span> there, forcing <span class="math inline">h|_N</span> to be injective. If <span class="math inline">h(\star)=b</span> in an ordinary doublet <span class="math inline">\{b,b&#39;\}</span>, use at the target the true test that the two images of <span class="math inline">b,b&#39;</span> are distinct. Any <span class="math inline">k</span> making <span class="math inline">q</span> true at <span class="math inline">kh</span> would send <span class="math inline">b</span> to <span class="math inline">\star</span>, collapsing the entire doublet. The distinctness test would then be impossible. Hence <span class="math inline">h</span> lands at <span class="math inline">V</span> and fixes <span class="math inline">\star</span>. Its restriction to <span class="math inline">N</span> extends to a block symmetry. Thus <span class="math inline">p</span> is true at <span class="math inline">h</span>, proving <span class="math inline">\Box_h p</span>. In particular every truth is 5-necessary at <span class="math inline">V</span> also.</p>
-<p>For the strict comparison let <span class="math inline">T</span> hold exactly at the arrows ending at <span class="math inline">V</span>. Given any true guard at <span class="math inline">V</span>, take an ordinary doublet outside its pin and use <span class="math inline">h:V\to W</span> that sends <span class="math inline">\star</span> to one of its sites and fixes ordinary sites. A return collapsing that doublet onto <span class="math inline">\star</span> fixes the pin in the composite, so the guard is possible at <span class="math inline">h</span>. Since <span class="math inline">T</span> is false there, <span class="math inline">\Box_d T</span> fails. Finally, the entrance <span class="math inline">V\to W</span> reaches a point where the true <span class="math inline">P</span> fails <span class="math inline">\Box_hP</span>. Hence the necessitation of Truths are two-hat necessary is false at either object.</p>
-<p>The block maps and the modal tests originate in the paired-site work of 29 October 2026. OpenAI Codex (GPT-6), prompted by Daniel Kodsi, established the one-coordinate comparison on 27 November 2026.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>ND, two-hat and 5-necessity at two symmetric paired sites</h1></header><p>At <span class="math inline">W</span>, ND-necessity and two-hat
+necessity coincide. Every truth is 5-necessary, and one truth fails
+two-hat necessity. At <span class="math inline">V</span>, every truth is
+two-hat necessary, and some truth fails ND-necessity. Since the two
+objects reach each other, Truths are 5-necessary holds necessarily at
+both.</p>
+<p>Use the block maps in <a
+href="../index.html#model/paired-individuals-two-object">Dorr’s
+paired-individuals model</a> and impose full target block-permutation
+symmetry, as in the <a
+href="symmetric-integer-paired-stages.html">symmetric integer-stage
+construction</a>. There is just one coordinate. <span
+class="math inline">W</span> has countably many two-element blocks.
+<span class="math inline">V</span> adds one singleton <span
+class="math inline">\{\star\}</span>. All maps that send each block into
+a block are arrows, with ordinary composition. The symmetries at each
+object are the permutations of blocks and their elements that preserve
+block sizes. A relational entity is an equivariant table of extensions
+on the outgoing arrows, pinned by finitely many source sites. Transport
+is precomposition. These are symmetric ideally-full domains. Take the
+original sites as individuals or use a singleton individual at both
+stages. Purely relational names can be interpreted by the top elements.
+The modal calculations apply to both individual conventions.</p>
+<p>Write <span class="math inline">\Box_d=\Box_{\ne}</span> and <span
+class="math inline">\Box_h=\hat{\hat\Box}</span>. The two guards used
+below are <span class="math display">\Box_d p\ \leftrightarrow\ \exists
+q\,(q\land\Box(\Diamond q\to p)),
+\qquad
+\Box_h p\ \leftrightarrow\ \exists q\,(q\land\Box(\Diamond_d q\to
+p)).</span> At an arrow <span class="math inline">h</span>, <span
+class="math inline">\Diamond_d q</span> says that for each target truth
+<span class="math inline">t</span> there is a continuation <span
+class="math inline">k</span> with <span class="math inline">q</span>
+true at <span class="math inline">kh</span> and <span
+class="math inline">t</span> possible after <span
+class="math inline">k</span>. Pins may be enlarged to unions of entire
+blocks, and may include <span class="math inline">\star</span> at <span
+class="math inline">V</span>. A true proposition is true at every target
+symmetry of its own object by equivariance. <a
+href="../index.html#background/varieties">Modal definitions and
+comparisons</a></p>
+<h2 id="at-the-object-with-ordinary-doublets">At the object with
+ordinary doublets</h2>
+<p>For every true <span class="math inline">q</span> at <span
+class="math inline">W</span> we construct a true <span
+class="math inline">r</span> there with <span
+class="math inline">\Box(\Diamond r\to\Diamond_d q)</span>. Take a
+finite block-closed pin <span class="math inline">N</span> for <span
+class="math inline">q</span>, and let <span class="math inline">r</span>
+pick out endomorphisms of <span class="math inline">W</span> injective
+on <span class="math inline">N</span>. It is a true equivariant scalar.
+If <span class="math inline">\Diamond r</span> at <span
+class="math inline">h:W\to B</span>, then <span
+class="math inline">h|_N</span> is injective. Its source blocks
+therefore map bijectively onto distinct ordinary doublets at <span
+class="math inline">B</span>.</p>
+<p>Given any true <span class="math inline">t</span> at <span
+class="math inline">B</span>, take a finite block-closed pin <span
+class="math inline">T</span>, including <span
+class="math inline">\star</span> if present. Choose <span
+class="math inline">k:B\to W</span> inverse to <span
+class="math inline">h</span> on <span class="math inline">h[N]</span>.
+Map the other ordinary blocks of <span class="math inline">T</span>
+bijectively onto fresh disjoint doublets outside <span
+class="math inline">N</span>; send the target singleton, if present, to
+a member of a further fresh doublet. Extend to an arrow on the remaining
+sites. Then <span class="math inline">kh|_N=1|_N</span>, so <span
+class="math inline">q</span> is true at <span
+class="math inline">kh</span>. There is also an arrow <span
+class="math inline">v:W\to B</span> with <span
+class="math inline">vk|_T=1|_T</span>. Use the inverse on the chosen
+ordinary blocks and collapse the separate doublet onto <span
+class="math inline">\star</span> when needed. Hence <span
+class="math inline">t</span> is possible after <span
+class="math inline">k</span>. This gives <span
+class="math inline">\Diamond_d q</span> at <span
+class="math inline">h</span> and proves the guard assertion. Applied to
+a witness for <span class="math inline">\Box_h p</span>, it yields <span
+class="math inline">\Box_d p</span>. The converse is a theorem of C.</p>
+<p>Let <span class="math inline">P</span> hold at exactly the arrows
+ending at <span class="math inline">W</span>. It is true at <span
+class="math inline">W</span>. The inclusion <span
+class="math inline">u:W\to V</span> has a retraction to <span
+class="math inline">W</span>, so it sees the true guard <span
+class="math inline">r</span> just used, for <strong>every</strong>
+finite <span class="math inline">N</span>. The doublet argument
+therefore gives <span class="math inline">\Diamond_d q</span> at <span
+class="math inline">u</span> for every true <span
+class="math inline">q</span> at <span class="math inline">W</span>. But
+<span class="math inline">P</span> is false there. This proves <span
+class="math inline">\neg\Box_h P</span>.</p>
+<p>To prove <span class="math inline">\Box_5P</span>, use the property
+<span class="math inline">Y</span> of propositions accepting everything
+at <span class="math inline">W</span>-targets and accepting at <span
+class="math inline">V</span>-targets exactly those propositions with a
+pin omitting <span class="math inline">\star</span>. This condition is
+equivariant under the target symmetries. At <span
+class="math inline">V</span> the proposition of endomorphisms that send
+<span class="math inline">\star</span> to <span
+class="math inline">\star</span> has no such pin: moving only <span
+class="math inline">\star</span> changes its truth. Thus <span
+class="math inline">\forall z\,Yz=P</span> as a whole proposition.</p>
+<p>For <span class="math inline">z</span> at <span
+class="math inline">W</span> take its finite saturated pin <span
+class="math inline">N</span> and the true guard <span
+class="math inline">r</span> above. If <span
+class="math inline">\Diamond r</span> at <span
+class="math inline">h</span>, then <span class="math inline">h</span> is
+injective on <span class="math inline">N</span>. Each doublet in <span
+class="math inline">N</span> maps to an ordinary doublet, so <span
+class="math inline">h[N]</span> is a pin for the transport of <span
+class="math inline">z</span> omitting <span
+class="math inline">\star</span>. Hence <span
+class="math inline">\Box_d(Yz)</span> and therefore <span
+class="math inline">\Box_5(Yz)</span> at <span
+class="math inline">W</span>. The general Barcan theorem for <span
+class="math inline">\Box_5</span> gives <span
+class="math inline">\Box_5\forall z\,Yz</span>, or <span
+class="math inline">\Box_5P</span>. This adapts the single-coordinate
+pin test of the <a
+href="../index.html#model/paired-individuals-two-object-surjective">paired
+model</a>.</p>
+<p>Now take any true <span class="math inline">p</span> at <span
+class="math inline">W</span> and use the same guard for a saturated pin
+of <span class="math inline">p</span>. An endomorphism seeing that guard
+agrees on the pin with a block permutation, since the two-element blocks
+there go bijectively onto distinct two-element blocks. Hence <span
+class="math inline">p</span> is true at that endomorphism by
+equivariance. At every other target <span class="math inline">P</span>
+is false. This gives <span class="math inline">\Box_d(P\to p)</span>,
+and thus <span class="math inline">\Box_5(P\to p)</span>. Normality of
+<span class="math inline">\Box_5</span> and <span
+class="math inline">\Box_5P</span> yield <span
+class="math inline">\Box_5p</span>.</p>
+<h2 id="at-the-object-with-a-singleton">At the object with a
+singleton</h2>
+<p>For a true <span class="math inline">p</span> at <span
+class="math inline">V</span> choose a finite block-closed pin <span
+class="math inline">N</span> containing <span
+class="math inline">\star</span>. Let <span class="math inline">q</span>
+pick out endomorphisms of <span class="math inline">V</span> that are
+injective on <span class="math inline">N</span> and fix <span
+class="math inline">\star</span>. It is true, pinned, and
+target-equivariant. If <span class="math inline">\Diamond_d q</span> at
+<span class="math inline">h</span>, then <span
+class="math inline">\Diamond q</span> there, forcing <span
+class="math inline">h|_N</span> to be injective. If <span
+class="math inline">h(\star)=b</span> in an ordinary doublet <span
+class="math inline">\{b,b&#39;\}</span>, use at the target the true test
+that the two images of <span class="math inline">b,b&#39;</span> are
+distinct. Any <span class="math inline">k</span> making <span
+class="math inline">q</span> true at <span class="math inline">kh</span>
+would send <span class="math inline">b</span> to <span
+class="math inline">\star</span>, collapsing the entire doublet. The
+distinctness test would then be impossible. Hence <span
+class="math inline">h</span> lands at <span class="math inline">V</span>
+and fixes <span class="math inline">\star</span>. Its restriction to
+<span class="math inline">N</span> extends to a block symmetry. Thus
+<span class="math inline">p</span> is true at <span
+class="math inline">h</span>, proving <span class="math inline">\Box_h
+p</span>. In particular every truth is 5-necessary at <span
+class="math inline">V</span> also.</p>
+<p>For the strict comparison let <span class="math inline">T</span> hold
+exactly at the arrows ending at <span class="math inline">V</span>.
+Given any true guard at <span class="math inline">V</span>, take an
+ordinary doublet outside its pin and use <span
+class="math inline">h:V\to W</span> that sends <span
+class="math inline">\star</span> to one of its sites and fixes ordinary
+sites. A return collapsing that doublet onto <span
+class="math inline">\star</span> fixes the pin in the composite, so the
+guard is possible at <span class="math inline">h</span>. Since <span
+class="math inline">T</span> is false there, <span
+class="math inline">\Box_d T</span> fails. Finally, the entrance <span
+class="math inline">V\to W</span> reaches a point where the true <span
+class="math inline">P</span> fails <span
+class="math inline">\Box_hP</span>. Hence the necessitation of Truths
+are two-hat necessary is false at either object.</p>
+<p>The block maps and the modal tests originate in the paired-site work
+of 29 October 2026. OpenAI Codex (GPT-6), prompted by Daniel Kodsi,
+established the one-coordinate comparison on 27 November 2026.</p>
 </body></html>

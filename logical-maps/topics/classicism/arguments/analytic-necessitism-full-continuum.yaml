@@ -21,3 +21,23 @@ revisions:
   note: >-
     Reworded for real number structures as numbers and reals with a membership relation (Background,
     Analysis), in place of complete ordered fields. The verdict is unchanged.
+withdrawn:
+  date: '2026-12-12'
+  by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, after the report of a subagent (M6)
+  reason: >-
+    Analytic Necessitism and its second-order form are schemas, one sentence for each type $\sigma$, and
+    hold only if every instance does. The argument builds a rigid real number structure at the type $\tau$ of the condition alone, so it
+    proves only that instance. The instances at other types are not settled by it, and at the base types
+    they can fail: in a one-object model the only propositions fixed by every arrow are $\bot$ and $\top$,
+    so constant intensions cannot carry a rigid continuum at type $t$, and where arrows collapse
+    individuals none is possible at type $e$ (as in the graded-maps models, whose own argument refutes the
+    instance at $e$ and so conflicted with this one). The construction is kept: it still gives the instance
+    at its type, and with it, by categoricity across types ([[real-structures-isomorphic]]), the necessity
+    of every (second-order) analytical sentence at every type, which other arguments already record.
+notes: >-
+  Pointer added 12 December 2026 by Claude Fable 5.2 (Anthropic), prompted by Cian Dorr: the symmetric
+  models this applied to are now covered at every type, where settled, by analytic-necessitism-
+  symmetric-few-fixed-entities, analytic-necessitism-invariant-codomain-intensions and analytic-
+  necessitism-recurrent-colouring; in symmetric-two-object-unpinned the instance at $t$ fails
+  (analytic-necessitism-no-real-number-structure-of-propositions). See the write-up analytic-
+  necessitism-instance-by-instance.

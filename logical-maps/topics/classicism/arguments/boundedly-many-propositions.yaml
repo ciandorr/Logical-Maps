@@ -12,3 +12,6 @@ text: >-
   instances any two of which are distinct, hence literally distinct. A closed sentence holds at an arrow
   exactly when it holds at the identity arrow of the arrow's target, so at no world does that numeral hold
   of a property, and Potential Infinity (type $t$) fails. No choice is used.
+lean:
+- fails: potential-infinity-t
+  ref: Classicism.Map.Arguments.boundedly_many_propositions.potential_infinity_t

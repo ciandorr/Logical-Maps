@@ -326,24 +326,179 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism with incomplete proposition algebra</h1></header><p>This variation gives one point satisfying Mathematical Possibilism, Functional Choice and Gallin Extensional Comprehension, at which Countable Boolean Completeness, Inextensible Comprehension, the Barcan Formula and Arithmetic Necessitism all fail. Both canonical rigid powers hold necessarily. Work in ZFC.</p>
-<h2 id="indices-and-the-admissible-ultrafilters">Indices and the admissible ultrafilters</h2>
-<p>Use the <a href="reduced-power-retraction.html">reduced-power retraction</a> with its singleton individual domain at <span class="math inline">r</span>, its two-element individual domain at <span class="math inline">s</span>, and its maps <span class="math inline">jh_i=1</span>. Split the countable entrance index set into two infinite parts <span class="math inline">A,B</span>. Use the ideal <span class="math inline">J</span> consisting of finite subsets of <span class="math inline">B</span>. At every relational type the root data are an actual extension and a sequence of target extensions modulo equality away from a set in <span class="math inline">J</span>. Thus an entire extension at any index of <span class="math inline">A</span> is observable. At each entrance take any ultrafilter disjoint from <span class="math inline">J</span>, chosen separately for every outer index as in the original model. This includes principal ultrafilters on <span class="math inline">A</span> and the free ultrafilters concentrated on <span class="math inline">B</span>.</p>
-<p>The term and identity proofs of the reduced-power model apply with this ideal. Each representative agrees on every <span class="math inline">A</span>-index and all but finitely many <span class="math inline">B</span>-indices with every other representative. Finite unions of exceptional sets still belong to <span class="math inline">J</span>, including in the abstraction calculation for entire extensions of newly bound arguments. Two nonidentical entrance components disagree on an <span class="math inline">A</span>-index or on infinitely many <span class="math inline">B</span>-indices. Choose its principal ultrafilter in the former case or a free ultrafilter containing the discrepancy in the latter. The Fubini construction at arbitrary outer indices then separates whole entities. The deterministic return still projects onto the entire old coordinate, and Łoś computes formulas at each stage from the indicated base kind.</p>
-<h2 id="the-ordinal-bound-and-the-missing-join">The ordinal bound and the missing join</h2>
-<p>At <span class="math inline">r</span> the proposition algebra is <span class="math display">\mathbf 2\times\mathcal P(A)\times(\mathcal P(B)/\mathrm{Fin}).</span> To bound the actual inexact ordinal carrier, use the <a href="countably-many-sections.html">finite extension-table argument</a> at <span class="math inline">\rho=(eet)(et)t</span>. Let <span class="math inline">Z</span> consist of the entities whose actual extension is an extensional table on the input individual order and field and whose entrance sequence agrees modulo <span class="math inline">J</span> with a single fixed extensional table on the two target individuals. There are finitely many possibilities for the two tables, so finitely many such <em>whole entities</em>. Both base kinds admit every current subset. Ordinal zero and successor preserve these table conditions, since well-orderhood and its restriction to the predecessor segment depend only on the actual individual extensions. If a rigid family of ordinals has actual extension contained in <span class="math inline">Z</span>, persistence and weak inextensibility identify it with the finite disjunction of the haecceities of its current members. Its extensions at the entrances are therefore the images of this same finite list except on a single <span class="math inline">J</span>-small set. Each listed ordinal likewise has its fixed target table except on a <span class="math inline">J</span>-small set. On all remaining indices the limit tests well-orderhood and the conjunction of those same tables on the current order and field. This proves closure of <span class="math inline">Z</span> under rigid limits and finiteness of the actual ordinal benchmark.</p>
-<p>All current subsets and coding graphs are available. Every infinite current carrier contains a countably infinite subset larger than this benchmark, power-closed because each of its strictly smaller subsets has finite size and finite power. Thus every revised-small Boolean algebra is finite. For an algebra with <span class="math inline">k</span> atoms choose <span class="math inline">k</span> points of <span class="math inline">A</span>; the principal interval below that finite set in the middle factor is isomorphic to the algebra. Mathematical Possibilism follows at all carrier types.</p>
-<p>Partition <span class="math inline">B</span> into countably many infinite blocks. Their classes in the last factor have no join, since one can remove a point in each block from any upper bound while leaving it an upper bound. By full actual extensions there is a property selecting these propositions and an injection into the standard Frege numerals counted at <span class="math inline">t</span>. Countable Boolean Completeness and Boolean Completeness at <span class="math inline">t</span> both fail. The same factor supplies a nonzero proposition with no atom below it.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Mathematical Possibilism with incomplete proposition algebra</h1></header><p>This variation gives one point satisfying Mathematical Possibilism,
+Functional Choice and Gallin Extensional Comprehension, at which
+Countable Boolean Completeness, Inextensible Comprehension, the Barcan
+Formula and Arithmetic Necessitism all fail. Both canonical rigid powers
+hold necessarily. Work in ZFC.</p>
+<h2 id="indices-and-the-admissible-ultrafilters">Indices and the
+admissible ultrafilters</h2>
+<p>Use the <a href="reduced-power-retraction.html">reduced-power
+retraction</a> with its singleton individual domain at <span
+class="math inline">r</span>, its two-element individual domain at <span
+class="math inline">s</span>, and its maps <span
+class="math inline">jh_i=1</span>. Split the countable entrance index
+set into two infinite parts <span class="math inline">A,B</span>. Use
+the ideal <span class="math inline">J</span> consisting of finite
+subsets of <span class="math inline">B</span>. At every relational type
+the root data are an actual extension and a sequence of target
+extensions modulo equality away from a set in <span
+class="math inline">J</span>. Thus an entire extension at any index of
+<span class="math inline">A</span> is observable. At each entrance take
+any ultrafilter disjoint from <span class="math inline">J</span>, chosen
+separately for every outer index as in the original model. This includes
+principal ultrafilters on <span class="math inline">A</span> and the
+free ultrafilters concentrated on <span
+class="math inline">B</span>.</p>
+<p>The term and identity proofs of the reduced-power model apply with
+this ideal. Each representative agrees on every <span
+class="math inline">A</span>-index and all but finitely many <span
+class="math inline">B</span>-indices with every other representative.
+Finite unions of exceptional sets still belong to <span
+class="math inline">J</span>, including in the abstraction calculation
+for entire extensions of newly bound arguments. Two nonidentical
+entrance components disagree on an <span
+class="math inline">A</span>-index or on infinitely many <span
+class="math inline">B</span>-indices. Choose its principal ultrafilter
+in the former case or a free ultrafilter containing the discrepancy in
+the latter. The Fubini construction at arbitrary outer indices then
+separates whole entities. The deterministic return still projects onto
+the entire old coordinate, and Łoś computes formulas at each stage from
+the indicated base kind.</p>
+<h2 id="the-ordinal-bound-and-the-missing-join">The ordinal bound and
+the missing join</h2>
+<p>At <span class="math inline">r</span> the proposition algebra is
+<span class="math display">\mathbf 2\times\mathcal P(A)\times(\mathcal
+P(B)/\mathrm{Fin}).</span> To bound the actual inexact ordinal carrier,
+use the <a href="countably-many-sections.html">finite extension-table
+argument</a> at <span class="math inline">\rho=(eet)(et)t</span>. Let
+<span class="math inline">Z</span> consist of the entities whose actual
+extension is an extensional table on the input individual order and
+field and whose entrance sequence agrees modulo <span
+class="math inline">J</span> with a single fixed extensional table on
+the two target individuals. There are finitely many possibilities for
+the two tables, so finitely many such <em>whole entities</em>. Both base
+kinds admit every current subset. Ordinal zero and successor preserve
+these table conditions, since well-orderhood and its restriction to the
+predecessor segment depend only on the actual individual extensions. If
+a rigid family of ordinals has actual extension contained in <span
+class="math inline">Z</span>, persistence and weak inextensibility
+identify it with the finite disjunction of the haecceities of its
+current members. Its extensions at the entrances are therefore the
+images of this same finite list except on a single <span
+class="math inline">J</span>-small set. Each listed ordinal likewise has
+its fixed target table except on a <span
+class="math inline">J</span>-small set. On all remaining indices the
+limit tests well-orderhood and the conjunction of those same tables on
+the current order and field. This proves closure of <span
+class="math inline">Z</span> under rigid limits and finiteness of the
+actual ordinal benchmark.</p>
+<p>All current subsets and coding graphs are available. Every infinite
+current carrier contains a countably infinite subset larger than this
+benchmark, power-closed because each of its strictly smaller subsets has
+finite size and finite power. Thus every revised-small Boolean algebra
+is finite. For an algebra with <span class="math inline">k</span> atoms
+choose <span class="math inline">k</span> points of <span
+class="math inline">A</span>; the principal interval below that finite
+set in the middle factor is isomorphic to the algebra. Mathematical
+Possibilism follows at all carrier types.</p>
+<p>Partition <span class="math inline">B</span> into countably many
+infinite blocks. Their classes in the last factor have no join, since
+one can remove a point in each block from any upper bound while leaving
+it an upper bound. By full actual extensions there is a property
+selecting these propositions and an injection into the standard Frege
+numerals counted at <span class="math inline">t</span>. Countable
+Boolean Completeness and Boolean Completeness at <span
+class="math inline">t</span> both fail. The same factor supplies a
+nonzero proposition with no atom below it.</p>
 <h2 id="choice-rigidity-and-infinity">Choice, rigidity and infinity</h2>
-<p>Every selected output at the root may still be spliced on the input slices <span class="math inline">h_ix</span>, so Functional Choice holds. For Gallin Extensional Comprehension realize an actual extension <span class="math inline">R</span> with constant extension at the entrance <span class="math inline">j^{-1}[R]</span>. At an <span class="math inline">r</span>-to-<span class="math inline">s</span> step the membership of every transported tuple is unchanged by <span class="math inline">jh_i=1</span>; at an <span class="math inline">s</span>-to-<span class="math inline">r</span> step membership agrees by the definition of the extension at the entrance. The same equality transfers through arbitrary outer indices by Łoś. Both the relation and its complement are persistent. As before the tester containing just the <span class="math inline">h_i</span>-images in the extensions at the entrances refutes Barcan at every input type.</p>
-<p>The <a href="reduced-power-retraction.html">finite bounds and return classification</a> remain valid. An infinite weakly rigid root relation puts each old member in its extension at the entrance almost everywhere, in particular cofinitely on <span class="math inline">B</span>. The diagonal tester from that subfamily excludes a sequence of distinct old tuples transported to <span class="math inline">B</span>-indices; give it full extensions on <span class="math inline">A</span>. Every old member still passes necessarily but a free ultrafilter concentrated on <span class="math inline">B</span> witnesses the violation. For a fully inextensible relation, the return requires the whole extension at the root to be covered by the projection of its entrance on cofinitely many <span class="math inline">B</span>-indices. The same diagonal deleting a single lift of each of a list of distinct members works entirely on <span class="math inline">B</span>. Precisely finite root extensions have inextensible coextensions; thus Inextensible Comprehension fails. Weakly Inextensible Comprehension holds necessarily via an actual extension with bottom entrance or return coordinate.</p>
-<p>At <span class="math inline">s</span>, weakly rigid relations still have a rigid return coordinate whose finite actual extension is exactly the projection of their actual extension at <span class="math inline">s</span>. The lift of a return tester uses full actual extension and is unaffected by <span class="math inline">J</span>. Every weakly rigid subrelation of a later image of that finite return relation lifts by choosing the corresponding return members and their preimages in the actual extension at <span class="math inline">s</span>. This gives Tame Rigidity and both canonical powers at both bases and hence necessarily, as in the original classification.</p>
-<p>Both base proposition carriers are infinite and contain enough entities for a real number structure. The current Frege numbers consist of exactly the standard numeral denotations, by the full current predicate extensions. Thus the Peano guard at <span class="math inline">t</span> holds throughout, but its actual infinite number extension cannot be weakly rigid. Also every actual real number structure has an infinite number extension, and an actual real structure at <span class="math inline">t</span> is realized by full actual extensions. Arithmetic Necessitism and both Analytic Necessitisms fail. In contrast the guarded sentence-level arithmetic and second-order analytical theories are fixed at both base kinds and at their Łoś stages.</p>
-<p>The current-only true propositional atom remains strong at both base kinds. The self-atoms and two-hat necessity proofs in the original model apply with the enlarged class of entrance ultrafilters: any nonzero entrance support can be observed at some admissible entrance, where both that current component and the return component are nonzero. At odd stages a true current-only atom becomes impossible under the mandatory return, whereas any original truth holds at every even diagonal return. Thus necessarily every self-atom is strong at every relational type, and necessarily all truths are two-hat necessary. There are now further propositional atoms. A singleton at an <span class="math inline">A</span>-index is an atom; at its principal entrance it is true and has nonzero return component, so it is not an atom there. This refutes Atoms-are-Self-atoms at <span class="math inline">t</span>.</p>
-<p>For the one-proposition signature choose a root denotation outside the countably many pure term denotations and transport it along the histories. For modal well-ordering select a well-order of each sort at each of <span class="math inline">r,s</span> and use the same target well-order at all entrance indices. All later stages satisfy the well-order sentence by Łoś. Individual domains always have size one or two.</p>
-<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed the mixed model on 26 November 2026. Two additional GPT-6 research agents independently reviewed the quotient construction, ordinal bound and incompleteness arguments.</p>
+<p>Every selected output at the root may still be spliced on the input
+slices <span class="math inline">h_ix</span>, so Functional Choice
+holds. For Gallin Extensional Comprehension realize an actual extension
+<span class="math inline">R</span> with constant extension at the
+entrance <span class="math inline">j^{-1}[R]</span>. At an <span
+class="math inline">r</span>-to-<span class="math inline">s</span> step
+the membership of every transported tuple is unchanged by <span
+class="math inline">jh_i=1</span>; at an <span
+class="math inline">s</span>-to-<span class="math inline">r</span> step
+membership agrees by the definition of the extension at the entrance.
+The same equality transfers through arbitrary outer indices by Łoś. Both
+the relation and its complement are persistent. As before the tester
+containing just the <span class="math inline">h_i</span>-images in the
+extensions at the entrances refutes Barcan at every input type.</p>
+<p>The <a href="reduced-power-retraction.html">finite bounds and return
+classification</a> remain valid. An infinite weakly rigid root relation
+puts each old member in its extension at the entrance almost everywhere,
+in particular cofinitely on <span class="math inline">B</span>. The
+diagonal tester from that subfamily excludes a sequence of distinct old
+tuples transported to <span class="math inline">B</span>-indices; give
+it full extensions on <span class="math inline">A</span>. Every old
+member still passes necessarily but a free ultrafilter concentrated on
+<span class="math inline">B</span> witnesses the violation. For a fully
+inextensible relation, the return requires the whole extension at the
+root to be covered by the projection of its entrance on cofinitely many
+<span class="math inline">B</span>-indices. The same diagonal deleting a
+single lift of each of a list of distinct members works entirely on
+<span class="math inline">B</span>. Precisely finite root extensions
+have inextensible coextensions; thus Inextensible Comprehension fails.
+Weakly Inextensible Comprehension holds necessarily via an actual
+extension with bottom entrance or return coordinate.</p>
+<p>At <span class="math inline">s</span>, weakly rigid relations still
+have a rigid return coordinate whose finite actual extension is exactly
+the projection of their actual extension at <span
+class="math inline">s</span>. The lift of a return tester uses full
+actual extension and is unaffected by <span
+class="math inline">J</span>. Every weakly rigid subrelation of a later
+image of that finite return relation lifts by choosing the corresponding
+return members and their preimages in the actual extension at <span
+class="math inline">s</span>. This gives Tame Rigidity and both
+canonical powers at both bases and hence necessarily, as in the original
+classification.</p>
+<p>Both base proposition carriers are infinite and contain enough
+entities for a real number structure. The current Frege numbers consist
+of exactly the standard numeral denotations, by the full current
+predicate extensions. Thus the Peano guard at <span
+class="math inline">t</span> holds throughout, but its actual infinite
+number extension cannot be weakly rigid. Also every actual real number
+structure has an infinite number extension, and an actual real structure
+at <span class="math inline">t</span> is realized by full actual
+extensions. Arithmetic Necessitism and both Analytic Necessitisms fail.
+In contrast the guarded sentence-level arithmetic and second-order
+analytical theories are fixed at both base kinds and at their Łoś
+stages.</p>
+<p>The current-only true propositional atom remains strong at both base
+kinds. The self-atoms and two-hat necessity proofs in the original model
+apply with the enlarged class of entrance ultrafilters: any nonzero
+entrance support can be observed at some admissible entrance, where both
+that current component and the return component are nonzero. At odd
+stages a true current-only atom becomes impossible under the mandatory
+return, whereas any original truth holds at every even diagonal return.
+Thus necessarily every self-atom is strong at every relational type, and
+necessarily all truths are two-hat necessary. There are now further
+propositional atoms. A singleton at an <span
+class="math inline">A</span>-index is an atom; at its principal entrance
+it is true and has nonzero return component, so it is not an atom there.
+This refutes Atoms-are-Self-atoms at <span
+class="math inline">t</span>.</p>
+<p>For the one-proposition signature choose a root denotation outside
+the countably many pure term denotations and transport it along the
+histories. For modal well-ordering select a well-order of each sort at
+each of <span class="math inline">r,s</span> and use the same target
+well-order at all entrance indices. All later stages satisfy the
+well-order sentence by Łoś. Individual domains always have size one or
+two.</p>
+<p>OpenAI Codex (GPT-6), prompted by Daniel Kodsi, developed the mixed
+model on 26 November 2026. Two additional GPT-6 research agents
+independently reviewed the quotient construction, ordinal bound and
+incompleteness arguments.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §§3.4–3.5, pp. 55–61, typed action semantics</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+§§3.4–3.5, pp. 55–61, typed action semantics</li>
 </ul>
 </body></html>

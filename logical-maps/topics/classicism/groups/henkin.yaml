@@ -123,6 +123,8 @@ lean:
   settings: {metatheory: zfc}
   meets:
     extensionally-full: Classicism.Meta.Intensional.Henkin.extFull {param}
+    # cloud/l6-topic-arguments (12 December 2026)
+    finite-extension-properties-everywhere: 'Classicism.Meta.Intensional.Henkin.finiteExtensionPropertiesEverywhere {param}'
 
 conditions:
 - id: several-individuals

@@ -326,16 +326,158 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>The types and modal scopes of three atom principles</h1></header><p>Two covers have Strong Atomicity at every type at the designated root. In the first, scalar atoms stay strong everywhere but an accessible individual-property atom fails selfhood. In the second, every atom at every type is necessarily a self-atom, but an accessible scalar atom fails to be strong.</p>
-<p>Both use the <a href="sequence-cover-of-periodic-integer-entrance.html">sequence cover of a periodic entrance</a>. Given an old object <span class="math inline">u</span>, its sink <span class="math inline">t</span>, and a specified arrow <span class="math inline">k:u\to t</span>, freely adjoin a root <span class="math inline">r</span> with an arrow <span class="math inline">a:r\to u</span> and countably many independent arrows <span class="math inline">b_n:r\to t</span>. Include all postcomposites. A root relation consists of an arbitrary actual extension <span class="math inline">R</span>, an old whole entity <span class="math inline">X</span> at <span class="math inline">u</span>, and whole entities <span class="math inline">Y_n</span> at <span class="math inline">t</span>, with <span class="math inline">Y_n=kX</span> except at finitely many indices. Individuals have the same old-coordinate and sequence specification. Each entrance projects to its corresponding entity. For a finite tuple of parameters the exceptional sets have finite union, so the old lambda abstractions at <span class="math inline">b_n</span> and <span class="math inline">ka</span> agree as whole entities off one finite set, uniformly on all newly bound arguments. This and arbitrary actual extensions verify the root term clauses. Entailment is inclusion in every displayed coordinate. Use the fixed individual and top relations for the names.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>The types and modal scopes of three atom principles</h1></header><p>Two covers have Strong Atomicity at every type at the designated
+root. In the first, scalar atoms stay strong everywhere but an
+accessible individual-property atom fails selfhood. In the second, every
+atom at every type is necessarily a self-atom, but an accessible scalar
+atom fails to be strong.</p>
+<p>Both use the <a
+href="sequence-cover-of-periodic-integer-entrance.html">sequence cover
+of a periodic entrance</a>. Given an old object <span
+class="math inline">u</span>, its sink <span
+class="math inline">t</span>, and a specified arrow <span
+class="math inline">k:u\to t</span>, freely adjoin a root <span
+class="math inline">r</span> with an arrow <span
+class="math inline">a:r\to u</span> and countably many independent
+arrows <span class="math inline">b_n:r\to t</span>. Include all
+postcomposites. A root relation consists of an arbitrary actual
+extension <span class="math inline">R</span>, an old whole entity <span
+class="math inline">X</span> at <span class="math inline">u</span>, and
+whole entities <span class="math inline">Y_n</span> at <span
+class="math inline">t</span>, with <span
+class="math inline">Y_n=kX</span> except at finitely many indices.
+Individuals have the same old-coordinate and sequence specification.
+Each entrance projects to its corresponding entity. For a finite tuple
+of parameters the exceptional sets have finite union, so the old lambda
+abstractions at <span class="math inline">b_n</span> and <span
+class="math inline">ka</span> agree as whole entities off one finite
+set, uniformly on all newly bound arguments. This and arbitrary actual
+extensions verify the root term clauses. Entailment is inclusion in
+every displayed coordinate. Use the fixed individual and top relations
+for the names.</p>
 <h2 id="the-sink-pair">The sink pair</h2>
-<p>At <span class="math inline">t</span> take the functionally full type hierarchy on <span class="math inline">\{*,0,1\}</span>. Its two automorphisms are the identity and the swap of <span class="math inline">0,1</span> fixing <span class="math inline">*</span>. They act on the higher types by direct image. The only other old object <span class="math inline">u</span> has one individual and one arrow <span class="math inline">h:u\to t</span>, with <span class="math inline">\pi h=h</span> for the sink swap. A relation at <span class="math inline">u</span> consists of an arbitrary actual extension and an invariant extension at the sink. The sink abstract on the transported parameters is invariant, since every transported parameter is fixed by <span class="math inline">\pi</span> and <span class="math inline">\pi</span> preserves application and quantification. Thus these are action-model domains. Use <span class="math inline">k=h</span> in the cover.</p>
-<p>At <span class="math inline">u</span> the individual property with empty actual extension and extension at the sink <span class="math inline">\{0,1\}</span> is an atom. Its two sink members form a single orbit, so an admitted subproperty has both or neither. At <span class="math inline">h</span> it is instantiated and split by the sink singleton <span class="math inline">\{0\}</span>. Thus an accessible atom fails selfhood. Nevertheless the scalar algebra at <span class="math inline">u</span> consists of two independent bits. Each of its atoms transports to bottom or the sole sink atom, so every scalar atom is strong. At the sink, every relational algebra is a powerset. At <span class="math inline">u</span> each is a powerset of the current tuples and sink tuple orbits, giving Atomicity at every type.</p>
-<p>For density of strong atoms at <span class="math inline">r</span>, use a singleton actual extension with bottom elsewhere, a singleton current <span class="math inline">u</span>-tuple with sink bottom and every <span class="math inline">b_n</span> bottom, or a singleton confined to a single <span class="math inline">b_n</span>-coordinate. The first two kinds disappear outside their indicated current observations. The third yields a singleton under both sink automorphisms. Each is strong. Any nonempty limit extension at <span class="math inline">h</span> appears at cofinitely many <span class="math inline">b_n</span>, so these cases exhaust the possible nonzero bounds. This proves local Strong Atomicity at every type, necessary Atomicity at every type, and necessary Strong Atomicity at propositional type.</p>
-<p>Every entity at <span class="math inline">u</span> lifts along <span class="math inline">a</span> and every sink entity along each <span class="math inline">b_n</span>. At <span class="math inline">ha</span> any possible witness for a given predicate therefore lifts along a <span class="math inline">b_n</span> outside the finite exception set of that predicate. This proves local Barcan at every type. It holds for scalars at both old points. The tester at <span class="math inline">u</span> that accepts all current individual properties and exactly the swap-invariant ones at <span class="math inline">t</span> shows that relational Barcan fails there.</p>
-<h2 id="the-fork-with-a-merged-composite">The fork with a merged composite</h2>
-<p>Use the <a href="full-three-object-fork.html">October three-object fork</a>, with old objects <span class="math inline">u,s,t</span>, an arrow <span class="math inline">d:u\to s</span>, and two arrows <span class="math inline">p,q:s\to t</span> with <span class="math inline">pd=qd=k</span>. All three old individual domains are singletons and the old relation domains contain all profiles. An atom over any old object is a single tuple at a single outgoing arrow <span class="math inline">l</span>. It is instantiated only at <span class="math inline">l</span>. Its transport at <span class="math inline">l</span> is the current-only singleton, since <span class="math inline">ml=l</span> forces <span class="math inline">m</span> to be an identity. Hence all old atoms at every type are self-atoms. The scalar atom at <span class="math inline">u</span> whose sole true address is <span class="math inline">k</span> transports along <span class="math inline">d</span> to the two-address scalar <span class="math inline">\{p,q\}</span>. It therefore fails to be strong.</p>
-<p>Again root current singletons and isolated <span class="math inline">b_n</span> singletons are strong atoms. A singleton in the old <span class="math inline">X</span>-profile confined to <span class="math inline">1_u</span> or <span class="math inline">d</span> has bottom <span class="math inline">k</span>-projection and can be taken with all <span class="math inline">Y_n</span> bottom. Such an entity is strong. At <span class="math inline">a</span> it is the same one-tuple old atom; at <span class="math inline">da</span> the second kind becomes a current-only singleton; all remaining proper observations are bottom. A nonempty extension at <span class="math inline">k</span> repeats at cofinitely many isolated <span class="math inline">b_n</span>. This proves local Strong Atomicity at all types, and gives necessary Self-Atomicity and necessary selfhood of all atoms, while necessary strength fails even for scalar atoms.</p>
-<p>In this version propositional Barcan fails even at <span class="math inline">r</span>. At <span class="math inline">u</span>, any scalar transported along <span class="math inline">d</span> has equal bits at <span class="math inline">p</span> and <span class="math inline">q</span>. Take a root tester on scalars with full extension at the root and full <span class="math inline">b_n</span> extensions. Give its <span class="math inline">u</span> component full extensions at <span class="math inline">1_u</span> and <span class="math inline">k</span>, and at <span class="math inline">d</span> exactly the <span class="math inline">s</span> scalars with equal <span class="math inline">p,q</span> bits. This is an admitted old profile, with full <span class="math inline">k</span>-projection as required. Every root scalar passes it necessarily. At <span class="math inline">da</span> a scalar true at <span class="math inline">p</span> and false at <span class="math inline">q</span> fails it.</p>
-<p>There is also a version with local all-type Barcan. Add independent entrances <span class="math inline">c_n:r\to s</span> and an extra sequence of whole <span class="math inline">s</span> entities eventually equal to <span class="math inline">dX</span>. Term verification uses the additional finite exception set for each parameter. Every <span class="math inline">s</span> atom is strong since it is a singleton at <span class="math inline">1_s,p</span> or <span class="math inline">q</span> and the latter two end at the sink. Such an atom can be placed by itself in one <span class="math inline">c_n</span> coordinate. In the earlier density argument a nonempty extension at <span class="math inline">d</span> now occurs at cofinitely many isolated <span class="math inline">c_n</span> entrances, and all the other cases are unchanged. Each entity at <span class="math inline">u,s,t</span> lifts at <span class="math inline">a,c_n,b_n</span> respectively. On <span class="math inline">da</span> and <span class="math inline">ka</span> transfer a given tester to one of the respective isolated entrances where it agrees. At <span class="math inline">pc_n</span> and <span class="math inline">qc_n</span>, any sink entity lifts by first prescribing its extension at <span class="math inline">p</span> or <span class="math inline">q</span> in the full <span class="math inline">s</span>-profile and then lifting that profile at <span class="math inline">c_n</span>. This proves local Barcan at every type. Necessary propositional Barcan still fails at the old <span class="math inline">u</span> by the equal-bit tester.</p>
+<p>At <span class="math inline">t</span> take the functionally full type
+hierarchy on <span class="math inline">\{*,0,1\}</span>. Its two
+automorphisms are the identity and the swap of <span
+class="math inline">0,1</span> fixing <span
+class="math inline">*</span>. They act on the higher types by direct
+image. The only other old object <span class="math inline">u</span> has
+one individual and one arrow <span class="math inline">h:u\to t</span>,
+with <span class="math inline">\pi h=h</span> for the sink swap. A
+relation at <span class="math inline">u</span> consists of an arbitrary
+actual extension and an invariant extension at the sink. The sink
+abstract on the transported parameters is invariant, since every
+transported parameter is fixed by <span class="math inline">\pi</span>
+and <span class="math inline">\pi</span> preserves application and
+quantification. Thus these are action-model domains. Use <span
+class="math inline">k=h</span> in the cover.</p>
+<p>At <span class="math inline">u</span> the individual property with
+empty actual extension and extension at the sink <span
+class="math inline">\{0,1\}</span> is an atom. Its two sink members form
+a single orbit, so an admitted subproperty has both or neither. At <span
+class="math inline">h</span> it is instantiated and split by the sink
+singleton <span class="math inline">\{0\}</span>. Thus an accessible
+atom fails selfhood. Nevertheless the scalar algebra at <span
+class="math inline">u</span> consists of two independent bits. Each of
+its atoms transports to bottom or the sole sink atom, so every scalar
+atom is strong. At the sink, every relational algebra is a powerset. At
+<span class="math inline">u</span> each is a powerset of the current
+tuples and sink tuple orbits, giving Atomicity at every type.</p>
+<p>For density of strong atoms at <span class="math inline">r</span>,
+use a singleton actual extension with bottom elsewhere, a singleton
+current <span class="math inline">u</span>-tuple with sink bottom and
+every <span class="math inline">b_n</span> bottom, or a singleton
+confined to a single <span class="math inline">b_n</span>-coordinate.
+The first two kinds disappear outside their indicated current
+observations. The third yields a singleton under both sink
+automorphisms. Each is strong. Any nonempty limit extension at <span
+class="math inline">h</span> appears at cofinitely many <span
+class="math inline">b_n</span>, so these cases exhaust the possible
+nonzero bounds. This proves local Strong Atomicity at every type,
+necessary Atomicity at every type, and necessary Strong Atomicity at
+propositional type.</p>
+<p>Every entity at <span class="math inline">u</span> lifts along <span
+class="math inline">a</span> and every sink entity along each <span
+class="math inline">b_n</span>. At <span class="math inline">ha</span>
+any possible witness for a given predicate therefore lifts along a <span
+class="math inline">b_n</span> outside the finite exception set of that
+predicate. This proves local Barcan at every type. It holds for scalars
+at both old points. The tester at <span class="math inline">u</span>
+that accepts all current individual properties and exactly the
+swap-invariant ones at <span class="math inline">t</span> shows that
+relational Barcan fails there.</p>
+<h2 id="the-fork-with-a-merged-composite">The fork with a merged
+composite</h2>
+<p>Use the <a href="full-three-object-fork.html">October three-object
+fork</a>, with old objects <span class="math inline">u,s,t</span>, an
+arrow <span class="math inline">d:u\to s</span>, and two arrows <span
+class="math inline">p,q:s\to t</span> with <span
+class="math inline">pd=qd=k</span>. All three old individual domains are
+singletons and the old relation domains contain all profiles. An atom
+over any old object is a single tuple at a single outgoing arrow <span
+class="math inline">l</span>. It is instantiated only at <span
+class="math inline">l</span>. Its transport at <span
+class="math inline">l</span> is the current-only singleton, since <span
+class="math inline">ml=l</span> forces <span
+class="math inline">m</span> to be an identity. Hence all old atoms at
+every type are self-atoms. The scalar atom at <span
+class="math inline">u</span> whose sole true address is <span
+class="math inline">k</span> transports along <span
+class="math inline">d</span> to the two-address scalar <span
+class="math inline">\{p,q\}</span>. It therefore fails to be strong.</p>
+<p>Again root current singletons and isolated <span
+class="math inline">b_n</span> singletons are strong atoms. A singleton
+in the old <span class="math inline">X</span>-profile confined to <span
+class="math inline">1_u</span> or <span class="math inline">d</span> has
+bottom <span class="math inline">k</span>-projection and can be taken
+with all <span class="math inline">Y_n</span> bottom. Such an entity is
+strong. At <span class="math inline">a</span> it is the same one-tuple
+old atom; at <span class="math inline">da</span> the second kind becomes
+a current-only singleton; all remaining proper observations are bottom.
+A nonempty extension at <span class="math inline">k</span> repeats at
+cofinitely many isolated <span class="math inline">b_n</span>. This
+proves local Strong Atomicity at all types, and gives necessary
+Self-Atomicity and necessary selfhood of all atoms, while necessary
+strength fails even for scalar atoms.</p>
+<p>In this version propositional Barcan fails even at <span
+class="math inline">r</span>. At <span class="math inline">u</span>, any
+scalar transported along <span class="math inline">d</span> has equal
+bits at <span class="math inline">p</span> and <span
+class="math inline">q</span>. Take a root tester on scalars with full
+extension at the root and full <span class="math inline">b_n</span>
+extensions. Give its <span class="math inline">u</span> component full
+extensions at <span class="math inline">1_u</span> and <span
+class="math inline">k</span>, and at <span class="math inline">d</span>
+exactly the <span class="math inline">s</span> scalars with equal <span
+class="math inline">p,q</span> bits. This is an admitted old profile,
+with full <span class="math inline">k</span>-projection as required.
+Every root scalar passes it necessarily. At <span
+class="math inline">da</span> a scalar true at <span
+class="math inline">p</span> and false at <span
+class="math inline">q</span> fails it.</p>
+<p>There is also a version with local all-type Barcan. Add independent
+entrances <span class="math inline">c_n:r\to s</span> and an extra
+sequence of whole <span class="math inline">s</span> entities eventually
+equal to <span class="math inline">dX</span>. Term verification uses the
+additional finite exception set for each parameter. Every <span
+class="math inline">s</span> atom is strong since it is a singleton at
+<span class="math inline">1_s,p</span> or <span
+class="math inline">q</span> and the latter two end at the sink. Such an
+atom can be placed by itself in one <span class="math inline">c_n</span>
+coordinate. In the earlier density argument a nonempty extension at
+<span class="math inline">d</span> now occurs at cofinitely many
+isolated <span class="math inline">c_n</span> entrances, and all the
+other cases are unchanged. Each entity at <span
+class="math inline">u,s,t</span> lifts at <span
+class="math inline">a,c_n,b_n</span> respectively. On <span
+class="math inline">da</span> and <span class="math inline">ka</span>
+transfer a given tester to one of the respective isolated entrances
+where it agrees. At <span class="math inline">pc_n</span> and <span
+class="math inline">qc_n</span>, any sink entity lifts by first
+prescribing its extension at <span class="math inline">p</span> or <span
+class="math inline">q</span> in the full <span
+class="math inline">s</span>-profile and then lifting that profile at
+<span class="math inline">c_n</span>. This proves local Barcan at every
+type. Necessary propositional Barcan still fails at the old <span
+class="math inline">u</span> by the equal-bit tester.</p>
 </body></html>

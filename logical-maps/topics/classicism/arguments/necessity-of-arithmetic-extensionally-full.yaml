@@ -29,3 +29,7 @@ revisions:
     type $e$ are pairwise distinct at each. The cases are now divided by whether the numerals are pairwise
     distinct at $v$, and the condition is no longer required: where they coincide $I^*_\sigma$ fails, and
     with it $I_\sigma$, which is Potential Infinity at $\sigma$.
+# Proved in Lean (Classicism/MapR1Arguments.lean), for every intensional action model meeting the conditions.
+lean:
+- holds: necessity-of-arithmetic
+  ref: Classicism.Map.Arguments.necessity_of_arithmetic_extensionally_full.necessity_of_arithmetic

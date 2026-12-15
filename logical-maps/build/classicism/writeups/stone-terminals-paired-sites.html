@@ -326,41 +326,363 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Paired sites with signature Possibility+ and Mathematical Possibilism</h1></header><p>At the same point of a model of C, signature Possibility+ and revised Mathematical Possibilism hold, a 5-necessity fails to be two-hat necessary, and a two-hat necessity fails to be distinctness-preservingly necessary. The construction attaches absorbing exits to two independent copies of <a href="paired-individuals-two-object.html">Dorr’s paired-site construction</a>. The pairing acts on sites used to support profiles. The object-language individuals can therefore be held fixed on the core and transported identically into a signature-Maximalist model. We work in ZFC.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Paired sites with signature Possibility+ and Mathematical Possibilism</h1></header><p>At the same point of a model of C, signature Possibility+ and revised
+Mathematical Possibilism hold, a 5-necessity fails to be two-hat
+necessary, and a two-hat necessity fails to be distinctness-preservingly
+necessary. The construction attaches absorbing exits to two independent
+copies of <a href="paired-individuals-two-object.html">Dorr’s
+paired-site construction</a>. The pairing acts on sites used to support
+profiles. The object-language individuals can therefore be held fixed on
+the core and transported identically into a signature-Maximalist model.
+We work in ZFC.</p>
 <h2 id="the-action-model">The action model</h2>
-<p>Let <span class="math inline">W</span> consist of countably many disjoint pairs, and let <span class="math inline">V</span> be <span class="math inline">W</span> with one additional singleton block. The four core objects are ordered pairs of members of <span class="math inline">\{W,V\}</span>. A core arrow consists of two functions on the corresponding site sets, each sending a block into a block. Composition is ordinary coordinatewise composition. Evaluate at <span class="math inline">s=(W,V)</span>. Sites in different coordinates are distinguished by their coordinate tags.</p>
-<p>Use the signature with one propositional name <span class="math inline">c</span>. Let <span class="math inline">K,w</span> be the <a href="coalesced-definable-root-signature.html">signature-definable coalesced root</a> with its one individual. The construction also works for other set-sized free signatures by taking their signature-definable root and its own individual set. At every core object the individuals are <span class="math inline">D_e(w)</span> and core arrows act identically on them. From each core object <span class="math inline">v</span> add a distinguished entrance <span class="math inline">j_v</span> to <span class="math inline">w</span>, acting identically on individuals, and all its composites with old arrows. Require <span class="math inline">j_{v&#39;}h=j_v</span> for every <span class="math inline">h:v\to v&#39;</span>. For every <span class="math inline">x</span> in the Stone space <span class="math inline">X</span> specified below, add an entrance from every core object to the full one-world model with a single individual at <span class="math inline">x</span>, again absorbing core precomposition. Each individual goes to the sole individual there. The exits have no returns to the core. The old domains and arrows out of every old object are unchanged.</p>
-<p>Define the remaining domains inductively. At a core object <span class="math inline">v</span> an entity of relational type <span class="math inline">\tau=\sigma_1\ldots\sigma_n t</span> consists of three independent parts.</p>
+<p>Let <span class="math inline">W</span> consist of countably many
+disjoint pairs, and let <span class="math inline">V</span> be <span
+class="math inline">W</span> with one additional singleton block. The
+four core objects are ordered pairs of members of <span
+class="math inline">\{W,V\}</span>. A core arrow consists of two
+functions on the corresponding site sets, each sending a block into a
+block. Composition is ordinary coordinatewise composition. Evaluate at
+<span class="math inline">s=(W,V)</span>. Sites in different coordinates
+are distinguished by their coordinate tags.</p>
+<p>Use the signature with one propositional name <span
+class="math inline">c</span>. Let <span class="math inline">K,w</span>
+be the <a
+href="coalesced-definable-root-signature.html">signature-definable
+coalesced root</a> with its one individual. The construction also works
+for other set-sized free signatures by taking their signature-definable
+root and its own individual set. At every core object the individuals
+are <span class="math inline">D_e(w)</span> and core arrows act
+identically on them. From each core object <span
+class="math inline">v</span> add a distinguished entrance <span
+class="math inline">j_v</span> to <span class="math inline">w</span>,
+acting identically on individuals, and all its composites with old
+arrows. Require <span class="math inline">j_{v&#39;}h=j_v</span> for
+every <span class="math inline">h:v\to v&#39;</span>. For every <span
+class="math inline">x</span> in the Stone space <span
+class="math inline">X</span> specified below, add an entrance from every
+core object to the full one-world model with a single individual at
+<span class="math inline">x</span>, again absorbing core precomposition.
+Each individual goes to the sole individual there. The exits have no
+returns to the core. The old domains and arrows out of every old object
+are unchanged.</p>
+<p>Define the remaining domains inductively. At a core object <span
+class="math inline">v</span> an entity of relational type <span
+class="math inline">\tau=\sigma_1\ldots\sigma_n t</span> consists of
+three independent parts.</p>
 <ol type="1">
-<li>At each core arrow <span class="math inline">h:v\to v&#39;</span> take an extension on the tuples of the argument types at <span class="math inline">v&#39;</span>. The entire table must have a finite pin <span class="math inline">S</span> of source sites. Thus <span class="math inline">h,h&#39;</span> with the same target that agree on <span class="math inline">S</span> have identical extensions. For <span class="math inline">n=0</span> an extension is a truth value.</li>
-<li>Choose any whole entity in <span class="math inline">D_\tau(w)</span> as the value at the old entrance.</li>
-<li>Choose any locally constant map <span class="math inline">X\to F_\tau</span> as the sink section. Here <span class="math inline">F_\tau</span> is the finite discrete domain of the full one-world one-individual model at type <span class="math inline">\tau</span>.</li>
+<li>At each core arrow <span class="math inline">h:v\to v&#39;</span>
+take an extension on the tuples of the argument types at <span
+class="math inline">v&#39;</span>. The entire table must have a finite
+pin <span class="math inline">S</span> of source sites. Thus <span
+class="math inline">h,h&#39;</span> with the same target that agree on
+<span class="math inline">S</span> have identical extensions. For <span
+class="math inline">n=0</span> an extension is a truth value.</li>
+<li>Choose any whole entity in <span
+class="math inline">D_\tau(w)</span> as the value at the old
+entrance.</li>
+<li>Choose any locally constant map <span class="math inline">X\to
+F_\tau</span> as the sink section. Here <span
+class="math inline">F_\tau</span> is the finite discrete domain of the
+full one-world one-individual model at type <span
+class="math inline">\tau</span>.</li>
 </ol>
-<p>Core transport precomposes the core table and leaves the exit coordinates fixed. Exit transport reads the corresponding coordinate. Subsequent old arrows transport the chosen whole old value. A core arrow <span class="math inline">h</span> sends any pin <span class="math inline">S</span> to a pin <span class="math inline">h[S]</span> for the transported profile. If two core arrows with the same target agree on <span class="math inline">S</span>, they transport the entire entity equally, by comparing composites and using absorption at exits. Indeed every individual has empty pin. Give each relational name its old interpretation at the old entrance, a constant core table and a homogeneous sink interpretation. Individual names, if present, are the individuals they denote at <span class="math inline">w</span>. A rooted unfolding can be used to display these named interpretations as global sections.</p>
-<p>The ordinary induction on terms gives term closure. For abstraction, its extension comprises exactly the tuples satisfying the matrix at the target on the transported parameters. A common finite pin of those parameters pins the core table. At the old entrance evaluate the term in the old model. At the sinks its value is a function of the locally constant finite tuple of parameter values in identical full models, so is locally constant. This includes quantification over the whole target domain. Equality of relational entities is agreement on all continuation extensions and their tuples. Thus the action semantics validates C. Every actual extension is admitted, by choosing it as the extension on every core arrow into the current target and choosing empty extensions elsewhere.</p>
-<p>Every eligible tuple of current individuals remains eligible at <span class="math inline">w</span>, with precisely the same named individuals. The possible witnesses supplied by signature Possibility+ at <span class="math inline">w</span> remain possible by composition. This proves signature Possibility+, including the empty-tuple instances of signature Maximalism.</p>
+<p>Core transport precomposes the core table and leaves the exit
+coordinates fixed. Exit transport reads the corresponding coordinate.
+Subsequent old arrows transport the chosen whole old value. A core arrow
+<span class="math inline">h</span> sends any pin <span
+class="math inline">S</span> to a pin <span
+class="math inline">h[S]</span> for the transported profile. If two core
+arrows with the same target agree on <span class="math inline">S</span>,
+they transport the entire entity equally, by comparing composites and
+using absorption at exits. Indeed every individual has empty pin. Give
+each relational name its old interpretation at the old entrance, a
+constant core table and a homogeneous sink interpretation. Individual
+names, if present, are the individuals they denote at <span
+class="math inline">w</span>. A rooted unfolding can be used to display
+these named interpretations as global sections.</p>
+<p>The ordinary induction on terms gives term closure. For abstraction,
+its extension comprises exactly the tuples satisfying the matrix at the
+target on the transported parameters. A common finite pin of those
+parameters pins the core table. At the old entrance evaluate the term in
+the old model. At the sinks its value is a function of the locally
+constant finite tuple of parameter values in identical full models, so
+is locally constant. This includes quantification over the whole target
+domain. Equality of relational entities is agreement on all continuation
+extensions and their tuples. Thus the action semantics validates C.
+Every actual extension is admitted, by choosing it as the extension on
+every core arrow into the current target and choosing empty extensions
+elsewhere.</p>
+<p>Every eligible tuple of current individuals remains eligible at <span
+class="math inline">w</span>, with precisely the same named individuals.
+The possible witnesses supplied by signature Possibility+ at <span
+class="math inline">w</span> remain possible by composition. This proves
+signature Possibility+, including the empty-tuple instances of signature
+Maximalism.</p>
 <h2 id="the-two-strict-implications">The two strict implications</h2>
-<p>We use <span class="math inline">\hat{\hat\Box}P\leftrightarrow\exists q\,(q\land\Box(\Diamond_{\ne}q\to P))</span>. At an arrow <span class="math inline">h</span>, <span class="math inline">\Diamond_{\ne}q</span> says that for every true proposition <span class="math inline">r</span> at its target there are continuations <span class="math inline">v,x</span> such that <span class="math inline">q</span> holds at <span class="math inline">vh</span> and <span class="math inline">r</span> holds at <span class="math inline">xv</span>.</p>
-<p>Let <span class="math inline">P</span> hold at every exit and its continuations, and on precisely the core arrows whose first target coordinate is <span class="math inline">W</span>. At the inclusion <span class="math inline">u:(W,V)\to(V,V)</span>, identity on the second coordinate, <span class="math inline">P</span> fails. For any true <span class="math inline">q</span> at the source and true <span class="math inline">r</span> at the target choose a first-coordinate pair <span class="math inline">B</span> avoiding a finite pin for <span class="math inline">r</span>. Return along <span class="math inline">v</span> which fixes ordinary sites and sends the new singleton to a member of <span class="math inline">B</span>. Continue along <span class="math inline">x</span> which collapses <span class="math inline">B</span> onto the singleton and fixes the other ordinary sites. Use identities on the second coordinate. Then <span class="math inline">vu=1</span> and <span class="math inline">xv</span> fixes the pin, including the singleton if present. Hence <span class="math inline">\Diamond_{\ne}q</span> at <span class="math inline">u</span>, so <span class="math inline">\hat{\hat\Box}P</span> fails.</p>
-<p>Define a root property <span class="math inline">Y</span> of propositions. Its exit values are top. Its extension on a core arrow contains every proposition if the first target coordinate is <span class="math inline">W</span>. Otherwise it contains those propositions admitting a pin omitting the first-coordinate singleton. The target alone determines these extensions. At each target with first coordinate <span class="math inline">V</span>, the proposition consisting of the endomorphisms fixing that singleton (false at all exits) admits no pin omitting it, since the identity and an endomorphism moving just the singleton agree on such a pin. Consequently <span class="math inline">(\forall z\,Yz)=P</span> as entities.</p>
-<p>For any <span class="math inline">z</span> at the root choose a finite pin <span class="math inline">S</span> and enlarge it by adding the partners of its first-coordinate sites, forming <span class="math inline">N</span>. Let <span class="math inline">q</span> consist of the root endomorphisms fixing <span class="math inline">N</span> pointwise, with all exits false. If <span class="math inline">\Diamond_{\ne}q</span> holds at <span class="math inline">h</span>, then <span class="math inline">\Diamond q</span> holds there. Some <span class="math inline">vh</span> is a core endomorphism fixing <span class="math inline">N</span>. Thus <span class="math inline">h</span> is core and injective on <span class="math inline">N</span>. No first-coordinate member of <span class="math inline">S</span> can map to the singleton, because its distinct partner would also have to map there. The set <span class="math inline">h[S]</span> pins <span class="math inline">h\cdot z</span>, so <span class="math inline">Yz</span> holds at <span class="math inline">h</span>. Hence <span class="math inline">\hat{\hat\Box}(Yz)</span> and therefore <span class="math inline">\Box_5(Yz)</span> hold for each current <span class="math inline">z</span>. By the C theorem giving the Barcan formula for <span class="math inline">\Box_5</span>, <span class="math inline">\Box_5\forall z\,Yz</span>, i.e. <span class="math inline">\Box_5P</span>.</p>
-<p>Let <span class="math inline">T</span> hold at every exit and its continuations and at precisely the core arrows with second target coordinate <span class="math inline">V</span>. Write <span class="math inline">a</span> for that coordinate’s root singleton. Use as guard <span class="math inline">q</span> the core root endomorphisms fixing <span class="math inline">a</span>, false at exits. At any <span class="math inline">h</span> where <span class="math inline">T</span> fails, <span class="math inline">b=h(a)</span> is in a pair with mate <span class="math inline">b&#39;</span>. The true target test <span class="math inline">r</span> requires an endomorphism fixing <span class="math inline">b,b&#39;</span>. Any <span class="math inline">v</span> with <span class="math inline">q</span> true at <span class="math inline">vh</span> must send <span class="math inline">b</span> to <span class="math inline">a</span> and hence collapse <span class="math inline">b,b&#39;</span> to <span class="math inline">a</span>. No <span class="math inline">xv</span> can satisfy <span class="math inline">r</span>. Thus <span class="math inline">\Diamond_{\ne}q</span> fails at every such <span class="math inline">h</span>, proving <span class="math inline">\hat{\hat\Box}T</span>.</p>
-<p>For any true <span class="math inline">r</span> at the root, choose a second-coordinate pair <span class="math inline">B</span> outside a pin for <span class="math inline">r</span>. Let <span class="math inline">h:(W,V)\to(W,W)</span> fix ordinary sites and send <span class="math inline">a</span> to one member of <span class="math inline">B</span>. Return by collapsing <span class="math inline">B</span> to <span class="math inline">a</span> and fixing the other ordinary sites. These arrows are identities on the first coordinate. The composite fixes the pin and <span class="math inline">a</span>. Thus <span class="math inline">\Diamond r</span> holds at <span class="math inline">h</span> and <span class="math inline">T</span> fails there. No true guard witnesses <span class="math inline">\Box_{\ne}T</span>, by <span class="math inline">\Box_{\ne}T\leftrightarrow\exists r\,(r\land\Box(\Diamond r\to T))</span>.</p>
+<p>We use <span
+class="math inline">\hat{\hat\Box}P\leftrightarrow\exists
+q\,(q\land\Box(\Diamond_{\ne}q\to P))</span>. At an arrow <span
+class="math inline">h</span>, <span
+class="math inline">\Diamond_{\ne}q</span> says that for every true
+proposition <span class="math inline">r</span> at its target there are
+continuations <span class="math inline">v,x</span> such that <span
+class="math inline">q</span> holds at <span
+class="math inline">vh</span> and <span class="math inline">r</span>
+holds at <span class="math inline">xv</span>.</p>
+<p>Let <span class="math inline">P</span> hold at every exit and its
+continuations, and on precisely the core arrows whose first target
+coordinate is <span class="math inline">W</span>. At the inclusion <span
+class="math inline">u:(W,V)\to(V,V)</span>, identity on the second
+coordinate, <span class="math inline">P</span> fails. For any true <span
+class="math inline">q</span> at the source and true <span
+class="math inline">r</span> at the target choose a first-coordinate
+pair <span class="math inline">B</span> avoiding a finite pin for <span
+class="math inline">r</span>. Return along <span
+class="math inline">v</span> which fixes ordinary sites and sends the
+new singleton to a member of <span class="math inline">B</span>.
+Continue along <span class="math inline">x</span> which collapses <span
+class="math inline">B</span> onto the singleton and fixes the other
+ordinary sites. Use identities on the second coordinate. Then <span
+class="math inline">vu=1</span> and <span class="math inline">xv</span>
+fixes the pin, including the singleton if present. Hence <span
+class="math inline">\Diamond_{\ne}q</span> at <span
+class="math inline">u</span>, so <span
+class="math inline">\hat{\hat\Box}P</span> fails.</p>
+<p>Define a root property <span class="math inline">Y</span> of
+propositions. Its exit values are top. Its extension on a core arrow
+contains every proposition if the first target coordinate is <span
+class="math inline">W</span>. Otherwise it contains those propositions
+admitting a pin omitting the first-coordinate singleton. The target
+alone determines these extensions. At each target with first coordinate
+<span class="math inline">V</span>, the proposition consisting of the
+endomorphisms fixing that singleton (false at all exits) admits no pin
+omitting it, since the identity and an endomorphism moving just the
+singleton agree on such a pin. Consequently <span
+class="math inline">(\forall z\,Yz)=P</span> as entities.</p>
+<p>For any <span class="math inline">z</span> at the root choose a
+finite pin <span class="math inline">S</span> and enlarge it by adding
+the partners of its first-coordinate sites, forming <span
+class="math inline">N</span>. Let <span class="math inline">q</span>
+consist of the root endomorphisms fixing <span
+class="math inline">N</span> pointwise, with all exits false. If <span
+class="math inline">\Diamond_{\ne}q</span> holds at <span
+class="math inline">h</span>, then <span class="math inline">\Diamond
+q</span> holds there. Some <span class="math inline">vh</span> is a core
+endomorphism fixing <span class="math inline">N</span>. Thus <span
+class="math inline">h</span> is core and injective on <span
+class="math inline">N</span>. No first-coordinate member of <span
+class="math inline">S</span> can map to the singleton, because its
+distinct partner would also have to map there. The set <span
+class="math inline">h[S]</span> pins <span class="math inline">h\cdot
+z</span>, so <span class="math inline">Yz</span> holds at <span
+class="math inline">h</span>. Hence <span
+class="math inline">\hat{\hat\Box}(Yz)</span> and therefore <span
+class="math inline">\Box_5(Yz)</span> hold for each current <span
+class="math inline">z</span>. By the C theorem giving the Barcan formula
+for <span class="math inline">\Box_5</span>, <span
+class="math inline">\Box_5\forall z\,Yz</span>, i.e. <span
+class="math inline">\Box_5P</span>.</p>
+<p>Let <span class="math inline">T</span> hold at every exit and its
+continuations and at precisely the core arrows with second target
+coordinate <span class="math inline">V</span>. Write <span
+class="math inline">a</span> for that coordinate’s root singleton. Use
+as guard <span class="math inline">q</span> the core root endomorphisms
+fixing <span class="math inline">a</span>, false at exits. At any <span
+class="math inline">h</span> where <span class="math inline">T</span>
+fails, <span class="math inline">b=h(a)</span> is in a pair with mate
+<span class="math inline">b&#39;</span>. The true target test <span
+class="math inline">r</span> requires an endomorphism fixing <span
+class="math inline">b,b&#39;</span>. Any <span
+class="math inline">v</span> with <span class="math inline">q</span>
+true at <span class="math inline">vh</span> must send <span
+class="math inline">b</span> to <span class="math inline">a</span> and
+hence collapse <span class="math inline">b,b&#39;</span> to <span
+class="math inline">a</span>. No <span class="math inline">xv</span> can
+satisfy <span class="math inline">r</span>. Thus <span
+class="math inline">\Diamond_{\ne}q</span> fails at every such <span
+class="math inline">h</span>, proving <span
+class="math inline">\hat{\hat\Box}T</span>.</p>
+<p>For any true <span class="math inline">r</span> at the root, choose a
+second-coordinate pair <span class="math inline">B</span> outside a pin
+for <span class="math inline">r</span>. Let <span
+class="math inline">h:(W,V)\to(W,W)</span> fix ordinary sites and send
+<span class="math inline">a</span> to one member of <span
+class="math inline">B</span>. Return by collapsing <span
+class="math inline">B</span> to <span class="math inline">a</span> and
+fixing the other ordinary sites. These arrows are identities on the
+first coordinate. The composite fixes the pin and <span
+class="math inline">a</span>. Thus <span class="math inline">\Diamond
+r</span> holds at <span class="math inline">h</span> and <span
+class="math inline">T</span> fails there. No true guard witnesses <span
+class="math inline">\Box_{\ne}T</span>, by <span
+class="math inline">\Box_{\ne}T\leftrightarrow\exists
+r\,(r\land\Box(\Diamond r\to T))</span>.</p>
 <h2 id="the-inexact-ordinal-bound">The inexact ordinal bound</h2>
-<p>The following extends the <a href="stone-terminal-maximalist.html">Stone-sink ordinal bound</a> from unrestricted root loop tables to the supported core. Set <span class="math inline">\rho=(e\to e\to t)\to(e\to t)\to t</span>. For each core object <span class="math inline">v</span>, let <span class="math inline">Z_v</span> be the set of its <span class="math inline">\rho</span>-entities such that at every core arrow their application depends only on the actual extensions of their order and field arguments, and their sink section is constant. There is no restriction on their old value. The condition is stable under core transport, since the extensions at core arrows of a transport are extensions at composites and its sink section is unchanged.</p>
-<p>Fix <span class="math inline">v</span>. Its current domain admits <span class="math inline">Z_v</span> as the extension of a predicate. For the impredicative inexact Ordinal predicate this extension contains zero and is closed under successor. Indeed current well-orderhood depends only on the extensions of the order and field, since all current subsets are available at the target. Given a cut point, the current initial-segment relation and restricted field depend only on those same extensions. At identical full sinks zero is identical, and successor preserves constant values.</p>
-<p>For the limit clause suppose <span class="math inline">Y</span> is rigid and all its current members lie in <span class="math inline">Z_v</span>. Define a tester whose extension on a core arrow <span class="math inline">h:v\to v&#39;</span> is <span class="math inline">Z_{v&#39;}</span>, and whose old and sink values are top. This table has empty pin. Each current <span class="math inline">Y</span>-member necessarily passes the test by transport stability. Inextensibility gives <span class="math inline">Y_h\subseteq Z_{v&#39;}</span> for every such <span class="math inline">h</span>, including members without a current preimage. Hence in computing the limit at <span class="math inline">h</span>, both well-orderhood and the applications of all the local <span class="math inline">Y</span>-members depend only on current order and field extensions. Separately, let <span class="math inline">S\subseteq F_\rho</span> consist of the sink values of current <span class="math inline">Y</span>-members, each of which has constant section. Use a tester full on the core and at the old entrance and having constant sink predicate <span class="math inline">S</span>. Inextensibility puts the sink members of <span class="math inline">Y</span> in <span class="math inline">S</span>, and persistence realizes every member of <span class="math inline">S</span> at every sink. Thus the sink extensions of <span class="math inline">Y</span> are identical and its limit has constant sink section. This proves closure under limits of rigid families, so the current inexact ordinals lie in <span class="math inline">Z_v</span>.</p>
-<p>Write <span class="math inline">I=D_e(w)</span> and let <span class="math inline">A_v</span> be the set of core arrows from <span class="math inline">v</span>. There are at most <span class="math inline">B=2^{|\mathcal P(I^2)\times\mathcal P(I)|}</span> admissible choices for each extension-invariant extension at core arrows. Therefore <span class="math inline">|Z_v|\le B^{|A_v|}|D_\rho(w)||F_\rho|</span>, a bound independent of <span class="math inline">X</span>.</p>
-<p>Choose a strong limit cardinal <span class="math inline">\mu</span> larger than these bounds and <span class="math inline">\aleph_0</span>. Let <span class="math inline">L</span> be the product of representatives of all nontrivial complete Boolean algebras of size below <span class="math inline">\mu</span> and <span class="math inline">X</span> its Stone space. Full actual extensions and relation graphs give the usual external injections and comparisons. Any carrier of size at least <span class="math inline">\mu</span> has a subcollection <span class="math inline">Y</span> of size <span class="math inline">\mu</span> exceeding the inexact ordinal benchmark. For every smaller <span class="math inline">A\subseteq Y</span>, choose <span class="math inline">2^{|A|}&lt;\mu</span> distinct elements of <span class="math inline">Y</span> to code its subsets, with the membership relation as the admitted coding graph. Thus <span class="math inline">Y</span> is power-closed, so every revised-small Boolean algebra has size below <span class="math inline">\mu</span>. Current fullness also makes any current CBA externally complete.</p>
-<p>The root proposition order is the product of its finite-pinned Boolean algebra of core arrow tables, the old proposition order, and <span class="math inline">\mathrm{Clop}(X)\cong L</span>. Necessitation tests all three parts, and each combination is admitted. For a nontrivial small CBA choose its factor in <span class="math inline">L</span>. The unit of that factor, with bottom in every other factor and in the core and old coordinates, has its principal lower interval isomorphic to the given algebra. For the trivial algebra use bottom. The graph of each isomorphism is an admitted current relation. This proves revised Mathematical Possibilism at every carrier type.</p>
-<p>The <a href="stone-terminal-maximalist.html">Stone-sink argument</a> also applies to the atomless complete factor of regular opens of Cantor space. Its isolated unit has no atom below it and is a self-atom, since at every arrow where it is true it is the top proposition of a two-valued sink. An external well-order of an arbitrary current domain has an admitted current graph. Finally the old signature-definable point lacks a propositional join. Its principal interval in the new order is obtained by taking core and sink coordinates bottom. The image of the offending family is an admitted current property and a supremum would have to be in that interval. Hence propositional Boolean Completeness fails.</p>
-<h2 id="one-paired-coordinate-evaluated-with-its-singleton-present">One paired coordinate evaluated with its singleton present</h2>
-<p>A second model uses only the two core stages <span class="math inline">W,V</span> and evaluates at <span class="math inline">V</span>. Restrict the core arrows to fix an ordinary pair pointwise or collapse it to one point. A singleton may have any image in its target. The restriction is closed under composition, and every one-coordinate return used below belongs to it. Keep the absorbing old and Stone entrances, root individual carrier, signature interpretation and supported profile construction exactly as above. The proofs of C, signature Possibility+, Mathematical Possibilism, current well-ordering and the Stone and old-interval conclusions use only the supported core and the absorbing exits; they apply unchanged.</p>
-<p>At <span class="math inline">V</span>, let <span class="math inline">p</span> be any truth. A finite site pin for its core table can be enlarged to <span class="math inline">N</span> containing the distinguished singleton <span class="math inline">a</span> and both sites in each ordinary pair it meets. Use as a true guard <span class="math inline">q</span> the endomorphisms of <span class="math inline">V</span> fixing <span class="math inline">N</span>, with every exit false. If <span class="math inline">\Diamond_{\ne}q</span> holds at <span class="math inline">h</span>, some return brings <span class="math inline">h</span> to <span class="math inline">q</span>, so <span class="math inline">h</span> is a core arrow injective on <span class="math inline">N</span>. Every ordinary pair in <span class="math inline">N</span> is then fixed pointwise. If <span class="math inline">h(a)</span> is an ordinary <span class="math inline">b</span>, test its target with the true endomorphism test requiring <span class="math inline">b</span> and its mate to be fixed. Any return bringing <span class="math inline">h</span> to <span class="math inline">q</span> collapses the pair to <span class="math inline">a</span>, after which no arrow can fix both sites in the composite. This contradicts <span class="math inline">\Diamond_{\ne}q</span>. Hence <span class="math inline">h</span> ends at <span class="math inline">V</span> with <span class="math inline">h(a)=a</span> and fixes the pin of <span class="math inline">p</span>. Thus <span class="math inline">p</span> holds there. This proves two-hat necessity of every current truth.</p>
-<p>Let <span class="math inline">T</span> hold at all exits and at the core arrows ending at <span class="math inline">V</span>. It is true at <span class="math inline">V</span>, hence two-hat and 5-necessary there. For any true putative ND guard choose a pair outside its pin. Go to <span class="math inline">W</span> by fixing all ordinary sites and sending <span class="math inline">a</span> to a member of this pair. Return by collapsing the pair to <span class="math inline">a</span> and fixing all other ordinary sites. The composite fixes the pin and so the guard is possible at the first step although <span class="math inline">T</span> is false there. This refutes ND-necessity of <span class="math inline">T</span>. In particular signature Possibility+ and the two-hat necessity of every truth together fail to imply that 5-necessities are ND-necessary.</p>
+<p>The following extends the <a
+href="stone-terminal-maximalist.html">Stone-sink ordinal bound</a> from
+unrestricted root loop tables to the supported core. Set <span
+class="math inline">\rho=(e\to e\to t)\to(e\to t)\to t</span>. For each
+core object <span class="math inline">v</span>, let <span
+class="math inline">Z_v</span> be the set of its <span
+class="math inline">\rho</span>-entities such that at every core arrow
+their application depends only on the actual extensions of their order
+and field arguments, and their sink section is constant. There is no
+restriction on their old value. The condition is stable under core
+transport, since the extensions at core arrows of a transport are
+extensions at composites and its sink section is unchanged.</p>
+<p>Fix <span class="math inline">v</span>. Its current domain admits
+<span class="math inline">Z_v</span> as the extension of a predicate.
+For the impredicative inexact Ordinal predicate this extension contains
+zero and is closed under successor. Indeed current well-orderhood
+depends only on the extensions of the order and field, since all current
+subsets are available at the target. Given a cut point, the current
+initial-segment relation and restricted field depend only on those same
+extensions. At identical full sinks zero is identical, and successor
+preserves constant values.</p>
+<p>For the limit clause suppose <span class="math inline">Y</span> is
+rigid and all its current members lie in <span
+class="math inline">Z_v</span>. Define a tester whose extension on a
+core arrow <span class="math inline">h:v\to v&#39;</span> is <span
+class="math inline">Z_{v&#39;}</span>, and whose old and sink values are
+top. This table has empty pin. Each current <span
+class="math inline">Y</span>-member necessarily passes the test by
+transport stability. Inextensibility gives <span
+class="math inline">Y_h\subseteq Z_{v&#39;}</span> for every such <span
+class="math inline">h</span>, including members without a current
+preimage. Hence in computing the limit at <span
+class="math inline">h</span>, both well-orderhood and the applications
+of all the local <span class="math inline">Y</span>-members depend only
+on current order and field extensions. Separately, let <span
+class="math inline">S\subseteq F_\rho</span> consist of the sink values
+of current <span class="math inline">Y</span>-members, each of which has
+constant section. Use a tester full on the core and at the old entrance
+and having constant sink predicate <span class="math inline">S</span>.
+Inextensibility puts the sink members of <span
+class="math inline">Y</span> in <span class="math inline">S</span>, and
+persistence realizes every member of <span class="math inline">S</span>
+at every sink. Thus the sink extensions of <span
+class="math inline">Y</span> are identical and its limit has constant
+sink section. This proves closure under limits of rigid families, so the
+current inexact ordinals lie in <span
+class="math inline">Z_v</span>.</p>
+<p>Write <span class="math inline">I=D_e(w)</span> and let <span
+class="math inline">A_v</span> be the set of core arrows from <span
+class="math inline">v</span>. There are at most <span
+class="math inline">B=2^{|\mathcal P(I^2)\times\mathcal P(I)|}</span>
+admissible choices for each extension-invariant extension at core
+arrows. Therefore <span class="math inline">|Z_v|\le
+B^{|A_v|}|D_\rho(w)||F_\rho|</span>, a bound independent of <span
+class="math inline">X</span>.</p>
+<p>Choose a strong limit cardinal <span class="math inline">\mu</span>
+larger than these bounds and <span class="math inline">\aleph_0</span>.
+Let <span class="math inline">L</span> be the product of representatives
+of all nontrivial complete Boolean algebras of size below <span
+class="math inline">\mu</span> and <span class="math inline">X</span>
+its Stone space. Full actual extensions and relation graphs give the
+usual external injections and comparisons. Any carrier of size at least
+<span class="math inline">\mu</span> has a subcollection <span
+class="math inline">Y</span> of size <span
+class="math inline">\mu</span> exceeding the inexact ordinal benchmark.
+For every smaller <span class="math inline">A\subseteq Y</span>, choose
+<span class="math inline">2^{|A|}&lt;\mu</span> distinct elements of
+<span class="math inline">Y</span> to code its subsets, with the
+membership relation as the admitted coding graph. Thus <span
+class="math inline">Y</span> is power-closed, so every revised-small
+Boolean algebra has size below <span class="math inline">\mu</span>.
+Current fullness also makes any current CBA externally complete.</p>
+<p>The root proposition order is the product of its finite-pinned
+Boolean algebra of core arrow tables, the old proposition order, and
+<span class="math inline">\mathrm{Clop}(X)\cong L</span>. Necessitation
+tests all three parts, and each combination is admitted. For a
+nontrivial small CBA choose its factor in <span
+class="math inline">L</span>. The unit of that factor, with bottom in
+every other factor and in the core and old coordinates, has its
+principal lower interval isomorphic to the given algebra. For the
+trivial algebra use bottom. The graph of each isomorphism is an admitted
+current relation. This proves revised Mathematical Possibilism at every
+carrier type.</p>
+<p>The <a href="stone-terminal-maximalist.html">Stone-sink argument</a>
+also applies to the atomless complete factor of regular opens of Cantor
+space. Its isolated unit has no atom below it and is a self-atom, since
+at every arrow where it is true it is the top proposition of a
+two-valued sink. An external well-order of an arbitrary current domain
+has an admitted current graph. Finally the old signature-definable point
+lacks a propositional join. Its principal interval in the new order is
+obtained by taking core and sink coordinates bottom. The image of the
+offending family is an admitted current property and a supremum would
+have to be in that interval. Hence propositional Boolean Completeness
+fails.</p>
+<h2 id="one-paired-coordinate-evaluated-with-its-singleton-present">One
+paired coordinate evaluated with its singleton present</h2>
+<p>A second model uses only the two core stages <span
+class="math inline">W,V</span> and evaluates at <span
+class="math inline">V</span>. Restrict the core arrows to fix an
+ordinary pair pointwise or collapse it to one point. A singleton may
+have any image in its target. The restriction is closed under
+composition, and every one-coordinate return used below belongs to it.
+Keep the absorbing old and Stone entrances, root individual carrier,
+signature interpretation and supported profile construction exactly as
+above. The proofs of C, signature Possibility+, Mathematical
+Possibilism, current well-ordering and the Stone and old-interval
+conclusions use only the supported core and the absorbing exits; they
+apply unchanged.</p>
+<p>At <span class="math inline">V</span>, let <span
+class="math inline">p</span> be any truth. A finite site pin for its
+core table can be enlarged to <span class="math inline">N</span>
+containing the distinguished singleton <span
+class="math inline">a</span> and both sites in each ordinary pair it
+meets. Use as a true guard <span class="math inline">q</span> the
+endomorphisms of <span class="math inline">V</span> fixing <span
+class="math inline">N</span>, with every exit false. If <span
+class="math inline">\Diamond_{\ne}q</span> holds at <span
+class="math inline">h</span>, some return brings <span
+class="math inline">h</span> to <span class="math inline">q</span>, so
+<span class="math inline">h</span> is a core arrow injective on <span
+class="math inline">N</span>. Every ordinary pair in <span
+class="math inline">N</span> is then fixed pointwise. If <span
+class="math inline">h(a)</span> is an ordinary <span
+class="math inline">b</span>, test its target with the true endomorphism
+test requiring <span class="math inline">b</span> and its mate to be
+fixed. Any return bringing <span class="math inline">h</span> to <span
+class="math inline">q</span> collapses the pair to <span
+class="math inline">a</span>, after which no arrow can fix both sites in
+the composite. This contradicts <span
+class="math inline">\Diamond_{\ne}q</span>. Hence <span
+class="math inline">h</span> ends at <span class="math inline">V</span>
+with <span class="math inline">h(a)=a</span> and fixes the pin of <span
+class="math inline">p</span>. Thus <span class="math inline">p</span>
+holds there. This proves two-hat necessity of every current truth.</p>
+<p>Let <span class="math inline">T</span> hold at all exits and at the
+core arrows ending at <span class="math inline">V</span>. It is true at
+<span class="math inline">V</span>, hence two-hat and 5-necessary there.
+For any true putative ND guard choose a pair outside its pin. Go to
+<span class="math inline">W</span> by fixing all ordinary sites and
+sending <span class="math inline">a</span> to a member of this pair.
+Return by collapsing the pair to <span class="math inline">a</span> and
+fixing all other ordinary sites. The composite fixes the pin and so the
+guard is possible at the first step although <span
+class="math inline">T</span> is false there. This refutes ND-necessity
+of <span class="math inline">T</span>. In particular signature
+Possibility+ and the two-hat necessity of every truth together fail to
+imply that 5-necessities are ND-necessary.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — Appendix D, action models, and Appendix E, coalesced sums.</li>
-<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian, John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of Possibility. Oxford University Press. Appendix D, Narrower Modalities in Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over higher-order logic) is read into C by interpreting the primitive box as <span class="math inline">\lambda p\, .\,p=\top</span>, under which every theorem of HS4 is a theorem of C. — Appendix D, the hat operation and the Barcan formula for 5-necessity.</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+Appendix D, action models, and Appendix E, coalesced sums.</li>
+<li><strong>Background: The Bounds of Possibility.</strong> Dorr, Cian,
+John Hawthorne, and Juhani Yli-Vakkuri (2021). The Bounds of
+Possibility. Oxford University Press. Appendix D, Narrower Modalities in
+Higher-Order S4, pp. 400–409; locators follow the OUP corrected proof
+dated 9 May 2024. Its background logic HS4 (a primitive S4 operator over
+higher-order logic) is read into C by interpreting the primitive box as
+<span class="math inline">\lambda p\, .\,p=\top</span>, under which
+every theorem of HS4 is a theorem of C. — Appendix D, the hat operation
+and the Barcan formula for 5-necessity.</li>
 </ul>
 </body></html>

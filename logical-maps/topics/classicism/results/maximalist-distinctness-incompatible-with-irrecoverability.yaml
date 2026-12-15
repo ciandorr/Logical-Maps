@@ -1,0 +1,42 @@
+id: maximalist-distinctness-incompatible-with-irrecoverability
+premises:
+- distinctness-schema-r
+- irrecoverability
+conclusion: 'false'
+status: proved
+certificate:
+  source_id: misc
+  produced_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026 (idea suggested by
+    Cian Dorr)
+  recorded_by: Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 12 December 2026
+  checked_by: []
+  date: '2026-12-12'
+sources:
+- >-
+  Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, proof of 12 December 2026, following Cian Dorr's
+  suggestion to test Irrecoverability on pure sentences that say of a test sentence that it is a counterexample
+  to Irrecoverability; consistency witnesses full-omega-chain-new-individuals and full-henkin-infinite-base.
+source_names:
+- Claude Opus 5.5, 12 Dec
+proof: >-
+  See the write-up. Write $G(p)$ for $p\land\forall q\,.\,q\to\Box(\neg p\to\Box(p\to\Diamond q))$, so that
+  Irrecoverability says $p\to\Diamond G(p)$. Let $s$ say that there is no fixed-point-free involution of the
+  individuals, $Y$ that there are infinitely many individuals (the Axiom of Infinity at type $e$), and put
+  $t:=s\land\Box(\neg G(s)\land\neg Y)$ and $P:=t\lor(\Diamond t\land\Diamond Y)$, all closed and pure. C
+  proves $\Box(P\to\neg G(P))$, using only T and 4: at a world with $t$, $\neg G(s)$ gives a $q$ true there,
+  a later world with $\neg s$, hence with $\neg P$ (it has $\Box\neg Y$, so $\neg\Diamond Y$), and a world after
+  that with $s$ and $\neg\Diamond q$, which has $t$ by 4, hence $P$; at a world with $\Diamond t\land\Diamond
+  Y$, take $q:=\Diamond Y$ and the same loss and return of $s$ after a world with $t$, where $\Box\Box\neg Y$
+  makes $\Diamond Y$ impossible. Now $t$ holds at the evaluation point of [[full-omega-chain-new-individuals]],
+  where the individuals at $W_k$ are $k+1$ in number, $s$ holds just at the even stages, and at each even stage
+  the singleton of its identity arrow is lost for good when $s$ is lost and regained; and $Y$ holds in
+  [[full-henkin-infinite-base]]. So both are consistent with C, Maximalism (pure) makes both possible, $P$
+  is true, and Irrecoverability gives $\Diamond G(P)$, against $\Box(P\to\neg G(P))$.
+references: []
+notes: >-
+  Cian Dorr's conjecture of 12 December 2026, that even the pure form of Maximalism refutes unboxed Irrecoverability,
+  proved. Of Maximalism it uses only the possibility of the two pure sentences $t$ and $Y$. It strengthens
+  [[maximalist-distinctness-incompatible-with-necessary-irrecoverability]], and with [[grz-implies-irrecoverability]]
+  it refutes Grz with Maximalism (pure). The disjunct $\Diamond t\land\Diamond Y$ is what lets the actual world,
+  which need not itself be a counterexample world, be one for $P$: $t$ is lost and regained only inside a region
+  where $Y$ is impossible, so $\Diamond Y$, true at the actual world, is lost for good there.

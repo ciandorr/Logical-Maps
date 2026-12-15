@@ -6,7 +6,7 @@ certificate:
   recorded_by: Claude Opus 5 (Anthropic), prompted by Cian Dorr, 19 September 2026
   checked_by: []
   date: '2026-09-19'
-  lean: none
+  lean: stated
 sources:
 - Cian Dorr, Boolean Completeness does not imply Rigid Comprehension, draft of 30 July 2026, §3.1, p.
   9 (base); Proposition 22, p. 11; Proposition 23, p. 12; Theorem 36, p. 18; Corollary 37 and Remark 38,
@@ -40,6 +40,21 @@ settings:
   individuals: base
   sigma: top
 meets:
+  bounded-rank-on-finite-sets: >-
+    $r_N(h)$, the number of pairs from $N$ that $h$ identifies: a later arrow identifies at least those, and two surjections identifying the same pairs from $N$ differ on $N$ by a permutation.
+  bounded-rank-on-finite-sets-everywhere: >-
+    There is one object, as in bounded-rank-on-finite-sets.
+  crossing-persistent-propositions: >-
+    $p=\{k:k(0)=k(1)\}$ and $q=\{k:k(1)=k(2)\}$, symmetric, pinned down by finite sets, and persistent, since a later arrow keeps identified points identified; a surjection collapsing $0,1$ and nothing else is in $p\setminus q$, one collapsing $1,2$ and nothing else in $q\setminus p$.
+  crossing-persistent-propositions-somewhere: >-
+    At the sole object, as in crossing-persistent-propositions.
+  settling-arrows: >-
+    For finite $N$, an arrow constant on $N$ is settled: every later arrow is constant on $N$, and
+    any two arrows constant on $N$ differ on $N$ by a permutation.
+  common-final-types: >-
+    $R$, the arrows constant on $N$: after any arrow $h$, a surjection merging the finitely many
+    points $h[N]$ to one gives an arrow constant on $N$; every later arrow is constant on $N$, and
+    any two arrows constant on $N$ differ by a symmetry.
   # Claude Opus 5.5 (Anthropic), prompted by Cian Dorr, 2 December 2026: the pair for the Σ-interpretation
   # independent-pair.
   independent-pair: >-
@@ -92,6 +107,27 @@ meets:
   finite-pinning: Every object carries the ideal of finite sets.
   retractable-means-actual-pattern: 'With $N^\prime=N$: if $x\circ u$ is the identity on $N$ then $u$
     is injective on $N$, so it agrees on $N$ with a permutation.'
+  few-fixed-entities: >-
+    Identity is literal, and every entity is symmetric and pinned down by a finite set of points, so it
+    is fixed by the symmetries fixing that set pointwise, and a relation pinned down by the set has the
+    same extension at such a symmetry as at the identity. Take $F_0:=\varnothing$, let $F\supseteq F_0$
+    be finite, and write $G_F$ for the permutations fixing $F$ pointwise. Let a proposition $p$, pinned
+    down by a finite set $N$, be fixed by $G_F$. For $g\in G_F$, $i\in p$ iff $i\circ g\in p$, so $p$ is
+    pinned down by $g(N)$ too. Take $g\in G_F$ with $g(N)\cap N\subseteq F$. For arrows $k,k^{\prime}$
+    agreeing on $F$ there is a surjection agreeing with $k$ on $N$ and with $k^{\prime}$ on $g(N)$, an
+    arrow; so $k\in p$ iff $k^{\prime}\in p$. So $p$ is pinned down by $F$; being symmetric, it is a
+    union of classes of restrictions to $F$ of arrows under composition with symmetries, and these
+    classes are finitely many (which values coincide). In the same way an entity $Y$ of type $e^mt$
+    fixed by $G_F$ is pinned down by $F$, and by symmetry its extension at an arrow $k$ is invariant
+    under the symmetries fixing $k(F)$ pointwise, which have finitely many orbits on $m$-tuples of
+    individuals (with one individual, one tuple); so such $Y$ are finitely many. The individuals fixed
+    by $G_F$ are the members of $F$ (or the one individual).
+  orbit-sequence-of-propositions: >-
+    The propositions $E_n$ ($n\ge1$) that the arrow is constant on $\{0,\dots,n\}$ are symmetric and
+    pinned down by that set. Transport along a symmetry $g$ carries the proposition of being constant on
+    $N$ to that of being constant on $g(N)$, and for sets $N\ne N^{\prime}$ of this kind these
+    propositions differ: an arrow constant on $N$, injective off $N$ and with other values there is
+    constant on no set not included in $N$. So $E_n$ and $E_m$ are in different orbits for $n\ne m$.
 arguments:
 - fails:
   - actuality
@@ -242,12 +278,22 @@ history:
 lean:
   param: Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj
   meets:
+    settling-arrows: Classicism.Meta.Intensional.SymIdeal.allSurj_settling
+    crossing-persistent-propositions: Classicism.Meta.Intensional.SymIdeal.allSurj_crossing
+    crossing-persistent-propositions-somewhere: Classicism.Meta.Intensional.Premodel.CrossingPersistentPropositions.somewhere Classicism.Meta.Intensional.SymIdeal.allSurj_crossing
     finite-pinning: fun _ _ h => h
     hull-conditions: Classicism.Meta.Intensional.SymIdeal.allSurj_hullConditions
     surjective-arrows: Classicism.Meta.Intensional.SymIdeal.allSurj_surjectiveArrows
     infinitely-many-individuals: Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.allSurj
     one-object-action-model: Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _
     transposable: Classicism.Meta.Intensional.SymIdeal.allSurj_transposable
+    # cloud/l6-topic-arguments (12 December 2026)
+    finite-extension-properties-everywhere: Classicism.Meta.Intensional.SymBase.finiteExtensionPropertiesEverywhere (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)
+    infinitely-many-individuals-everywhere: Classicism.Meta.Intensional.Premodel.InfinitelyManyIndividuals.everywhere (Classicism.Meta.Intensional.Premodel.oneObject_of_subsingleton _) (Classicism.Meta.Intensional.SymIdeal.infinitelyManyIndividuals Classicism.Meta.Intensional.SymIdeal.allSurj)
+    # cloud/r1-arithmetic-models (12 December 2026)
+    finitely-pinned-domains: Classicism.Meta.Intensional.SymBase.finitelyPinnedDomains (Classicism.Meta.Intensional.SymIdeal.Base.toSym Classicism.Meta.Intensional.SymIdeal.allSurj)
+    # cloud/r3-sigma-interpretations (12 December 2026)
+    independent-pair: 'Classicism.Meta.Intensional.R3.allSurj_independentPair'
   verdicts:
   - fails: intensional-choice-r
     ref: Classicism.Map.Models.symmetric_all_surjections.intensional_choice_r

@@ -7,7 +7,7 @@ certificate:
   checked_by:
   - Two further GPT-6 researchers independently checked the forcing, full analytical semantics and exclusion of all candidate represented powers.
   date: '2026-11-27'
-  lean: none
+  lean: stated
 sources:
 - Andrew Bacon, Could the truths of mathematics have been different?, online appendix §B.2, full Boolean-valued semantics.
 - The map's Boolean-valued collapse without new reals for the designated-atom calculation.
@@ -42,6 +42,7 @@ settings:
       Universe, fixed for this record: first adjoin countably many columns of Cohen subsets of
       $\omega_1$ over $L$ using countable conditions, and carry out the construction in that extension.
 meets:
+  adds-no-countable-sequences: Countable partial functions from $\omega_1$ to 2 form a countably closed forcing.
   sigma-top: Relational names are interpreted by top.
   one-individual: The individual carrier is a singleton.
   new-in-l: >-

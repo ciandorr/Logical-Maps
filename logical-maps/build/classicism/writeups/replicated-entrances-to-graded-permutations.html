@@ -326,22 +326,162 @@ body.writeup-page { max-width: 82ch; margin: 3em auto; padding: 0 1.5em 3em; fon
 <link rel="stylesheet" href="../math/katex.min.css">
 <script defer src="../math/katex.min.js"></script>
 <script defer src="../math/contrib/auto-render.min.js"></script>
-<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Replicated entrances to graded permutations</h1></header><p>At the root, every nonzero relation lies above a strong atom and every type satisfies necessary BF. At an accessible point a nonzero proposition has no atom below it. This separates Atomicity from necessary Atomicity even in the presence of necessary BF and necessary Strong Actuality.</p>
+<script defer src="../math/math.js"></script></head><body class="writeup-page"><nav class="writeup-nav" aria-label="Write-up navigation"><a href="../index.html">← Back to map</a><div class="display-toggles"><button type="button" class="theme-toggle" data-theme-toggle>[Dark mode]</button><button type="button" class="theme-toggle" data-colourblind-toggle aria-label="Colourblind mode" aria-pressed="false">[Colourblind mode: off]</button></div></nav><header id="title-block-header"><h1>Replicated entrances to graded permutations</h1></header><p>At the root, every nonzero relation lies above a strong atom and
+every type satisfies necessary BF. At an accessible point a nonzero
+proposition has no atom below it. This separates Atomicity from
+necessary Atomicity even in the presence of necessary BF and necessary
+Strong Actuality.</p>
 <h2 id="the-upper-point">The upper point</h2>
-<p>Use a singleton individual sort. Let <span class="math inline">A</span> be an uncountable set used to index arrows. At the upper point <span class="math inline">s</span>, the endomorphism monoid <span class="math inline">M</span> contains <span class="math inline">1=(1_A,0)</span> and every <span class="math inline">(g,n)</span> with <span class="math inline">g</span> a permutation of <span class="math inline">A</span> and <span class="math inline">n</span> a positive integer. Composition composes the permutations and adds grades. For each relational type, give an entity an extension of tuples of its argument types at each <span class="math inline">m</span> in <span class="math inline">M</span>. The whole profile must have a countable pin <span class="math inline">S\subseteq A</span>: at fixed grade, maps agreeing on <span class="math inline">S</span> have identical extensions. At propositions these extensions are bits. The action is right translation, <span class="math inline">(mX)_k=X_{km}</span>. A pin for the translate by <span class="math inline">(g,n)</span> is <span class="math inline">g[S]</span>. Two arrows of the same grade agreeing on <span class="math inline">S</span> transport <span class="math inline">X</span> to identical whole profiles. Hence the union of the pins of finitely many parameters pins a lambda abstraction. This is the action semantics of the <a href="graded-maps-free-words-glued-constants.html">graded maps construction</a>; the coefficient set acts trivially on the singleton individual sort.</p>
-<p>Each <span class="math inline">m=(g,n)</span> acts surjectively at every type. For <span class="math inline">n&gt;0</span>, lift a relational target <span class="math inline">B</span> pinned by <span class="math inline">S</span> by giving its lift at grade <span class="math inline">n</span> the constant extension <span class="math inline">B_1</span>. At <span class="math inline">(f,d)</span> of grade <span class="math inline">d&gt;n</span>, use the extension of <span class="math inline">B</span> at <span class="math inline">(fg^{-1},d-n)</span>. At smaller grades use empty extensions. The lift is pinned by <span class="math inline">g^{-1}[S]</span> and its translate by <span class="math inline">m</span> is exactly <span class="math inline">B</span>. Surjectivity at individuals is immediate.</p>
-<p>The proposition true exactly at the identity is a true strong atom. By contrast, let <span class="math inline">p</span> be true throughout grade one and false elsewhere. Any nonzero <span class="math inline">q\le p</span> has an occupied extension at some <span class="math inline">(g,1)</span> and a countable pin <span class="math inline">S</span>. Choose distinct <span class="math inline">a,b</span> outside <span class="math inline">S</span>. Swapping them before <span class="math inline">g</span> preserves the extension of <span class="math inline">q</span> and changes the image of <span class="math inline">a</span>. The grade-one test for that image to be <span class="math inline">g(a)</span> splits <span class="math inline">q</span> into two nonzero propositions. Thus <span class="math inline">p</span> has no atom below it.</p>
-<p>The upper point satisfies Self-Atomicity at every relational type. For any nonzero profile choose an occupied tuple, and restrict the profile to that tuple and its witnessing grade. Whenever this restriction is instantiated after transport, the grade has already reached that witnessing grade. All positive continuations then have empty extensions. The transported relation is supported on one current tuple and is an atom.</p>
+<p>Use a singleton individual sort. Let <span
+class="math inline">A</span> be an uncountable set used to index arrows.
+At the upper point <span class="math inline">s</span>, the endomorphism
+monoid <span class="math inline">M</span> contains <span
+class="math inline">1=(1_A,0)</span> and every <span
+class="math inline">(g,n)</span> with <span class="math inline">g</span>
+a permutation of <span class="math inline">A</span> and <span
+class="math inline">n</span> a positive integer. Composition composes
+the permutations and adds grades. For each relational type, give an
+entity an extension of tuples of its argument types at each <span
+class="math inline">m</span> in <span class="math inline">M</span>. The
+whole profile must have a countable pin <span
+class="math inline">S\subseteq A</span>: at fixed grade, maps agreeing
+on <span class="math inline">S</span> have identical extensions. At
+propositions these extensions are bits. The action is right translation,
+<span class="math inline">(mX)_k=X_{km}</span>. A pin for the translate
+by <span class="math inline">(g,n)</span> is <span
+class="math inline">g[S]</span>. Two arrows of the same grade agreeing
+on <span class="math inline">S</span> transport <span
+class="math inline">X</span> to identical whole profiles. Hence the
+union of the pins of finitely many parameters pins a lambda abstraction.
+This is the action semantics of the <a
+href="graded-maps-free-words-glued-constants.html">graded maps
+construction</a>; the coefficient set acts trivially on the singleton
+individual sort.</p>
+<p>Each <span class="math inline">m=(g,n)</span> acts surjectively at
+every type. For <span class="math inline">n&gt;0</span>, lift a
+relational target <span class="math inline">B</span> pinned by <span
+class="math inline">S</span> by giving its lift at grade <span
+class="math inline">n</span> the constant extension <span
+class="math inline">B_1</span>. At <span
+class="math inline">(f,d)</span> of grade <span
+class="math inline">d&gt;n</span>, use the extension of <span
+class="math inline">B</span> at <span
+class="math inline">(fg^{-1},d-n)</span>. At smaller grades use empty
+extensions. The lift is pinned by <span
+class="math inline">g^{-1}[S]</span> and its translate by <span
+class="math inline">m</span> is exactly <span
+class="math inline">B</span>. Surjectivity at individuals is
+immediate.</p>
+<p>The proposition true exactly at the identity is a true strong atom.
+By contrast, let <span class="math inline">p</span> be true throughout
+grade one and false elsewhere. Any nonzero <span
+class="math inline">q\le p</span> has an occupied extension at some
+<span class="math inline">(g,1)</span> and a countable pin <span
+class="math inline">S</span>. Choose distinct <span
+class="math inline">a,b</span> outside <span
+class="math inline">S</span>. Swapping them before <span
+class="math inline">g</span> preserves the extension of <span
+class="math inline">q</span> and changes the image of <span
+class="math inline">a</span>. The grade-one test for that image to be
+<span class="math inline">g(a)</span> splits <span
+class="math inline">q</span> into two nonzero propositions. Thus <span
+class="math inline">p</span> has no atom below it.</p>
+<p>The upper point satisfies Self-Atomicity at every relational type.
+For any nonzero profile choose an occupied tuple, and restrict the
+profile to that tuple and its witnessing grade. Whenever this
+restriction is instantiated after transport, the grade has already
+reached that witnessing grade. All positive continuations then have
+empty extensions. The transported relation is supported on one current
+tuple and is an atom.</p>
 <h2 id="the-root">The root</h2>
-<p>Add a root <span class="math inline">o</span> whose only endomorphism is its identity. For each <span class="math inline">m\in M</span> give it entrances <span class="math inline">(m,i):o\to s</span> with <span class="math inline">i\in\mathbb N\cup\{\infty\}</span>. The identity of <span class="math inline">s</span> preserves the entrance. Every other continuation <span class="math inline">k</span> yields <span class="math inline">(km,\infty)</span>. This defines a category since two positive grades compose to a positive grade. The root has the same singleton individual sort.</p>
-<p>A root relation consists of an unrestricted actual extension, a central upper-point entity <span class="math inline">x</span>, and upper-point extensions <span class="math inline">L_{m,i}</span> at the finite-indexed entrances. For each fixed <span class="math inline">m</span>, require <span class="math inline">L_{m,i}</span> to equal the actual extension of <span class="math inline">mx</span> for all but finitely many <span class="math inline">i</span>. At <span class="math inline">(m,\infty)</span> use the actual extension of <span class="math inline">mx</span>. This is a faithful description of a profile: the entrance <span class="math inline">(1,\infty)</span> recovers <span class="math inline">x</span>. At <span class="math inline">(m,i)</span> for finite <span class="math inline">i</span>, its whole transported entity is <span class="math inline">mx</span> with its actual extension changed to <span class="math inline">L_{m,i}</span>. Such a change preserves admission at <span class="math inline">s</span>, since only its identity has grade zero. The rule for continuations makes these transports functorial.</p>
-<p>For a lambda abstraction at the root, take the upper-point denotation on the central parameter values as its central entity. At every <span class="math inline">(m,\infty)</span> naturality gives its required extension, including on all upper argument tuples. For a fixed <span class="math inline">m</span>, outside the union of finitely many finite exceptional sets all the parameters at <span class="math inline">(m,i)</span> coincide <em>as whole upper entities</em> with those at <span class="math inline">(m,\infty)</span>. Consequently the entire extension of the abstraction agrees there, including for formulas with quantifiers or identity. The actual extension at the root is unrestricted. Together with the upper-point term closure this supplies the action interpretation of C. The argument uses pure principles and works with arbitrary interpretations of the signature at the root.</p>
+<p>Add a root <span class="math inline">o</span> whose only endomorphism
+is its identity. For each <span class="math inline">m\in M</span> give
+it entrances <span class="math inline">(m,i):o\to s</span> with <span
+class="math inline">i\in\mathbb N\cup\{\infty\}</span>. The identity of
+<span class="math inline">s</span> preserves the entrance. Every other
+continuation <span class="math inline">k</span> yields <span
+class="math inline">(km,\infty)</span>. This defines a category since
+two positive grades compose to a positive grade. The root has the same
+singleton individual sort.</p>
+<p>A root relation consists of an unrestricted actual extension, a
+central upper-point entity <span class="math inline">x</span>, and
+upper-point extensions <span class="math inline">L_{m,i}</span> at the
+finite-indexed entrances. For each fixed <span
+class="math inline">m</span>, require <span
+class="math inline">L_{m,i}</span> to equal the actual extension of
+<span class="math inline">mx</span> for all but finitely many <span
+class="math inline">i</span>. At <span
+class="math inline">(m,\infty)</span> use the actual extension of <span
+class="math inline">mx</span>. This is a faithful description of a
+profile: the entrance <span class="math inline">(1,\infty)</span>
+recovers <span class="math inline">x</span>. At <span
+class="math inline">(m,i)</span> for finite <span
+class="math inline">i</span>, its whole transported entity is <span
+class="math inline">mx</span> with its actual extension changed to <span
+class="math inline">L_{m,i}</span>. Such a change preserves admission at
+<span class="math inline">s</span>, since only its identity has grade
+zero. The rule for continuations makes these transports functorial.</p>
+<p>For a lambda abstraction at the root, take the upper-point denotation
+on the central parameter values as its central entity. At every <span
+class="math inline">(m,\infty)</span> naturality gives its required
+extension, including on all upper argument tuples. For a fixed <span
+class="math inline">m</span>, outside the union of finitely many finite
+exceptional sets all the parameters at <span
+class="math inline">(m,i)</span> coincide <em>as whole upper
+entities</em> with those at <span class="math inline">(m,\infty)</span>.
+Consequently the entire extension of the abstraction agrees there,
+including for formulas with quantifiers or identity. The actual
+extension at the root is unrestricted. Together with the upper-point
+term closure this supplies the action interpretation of C. The argument
+uses pure principles and works with arbitrary interpretations of the
+signature at the root.</p>
 <h2 id="the-root-verdicts">The root verdicts</h2>
-<p>Every entrance is onto at each sort: for a given upper value <span class="math inline">b</span> take a central preimage <span class="math inline">x</span> under <span class="math inline">m</span> and choose no exceptional extensions. Every upper arrow is onto as well. Thus every future instance of a predicate has a preimage along the witnessing arrow, proving necessary <a href="../index.html#principle/necessary-barcan-r">BF</a> at every type.</p>
-<p>A single tuple confined to the actual extension at the root is an atom. So is a single tuple confined to one finite-indexed entrance <span class="math inline">(m,i)</span>: take the central entry and all other extensions empty. At that entrance it becomes an upper atom supported on one current tuple. At all other entrances it becomes bottom, since proper continuations only reach an infinite-indexed entrance. Both sorts of atoms are strong. A nonzero root relation has an occupied extension at the root or an occupied finite-indexed extension at the entrance, since an occupied central extension is also occupied at all but finitely many copies. This proves <a href="../index.html#principle/strong-atomicity-r">Strong Atomicity</a> there. The root’s identity-only truth and its counterpart at <span class="math inline">s</span> give necessary <a href="../index.html#principle/necessary-strong-actuality">Strong Actuality</a>. Self-Atomicity holds at both points. The failure of Atomicity at <span class="math inline">s</span> proves the failure of necessary propositional Atomicity at the root.</p>
-<p>The root even fails Countable Boolean Completeness at propositions. Take the family of singleton propositions at <span class="math inline">(1,2i)</span>, for all <span class="math inline">i\in\mathbb N</span>. Its actual extension and its graph to the corresponding distinct Frege numerals counted at type <span class="math inline">t</span> are admitted. The numerals are distinguished by current sets of propositions of every finite size; arbitrary actual extensions supply these sets. This is the map’s <a href="../index.html#background/arithmetic">countability test</a>. Any least upper bound must be true at every even copy and false at every odd copy: the complement of each odd singleton is an upper bound for the entire family. This violates eventual agreement with the central bit at <span class="math inline">m=1</span>.</p>
+<p>Every entrance is onto at each sort: for a given upper value <span
+class="math inline">b</span> take a central preimage <span
+class="math inline">x</span> under <span class="math inline">m</span>
+and choose no exceptional extensions. Every upper arrow is onto as well.
+Thus every future instance of a predicate has a preimage along the
+witnessing arrow, proving necessary <a
+href="../index.html#principle/necessary-barcan-r">BF</a> at every
+type.</p>
+<p>A single tuple confined to the actual extension at the root is an
+atom. So is a single tuple confined to one finite-indexed entrance <span
+class="math inline">(m,i)</span>: take the central entry and all other
+extensions empty. At that entrance it becomes an upper atom supported on
+one current tuple. At all other entrances it becomes bottom, since
+proper continuations only reach an infinite-indexed entrance. Both sorts
+of atoms are strong. A nonzero root relation has an occupied extension
+at the root or an occupied finite-indexed extension at the entrance,
+since an occupied central extension is also occupied at all but finitely
+many copies. This proves <a
+href="../index.html#principle/strong-atomicity-r">Strong Atomicity</a>
+there. The root’s identity-only truth and its counterpart at <span
+class="math inline">s</span> give necessary <a
+href="../index.html#principle/necessary-strong-actuality">Strong
+Actuality</a>. Self-Atomicity holds at both points. The failure of
+Atomicity at <span class="math inline">s</span> proves the failure of
+necessary propositional Atomicity at the root.</p>
+<p>The root even fails Countable Boolean Completeness at propositions.
+Take the family of singleton propositions at <span
+class="math inline">(1,2i)</span>, for all <span
+class="math inline">i\in\mathbb N</span>. Its actual extension and its
+graph to the corresponding distinct Frege numerals counted at type <span
+class="math inline">t</span> are admitted. The numerals are
+distinguished by current sets of propositions of every finite size;
+arbitrary actual extensions supply these sets. This is the map’s <a
+href="../index.html#background/arithmetic">countability test</a>. Any
+least upper bound must be true at every even copy and false at every odd
+copy: the complement of each odd singleton is an upper bound for the
+entire family. This violates eventual agreement with the central bit at
+<span class="math inline">m=1</span>.</p>
 <h2 id="paper-references">Paper references</h2>
 <ul>
-<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds), Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map was built from the draft dated 16 May 2023, 87 pages, which does not differ materially from the published version; all page, proposition and footnote locators in this map refer to that draft’s numbering. — §§3.4–3.5, pp. 55–61</li>
+<li><strong>Background: Classicism.</strong> Bacon, Andrew, and Cian
+Dorr (2024). Classicism. In Peter Fritz and Nicholas K. Jones (eds),
+Higher-Order Metaphysics, Oxford University Press, pp. 109–190. The map
+was built from the draft dated 16 May 2023, 87 pages, which does not
+differ materially from the published version; all page, proposition and
+footnote locators in this map refer to that draft’s numbering. —
+§§3.4–3.5, pp. 55–61</li>
 </ul>
 </body></html>
